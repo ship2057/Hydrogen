@@ -1,0 +1,23 @@
+{
+ "model": "row_transformer_cross_attention",
+ "params": 80320,
+ "M": 16,
+ "d": 64,
+ "layers": 2,
+ "heads": 4,
+ "ffn": 128,
+ "steps": 6000,
+ "batch": 128,
+ "seed": 20261220,
+ "kv_acc": 0.887109375,
+ "kv_unique_acc": 1.0,
+ "pairmap_acc": 1.0,
+ "latency_s_kv": 0.006690382957458496,
+ "latency_s_kv_unique": 0.007453656196594239,
+ "latency_s_pairmap": 0.006552779674530029,
+ "elapsed_s": 391.1374554634094,
+ "chance": 0.015625,
+ "kv_cache_bytes_est": 16384,
+ "params_plus_kv_est": 96704,
+ "note": "cross-attention K/V over M rows; KV cache size reported if rows cached"
+}

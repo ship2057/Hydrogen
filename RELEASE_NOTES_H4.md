@@ -21,3 +21,13 @@
 - Interpretation: W1/N1 fixed_pair high was an external fixed signpost; with the pair map stored as context, a generated signpost reaches ~100% and all route/match/context ablations collapse. The pair-map is explicit context (R1-style), NOT the original hidden-pair masked R1; M=64/language/code remain open.
 - v2 artifacts: H4_V2.md, h4_match.py, h4_pairmap.py, h4_probe2.py, h4_pairmap_probe.py, verify_h4_v2.json, results/match_*, pairmap_*, probe2_*.
 - Tag: `v0.4.1-h4`; Release NOT created (no PAT).
+
+## v0.4.2-h4 — Transformer 对比 + 稳定性 + 实际性能 + APK
+
+- Added Transformer-R baseline (2-layer row cross-attention, 80,320 params, 6k steps, 3 seeds): pair-map 100.00%, KV duplicate 89.22±0.58, unique 100.00%.
+- H4: pair-map 99.96±0.06, KV duplicate 89.23±0.11, unique 99.5%; M=32 79.2%, M=64 62.9%.
+- Verdict: H4 does NOT beat Transformer-R; equal at ceiling, slightly worse unique, same duplicate mean; Transformer smaller (80,320 vs 97,286 params), ~4.2x faster host (0.93 vs 3.94-4.40 ms batch=1); H4 no-KV state = 16 KB = Transformer KV at M=16; H4 state advantage only M>=32, where accuracy falls.
+- Stability: H4 std 0.06/0.11pp; Transformer 0.00/0.58pp; both key-uniqueness sensitive (H4 89.2 dup -> 99.5 unique; Transformer 89.2 -> 100).
+- APK: h4/android/dist/hydrogen-h4-debug.apk (817 KB, sha256 94333e14759dd60c23b7c50665cc6ffc29ac848ba545185b7479d5ef76eea37c, org.hydrogen.h4, 1.0-h4, zero permissions/no INTERNET, pure Java, no KV); emulator 50/50 pair-map at 62.3 ms, 50/50 unique KV at 70.5 ms; screenshots included.
+- NMI caution: do not submit as superiority over Transformers; current tests do not support it.
+- Tag: v0.4.2-h4; Release NOT created (no PAT).

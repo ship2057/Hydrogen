@@ -1,0 +1,38 @@
+{
+ "h4_pairmap": {
+  "name": "h4_pairmap",
+  "params": 97286,
+  "state_bytes": 16384,
+  "latency_ms_mean": 3.94114098045975,
+  "latency_ms_p50": 3.8126454965095036,
+  "acc": 1.0,
+  "task": "pairmap"
+ },
+ "h4_kv": {
+  "name": "h4_kv",
+  "params": 97286,
+  "state_bytes": 16384,
+  "latency_ms_mean": 4.397179159714142,
+  "latency_ms_p50": 4.499212001974229,
+  "acc": 1.0,
+  "task": "kv"
+ },
+ "tf_pairmap": {
+  "name": "row_transformer",
+  "params": 80320,
+  "state_bytes": 16384,
+  "latency_ms_mean": 0.9313059796113521,
+  "latency_ms_p50": 0.8861485111992806,
+  "acc": 1.0,
+  "task": "pairmap"
+ },
+ "tf_kv": {
+  "name": "row_transformer",
+  "params": 80320,
+  "state_bytes": 16384,
+  "latency_ms_mean": 0.9374825198028702,
+  "latency_ms_p50": 0.9167655007331632,
+  "acc": 1.0,
+  "task": "kv"
+ }
+}

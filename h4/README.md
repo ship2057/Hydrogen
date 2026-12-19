@@ -60,7 +60,17 @@ cd /ship-ai/Hydrogen/h4
 - **规模**：N=128/M=32/T=7 → **78.70%**（params 105,863；state 32KB）；probe M=16/32/64 = 89.21/79.46/62.85% → M 越大越难，规模不是免费的。
 - 结论：生成路牌 + 数据集上下文可以让 R1 式配对表在 context 中达到 ~100%，但 **pair-map 的 map 是显式 context，不是 Tesseract hidden pair**；M=64/语言/代码仍未解决。
 
-## 8. 文件
+## 8. Transformer 对比 / 稳定性 / 实际性能 / APK（本机 CPU + Android）
+
+- 算力机 192.168.2.198 当前离线（No route）；Transformer 基线、host latency、APK 均在本地 i5-10210U / MX250（CPU-only；MX250 的 sm_61 不被本机 torch 支持）完成。详见 [COMPARE.md](COMPARE.md)。
+- **Transformer-R**（2 层行 cross-attention，d=64，4 heads，ffn=128，80,320 params；KV cache 16,384 B @M=16；6000 步，3 seeds）：pair-map **100.00% ± 0.00**；KV duplicate **89.22% ± 0.58**；KV unique **100.00% ± 0.00**。
+- **H4-v2**：pair-map **99.96% ± 0.06**；KV duplicate **89.23% ± 0.11**；KV unique **99.5%**（demo）；M=32/64 79.2%/62.9%。
+- **结论：H4 没有超过 Transformer**。pair-map 打平，unique KV 略低，duplicate KV 均值相同（Transformer 方差更大）；Transformer 参数更少（80,320 vs 97,286），host batch=1 快 ~4.2×（0.93 ms vs 3.94–4.40 ms）。H4 的“无 KV”在 M=16 时 state 与 Transformer KV 同为 16 KB；M≥32 才有 state 优势，但 H4 精度已下降。
+- **H4 仍成立的事**：生成路牌/数据集上下文/无 attention/KV 的机制真实；random route 37.81%、route-none 1.31%、match-random 8.69%、context-off 1.54% 说明控制成立；3 seeds 稳定（std 0.06/0.11pp）；APK 可运行。
+- **APK**：`android/dist/hydrogen-h4-debug.apk`（817 KB；sha256 **94333e14759dd60c23b7c50665cc6ffc29ac848ba545185b7479d5ef76eea37c**；`org.hydrogen.h4` / `1.0-h4`；零权限、无 INTERNET；纯 Java 推理；97,286 params；16 KB state；无 KV）。Android-34 离线模拟器：pair-map **50/50**（62.3 ms/局）、unique-key KV **50/50**（70.5 ms/局）；截图 `android/evidence_pairmap50.png`、`android/evidence_kv50.png`。
+- **提醒**：当前结果**不足以**支撑“H4 优于 Transformer”的 NMI 投稿主张；NMI cover letter 应改写为机制/负结果探索，或等 scale/延迟改进后再投。APK 是 H4 demo，不含 Transformer 对照。
+
+## 9. 文件
 - v1 pilot：`h4_signpost.py`、`h4_probe.py`、`results/main_*.json`、`results/model_learned.pt`/`model_fixed.pt`。
 - v2：`h4_match.py`（learned match）、`h4_pairmap.py`（R1-style map-in-context）、`h4_probe2.py`、`h4_pairmap_probe.py`、`results/match_*.json`、`results/pairmap_*.json`、`results/probe2_*.json`、`results/probe_pairmap.json`、`verify_h4_v2.json`。
 - 文档：`H4_V2.md`、`data_audit.md`、`DESIGN_H4.md`、`README.md`。

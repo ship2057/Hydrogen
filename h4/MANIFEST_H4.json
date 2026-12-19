@@ -3,24 +3,134 @@
  "root": "h4",
  "files": [
   {
+   "path": "h4/COMPARE.md",
+   "bytes": 5688,
+   "sha256": "d9d51ba832fea55d1936e9a7bb446b056cf2f2d4c7af932af504ca69be1d98b2"
+  },
+  {
    "path": "h4/DESIGN_H4.md",
    "bytes": 2875,
    "sha256": "fc2283baf8661ee7024a28f642dba56ae151dd96bc39e4d24eaaf00f333701a8"
   },
   {
    "path": "h4/H4_V2.md",
-   "bytes": 4122,
-   "sha256": "06912e62e0a79ee9d6376b60e03c4045ff0b4bfb8ab903742e01c2995b3fdbf8"
+   "bytes": 4102,
+   "sha256": "c769380e76457df80a41ce939e32a44b38d95fff5ba99af73ba6d19ddc28adb9"
   },
   {
    "path": "h4/README.md",
-   "bytes": 8743,
-   "sha256": "77b4a1135ec64cbdd26f5fc63e0dcd217c0212c85f15067eed2218e36728e0d6"
+   "bytes": 10724,
+   "sha256": "b349ed9160320b66da0c1c5d059e558ee38483b9cd9f00f4d5f192e26ec2e9bc"
+  },
+  {
+   "path": "h4/android/README.md",
+   "bytes": 1208,
+   "sha256": "6ff75df33e1cfa6ba91b9a87653568c214ceb2fc910dc4f5d806620bb597e363"
+  },
+  {
+   "path": "h4/android/app/AndroidManifest.xml",
+   "bytes": 841,
+   "sha256": "1c6f1dc628dd66ec4125f73d63f9b78baf628d8a3a5c0c486149fddd4b55b45b"
+  },
+  {
+   "path": "h4/android/app/assets/h4_kv.bin",
+   "bytes": 389168,
+   "sha256": "6b21fe22db5d154638455010130708c4ebb74ee1be96b57bb22d971ec70f4f86"
+  },
+  {
+   "path": "h4/android/app/assets/h4_pairmap.bin",
+   "bytes": 389168,
+   "sha256": "ff3cca873dc5ab9e985b761c45d6e32f1698f473cb3ff2a6c4e180e0ef15bb7e"
+  },
+  {
+   "path": "h4/android/app/res/mipmap-hdpi/ic_launcher.png",
+   "bytes": 5084,
+   "sha256": "d7bb431de5a54b4dc5ea5f77f2913f844775ba3a3aa0fde00f6c13b4ee81d9b9"
+  },
+  {
+   "path": "h4/android/app/res/mipmap-mdpi/ic_launcher.png",
+   "bytes": 3082,
+   "sha256": "3c2ce547e8c10baa2aa8620ae50e24d8b0a704834c4300edc0c376e2fc023c31"
+  },
+  {
+   "path": "h4/android/app/res/mipmap-xhdpi/ic_launcher.png",
+   "bytes": 6782,
+   "sha256": "0ef26955d1c1b1ea35e8afc8c10bc37b5976796151ae8c407d653616eb887959"
+  },
+  {
+   "path": "h4/android/app/res/mipmap-xxhdpi/ic_launcher.png",
+   "bytes": 9400,
+   "sha256": "c96db94527fbe446f11b1529c1235708969e445b30d11c8a25d2d6b365f973a6"
+  },
+  {
+   "path": "h4/android/app/res/mipmap-xxxhdpi/ic_launcher.png",
+   "bytes": 13615,
+   "sha256": "3b3287ef3752b600ee921ac137ad0cf3e27b82f77266a7765aee29a48c1f823c"
+  },
+  {
+   "path": "h4/android/app/res/values/strings.xml",
+   "bytes": 113,
+   "sha256": "f64ef23122f72abc1a7aab4a917375ab38b69bd3e20306fd42e207f01d50cd04"
+  },
+  {
+   "path": "h4/android/app/src/org/hydrogen/h4/H4Episode.java",
+   "bytes": 2099,
+   "sha256": "c6535a4ee3b7c560cdc59fcc1880c52e6114d36baf4c4b8aab556c97e474f3bc"
+  },
+  {
+   "path": "h4/android/app/src/org/hydrogen/h4/H4Model.java",
+   "bytes": 5463,
+   "sha256": "f4f2d9e9457e50558afce42c954de4f042b195c5ba77238cfec3c43b0096ef05"
+  },
+  {
+   "path": "h4/android/app/src/org/hydrogen/h4/MainActivity.java",
+   "bytes": 7296,
+   "sha256": "6b5504d1486944e311adad44dea8988c76b9f6ada37cf3e0c2d882a93f3069e1"
+  },
+  {
+   "path": "h4/android/dist/hydrogen-h4-debug.apk",
+   "bytes": 836546,
+   "sha256": "94333e14759dd60c23b7c50665cc6ffc29ac848ba545185b7479d5ef76eea37c"
+  },
+  {
+   "path": "h4/android/dist/hydrogen-h4-debug.apk.idsig",
+   "bytes": 13795,
+   "sha256": "ab5d0c38c00395ae03ed4c35a1a4366aacdd712ce4b7ff24e61cf3b44d4e56ec"
+  },
+  {
+   "path": "h4/android/evidence_kv50.png",
+   "bytes": 239534,
+   "sha256": "7ba2d07e10998eb658abf3f5d2f8787de7903db333efe2b8b4711c5401f9708e"
+  },
+  {
+   "path": "h4/android/evidence_pairmap50.png",
+   "bytes": 241758,
+   "sha256": "a31c6b242e5547983da336ea074d90929fa76463f3bc0a86738fb475035bba51"
+  },
+  {
+   "path": "h4/android/h4_emulator_kv2.png",
+   "bytes": 239534,
+   "sha256": "7ba2d07e10998eb658abf3f5d2f8787de7903db333efe2b8b4711c5401f9708e"
+  },
+  {
+   "path": "h4/android/h4_emulator_pairmap50.png",
+   "bytes": 241758,
+   "sha256": "a31c6b242e5547983da336ea074d90929fa76463f3bc0a86738fb475035bba51"
+  },
+  {
+   "path": "h4/android/scripts/build_h4_apk.sh",
+   "bytes": 4358,
+   "sha256": "0bebfacff086296423503561335df950c7b5439d4f95d2ad87accf2d7644110f"
   },
   {
    "path": "h4/data_audit.md",
    "bytes": 3466,
    "sha256": "635c2986f57e59156b71f6d24a630f5bdc1cea3b8b644de0e073756d45c1bd79"
+  },
+  {
+   "path": "h4/h4_compare.py",
+   "bytes": 2735,
+   "sha256": "555186d2d1a4ddf6b5da5f707ef2457eee47af817584bd84e79e0e5f19aeb293"
   },
   {
    "path": "h4/h4_match.py",
@@ -51,6 +161,16 @@
    "path": "h4/h4_signpost.py",
    "bytes": 9708,
    "sha256": "609207b154f8bafbd2274bf914a15c8eb1d6d74cfb725118ff89e44442564386"
+  },
+  {
+   "path": "h4/h4_transformer.py",
+   "bytes": 4077,
+   "sha256": "341714f072d24210937a0f0955725efa869551a6db414cacee7f65341691c28d"
+  },
+  {
+   "path": "h4/h4_transformer_row.py",
+   "bytes": 4483,
+   "sha256": "b1fdf27f3bbe0b06f569b161547b369cbee765fd3303901324d9950b85b60c1e"
   },
   {
    "path": "h4/logs/learned_seed20261220.log",
@@ -131,6 +251,11 @@
    "path": "h4/logs/pairmap_learned_20261221.log",
    "bytes": 521,
    "sha256": "0e0dcc9bc3b1dd69abdc9ad3e5ade0b6d72b0dc5e130fd869a7e202174752dea"
+  },
+  {
+   "path": "h4/results/host_latency_compare.json",
+   "bytes": 795,
+   "sha256": "552c3d3ebc584f422a8e95063a687fd40ff2e26ad8e9ae83469e6e4b16eb9c6a"
   },
   {
    "path": "h4/results/learned_seed20261220.json",
@@ -273,9 +398,49 @@
    "sha256": "6ec8662ad124a9b87f9c0176437fc96a2d5ef15eb7622085f9f4969bad950c01"
   },
   {
+   "path": "h4/results/rowtransformer/row_m16_20261219.json",
+   "bytes": 568,
+   "sha256": "22417254be926ba66198e0350e8a293e7e670c7626f3dcd071209641566aa4e5"
+  },
+  {
+   "path": "h4/results/rowtransformer/row_m16_20261219.pt",
+   "bytes": 331463,
+   "sha256": "01e5dc84c8d7e31b5fe1508dc762f5f28fe284ae3dde94a3f2069b9c0f01ad5b"
+  },
+  {
+   "path": "h4/results/rowtransformer/row_m16_20261220.json",
+   "bytes": 569,
+   "sha256": "cafc82a613a57ab1377ba29a9ad260345f9eab09bc5143ee04280b241b01754a"
+  },
+  {
+   "path": "h4/results/rowtransformer/row_m16_20261220.pt",
+   "bytes": 331463,
+   "sha256": "5d74af99f1cc348891f8489c74c934ed6409ceb7f7ebcf9e1bdf589b856420b7"
+  },
+  {
+   "path": "h4/results/rowtransformer/row_m16_20261221.json",
+   "bytes": 568,
+   "sha256": "3549b197974a593faee745cfdcd039a10849898dcf425f5c38820cb53e1ac816"
+  },
+  {
+   "path": "h4/results/rowtransformer/row_m16_20261221.pt",
+   "bytes": 331463,
+   "sha256": "07229c1bca9897628996128abc524c5af65a5848bc300b4d03f44c9694f99488"
+  },
+  {
    "path": "h4/results/smoke.json",
    "bytes": 576,
    "sha256": "724c91ef13f9cfbb588c6aaae18aa5fa40d0f4a8c1199a157769b33a7a8a162d"
+  },
+  {
+   "path": "h4/results/transformer/row_smoke.json",
+   "bytes": 566,
+   "sha256": "40e82a961f3907d6dc39f6cdb49c9b12ec04efc425f97880d25638320dcca862"
+  },
+  {
+   "path": "h4/results/transformer/row_smoke.pt",
+   "bytes": 331218,
+   "sha256": "00c9966f3cd9e91d01fd27e6c8787e7b1fd2b98d493a4b7676f72adfd8bea90a"
   },
   {
    "path": "h4/verify_h4.json",
