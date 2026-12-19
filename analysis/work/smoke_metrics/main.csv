@@ -1,0 +1,35 @@
+metric,value,n,tag,size,lang,status,note
+n_generated_images,16,16,full,128,all,ok,expected 16; missing 0
+clip_cos_zh,,0,full,128,zh,UNRUN,encoder=Chinese-CLIP OFA-Sys/chinese-clip-vit-base-patch16; subset=0
+clipscore_zh,,0,full,128,zh,UNRUN,"CLIPScore = 2.5*max(cos,0), mean over images"
+clip_cos_en,,0,full,128,en,UNRUN,encoder=OpenAI CLIP openai/clip-vit-base-patch32; subset=0
+clipscore_en,,0,full,128,en,UNRUN,"CLIPScore = 2.5*max(cos,0), mean over images"
+clip_cos_all,,0,full,128,all,UNRUN,encoder=mean of per-lang clipped rows; subset=0
+clipscore_all,,0,full,128,all,UNRUN,"CLIPScore = 2.5*max(cos,0), mean over images"
+lpips_mean,0.0,16,full,128,all,ok,LPIPS-Alex v0.1 paired vs target; subset=0
+mse,0.0,16,full,128,all,ok,RGB MSE vs paired target on PNG/255
+psnr,,16,full,128,all,UNRUN,"10*log10(1/mse), peak=1"
+ssim,1.0,16,full,128,all,ok,"11x11 Gaussian sigma=1.5 valid-conv, RGB channel mean"
+attr_shape_acc,1.0,16,full,128,all,ok,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_shape_single_acc,1.0,16,full,128,all,ok,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_shape_pair_any_acc,,16,full,128,all,UNRUN,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_shape_pair_left_acc,,16,full,128,all,UNRUN,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_color_acc,1.0,16,full,128,all,ok,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_color_single_acc,1.0,16,full,128,all,ok,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_color_pair_any_acc,,16,full,128,all,UNRUN,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_color_pair_left_acc,,16,full,128,all,UNRUN,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_bg_acc,1.0,16,full,128,all,ok,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+attr_count_acc,1.0,16,full,128,all,ok,independent classifier trained only on real train split; pair semantic = either-object; left/any also reported
+classifier_real_test_shape_acc,1.0,8,real_targets,128,all,ok,held-out test accuracy of independent classifiers on real test targets (never used in training/selection)
+classifier_real_test_shape_single_acc,1.0,8,real_targets,128,all,ok,held-out test accuracy of independent classifiers on real test targets (never used in training/selection)
+classifier_real_test_color_acc,1.0,8,real_targets,128,all,ok,held-out test accuracy of independent classifiers on real test targets (never used in training/selection)
+classifier_real_test_color_single_acc,1.0,8,real_targets,128,all,ok,held-out test accuracy of independent classifiers on real test targets (never used in training/selection)
+classifier_real_test_bg_acc,1.0,8,real_targets,128,all,ok,held-out test accuracy of independent classifiers on real test targets (never used in training/selection)
+classifier_real_test_count_acc,1.0,8,real_targets,128,all,ok,held-out test accuracy of independent classifiers on real test targets (never used in training/selection)
+classifier_shape_val_acc,0.9935,459,classifier,64,all,ok,held-out 10% train scenes; model selection only
+classifier_objcolor_val_acc,1.0,459,classifier,64,all,ok,held-out 10% train scenes; model selection only
+classifier_bgcolor_val_acc,1.0,600,classifier,64,all,ok,held-out 10% train scenes; model selection only
+classifier_count_val_acc,1.0,600,classifier,64,all,ok,held-out 10% train scenes; model selection only
+v4_compare,,,v4,,,UNRUN,v4 comparison skipped or failed; see v4_compare.log
+human_blind_evaluation,,0,blind_pack,,,UNRUN,no independent human raters available; blind sheets + rating templates prepared under results/blind_pack/; no ratings collected or fabricated
+gpu_npu,,0,,,,UNRUN,eval ran on CPU only: installed torch lacks kernels for this host GPU (MX250 sm_61 vs sm_75+ build); no NPU/GPU eval claimed

@@ -1,0 +1,213 @@
+{
+  "schema": "hydrogen_h1_blind_pack_v1",
+  "created_at": "2026-12-18T21:46:15+0800",
+  "human_blind_evaluation": {
+    "status": "UNRUN",
+    "reason": "no independent human raters available in this environment; no ratings were collected or invented",
+    "ratings_collected": 0,
+    "rating_template": "ratings_template.csv"
+  },
+  "sets": {
+    "F128": {
+      "status": "sheets_ready_human_rating_UNRUN",
+      "n_samples": 12,
+      "n_sheets": 2,
+      "sheets": [
+        "analysis/work/smoke_blind/sheets/f128_sheet_01.png",
+        "analysis/work/smoke_blind/sheets/f128_sheet_02.png"
+      ],
+      "coverage": {
+        "n": 12,
+        "lang": {
+          "en": 6,
+          "zh": 6
+        },
+        "shape": {
+          "checker": 2,
+          "ring": 1,
+          "square": 1,
+          "star": 2,
+          "heart": 2,
+          "cross": 1,
+          "plus": 1,
+          "hexagon": 1,
+          "stripes": 1
+        },
+        "color": {
+          "blue": 4,
+          "green": 2,
+          "orange": 2,
+          "red": 1,
+          "cyan": 1,
+          "yellow": 1,
+          "purple": 1
+        },
+        "bg": {
+          "green": 1,
+          "default": 8,
+          "red": 1,
+          "yellow": 1,
+          "black": 1
+        },
+        "mode": {
+          "single": 12
+        },
+        "count": {
+          "1": 12
+        },
+        "color_omitted": {
+          "False": 12
+        },
+        "heldout_pair": {
+          "True": 12
+        },
+        "heldout_template": {
+          "False": 12
+        },
+        "size": {
+          "normal": 9,
+          "big": 3
+        },
+        "position": {
+          "center": 10,
+          "left": 2
+        }
+      },
+      "key": "keys/key_f128.csv",
+      "ratings_template": "ratings_f128_template.csv"
+    },
+    "F256": {
+      "status": "sheets_ready_human_rating_UNRUN",
+      "n_samples": 6,
+      "n_sheets": 1,
+      "sheets": [
+        "analysis/work/smoke_blind/sheets/f256_sheet_01.png"
+      ],
+      "coverage": {
+        "n": 6,
+        "lang": {
+          "en": 3,
+          "zh": 3
+        },
+        "shape": {
+          "checker": 2,
+          "cross": 1,
+          "heart": 2,
+          "star": 1
+        },
+        "color": {
+          "blue": 3,
+          "green": 1,
+          "red": 1,
+          "cyan": 1
+        },
+        "bg": {
+          "default": 4,
+          "black": 1,
+          "green": 1
+        },
+        "mode": {
+          "single": 6
+        },
+        "count": {
+          "1": 6
+        },
+        "color_omitted": {
+          "False": 6
+        },
+        "heldout_pair": {
+          "True": 6
+        },
+        "heldout_template": {
+          "False": 6
+        },
+        "size": {
+          "normal": 4,
+          "big": 2
+        },
+        "position": {
+          "left": 2,
+          "center": 4
+        }
+      },
+      "key": "keys/key_f256.csv",
+      "ratings_template": "ratings_f256_template.csv"
+    },
+    "AB": {
+      "status": "sheets_ready_human_rating_UNRUN",
+      "n_samples": 12,
+      "n_sheets": 2,
+      "key": "keys/key_ab.csv",
+      "ratings_template": "ratings_ab_template.csv",
+      "protocol": "H1-128 downsampled to 64 vs v4-64 native; A/B randomized; seed 42 v4; target = real64 default-colour target of same shape"
+    }
+  },
+  "index": [
+    {
+      "set": "F128",
+      "kind": "full",
+      "sheet": "analysis/work/smoke_blind/sheets/f128_sheet_01.png",
+      "sample_ids": [
+        "F128-001",
+        "F128-002",
+        "F128-003",
+        "F128-004",
+        "F128-005",
+        "F128-006"
+      ]
+    },
+    {
+      "set": "F128",
+      "kind": "full",
+      "sheet": "analysis/work/smoke_blind/sheets/f128_sheet_02.png",
+      "sample_ids": [
+        "F128-007",
+        "F128-008",
+        "F128-009",
+        "F128-010",
+        "F128-011",
+        "F128-012"
+      ]
+    },
+    {
+      "set": "F256",
+      "kind": "full",
+      "sheet": "analysis/work/smoke_blind/sheets/f256_sheet_01.png",
+      "sample_ids": [
+        "F256-001",
+        "F256-002",
+        "F256-003",
+        "F256-004",
+        "F256-005",
+        "F256-006"
+      ]
+    },
+    {
+      "set": "AB",
+      "kind": "ab",
+      "sheet": "analysis/work/smoke_blind/sheets/ab_sheet_01.png",
+      "sample_ids": [
+        "AB-001",
+        "AB-002",
+        "AB-003",
+        "AB-004",
+        "AB-005",
+        "AB-006"
+      ]
+    },
+    {
+      "set": "AB",
+      "kind": "ab",
+      "sheet": "analysis/work/smoke_blind/sheets/ab_sheet_02.png",
+      "sample_ids": [
+        "AB-007",
+        "AB-008",
+        "AB-009",
+        "AB-010",
+        "AB-011",
+        "AB-012"
+      ]
+    }
+  ],
+  "ratings_template_rows": 30
+}

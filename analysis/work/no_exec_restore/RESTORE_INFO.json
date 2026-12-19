@@ -1,0 +1,43 @@
+{
+  "schema": "hydrogen_h1_lpips_restore_v1",
+  "regen": false,
+  "source_dir": "/home/ship-2057/dsh-space/tai/hydrogen_h1/results/preds/no_exec",
+  "n_ref_scenes": 150,
+  "audit_sample_check": [
+    {
+      "sample": "no_exec_t0012_zh.png",
+      "restored_file": "t0012_zh.png",
+      "present": true,
+      "sha_equal": true,
+      "sha256": "1555f951c249f98a4914b2096ff04b8578f227c122f41f3b7cc8460fdeadf87f"
+    },
+    {
+      "sample": "no_exec_t0090_zh.png",
+      "restored_file": "t0090_zh.png",
+      "present": true,
+      "sha_equal": true,
+      "sha256": "08c3f92b0cb11607380784a3f05a780ad30728f2b534bd44345cf677879c4437"
+    },
+    {
+      "sample": "no_exec_t0130_zh.png",
+      "restored_file": "t0130_zh.png",
+      "present": true,
+      "sha_equal": true,
+      "sha256": "422c1499f9d9ae03c14f6295581ce858a93ccd18034e24632e03c4585f611331"
+    },
+    {
+      "sample": "no_exec_t0190_zh.png",
+      "restored_file": "t0190_zh.png",
+      "present": true,
+      "sha_equal": true,
+      "sha256": "d60ed75f5441dc1b95cf2fff0e1648a8ccb1c310f0398b3ad59e85e1d3b7e3ab"
+    }
+  ],
+  "affected_tags": [
+    "no_exec",
+    "no_comp_no_memory"
+  ],
+  "lpips_rows_recomputed": 300,
+  "lpips_ok": 300,
+  "note": "results/preds/no_exec was deleted by lead cleanup at ~23:40 and restored byte-identically before this repair; image metrics/attr/CLIP for no_exec were computed from the original files; LPIPS for no_exec and no_comp_no_memory recomputed from the restored files; no_comp_no_memory LPIPS recomputed in full to clear 16-row batch collateral."
+}

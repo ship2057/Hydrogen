@@ -1,0 +1,66 @@
+{
+  "schema": "hydrogen_h1_eval_run_v1",
+  "created_at": "2026-12-18T23:14:32+0800",
+  "elapsed_s": 15.5,
+  "preds_dir": "/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds",
+  "scenes": "/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_scenes.jsonl",
+  "tags": {
+    "full": {
+      "kind": "main",
+      "size": 128,
+      "sizes": {
+        "128": 16
+      },
+      "langs": [
+        "zh",
+        "en"
+      ],
+      "n_images": 16,
+      "n_expected": 16,
+      "n_missing": 0,
+      "n_extra": 0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "unknown_pred_dirs": [],
+  "args": {
+    "preds_dir": "/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds",
+    "scenes": "/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_scenes.jsonl",
+    "tags": "full",
+    "allow_unknown": false,
+    "out_dir": "/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_metrics",
+    "device": "auto",
+    "threads": 1,
+    "clip_subset_others": 0,
+    "lpips_subset_others": 0,
+    "skip_clip": true,
+    "skip_fid": true,
+    "skip_lpips": false,
+    "skip_attr": false,
+    "skip_v4": true,
+    "skip_blind": true,
+    "skip_readme": false,
+    "h1_cli": null,
+    "h1_model": null,
+    "reuse_from": null
+  },
+  "device": "cpu",
+  "threads": 1,
+  "v4_rc": null,
+  "files": [
+    "README.md",
+    "attr.csv",
+    "attr_summary.csv",
+    "attr_targets.csv",
+    "clip.csv",
+    "fid.csv",
+    "image_metrics.csv",
+    "lpips.csv",
+    "lpips_summary.csv",
+    "main.csv",
+    "per_concept.csv",
+    "per_language.csv",
+    "per_variant.csv"
+  ]
+}

@@ -1,0 +1,17 @@
+tag,scene_id,lang,size,metric_size,target,mse,psnr,ssim
+full,t0000,zh,128,128,data/images128/test/t0000.png,0.0,inf,1.0
+full,t0000,en,128,128,data/images128/test/t0000.png,0.0,inf,1.0
+full,t0001,zh,128,128,data/images128/test/t0001.png,0.0,inf,1.0
+full,t0001,en,128,128,data/images128/test/t0001.png,0.0,inf,1.0
+full,t0002,zh,128,128,data/images128/test/t0002.png,0.0,inf,1.0
+full,t0002,en,128,128,data/images128/test/t0002.png,0.0,inf,1.0
+full,t0003,zh,128,128,data/images128/test/t0003.png,0.0,inf,1.0
+full,t0003,en,128,128,data/images128/test/t0003.png,0.0,inf,1.0
+full,t0004,zh,128,128,data/images128/test/t0004.png,0.0,inf,1.0
+full,t0004,en,128,128,data/images128/test/t0004.png,0.0,inf,1.0
+full,t0005,zh,128,128,data/images128/test/t0005.png,0.0,inf,1.0
+full,t0005,en,128,128,data/images128/test/t0005.png,0.0,inf,1.0
+full,t0006,zh,128,128,data/images128/test/t0006.png,0.0,inf,1.0
+full,t0006,en,128,128,data/images128/test/t0006.png,0.0,inf,1.0
+full,t0007,zh,128,128,data/images128/test/t0007.png,0.0,inf,1.0
+full,t0007,en,128,128,data/images128/test/t0007.png,0.0,inf,1.0

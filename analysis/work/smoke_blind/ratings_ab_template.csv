@@ -1,0 +1,13 @@
+set,sample_id,prompt,target_image,image_a,image_b,prompt_match_1to5,target_match_1to5,visual_quality_1to5,ab_preference_A_B_tie,confidence_1to3,notes
+AB,AB-001,circle,analysis/work/smoke_blind/images/ab/AB-001_target.png,analysis/work/smoke_blind/images/ab/AB-001_A.png,analysis/work/smoke_blind/images/ab/AB-001_B.png,,,,,,
+AB,AB-002,heart,analysis/work/smoke_blind/images/ab/AB-002_target.png,analysis/work/smoke_blind/images/ab/AB-002_A.png,analysis/work/smoke_blind/images/ab/AB-002_B.png,,,,,,
+AB,AB-003,square,analysis/work/smoke_blind/images/ab/AB-003_target.png,analysis/work/smoke_blind/images/ab/AB-003_A.png,analysis/work/smoke_blind/images/ab/AB-003_B.png,,,,,,
+AB,AB-004,triangle,analysis/work/smoke_blind/images/ab/AB-004_target.png,analysis/work/smoke_blind/images/ab/AB-004_A.png,analysis/work/smoke_blind/images/ab/AB-004_B.png,,,,,,
+AB,AB-005,ring,analysis/work/smoke_blind/images/ab/AB-005_target.png,analysis/work/smoke_blind/images/ab/AB-005_A.png,analysis/work/smoke_blind/images/ab/AB-005_B.png,,,,,,
+AB,AB-006,圆环,analysis/work/smoke_blind/images/ab/AB-006_target.png,analysis/work/smoke_blind/images/ab/AB-006_A.png,analysis/work/smoke_blind/images/ab/AB-006_B.png,,,,,,
+AB,AB-007,爱心,analysis/work/smoke_blind/images/ab/AB-007_target.png,analysis/work/smoke_blind/images/ab/AB-007_A.png,analysis/work/smoke_blind/images/ab/AB-007_B.png,,,,,,
+AB,AB-008,菱形,analysis/work/smoke_blind/images/ab/AB-008_target.png,analysis/work/smoke_blind/images/ab/AB-008_A.png,analysis/work/smoke_blind/images/ab/AB-008_B.png,,,,,,
+AB,AB-009,方块,analysis/work/smoke_blind/images/ab/AB-009_target.png,analysis/work/smoke_blind/images/ab/AB-009_A.png,analysis/work/smoke_blind/images/ab/AB-009_B.png,,,,,,
+AB,AB-010,diamond,analysis/work/smoke_blind/images/ab/AB-010_target.png,analysis/work/smoke_blind/images/ab/AB-010_A.png,analysis/work/smoke_blind/images/ab/AB-010_B.png,,,,,,
+AB,AB-011,圆,analysis/work/smoke_blind/images/ab/AB-011_target.png,analysis/work/smoke_blind/images/ab/AB-011_A.png,analysis/work/smoke_blind/images/ab/AB-011_B.png,,,,,,
+AB,AB-012,三角,analysis/work/smoke_blind/images/ab/AB-012_target.png,analysis/work/smoke_blind/images/ab/AB-012_A.png,analysis/work/smoke_blind/images/ab/AB-012_B.png,,,,,,

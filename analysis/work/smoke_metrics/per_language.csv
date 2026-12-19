@@ -1,0 +1,3 @@
+tag,kind,size,lang,n_images,n_clip,clip_subset,clip_cos,clipscore,mse,psnr,ssim,lpips_mean,fid,shape_acc,shape_single_acc,shape_pair_any_acc,shape_pair_left_acc,color_acc,color_single_acc,color_pair_any_acc,color_pair_left_acc,bg_acc,count_acc
+full,main,128,zh,8,0,0,,,0.0,,1.0,0.0,,1.0,1.0,,,1.0,1.0,,,1.0,1.0
+full,main,128,en,8,0,0,,,0.0,,1.0,0.0,,1.0,1.0,,,1.0,1.0,,,1.0,1.0

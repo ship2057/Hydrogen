@@ -1,0 +1,506 @@
+{
+  "generated_at": "2026-12-19T00:21:24+0800",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.2+cu132",
+  "transformers": "5.18.0",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "pillow": "10.2.0",
+  "cuda_available": true,
+  "torch_num_threads": 4,
+  "cache_root": "/home/ship-2057/.cache/hydrogen_eval",
+  "hf_endpoint": "https://hf-mirror.com",
+  "gpu_note": "torch.cuda.is_available()=True on this host but the installed torch build (sm_75+) has no kernels for the MX250 (sm_61); harness probes a CUDA op and falls back to CPU. All reported eval numbers were computed on CPU.",
+  "weights": {
+    "openai_clip_vit_base_patch32": {
+      "status": "ok",
+      "path": "/home/ship-2057/.cache/hydrogen_eval/hf/openai__clip-vit-base-patch32/pytorch_model.bin",
+      "bytes": 605247071,
+      "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "purpose": "English CLIPScore",
+      "source": "https://hf-mirror.com/openai/clip-vit-base-patch32",
+      "config_sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "files": [
+        "config.json",
+        "merges.txt",
+        "preprocessor_config.json",
+        "pytorch_model.bin",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ]
+    },
+    "chinese_clip_vit_base_patch16": {
+      "status": "ok",
+      "path": "/home/ship-2057/.cache/hydrogen_eval/hf/OFA-Sys__chinese-clip-vit-base-patch16/pytorch_model.bin",
+      "bytes": 753177983,
+      "sha256": "7b7b583c210c867410bc6bdb8a55fe14eec62999e0a9ea31ff222dc501f9cfbe",
+      "purpose": "Chinese CLIPScore",
+      "source": "https://hf-mirror.com/OFA-Sys/chinese-clip-vit-base-patch16",
+      "config_sha256": "97850313ab34f4fdeed3a7886b4db8b209a842a48d1cbda079abd071d12c7a2f",
+      "files": [
+        "config.json",
+        "preprocessor_config.json",
+        "pytorch_model.bin",
+        "vocab.txt"
+      ]
+    },
+    "inception_v3_google_0cc3c7bd": {
+      "status": "ok",
+      "path": "/home/ship-2057/.cache/hydrogen_eval/torch/inception_v3_google-0cc3c7bd.pth",
+      "bytes": 108949747,
+      "sha256": "0cc3c7bd75056d25e46cba549dc184522069b81e9787eff6df84f397bd52a5ef",
+      "purpose": "standard FID (torchvision InceptionV3 IMAGENET1K_V1)",
+      "source": "https://download.pytorch.org/models/inception_v3_google-0cc3c7bd.pth"
+    },
+    "alexnet_owt_7be5be79": {
+      "status": "ok",
+      "path": "/home/ship-2057/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth",
+      "bytes": 244408911,
+      "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "purpose": "LPIPS-Alex trunk (torchvision AlexNet IMAGENET1K_V1)",
+      "source": "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth"
+    },
+    "lpips_lin_v0.1_alex": {
+      "status": "ok",
+      "path": "/home/ship-2057/.cache/hydrogen_eval/lpips/lpips_lin_v0.1_alex.pth",
+      "bytes": 6009,
+      "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "purpose": "LPIPS-Alex linear layers",
+      "source": "lpips pip package weights/v0.1/alex.pth"
+    }
+  },
+  "download_report": "/home/ship-2057/.cache/hydrogen_eval/download_report.json",
+  "v4_reference": {
+    "root": "/home/ship-2057/dsh-space/tai/tesseract_img",
+    "binary": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/tesseract_img/deploy/bin/imgclitext-alias-linux-amd64",
+      "bytes": 2224280,
+      "sha256": "dd3a364dea295f348ef24df196392286fa170fbc531f2df456927a8fc9d018ce",
+      "purpose": "v4 alias CLI"
+    },
+    "aliases": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/tesseract_img/text_cond/aliases.csv",
+      "bytes": 13767,
+      "sha256": "9a6547db7f48c20f0464ece77f172f8b476399832a76d0f39c473f8945b068c8",
+      "purpose": "v4 alias table"
+    },
+    "model64": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/tesseract_img/text_cond/models/text_params64.bin",
+      "bytes": 666628,
+      "sha256": "ad21062f0247566d2f76ba6a91274dd1746efdd30d872786ca52f258436a8aad",
+      "purpose": "v4 64 model"
+    },
+    "labels": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/tesseract_img/text_cond/models/labels.json",
+      "bytes": 7761,
+      "sha256": "32f92d7d31a8149ca863c8b122f757e6a39854ce253eba891c9c7eba8a168568",
+      "purpose": "v4 labels"
+    }
+  },
+  "data": {
+    "vocab.json": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/data/vocab.json",
+      "bytes": 12920,
+      "sha256": "33eeb4d92110d919fbbf616cbad08b74f37a3735d526d14a55ed92f677189f9e"
+    },
+    "scenes_train.jsonl": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/data/scenes_train.jsonl",
+      "bytes": 8666761,
+      "sha256": "8036331ca6b968c3251c74a8ee72f818ca60c9087b1c88ec9213833b265dd51a"
+    },
+    "scenes_val.jsonl": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/data/scenes_val.jsonl",
+      "bytes": 423076,
+      "sha256": "842170596fde40fc98713191cc4507d35788e75331c2d4a663739a85afb5192e"
+    },
+    "scenes_test.jsonl": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/data/scenes_test.jsonl",
+      "bytes": 486374,
+      "sha256": "794bd7f1fed453a41a73bc7143b7281e83f5adb5fd97d6fb5163825fc6b94587"
+    },
+    "images128/train": {
+      "status": "ok",
+      "n_png": 6000
+    },
+    "images128/val": {
+      "status": "ok",
+      "n_png": 300
+    },
+    "images128/test": {
+      "status": "ok",
+      "n_png": 300
+    },
+    "images256/train": {
+      "status": "ok",
+      "n_png": 6000
+    },
+    "images256/val": {
+      "status": "ok",
+      "n_png": 300
+    },
+    "images256/test": {
+      "status": "ok",
+      "n_png": 300
+    }
+  },
+  "classifiers": {
+    "meta": "/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/classifier/meta.json",
+    "meta_sha256": "2e103e71cfcf7f56c95fb60403c3a04d054a5519e87f3b00b134747290dc1781",
+    "tasks": {
+      "shape": {
+        "val_acc": 0.9935,
+        "real_test": {
+          "n_single": 200,
+          "single_acc": 0.98,
+          "n_pair": 100,
+          "pair_any_acc": 0.73,
+          "pair_left_acc": 0.48,
+          "per_class": [
+            {
+              "n": 10,
+              "acc": 1.0
+            },
+            {
+              "n": 14,
+              "acc": 1.0
+            },
+            {
+              "n": 9,
+              "acc": 1.0
+            },
+            {
+              "n": 21,
+              "acc": 1.0
+            },
+            {
+              "n": 11,
+              "acc": 1.0
+            },
+            {
+              "n": 12,
+              "acc": 1.0
+            },
+            {
+              "n": 15,
+              "acc": 1.0
+            },
+            {
+              "n": 20,
+              "acc": 1.0
+            },
+            {
+              "n": 20,
+              "acc": 0.9
+            },
+            {
+              "n": 15,
+              "acc": 0.8667
+            },
+            {
+              "n": 18,
+              "acc": 1.0
+            },
+            {
+              "n": 20,
+              "acc": 1.0
+            },
+            {
+              "n": 15,
+              "acc": 1.0
+            }
+          ]
+        },
+        "sha256": "3232219df48f510611fe9f6b086119999513265c634dfee9456088a920b9fb56",
+        "labels": [
+          "circle",
+          "ring",
+          "square",
+          "triangle",
+          "diamond",
+          "star",
+          "heart",
+          "cross",
+          "plus",
+          "hexagon",
+          "stripes",
+          "checker",
+          "dots"
+        ]
+      },
+      "objcolor": {
+        "val_acc": 1.0,
+        "real_test": {
+          "n_single": 200,
+          "single_acc": 1.0,
+          "n_pair": 100,
+          "pair_any_acc": 0.94,
+          "pair_left_acc": 0.6,
+          "per_class": [
+            {
+              "n": 11,
+              "acc": 1.0
+            },
+            {
+              "n": 19,
+              "acc": 1.0
+            },
+            {
+              "n": 22,
+              "acc": 1.0
+            },
+            {
+              "n": 16,
+              "acc": 1.0
+            },
+            {
+              "n": 12,
+              "acc": 1.0
+            },
+            {
+              "n": 20,
+              "acc": 1.0
+            },
+            {
+              "n": 22,
+              "acc": 1.0
+            },
+            {
+              "n": 13,
+              "acc": 1.0
+            },
+            {
+              "n": 17,
+              "acc": 1.0
+            },
+            {
+              "n": 48,
+              "acc": 1.0
+            }
+          ]
+        },
+        "sha256": "df4d680ed734eac4c20f105de3fd579c0b8656df7882d5c255e134f0671e8eec",
+        "labels": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "purple",
+          "orange",
+          "cyan",
+          "pink",
+          "white",
+          "black"
+        ]
+      },
+      "bgcolor": {
+        "val_acc": 1.0,
+        "real_test": {
+          "n_all": 300,
+          "all_acc": 1.0,
+          "per_class": [
+            {
+              "n": 15,
+              "acc": 1.0
+            },
+            {
+              "n": 15,
+              "acc": 1.0
+            },
+            {
+              "n": 14,
+              "acc": 1.0
+            },
+            {
+              "n": 9,
+              "acc": 1.0
+            },
+            {
+              "n": 16,
+              "acc": 1.0
+            },
+            {
+              "n": 18,
+              "acc": 1.0
+            },
+            {
+              "n": 18,
+              "acc": 1.0
+            },
+            {
+              "n": 15,
+              "acc": 1.0
+            },
+            {
+              "n": 12,
+              "acc": 1.0
+            },
+            {
+              "n": 23,
+              "acc": 1.0
+            },
+            {
+              "n": 145,
+              "acc": 1.0
+            }
+          ]
+        },
+        "sha256": "173f8a2e7d1097de43ca571b2b58ae05459c4bcf275da5dc1406555ef05b7682",
+        "labels": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "purple",
+          "orange",
+          "cyan",
+          "pink",
+          "white",
+          "black",
+          "default"
+        ]
+      },
+      "count": {
+        "val_acc": 1.0,
+        "real_test": {
+          "n_all": 300,
+          "all_acc": 1.0,
+          "per_class": [
+            {
+              "n": 187,
+              "acc": 1.0
+            },
+            {
+              "n": 113,
+              "acc": 1.0
+            }
+          ]
+        },
+        "sha256": "3ca38f661af164363ac209794bf82f76794477830898338242f7b841f3b44c65",
+        "labels": [
+          "1",
+          "2"
+        ]
+      }
+    }
+  },
+  "h1_artifacts": {
+    "h1_128.h1m": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/infer_go/models/h1_128.h1m",
+      "bytes": 7706355,
+      "sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3"
+    },
+    "h1_256.h1m": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/infer_go/models/h1_256.h1m",
+      "bytes": 7714607,
+      "sha256": "8b315242d1f0a915d5f35e6601b54cb1f188af233bd73db1a5729586434f1a86"
+    },
+    "h1cli-android-arm64": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/infer_go/bin/h1cli-android-arm64",
+      "bytes": 2490689,
+      "sha256": "e47d36fa631db73c1de791ac5be7a5818548d6fdc49e7351b289aab78b472a75"
+    },
+    "h1cli-android-x86_64": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/infer_go/bin/h1cli-android-x86_64",
+      "bytes": 2435384,
+      "sha256": "91b318ad7acf63d528544afc2b2ae1058e94ef9511d9417f68b058ab2b9cf6a3"
+    },
+    "h1cli-linux-amd64": {
+      "status": "ok",
+      "path": "/home/ship-2057/dsh-space/tai/hydrogen_h1/infer_go/bin/h1cli-linux-amd64",
+      "bytes": 2228376,
+      "sha256": "50b4a2b22486ddf7fec397a015f19d178d8c59f821d6aaac7c7582c553248d74"
+    }
+  },
+  "preds": {
+    "broken_compress": {
+      "n_png": 150
+    },
+    "fixed_pair": {
+      "n_png": 150
+    },
+    "fixed_routing": {
+      "n_png": 150
+    },
+    "full": {
+      "n_png": 600
+    },
+    "full_256": {
+      "n_png": 600
+    },
+    "full_s750": {
+      "n_png": 150
+    },
+    "mlp_only": {
+      "n_png": 150
+    },
+    "no_comp": {
+      "n_png": 150
+    },
+    "no_comp_no_memory": {
+      "n_png": 150
+    },
+    "no_exec": {
+      "n_png": 150
+    },
+    "no_mem": {
+      "n_png": 150
+    },
+    "no_mem_broken_compress": {
+      "n_png": 150
+    },
+    "no_memory": {
+      "n_png": 150
+    },
+    "no_pair": {
+      "n_png": 150
+    },
+    "permute_memory": {
+      "n_png": 150
+    },
+    "random_retrieval": {
+      "n_png": 150
+    },
+    "random_routing": {
+      "n_png": 150
+    },
+    "shuffled_pair": {
+      "n_png": 150
+    },
+    "sparse": {
+      "n_png": 150
+    }
+  },
+  "analysis_scripts": {
+    "attr_model.py": "640f521c22f917cb080b6cc3835244ba1181d17a0382c21f8ab234948a38830e",
+    "check_outputs.py": "a6a36aeb4a32a9f9ea1c47d5e750a0e8eb1e04f2b007e0344c8a2b4d93391bdb",
+    "download_weights.py": "b3523600d212157ae991621bc7314a02942cf404cdb8758e5346983ea17e6f7d",
+    "eval_attr.py": "a139f7643d5fedf4c4ebab2823e3fc2118d285820de6af5d4aeba92d2612b474",
+    "eval_clip.py": "46b45c6a9cdd8d142400399fbf5f73677c67611bfbd716449930aea40d7f877a",
+    "eval_common.py": "74c19b3e99a3376d4ba0bd371f567b6aee834eb8e184ff60380db95fcef23197",
+    "eval_fid.py": "28c5b550fb444dd1b066a2747a5f817c6db770ebaaee05cd0f69657e27f9ccda",
+    "eval_lpips.py": "1ab66fa2d714b49498b44b6df1c25b2dcc47278d12824abdfd490672cf7082e0",
+    "eval_v4_compare.py": "c57d9b5be236511b9cae70b8451d14a7affd67c967a05c5c5b1891e521f50c6a",
+    "fix_lpips_restore.py": "be069438dd545ccd1fb8808e9013e78d9886efefcb4b33d20922f0cf2f8f28b0",
+    "make_blind_pack.py": "d8fce95dc22e8d3477c976b325d3706651a3b7b2bd94b857ada75892c34d9d8d",
+    "make_readme.py": "91c11a4c4591ccf40be48ccdd1c99a7287bfff2f05c66c713b1f3d25f298b681",
+    "record_env.py": "61c5ebec55247b395af98804747565db50eb9b0885b4abd708f2f6a12ade2af8",
+    "run_eval.py": "ec5f278a6d556e305fc5e9575c96a444e9a6405c82575de1eab8ae9d21cf1406",
+    "train_attr_classifiers.py": "c6982eec848d341140d6547dd44a63fe09f1dc63ae529a71036c25ec876e461d"
+  }
+}

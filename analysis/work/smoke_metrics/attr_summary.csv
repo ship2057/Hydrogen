@@ -1,0 +1,5 @@
+tag,lang,n,shape_acc,shape_single_acc,shape_pair_any_acc,shape_pair_left_acc,color_acc,color_single_acc,color_pair_any_acc,color_pair_left_acc,bg_acc,count_acc
+full,,16,1.0,1.0,,,1.0,1.0,,,1.0,1.0
+full,zh,8,1.0,1.0,,,1.0,1.0,,,1.0,1.0
+full,en,8,1.0,1.0,,,1.0,1.0,,,1.0,1.0
+real_targets,,8,1.0,1.0,,,1.0,1.0,,,1.0,1.0

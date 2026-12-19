@@ -1,0 +1,27 @@
+{
+ "schema": "hydrogen_h1_assets_v1",
+ "generated_utc": "2026-12-18T15:06:38Z",
+ "vocab_sha256": "bf1a977b8938a1c5da20aa21642dd56459396143d51feb8e3418d49c08935de1",
+ "models": [
+  {
+   "name": "h1_128",
+   "file": "h1_128.h1m",
+   "size": 128,
+   "file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+   "content_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+   "bytes": 7706355,
+   "params": 1922186,
+   "variant": "full"
+  },
+  {
+   "name": "h1_256",
+   "file": "h1_256.h1m",
+   "size": 256,
+   "file_sha256": "8b315242d1f0a915d5f35e6601b54cb1f188af233bd73db1a5729586434f1a86",
+   "content_sha256": "378c7cbbc5a896a901dd75de91cf887a646781ba6594f513dbe9dc7031fb7afb",
+   "bytes": 7714607,
+   "params": 1924250,
+   "variant": "full"
+  }
+ ]
+}

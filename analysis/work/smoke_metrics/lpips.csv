@@ -1,0 +1,17 @@
+tag,scene_id,lang,image,target,target_size,size,lpips,subset,status,error,resized_gen
+full,t0000,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0000_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0000.png,128,128,0.0,0,ok,,0
+full,t0000,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0000_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0000.png,128,128,0.0,0,ok,,0
+full,t0001,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0001_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0001.png,128,128,0.0,0,ok,,0
+full,t0001,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0001_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0001.png,128,128,0.0,0,ok,,0
+full,t0002,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0002_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0002.png,128,128,0.0,0,ok,,0
+full,t0002,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0002_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0002.png,128,128,0.0,0,ok,,0
+full,t0003,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0003_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0003.png,128,128,0.0,0,ok,,0
+full,t0003,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0003_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0003.png,128,128,0.0,0,ok,,0
+full,t0004,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0004_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0004.png,128,128,0.0,0,ok,,0
+full,t0004,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0004_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0004.png,128,128,0.0,0,ok,,0
+full,t0005,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0005_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0005.png,128,128,0.0,0,ok,,0
+full,t0005,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0005_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0005.png,128,128,0.0,0,ok,,0
+full,t0006,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0006_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0006.png,128,128,0.0,0,ok,,0
+full,t0006,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0006_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0006.png,128,128,0.0,0,ok,,0
+full,t0007,zh,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0007_zh.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0007.png,128,128,0.0,0,ok,,0
+full,t0007,en,/home/ship-2057/dsh-space/tai/hydrogen_h1/analysis/work/smoke_preds/full/t0007_en.png,/home/ship-2057/dsh-space/tai/hydrogen_h1/data/images128/test/t0007.png,128,128,0.0,0,ok,,0

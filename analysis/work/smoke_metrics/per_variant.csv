@@ -1,0 +1,2 @@
+tag,kind,size,n_images,n_expected,n_missing,mse,psnr,ssim,lpips_mean,n_lpips,lpips_subset,clip_cos_zh,clipscore_zh,n_clip_zh,clip_subset_zh,clip_cos_en,clipscore_en,n_clip_en,clip_subset_en,clip_cos_all,clipscore_all,n_clip_all,clip_subset_all,fid_zh,fid_en,fid_all,shape_acc,shape_single_acc,shape_pair_any_acc,shape_pair_left_acc,color_acc,color_single_acc,color_pair_any_acc,color_pair_left_acc,bg_acc,count_acc
+full,main,128,16,16,0,0.0,,1.0,0.0,16,0,,,0,0,,,0,0,,,0,0,,,,1.0,1.0,,,1.0,1.0,,,1.0,1.0

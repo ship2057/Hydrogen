@@ -1,0 +1,7 @@
+sample_id,set,scene_id,lang,prompt,shape,color,bg,mode,count,color_omitted,size,position,heldout_pair,heldout_template,template,target_image,generated_image
+F256-001,F256,t0001,en,blue checkerboard on the left,checker,blue,default,single,1,0,normal,left,1,0,single_pos,analysis/work/smoke_blind/images/f256/F256-001_target.png,analysis/work/smoke_blind/images/f256/F256-001_generated.png
+F256-002,F256,t0012,en,a big green cross,cross,green,default,single,1,0,big,center,1,0,single_size,analysis/work/smoke_blind/images/f256/F256-002_target.png,analysis/work/smoke_blind/images/f256/F256-002_generated.png
+F256-003,F256,t0000,en,a blue heart on a black background,heart,blue,black,single,1,0,normal,center,1,0,single_bg,analysis/work/smoke_blind/images/f256/F256-003_target.png,analysis/work/smoke_blind/images/f256/F256-003_generated.png
+F256-004,F256,t0019,zh,蓝色棋盘在绿背景上,checker,blue,green,single,1,0,normal,center,1,0,single_bg,analysis/work/smoke_blind/images/f256/F256-004_target.png,analysis/work/smoke_blind/images/f256/F256-004_generated.png
+F256-005,F256,t0005,zh,红五角星在左边,star,red,default,single,1,0,normal,left,1,0,single_pos,analysis/work/smoke_blind/images/f256/F256-005_target.png,analysis/work/smoke_blind/images/f256/F256-005_generated.png
+F256-006,F256,t0009,zh,大天蓝心,heart,cyan,default,single,1,0,big,center,1,0,single_size,analysis/work/smoke_blind/images/f256/F256-006_target.png,analysis/work/smoke_blind/images/f256/F256-006_generated.png
