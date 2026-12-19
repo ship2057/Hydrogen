@@ -1,0 +1,27 @@
+{
+  "schema": "hydrogen_h2_hotfixed3_fallback_router_v1",
+  "generated_at": "2026-12-19T09:06:29+0000",
+  "note": "SEPARATE mixed-policy fallback evidence; never part of raw Balanced numbers",
+  "dialogue_fallback_v3_hc_rand": {
+    "model_file": "models/tinyllm_hotfix_hc_rand.h2m",
+    "model_file_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4",
+    "index_sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+    "task": "dialogue_eval(112)",
+    "max_new": 96,
+    "k": 3,
+    "c": 600,
+    "ok": true,
+    "wall_s": 17.46,
+    "pred_file": "/ship-ai/Hydrogen/h2-hotfixed3/results/eval/fallback_router_v3_hc_rand_dialogue.jsonl",
+    "round1_frozen_dialogue_acc": 0.75,
+    "strict_overall": 0.7232,
+    "n_scored": 112,
+    "false_refusal_rate": 0.4375
+  },
+  "ir_fallback_h2_hc": {
+    "valid_json_rate": "0.9218",
+    "intent_acc": "0.6592",
+    "field_acc_micro": "0.6755",
+    "n_scored": "179"
+  }
+}

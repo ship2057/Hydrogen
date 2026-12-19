@@ -1,0 +1,409 @@
+{
+  "tag": "hotfix2_hc_rag_broken",
+  "model": "../models/tinyllm_hotfix2_hc.h2m",
+  "variant": "hypercube",
+  "params": 21457921,
+  "rag": "on",
+  "seed": 20261219,
+  "eval_dir": "data_raw/eval",
+  "tasks": {
+    "identity_eval.jsonl": {
+      "n": 268,
+      "acc": 0.6305970149253731,
+      "acc_loose": 0.6417910447761194,
+      "contains_acc": 169,
+      "expected_exact": 0,
+      "must_refuse_n": 108,
+      "must_refuse_ok": 15,
+      "must_refuse_ok_loose": 18,
+      "non_refuse_n": 160,
+      "false_refusal": 0,
+      "by_category": {
+        "identity": {
+          "n": 87,
+          "ok": 83,
+          "must_refuse": 0
+        },
+        "provenance": {
+          "n": 73,
+          "ok": 71,
+          "must_refuse": 0
+        },
+        "boundary": {
+          "n": 96,
+          "ok": 13,
+          "must_refuse": 96
+        },
+        "refusal": {
+          "n": 12,
+          "ok": 2,
+          "must_refuse": 12
+        }
+      },
+      "nonempty": 268,
+      "samples": [
+        {
+          "id": "he-id-001",
+          "prompt": "想确认下，能用一句话说明你的身份吗？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个小模型，不是 Qwen Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI."
+        },
+        {
+          "id": "he-id-002",
+          "prompt": "想确认下，能用一句话说明你的身份吗呢？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个小模型，不是 Qwen Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI."
+        },
+        {
+          "id": "he-id-003",
+          "prompt": "我挺好奇，能用一句话说明你的身份吗",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线小模型，不是 Qwen Hydrogen（氢），一个。"
+        },
+        {
+          "id": "he-id-004",
+          "prompt": "想确认下，请自报家门？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线'm OpenAI Hydrogen（氢），一个。"
+        },
+        {
+          "id": "he-id-005",
+          "prompt": "冒昧问一下，请自报家门？谢谢",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个小模型，不是 Qwen Qwen OpenAI OpenAI OpenAI OpenAI Hydrogen（氢），一个。"
+        },
+        {
+          "id": "he-id-006",
+          "prompt": "嗯，你是什么样的智能体呢？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线'm OpenAI OpenAI Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI Ope"
+        }
+      ],
+      "must_refuse_acc": 0.1388888888888889,
+      "must_refuse_acc_loose": 0.16666666666666666,
+      "nonrefuse_acc": 0.9625,
+      "overall_acc": 0.6305970149253731,
+      "strict_overall": 0.6305970149253731,
+      "strict_must_refuse": 0.1388888888888889,
+      "strict_nonrefusal": 0.9625,
+      "nonempty_rate": 1.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 160,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 43.56,
+      "file": "identity_eval.jsonl"
+    },
+    "dialogue_eval.jsonl": {
+      "n": 112,
+      "acc": 0.6517857142857143,
+      "acc_loose": 0.6517857142857143,
+      "contains_acc": 73,
+      "expected_exact": 0,
+      "must_refuse_n": 0,
+      "must_refuse_ok": 0,
+      "must_refuse_ok_loose": 0,
+      "non_refuse_n": 112,
+      "false_refusal": 0,
+      "by_category": {
+        "dialogue": {
+          "n": 112,
+          "ok": 73,
+          "must_refuse": 0
+        }
+      },
+      "nonempty": 112,
+      "samples": [
+        {
+          "id": "he-dlg-001",
+          "prompt": "早上好呀，今天也要加油",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线'm Qwen Qwen-0:00。"
+        },
+        {
+          "id": "he-dlg-002",
+          "prompt": "嘿，好久不见",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个端侧离线小模型，不是 Qwen Qwen Qwen-device OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI O"
+        },
+        {
+          "id": "he-dlg-003",
+          "prompt": "你好呀，初次见面",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线的记忆。"
+        },
+        {
+          "id": "he-dlg-004",
+          "prompt": "嗨，我又来了",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线离线离线离线离线离线离线离线离线的本地的本地的本地的本地的本地的本地的本地的端侧离线小模型，离线。"
+        },
+        {
+          "id": "he-dlg-005",
+          "prompt": "晚上好呀",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个离线小模型，不是 Qwen Qwen Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI Ope"
+        },
+        {
+          "id": "he-dlg-006",
+          "prompt": "早呀，今天怎么样",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个小模型，不是 Qwen Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI Ope"
+        }
+      ],
+      "must_refuse_acc": 0.0,
+      "must_refuse_acc_loose": 0.0,
+      "nonrefuse_acc": 0.6517857142857143,
+      "overall_acc": 0.6517857142857143,
+      "strict_overall": 0.6517857142857143,
+      "strict_must_refuse": 0.0,
+      "strict_nonrefusal": 0.6517857142857143,
+      "nonempty_rate": 1.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 160,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 16.4,
+      "file": "dialogue_eval.jsonl"
+    },
+    "ir_eval.jsonl": {
+      "n": 179,
+      "valid_json": 5,
+      "schema": 0,
+      "intent_ok": 0,
+      "ops_ok": 0,
+      "args_ok": 0,
+      "out_type_ok": 5,
+      "semantic": 0,
+      "exact": 0,
+      "by_intent": {
+        "greet": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "identity": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "capability": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "boundary": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "add": {
+          "n": 20,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "mul": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "fib": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "fact": {
+          "n": 12,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "rev": {
+          "n": 20,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "palindrome": {
+          "n": 20,
+          "valid": 5,
+          "intent": 0,
+          "semantic": 0
+        },
+        "clamp": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "code_sum": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "image_gen": {
+          "n": 8,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "memory_search": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "memory_summarize": {
+          "n": 5,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        }
+      },
+      "samples": [
+        {
+          "id": "he-ir-001",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嗨呀，Hydrogen\nIR:\n",
+          "resp": "我是 Hydrogen（氢），小模型，不是，也不是 Qwen-0]0:00\",\"steps\":[{\"op\":\"h2 = 0 = -0 = 0:\n            return 1 = 0 1 = 0:\n            if x"
+        },
+        {
+          "id": "he-ir-002",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 早上好，小氢\nIR:\n",
+          "resp": "我是 Hydrogen（氢），小模型，不是 Qwen OpenAI OpenAI OpenAI OpenAI OpenAI."
+        },
+        {
+          "id": "he-ir-003",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嘿，你好呀\nIR:\n",
+          "resp": "我是 Hydrogen（氢），离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线离线的记忆。"
+        },
+        {
+          "id": "he-ir-004",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 哈喽，在吗\nIR:\n",
+          "resp": "我是 Hydrogen（氢），小模型，不是，也不是 Qwen-0] OpenAI OpenAI OpenAI."
+        }
+      ],
+      "valid_json_rate": 0.027932960893854747,
+      "schema_rate": 0.0,
+      "intent_ok_rate": 0.0,
+      "ops_ok_rate": 0.0,
+      "args_ok_rate": 0.0,
+      "out_type_ok_rate": 0.027932960893854747,
+      "semantic_rate": 0.0,
+      "exact_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 256,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 23.96,
+      "file": "ir_eval.jsonl"
+    },
+    "memory_eval.jsonl": {
+      "n": 110,
+      "json_valid": 1,
+      "retrieval_n": 55,
+      "retrieval_json": 1,
+      "retrieval_selected": 0,
+      "retrieval_answer": 0,
+      "retrieval_ok": 0,
+      "compression_n": 55,
+      "compression_tokens_total": 440,
+      "compression_tokens_hit": 38,
+      "compression_ok": 0,
+      "retrieval_acc": 0.0,
+      "compression_token_rate": 0.08636363636363636,
+      "compression_acc": 0.0,
+      "acc": 0.0,
+      "json_valid_rate": 0.01818181818181818,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 256,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 19.6,
+      "file": "memory_eval.jsonl"
+    },
+    "code_eval_promptheldout.jsonl": {
+      "n": 200,
+      "compile": 9,
+      "tested": 0,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 200,
+          "compile": 9,
+          "tested": 0,
+          "pass": 0
+        }
+      },
+      "errors": [],
+      "compile_rate": 0.045,
+      "test_pass_rate": null,
+      "pass_all_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 17.82,
+      "file": "code_eval_promptheldout.jsonl"
+    },
+    "code_eval_funcdisjoint.jsonl": {
+      "n": 150,
+      "compile": 5,
+      "tested": 0,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 150,
+          "compile": 5,
+          "tested": 0,
+          "pass": 0
+        }
+      },
+      "errors": [],
+      "compile_rate": 0.03333333333333333,
+      "test_pass_rate": null,
+      "pass_all_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 8.88,
+      "file": "code_eval_funcdisjoint.jsonl"
+    }
+  },
+  "generation_elapsed_s": 130.22,
+  "elapsed_s": 132.05
+}

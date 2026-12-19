@@ -1,0 +1,234 @@
+{
+  "raw": {
+    "n": 150,
+    "compile": 105,
+    "tested": 6,
+    "test_pass": 0,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 105,
+        "tested": 6,
+        "pass": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-words_longer_than-t1-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-both_true-t1-rn",
+        "err": "wrong args=[True, True] got=0 exp=True"
+      },
+      {
+        "id": "ce-fd-any_true-t1-rn",
+        "err": "call [True, False]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_even_index-t4-rn",
+        "err": "call [[]]: TypeError: 'list' object is not callable"
+      },
+      {
+        "id": "ce-fd-count_pairs_sum-t0-rn",
+        "err": "call [[1, 5, 7, -1], 6]: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-fd-count_pairs_sum-t1-rn",
+        "err": "call [[1, 5, 7, -1], 6]: NameError: name 't' is not defined"
+      }
+    ],
+    "compile_rate": 0.7,
+    "test_pass_rate": 0.0,
+    "pass_all_rate": 0.0
+  },
+  "repaired": {
+    "n": 150,
+    "compile": 104,
+    "tested": 102,
+    "test_pass": 5,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 104,
+        "tested": 102,
+        "pass": 5
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-count_lower-t0-rn",
+        "err": "wrong args=['Hydrogen'] got=8 exp=7"
+      },
+      {
+        "id": "ce-fd-count_lower-t1-rn",
+        "err": "call ['']: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-count_lower-t2-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-count_lower-t3-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t1-rn",
+        "err": "call ['']: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t2-rn",
+        "err": "wrong args=['a1b2c3'] got=0 exp=3"
+      },
+      {
+        "id": "ce-fd-count_digits-t3-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t0-rn",
+        "err": "call [123]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t1-rn",
+        "err": "call [123]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t0-rn",
+        "err": "wrong args=['a bb ccc', 2] got=2 exp=1"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t1-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t3-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-starts_with-t0-rn",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t1-rn",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with_x_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t3-rn",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with_x_x_x_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t4-rn",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with_x_x_x_x_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t0-rn",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t1-rn",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with_x_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t3-rn",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with_x_x_x_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-count_spaces-t0-rn",
+        "err": "wrong args=['a b c'] got=3 exp=2"
+      },
+      {
+        "id": "ce-fd-count_spaces-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-count_spaces-t2-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-count_spaces-t3-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-reverse_int-t0-rn",
+        "err": "wrong args=[7] got=[] exp=7"
+      },
+      {
+        "id": "ce-fd-reverse_int-t1-rn",
+        "err": "wrong args=[7] got=49 exp=7"
+      },
+      {
+        "id": "ce-fd-reverse_int-t3-rn",
+        "err": "wrong args=[7] got=49 exp=7"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t0-rn",
+        "err": "wrong args=[[5]] got=0 exp=10"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t1-rn",
+        "err": "wrong args=[[]] got=-1 exp=0"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t2-rn",
+        "err": "wrong args=[[5]] got=0 exp=10"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t3-rn",
+        "err": "wrong args=[[]] got=-1 exp=0"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t4-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t0-rn",
+        "err": "wrong args=[[1, 2, 3]] got=None exp=5"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t1-rn",
+        "err": "call [[1, 2, 3]]: NameError: name 'd' is not defined"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t3-rn",
+        "err": "wrong args=[[1, 2, 3]] got=0 exp=5"
+      },
+      {
+        "id": "ce-fd-count_divisible-t0-rn",
+        "err": "call [[1, 2, 3, 4, 5, 6], 2]: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-fd-count_divisible-t1-rn",
+        "err": "call [[1, 2, 3, 4, 5, 6], 2]: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-fd-count_divisible-t3-rn",
+        "err": "call [[1, 2, 3, 4, 5, 6], 2]: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-fd-clamp01-t0-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-clamp01-t1-rn",
+        "err": "call [-1]: TypeError: clamp01_x_x() missing 2 required positional arguments: 'lo' and 'hi'"
+      },
+      {
+        "id": "ce-fd-clamp01-t3-rn",
+        "err": "call [-1]: TypeError: clamp01_x_x_x_x() missing 2 required positional arguments: 'lo' and 'hi'"
+      }
+    ],
+    "compile_rate": 0.6933333333333334,
+    "test_pass_rate": 0.049019607843137254,
+    "pass_all_rate": 0.03333333333333333
+  },
+  "kinds": {
+    "rename": 98,
+    "rename+trim": 9,
+    "none": 35,
+    "prepend_signature": 5,
+    "prepend_signature+trim": 3
+  },
+  "rows": 150
+}

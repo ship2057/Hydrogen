@@ -1,0 +1,313 @@
+{
+  "tag": "hotfix3_hc_rand_renamed",
+  "model": "../models/tinyllm_hotfix3_hc_rand.h2m",
+  "variant": "random_routing",
+  "params": 21457921,
+  "rag": "on",
+  "seed": 20261219,
+  "eval_dir": "../eval/data",
+  "tasks": {
+    "code_eval_promptheldout_renamed.jsonl": {
+      "n": 200,
+      "compile": 55,
+      "tested": 40,
+      "test_pass": 17,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 200,
+          "compile": 55,
+          "tested": 40,
+          "pass": 17
+        }
+      },
+      "errors": [
+        {
+          "id": "ce-ph-sub-t1-rn",
+          "err": "wrong args=[13, 7] got=13 exp=6"
+        },
+        {
+          "id": "ce-ph-palindrome-t1-rn",
+          "err": "call ['zacayaz']: NameError: name 'palindrome' is not defined"
+        },
+        {
+          "id": "ce-ph-fact-t1-rn",
+          "err": "call [7]: UnboundLocalError: cannot access local variable 'result' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-max_list-t1-rn",
+          "err": "call [[-13]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-abs_sum-t1-rn",
+          "err": "call [[12, 7, 3]]: UnboundLocalError: cannot access local variable 'total' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-sum_squares-t1-rn",
+          "err": "wrong args=[[-4, 6, -10, -2]] got=-10 exp=156"
+        },
+        {
+          "id": "ce-ph-product_list-t1-rn",
+          "err": "call [[6, 6, 12, 15]]: UnboundLocalError: cannot access local variable 'result' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-product_list-t3-rn",
+          "err": "wrong args=[[6, 6, 12, 15]] got=1 exp=6480"
+        },
+        {
+          "id": "ce-ph-count_vowels-t1-rn",
+          "err": "call ['cxuAxAoz']: NameError: name 'c' is not defined"
+        },
+        {
+          "id": "ce-ph-sum_even-t1-rn",
+          "err": "call [[18, 2, 15, -1, 7, -1]]: UnboundLocalError: cannot access local variable 'out' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-upper_str-t1-rn",
+          "err": "call ['zbxyQx']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-max_of_three-t0-rn",
+          "err": "call [0, -3, 1]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-min_of_three-t0-rn",
+          "err": "call [-3, 4, 5]: UnboundLocalError: cannot access local variable 'best' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-digit_sum-t1-rn",
+          "err": "call [842]: UnboundLocalError: cannot access local variable 'd' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-is_prime-t3-rn",
+          "err": "wrong args=[167] got=None exp=True"
+        },
+        {
+          "id": "ce-ph-index_of-t0-rn",
+          "err": "call [[-6, 18], 13]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-index_of-t1-rn",
+          "err": "call [[3, 15, 12, 17, 17], 17]: NameError: name 'i' is not defined"
+        },
+        {
+          "id": "ce-ph-remove_dups-t1-rn",
+          "err": "call [[18, 6, -6, 6, 3, -2]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-second_largest-t0-rn",
+          "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-is_sorted-t1-rn",
+          "err": "call [[8, 13, 0, -5]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-sum_positive-t1-rn",
+          "err": "call [[12, -8, -10, 4, -10]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-clamp_list-t0-rn",
+          "err": "call [[-8, -1, 0, 8, -5, 1], 2, 9]: TypeError: sequence item 0: expected str instance, int found"
+        },
+        {
+          "id": "ce-ph-first_word-t1-rn",
+          "err": "call ['baax yx']: NameError: name 'x' is not defined"
+        }
+      ],
+      "compile_rate": 0.275,
+      "test_pass_rate": 0.425,
+      "pass_all_rate": 0.085,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 14.67,
+      "file": "code_eval_promptheldout_renamed.jsonl"
+    },
+    "code_eval_funcdisjoint_renamed.jsonl": {
+      "n": 150,
+      "compile": 47,
+      "tested": 38,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 150,
+          "compile": 47,
+          "tested": 38,
+          "pass": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "ce-fd-count_lower-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-count_digits-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-sum_odd_digits-t1-rn",
+          "err": "call [0]: NameError: name 'xs' is not defined"
+        },
+        {
+          "id": "ce-fd-starts_with-t1-rn",
+          "err": "call ['hydrogen', 'hydro']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-starts_with-t3-rn",
+          "err": "wrong args=['hydrogen', 'hydro'] got=None exp=True"
+        },
+        {
+          "id": "ce-fd-ends_with-t0-rn",
+          "err": "call ['hydrogen', 'gen']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-ends_with-t3-rn",
+          "err": "call ['hydrogen', 'gen']: NameError: name 'A' is not defined"
+        },
+        {
+          "id": "ce-fd-count_spaces-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-reverse_int-t1-rn",
+          "err": "call [0]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-swap_first_last-t0-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-swap_first_last-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-max_adjacent_sum-t0-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-max_adjacent_sum-t1-rn",
+          "err": "call [[]]: UnboundLocalError: cannot access local variable 'total' where it is not associated with a value"
+        },
+        {
+          "id": "ce-fd-count_divisible-t0-rn",
+          "err": "call [[1, 2, 3, 4, 5, 6], 2]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-count_divisible-t1-rn",
+          "err": "call [[1, 2, 3, 4, 5, 6], 2]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-clamp01-t1-rn",
+          "err": "wrong args=[-1] got=None exp=0"
+        },
+        {
+          "id": "ce-fd-both_true-t1-rn",
+          "err": "call [True, True]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-any_true-t0-rn",
+          "err": "call [True, False]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-any_true-t3-rn",
+          "err": "wrong args=[True, False] got=None exp=True"
+        },
+        {
+          "id": "ce-fd-all_positive-t0-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-all_positive-t1-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-any_negative-t0-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-any_negative-t1-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-find_first_negative-t0-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-find_first_negative-t1-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-find_first_negative-t3-rn",
+          "err": "wrong args=[[]] got=None exp=-1"
+        },
+        {
+          "id": "ce-fd-remove_spaces-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-flatten_pairs-t1-rn",
+          "err": "call [[]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-mirror_list-t1-rn",
+          "err": "call [[]]: NameError: name 'out' is not defined"
+        },
+        {
+          "id": "ce-fd-count_consonants-t0-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-count_consonants-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-first_digit_pos-t1-rn",
+          "err": "call ['']: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-last_index_of-t0-rn",
+          "err": "call [[1, 2, 1], 1]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-last_index_of-t1-rn",
+          "err": "call [[1, 2, 1], 1]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-count_pairs_sum-t0-rn",
+          "err": "wrong args=[[1, 5, 7, -1], 6] got=3 exp=2"
+        },
+        {
+          "id": "ce-fd-count_pairs_sum-t1-rn",
+          "err": "wrong args=[[1, 5, 7, -1], 6] got=13 exp=2"
+        },
+        {
+          "id": "ce-fd-triple-t1-rn",
+          "err": "call [0]: NameError: name 'd' is not defined"
+        },
+        {
+          "id": "ce-fd-min_or_zero-t1-rn",
+          "err": "call [0]: UnboundLocalError: cannot access local variable 'i' where it is not associated with a value"
+        }
+      ],
+      "compile_rate": 0.31333333333333335,
+      "test_pass_rate": 0.0,
+      "pass_all_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 5.22,
+      "file": "code_eval_funcdisjoint_renamed.jsonl"
+    }
+  },
+  "generation_elapsed_s": 19.89,
+  "elapsed_s": 19.92
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "hydrogen_h2_hotfixed3_llm_manifest_v1",
+  "frozen_at": "2026-12-19T09:09:40Z",
+  "selected_balanced": "hc",
+  "balanced_copy": "models/tinyllm_hotfix3_balanced.h2m",
+  "balanced_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+  "selection_rule": "pre-registered weighted composite_raw (identity excluded); PH pass_all bug fixed 09:08Z; rules_agree=true",
+  "composite_raw": {
+    "hc": 0.610136,
+    "base": 0.596998,
+    "hc_rand": 0.590104
+  },
+  "composite_exec": {
+    "hc": 0.617939,
+    "base": 0.602398,
+    "hc_rand": 0.597907
+  },
+  "candidates": [
+    "base",
+    "hc",
+    "hc_rand"
+  ],
+  "nomem": "ablation-only (excluded 08:50Z)",
+  "rule_history": [
+    "candidates initially {base,hc,hc_rand,nomem}",
+    "nomem excluded 08:50Z",
+    "09:04 draft scorecard PH pass_all=0 bug -> IR tie-break base draft 09:05Z superseded",
+    "09:08-09:12 bug fixed -> hc 08c9401a; no rule change"
+  ],
+  "models": {
+    "base": {
+      "path": "models/tinyllm_hotfix3_base.h2m",
+      "sha256": "34ba51898b5f6987a86371cd8ec0e0160711d18298901ed62909a934f0957d0e",
+      "bytes": 85537594
+    },
+    "hc": {
+      "path": "models/tinyllm_hotfix3_hc.h2m",
+      "sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+      "bytes": 85918238
+    },
+    "hc_rand": {
+      "path": "models/tinyllm_hotfix3_hc_rand.h2m",
+      "sha256": "33eff960ef52e20eee434c8488db9b702c399832659b1fd377f09185c1b152ec",
+      "bytes": 85918247
+    },
+    "nomem": {
+      "path": "models/tinyllm_hotfix3_nomem.h2m",
+      "sha256": "7a1061b23e308ef23a6a4f3227b43cebf464ba1d01abe7c022c1e3001800abe3",
+      "bytes": 85537595
+    }
+  },
+  "index": {
+    "raw": {
+      "path": "memory/index/h2_hotfixed3_rag_raw.h2mi",
+      "sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418"
+    },
+    "summary_sha256": "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d",
+    "broken_sha256": "0a8e864ca42935baddbfa07025147584717fa78c153dedeab35fe26b9759da9e",
+    "map_sha256": "ea3453cab376b475296905857d05eeb5c89bb57c3416fe081642d12daec9b9c4",
+    "binary_sha256": "df675162c8a35a3f436085c8e32eff5b5c77fbb3ee9418813c455925efe63b4d"
+  },
+  "data_raw": {
+    "train.jsonl": {
+      "sha256": "641bd7430f2b428c503a5ac96f82c46fdb876a16231e4978cc0cbfe2c6249592"
+    },
+    "val.jsonl": {
+      "sha256": "cafbd54ef2cf27b5c357864ce1795f1d60e8435692e2b7ac1bec2890cb1a3905"
+    },
+    "test.jsonl": {
+      "sha256": "c73cefacf87dbc6e085a503c2ad38669b5a811fab27f9f6aa4b1ba9f9f60e84b"
+    }
+  },
+  "tokenizer": {
+    "path": "llm_train/tokenizer_hotfix3.json",
+    "sha256": "3be2e6ef2c2c99297e334fa776fc4adbcbf61f060acc22b2bc7d2daef13c5a19"
+  },
+  "docs": {
+    "README_v5.md": {
+      "sha256": "2678904480ce760d819bd0041f84ca4d13d264f06f68ec749c0472bdc5715120"
+    },
+    "RAG_SPEC_v5.md": {
+      "sha256": "94d50985c08367dd5fe0adaed79bfb13be8452f8c89925656f92f5ef50fd7fc6"
+    }
+  },
+  "scorecard": {
+    "official": {
+      "json": "5e0dc429d9819812d453b7b06d6e77d9e313a2965dd4b4330a58962850bb177f",
+      "csv_sha256": "4f6c8382"
+    },
+    "llm": {
+      "json": "caf9ead030c935fd4c807b17090d64f2422586c6d8d076557651152ef016a920",
+      "csv": "64341a75341a52f9c31f33a19daaf5426cf34cb94db1ac4eedb1050cb05b201e"
+    }
+  },
+  "execution_layer": {
+    "postprocess_sha256": "ec97fcfa88c15e2cd0d27d3284be9548ee01be2bd687a62199186f48b5414bbe",
+    "eval_exec_sha256": "ad4b3abbf065c71e9e90dde0c8fa4fe2f09bd5e0b592a3e17d5fd920e9940f57",
+    "rename_vectors_sha256": "1abe9ba516a0abe0140be1ab3339e5e211c1bdc64136c42ecae4573eb13576fd",
+    "parity_vectors_balanced_sha256": "8188172001e2e3c8238f27837dd384354514902f23066011d0c29bf82da11dff",
+    "exec_summary_sha256": "7a2c030d95cfa47c4df7be0e2289f6429b26d5724842c069dc37d7f6f14b7e23"
+  },
+  "eval_agent_frozen": {
+    "frozen_manifest_sha256": "fd499201",
+    "README_sha256": "008df5e3",
+    "scorecard_json_sha256": "5e0dc429",
+    "check_final_sha256": "4f916a31"
+  },
+  "identity": {
+    "retained_separate": "v4 hc_rand models/tinyllm_hotfix2_hc_rand.h2m sha 0cfd5fe1 (frozen 87.69 strict+Go; h3 re-eval strict 85.82)",
+    "balanced_own_identity_strict": {
+      "hc": 0.8694,
+      "base": 0.8731,
+      "hc_rand": 0.8769
+    },
+    "note": "no 87.69 claim for Balanced; identity excluded from selection"
+  }
+}

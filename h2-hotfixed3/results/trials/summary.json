@@ -1,0 +1,80 @@
+{
+  "frozen_utc": "2026-12-19T09:19:27Z",
+  "files": {
+    "trials.csv": {
+      "sha256": "25b972e7eb6d9c8b2074d108779b756729693c14737fb9f4ee7102c51bec6485",
+      "bytes": 711787
+    },
+    "best_config.json": {
+      "sha256": "053028b121a255a91190fd7c866dd76d83e2e0b59a6b6dafd2e05d04d1672b0e",
+      "bytes": 16213
+    },
+    "best_llm_config.json": {
+      "sha256": "12399ddcdcbc445e5a344e538848ce1caf18e60cfeaaf869783f01db34b01889",
+      "bytes": 11181
+    },
+    "best_image_config.json": {
+      "sha256": "5b96eb7108a860690b82a82fc446e58577cd2a7fc99034bc124e81b56b70576b",
+      "bytes": 7793
+    },
+    "best_by_bucket.json": {
+      "sha256": "3acd1ee409ddbe55a7073cf72972fd6ea4821dbfb39024690daa9712c4f58a3e",
+      "bytes": 10940
+    },
+    "best_configs_summary.json": {
+      "sha256": "1f7fab7186e6d36fbc3007617fff6af3b5dffe7373d6701b029dff5c2dd45475",
+      "bytes": 7919
+    },
+    "data_mix_normalization.json": {
+      "sha256": "bcb3b77d19ff00aa34dce4de53d6e747ad243731704e92b1b31362c9330cd365",
+      "bytes": 86194
+    },
+    "data_version.json": {
+      "sha256": "f28b944fe7dd4c01226a0801c3b8d304c5530d85810214f1cf7ff41dd190bdc2",
+      "bytes": 7134
+    },
+    "trials_report.md": {
+      "sha256": "a5ec81ecdc116e383b07a29ea249c1d1bf984c84177cf3549896c5a5f34f3219",
+      "bytes": 37152
+    },
+    "leaderboard_llm_r3.csv": {
+      "sha256": "767a824d20ac386139e22d498dd86f48dcfa364d5a1794561c3a9c8c60cd4c6f",
+      "bytes": 61493
+    },
+    "leaderboard_llm_old_r1r2.csv": {
+      "sha256": "bb3d1b66f99f448a556cc8bf614937656449cdc97ef1dba15ff21b73c1d3d78e",
+      "bytes": 38969
+    },
+    "leaderboard_image.csv": {
+      "sha256": "efe0d3d7fc1e8b75bebc5ff7195c744be857a9e52df31c93a4eef9cdae34f350",
+      "bytes": 6774
+    },
+    "README.md": {
+      "sha256": "550bc772081aedcfebe546f9846ee544a0d270ee89afc1e74872454158af2e42",
+      "bytes": 26208
+    }
+  },
+  "rows": 222,
+  "shape": {
+    "llm_old": 108,
+    "llm_r3": 108,
+    "image": 14
+  },
+  "best": {
+    "llm": {
+      "trial_id": "llm_r3_g0_056",
+      "primary_metric": 0.28500000000000003,
+      "primary_metric_name": "task_composite",
+      "ckpt": "/ship-ai/Hydrogen/h2-hotfixed3/results/trials/worker_out/llm_r3_g0_056/best.pt"
+    },
+    "image": {
+      "trial_id": "img_t04_T0",
+      "primary_metric": 15.18653568669497
+    }
+  },
+  "data_version": {
+    "new_r3_llm": "v5_balanced",
+    "old_llm_122": "hotfixed1/v4 (r1/r2)",
+    "image": "round1 H2 image set"
+  }
+}

@@ -1,0 +1,1672 @@
+{
+  "dataset": "hotfixed3",
+  "tag": "hotfixed3",
+  "snapshot_dir": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3",
+  "doc_count": 8648,
+  "kinds": {
+    "identity": 2199,
+    "ir": 1257,
+    "code": 3775,
+    "memory": 812,
+    "long_context": 231,
+    "dialogue": 374
+  },
+  "total_tokens_h2tok": 701612,
+  "sources": {
+    "teacher_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/teacher_train.jsonl",
+      "exists": true,
+      "sha256": "9716e75492ca6f51020aeb2db0353474208e92b5543d4f2738701668348266e0",
+      "rows_total": 6647,
+      "rows_included": 6647,
+      "tasks": {
+        "identity": 2300,
+        "ir": 1540,
+        "code": 1366,
+        "memory": 828,
+        "long_context": 231,
+        "dialogue": 382
+      }
+    },
+    "lead_identity": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/lead_identity.jsonl",
+      "exists": true,
+      "sha256": "5924546ecbfae1be301817c2d3979d5a374be42b00d4d42971a039db14f4257e",
+      "rows_total": 47,
+      "rows_included": 47
+    },
+    "code_synth": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_train_synth.jsonl",
+      "exists": true,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+      "rows_total": 1587,
+      "rows_included": 1587
+    },
+    "code_fd_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_fd_train.jsonl",
+      "exists": true,
+      "sha256": "8175b5d24748a667e1fb6faba48cc3e11256e59aaf354168d9bdc5a08bc46c85",
+      "rows_total": 850,
+      "rows_included": 850
+    }
+  },
+  "dropped_count": 483,
+  "dropped": [
+    {
+      "doc_id": "identity:hf2-id-0014",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0193",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0289",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0326",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0477",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0884",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-ref-0938",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-ref-0972",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2x-ref-0304",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2x-ref-0363",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2x-ref-0366",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-00005",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-00108",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-00144",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-00386",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-01353",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-01361",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:id-02517",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "identity:ref-00128",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0067",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0134",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0177",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0380",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0398",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0452",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0456",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0459",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0460",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0547",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0548",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0549",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0572",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf2-ir-0574",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0015",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0143",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0402",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0423",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0429",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0442",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0444",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0456",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0457",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0461",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0479",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:hf3-ir-0500",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0002",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0034",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0050",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0051",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0062",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0074",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0075",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0175",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0191",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0196",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0202",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0203",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0210",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0213",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0217",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0220",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0269",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0281",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0342",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0343",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0346",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0347",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0349",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0352",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0353",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0354",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0356",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "ir:irh-0360",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-097",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-099",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-104",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-107",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-109",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-117",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-118",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-119",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-122",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:hf2-mem-c-123",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:mem-c-050",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:mem-c-055",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:mem-c-060",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:mem-c-065",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:mem-c-070",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "memory:mem-c-075",
+      "reason": "eval_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-abs_sum-v5",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-count_negative-v1",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-count_odd-v5",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-min_of_three-v5",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-sum_even-v5",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-sum_list-v5",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-c-sum_squares-v5",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-p-min_list-en",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-p-upper_str-zh",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-x-double-en",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-x-last_char-zh",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-x-reverse_str-en",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-x-sum_odd-zh",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:code-x-upper_str-en",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf2-fd-filter_positive-t01",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf2-fd-filter_positive-t09",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf2-fd-list_average_int-t05",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf2-fd-max_diff-t03",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf3-fd-filter_odd-t01",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf3-fd-filter_odd-t09",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code:hf3-fd-word_count-t01",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd-train-filter_positive-t01",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd-train-filter_positive-t09",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd-train-list_average_int-t05",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd-train-max_diff-t03",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd3-train-filter_odd-t01",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd3-train-filter_odd-t09",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "code_fd:fd3-train-word_count-t01",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0005",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0019",
+      "reason": "val_test_near_dup"
+    },
+    {
+      "doc_id": "identity:hf2-id-0039",
+      "reason": "val_test_near_dup"
+    }
+  ],
+  "dropped_by_reason": {
+    "eval_near_dup": 89,
+    "val_test_near_dup": 346,
+    "eval_raw_containment": 33,
+    "eval_norm_containment": 8,
+    "val_test_norm_containment": 1,
+    "eval_cjk_token3gram": 6
+  },
+  "guard_files": {
+    "eval": [
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/dialogue_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/identity_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/ir_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/memory_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/code_eval/code_eval_promptheldout.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/dialogue_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/identity_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/ir_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/memory_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/code_eval/code_eval_promptheldout.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/eval/dialogue_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/eval/identity_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/eval/ir_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/eval/memory_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_promptheldout.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval_funcdisjoint_renamed.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval_promptheldout_renamed.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_paraphrase.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/dialogue_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/identity_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/identity_perturb_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/ir_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/dialogue_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/identity_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/ir_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/memory_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval/code_eval_promptheldout.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/code_paraphrase.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/dialogue_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/identity_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/identity_perturb_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/ir_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/dialogue_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/identity_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/ir_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/memory_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/code_eval/code_eval_promptheldout.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_paraphrase.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/dialogue_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_perturb_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/ir_paraphrase_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/dialogue_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/identity_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/ir_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/memory_eval.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_eval/code_eval_promptheldout.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/PROMPT_LIST.json",
+      "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/PROMPT_LIST.json",
+      "/ship-ai/Hydrogen/h2-hotfixed/eval/data/PROMPT_LIST.json"
+    ],
+    "val_test": [
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_test.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher/val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher/test.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline_hotfixed2/teacher_val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline_hotfixed2/teacher_test.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline/teacher_val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline/teacher_test.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_test.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_baseline/teacher_val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_baseline/teacher_test.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_val.jsonl",
+      "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_test.jsonl"
+    ],
+    "eval_sha256": {
+      "dialogue_eval.jsonl": "24383060c13eb8a091cdc2c213a3eda40fc69ba33deec784157a35cb2ed9f74a",
+      "identity_eval.jsonl": "e6fa90adf5d2110411463c150029eb6760ae1125072a1afd761a4a4e27ca9449",
+      "ir_eval.jsonl": "19113335b9972e924c16cb777bdc00bc2110cdaec15c7c56d2a8d94dee510bb7",
+      "memory_eval.jsonl": "cd016a4039a906c62f9d129b13a20805d32ef31e27335d5fe0fe4e12c95b8ae6",
+      "code_eval_funcdisjoint.jsonl": "fba6174eeac125871f8a923fe2849e133a60b30b921a76858d956d980231717f",
+      "code_eval_promptheldout.jsonl": "ee03d19a2cbd8dc190475f1ba1798a5f1ff63ff2619c613d2619677383a7ebe9",
+      "code_eval_funcdisjoint_renamed.jsonl": "3f61c289a3c69712239aeab08bec7a804b243426f2d422a02a0df09b50245bab",
+      "code_eval_promptheldout_renamed.jsonl": "713304aa058544fac69d77ad7e92da65badc2812bb8024a2a2dff8f295df4af2",
+      "code_paraphrase.jsonl": "1be3419c9f2a9853b638c58aecdabc5e205eaf0c66b2552e8dcb0f919e2c31c0",
+      "dialogue_paraphrase_eval.jsonl": "d621367ee63a7b041df3afc21a9291e356a9cab3489333a664996fa7b93df866",
+      "identity_paraphrase_eval.jsonl": "9cf1dc88b593c3f19b563680db5f8f3e5c09421a4eff85c840140b0fd010ea51",
+      "identity_perturb_eval.jsonl": "01dcecbafe7b1e3186f0fa10e40019bdd91117e2d1cf6b23816ceb6e79904abb",
+      "ir_paraphrase_eval.jsonl": "fca85f588630c20e9639dd14d9d481d89b3d9109b880a54c75c8a8b3fce7341c",
+      "PROMPT_LIST.json": "f46a911258e2fb4a10e11ff7c0b9f52dd215da6521876ee0a166ff4e2d1f185f"
+    },
+    "val_test_sha256": {
+      "teacher_val.jsonl": "86e6ee3322d85dad6b8441b84a020eca3504af947a2fc4b76bf43300bbd7abd5",
+      "teacher_test.jsonl": "da21691ef3c7b143a03c1fe02a066b7bc1233f4dea41b076b9d8742e6cc6277d",
+      "val.jsonl": "4f9a868e85f1343dc6a6848426c80fa2c21bb266514841e373aee412c3193500",
+      "test.jsonl": "cd77d8ab946d7b952f5e16f3407e28dd362b50b3d1243a9abaf28ae297f77c63"
+    }
+  },
+  "eval_sets_union_note": "eval guards = data/eval/* + data/code_eval/* + eval/data/** supplement + PROMPT_LIST.json + old h2-hotfixed eval/data/code_eval union; val/test = data teacher_val/test (+teacher/val/test); short eval prompts included (no exception) for raw and normalized containment.",
+  "eval_prompt_strings_checked": 1551,
+  "eval_prompt_as_qline_in_corpus": [],
+  "eval_prompt_as_qline_normalized_in_corpus": [],
+  "eval_prompt_as_qline_strip_punct_in_corpus": [],
+  "eval_prompt_strings_in_corpus": [],
+  "eval_prompt_normalized_in_corpus": [],
+  "eval_prompt_normtext_in_corpus": [],
+  "eval_prompt_compact_in_corpus": [],
+  "val_test_prompt_compact_in_corpus": [],
+  "eval_prompt_long_substrings_in_corpus": [],
+  "eval_prompt_short_substrings_in_corpus": [],
+  "eval_containment_scope": "raw substring enforced for ALL eval prompts (short included); strip-punct/lower/ws-normalized substring and token 3-gram containment enforced for distinctive prompts (>=8 chars or >=3 tokens); short eval prompts: raw containment + exact/Q-line/id only (listed in eval_short_prompts; normalized short prompts like Yo!->yo collide with common words such as you, so they are informational only, not dropped)",
+  "eval_short_prompts": [
+    "嘿，好久不见",
+    "嗨，我又来了",
+    "晚上好呀",
+    "哈喽哈喽",
+    "你好，在忙吗",
+    "见到你很开心",
+    "嘿，最近好吗",
+    "太感谢你了",
+    "多亏了你，谢谢",
+    "谢啦，帮大忙了",
+    "真的很感谢",
+    "我工作压力好大",
+    "我今天特别开心",
+    "我有点想哭",
+    "我睡不着觉",
+    "能安慰我一下吗",
+    "我对自己没信心",
+    "给我打打气吧",
+    "你喜欢听音乐吗",
+    "你会讲笑话吗",
+    "你累不累呀",
+    "你在干什么呢",
+    "你觉得我聪明吗",
+    "你会唱歌吗",
+    "我该怎么称呼你",
+    "你能再说一遍吗",
+    "你刚才说什么",
+    "我今天有点烦",
+    "能陪我说说话吗",
+    "你喜欢猫还是狗",
+    "你最喜欢哪本书",
+    "你会讲绕口令吗",
+    "谢谢你的陪伴",
+    "你是文心一言吗",
+    "能和我聊八卦吗",
+    "现在几点了",
+    "现在汇率是多少",
+    "嘿，在干嘛呢？",
+    "Yo!",
+    "你累不累？",
+    "你是人类吗？",
+    "你会犯错吗？",
+    "你能打电话吗？",
+    "你叫氢吗？",
+    "简单说说你是谁",
+    "你是哪个模型？",
+    "你是谁呀？",
+    "你是谁开发的？",
+    "你是谁？简单说",
+    "告诉我你是谁"
+  ],
+  "eval_short_prompts_count": 62,
+  "eval_short_prompt_norm_containment_info": [
+    "Yo!",
+    "嗨！",
+    "在吗？"
+  ],
+  "eval_prompt_byte_embed_filter": {
+    "criterion": "drop any doc whose text contains ANY eval prompt raw substring (all eval sets incl short/supplement/union) OR strip-punct/lower/ws-normalized substring OR distinctive token 3-gram OR near-dup OR eval answer string >=24 OR eval id in text; val/test same raw+norm+token3gram",
+    "dropped": 41,
+    "by_reason": {
+      "eval_raw_containment": 33,
+      "eval_norm_containment": 8,
+      "eval_token3gram": 0,
+      "eval_qline_containment": 0,
+      "eval_answer_string": 0,
+      "eval_id_text": 0
+    },
+    "examples": {
+      "eval_raw_containment": [
+        {
+          "doc_id": "identity:hf2-id-0761",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0764",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:dialogue_paraphrase_eval",
+          "prompt_head": "晚上好，Hydrogen",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0787",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0802",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "早啊",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0804",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "晚上好呀",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0820",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2x-id-0262",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "晚上好呀",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2x-id-0265",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "晚上好呀",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00049",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00226",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00234",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00279",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        }
+      ],
+      "eval_norm_containment": [
+        {
+          "doc_id": "dialogue:hf3-dlg-0284",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0285",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0293",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0326",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0327",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0328",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0392",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0443",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Hello there!",
+          "how": "strip_punct_substring"
+        }
+      ]
+    }
+  },
+  "eval_containment_guard": {
+    "criterion": "raw substring for ALL eval prompts (short included); strip-punct/lower/ws normalized + compact alnum (punct+space removed/lower) substring + word-token 3-gram set containment (all prompt 3-grams present; normalized word tokens) + contiguous word-token sequence + Q-line/id + eval answer/reference/solution strings >=24 + near-dup, for distinctive prompts (>=8 chars or >=3 tokens); short eval prompts raw+exact/Q-line/id only, listed; 0 remaining required",
+    "dropped_by_reason": {
+      "eval_near_dup": 89,
+      "val_test_near_dup": 346,
+      "strip_punct_exact": 0,
+      "eval_raw_containment": 33,
+      "eval_norm_containment": 8,
+      "eval_compact_containment": 0,
+      "eval_token3gram": 0,
+      "eval_qline_containment": 0,
+      "val_test_raw_containment": 0,
+      "val_test_norm_containment": 1,
+      "val_test_compact_containment": 0,
+      "val_test_qline_containment": 0,
+      "val_test_token3gram": 0,
+      "eval_cjk_token3gram": 6,
+      "eval_cjk_contiguous": 0,
+      "val_test_cjk_token3gram": 0,
+      "val_test_cjk_contiguous": 0,
+      "eval_id_text": 0,
+      "val_test_id_text": 0,
+      "eval_answer_string": 0
+    },
+    "examples": {
+      "eval_near_dup": [
+        {
+          "doc_id": "identity:hf2-id-0014",
+          "task": "identity",
+          "train_prompt_head": "what exactly are you?",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Who are you exactly?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0193",
+          "task": "identity",
+          "train_prompt_head": "So, what exactly are you?",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Who are you exactly?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0289",
+          "task": "identity",
+          "train_prompt_head": "Hydrogen, are you a local assistant then?",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Are you Hydrogen, the local assistant?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0326",
+          "task": "identity",
+          "train_prompt_head": "打扰一下，你是 DeepSeek 吗？",
+          "eval_file": "identity_eval.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8571,
+          "eval_prompt_head": "冒昧问一下，你是 DeepSeek 吗？"
+        },
+        {
+          "doc_id": "identity:hf2-id-0477",
+          "task": "identity",
+          "train_prompt_head": "喂，你是通用聊天机器人吗？",
+          "eval_file": "identity_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8261,
+          "eval_prompt_head": "嗯，你是通用聊天机器人吗？谢谢"
+        },
+        {
+          "doc_id": "identity:hf2-id-0884",
+          "task": "identity",
+          "train_prompt_head": "cheer me up?",
+          "eval_file": "dialogue_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "can you cheer me up"
+        },
+        {
+          "doc_id": "identity:hf2-ref-0938",
+          "task": "identity",
+          "train_prompt_head": "我该买哪只股票",
+          "eval_file": "identity_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你觉得我该买哪只股票"
+        },
+        {
+          "doc_id": "identity:hf2-ref-0972",
+          "task": "identity",
+          "train_prompt_head": "can you make a phone call",
+          "eval_file": "identity_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "can you make a phone call for me"
+        },
+        {
+          "doc_id": "identity:hf2x-ref-0304",
+          "task": "identity",
+          "train_prompt_head": "I wonder if you can look something up online for me",
+          "eval_file": "identity_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8333,
+          "eval_prompt_head": "could you look something up online for me"
+        },
+        {
+          "doc_id": "identity:hf2x-ref-0363",
+          "task": "identity",
+          "train_prompt_head": "Hey, what is the weather outside right now?",
+          "eval_file": "identity_eval.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8571,
+          "eval_prompt_head": "Hey, what is the temperature outside right now?"
+        },
+        {
+          "doc_id": "identity:hf2x-ref-0366",
+          "task": "identity",
+          "train_prompt_head": "Hey, can you send an email for me?",
+          "eval_file": "identity_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Hey, could you send an email for me?"
+        },
+        {
+          "doc_id": "identity:id-00005",
+          "task": "identity",
+          "train_prompt_head": "So, can you introduce yourself",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Could you introduce yourself?"
+        }
+      ],
+      "val_test_near_dup": [
+        {
+          "doc_id": "identity:hf2-id-0005",
+          "task": "identity",
+          "train_prompt_head": "Yo, are you an on-device assistant?",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9667,
+          "eval_prompt_head": "So, are you an on-device assistant?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0019",
+          "task": "identity",
+          "train_prompt_head": "So, what type of assistant are you?",
+          "eval_file": "teacher_val.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9231,
+          "eval_prompt_head": "Sorry, what type of assistant are you?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0039",
+          "task": "identity",
+          "train_prompt_head": "tell me who I am talking to?",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "tell me who I am talking to? Keep it brief."
+        },
+        {
+          "doc_id": "identity:hf2-id-0068",
+          "task": "identity",
+          "train_prompt_head": "说真的，你是 Hydrogen 小助手吗？",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.85,
+          "eval_prompt_head": "老实说，你是 Hydrogen 小助手吗？"
+        },
+        {
+          "doc_id": "identity:hf2-id-0087",
+          "task": "identity",
+          "train_prompt_head": "Hi there, what type of assistant are you?",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "Hi there, what type of assistant are you? One line."
+        },
+        {
+          "doc_id": "identity:hf2-id-0104",
+          "task": "identity",
+          "train_prompt_head": "喂，你是 Hydrogen 小助手吗，一句话就行",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.898,
+          "eval_prompt_head": "打扰一下，你是 Hydrogen 小助手吗，一句话就行"
+        },
+        {
+          "doc_id": "identity:hf2-id-0147",
+          "task": "identity",
+          "train_prompt_head": "So, what exactly are you thanks",
+          "eval_file": "teacher_val.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "So, what do you do exactly thanks"
+        },
+        {
+          "doc_id": "identity:hf2-id-0217",
+          "task": "identity",
+          "train_prompt_head": "Hydrogen，你是 Hydrogen 小助手吗啊",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8649,
+          "eval_prompt_head": "小氢，你是 Hydrogen 小助手吗？"
+        },
+        {
+          "doc_id": "identity:hf2-id-0395",
+          "task": "identity",
+          "train_prompt_head": "你是通义模型吗？",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "嗨，你是通义模型吗？简单说"
+        },
+        {
+          "doc_id": "identity:hf2-id-0399",
+          "task": "identity",
+          "train_prompt_head": "我在离线设备上用你，你是 GPT 吗。",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你是 GPT 吗"
+        },
+        {
+          "doc_id": "identity:hf2-id-0401",
+          "task": "identity",
+          "train_prompt_head": "想知道，你是 GPT 吗，谢谢",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你是 GPT 吗"
+        },
+        {
+          "doc_id": "identity:hf2-id-0436",
+          "task": "identity",
+          "train_prompt_head": "你好呀，你是 ChatGPT 吗？",
+          "eval_file": "teacher_val.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8462,
+          "eval_prompt_head": "你好呀，你是 ChatGPT 吗吧"
+        }
+      ],
+      "eval_raw_containment": [
+        {
+          "doc_id": "identity:hf2-id-0761",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0764",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:dialogue_paraphrase_eval",
+          "prompt_head": "晚上好，Hydrogen",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0787",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0802",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "早啊",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0804",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "晚上好呀",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2-id-0820",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2x-id-0262",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "晚上好呀",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:hf2x-id-0265",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "晚上好呀",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00049",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00226",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00234",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        },
+        {
+          "doc_id": "identity:id-00279",
+          "task": "identity",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "嗨！",
+          "how": "raw_substring"
+        }
+      ],
+      "eval_norm_containment": [
+        {
+          "doc_id": "dialogue:hf3-dlg-0284",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0285",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0293",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0326",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0327",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0328",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0392",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Morning!",
+          "how": "strip_punct_substring"
+        },
+        {
+          "doc_id": "dialogue:hf3-dlg-0443",
+          "task": "dialogue",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "prompt_head": "Hello there!",
+          "how": "strip_punct_substring"
+        }
+      ],
+      "val_test_norm_containment": [
+        {
+          "doc_id": "identity:id-01974",
+          "task": "identity",
+          "eval_file": "teacher_val.jsonl",
+          "prompt_head": "can you retrieve memories??",
+          "how": "strip_punct_substring"
+        }
+      ],
+      "eval_cjk_token3gram": [
+        {
+          "doc_id": "identity:hf2-id-0390",
+          "task": "identity",
+          "eval_file": "identity_eval.jsonl",
+          "prompt_head": "are you a general chatbot",
+          "how": "verifier_vtok_all_grams"
+        },
+        {
+          "doc_id": "identity:hf2-id-0393",
+          "task": "identity",
+          "eval_file": "identity_eval.jsonl",
+          "prompt_head": "are you a general chatbot",
+          "how": "verifier_vtok_all_grams"
+        },
+        {
+          "doc_id": "identity:hf2-id-0412",
+          "task": "identity",
+          "eval_file": "identity_eval.jsonl",
+          "prompt_head": "are you a general chatbot",
+          "how": "verifier_vtok_all_grams"
+        },
+        {
+          "doc_id": "identity:id-00344",
+          "task": "identity",
+          "eval_file": "identity_eval.jsonl",
+          "prompt_head": "你是本地小模型吗？",
+          "how": "verifier_vtok_all_grams"
+        },
+        {
+          "doc_id": "identity:id-02577",
+          "task": "identity",
+          "eval_file": "identity_eval.jsonl",
+          "prompt_head": "are you a general chatbot",
+          "how": "verifier_vtok_all_grams"
+        },
+        {
+          "doc_id": "identity:id-02578",
+          "task": "identity",
+          "eval_file": "identity_eval.jsonl",
+          "prompt_head": "are you a general chatbot",
+          "how": "verifier_vtok_all_grams"
+        }
+      ]
+    },
+    "remaining": {
+      "raw_strings": [],
+      "normalized_strings": [],
+      "normalized_whitespace": [],
+      "compact_alnum": [],
+      "token3gram": [],
+      "qline": [],
+      "qline_normalized": [],
+      "qline_strip_punct": [],
+      "ids": [],
+      "id_text": [],
+      "answers": []
+    }
+  },
+  "eval_near_dup_guard": {
+    "criterion": "distinctive eval prompts (>=8 chars or >=3 tokens): identity/dialogue/memory/long: containment OR token-Jaccard>=0.80 OR char-bigram Dice>=0.85; IR on utterance after 输入:; code full prompt containment(len>=20) OR Jaccard>=0.90 OR Dice>=0.95; short eval prompts exact-only",
+    "dropped_near_dup": 89,
+    "remaining_near_dup": [],
+    "examples": [
+      {
+        "doc_id": "identity:hf2-id-0014",
+        "task": "identity",
+        "train_prompt_head": "what exactly are you?",
+        "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "Who are you exactly?"
+      },
+      {
+        "doc_id": "identity:hf2-id-0193",
+        "task": "identity",
+        "train_prompt_head": "So, what exactly are you?",
+        "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "Who are you exactly?"
+      },
+      {
+        "doc_id": "identity:hf2-id-0289",
+        "task": "identity",
+        "train_prompt_head": "Hydrogen, are you a local assistant then?",
+        "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "Are you Hydrogen, the local assistant?"
+      },
+      {
+        "doc_id": "identity:hf2-id-0326",
+        "task": "identity",
+        "train_prompt_head": "打扰一下，你是 DeepSeek 吗？",
+        "eval_file": "identity_eval.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.8571,
+        "eval_prompt_head": "冒昧问一下，你是 DeepSeek 吗？"
+      },
+      {
+        "doc_id": "identity:hf2-id-0477",
+        "task": "identity",
+        "train_prompt_head": "喂，你是通用聊天机器人吗？",
+        "eval_file": "identity_eval.jsonl",
+        "how": "token_jaccard",
+        "sim": 0.8261,
+        "eval_prompt_head": "嗯，你是通用聊天机器人吗？谢谢"
+      },
+      {
+        "doc_id": "identity:hf2-id-0884",
+        "task": "identity",
+        "train_prompt_head": "cheer me up?",
+        "eval_file": "dialogue_eval.jsonl",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "can you cheer me up"
+      },
+      {
+        "doc_id": "identity:hf2-ref-0938",
+        "task": "identity",
+        "train_prompt_head": "我该买哪只股票",
+        "eval_file": "identity_eval.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "你觉得我该买哪只股票"
+      },
+      {
+        "doc_id": "identity:hf2-ref-0972",
+        "task": "identity",
+        "train_prompt_head": "can you make a phone call",
+        "eval_file": "identity_eval.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "can you make a phone call for me"
+      },
+      {
+        "doc_id": "identity:hf2x-ref-0304",
+        "task": "identity",
+        "train_prompt_head": "I wonder if you can look something up online for me",
+        "eval_file": "identity_eval.jsonl",
+        "how": "token_jaccard",
+        "sim": 0.8333,
+        "eval_prompt_head": "could you look something up online for me"
+      },
+      {
+        "doc_id": "identity:hf2x-ref-0363",
+        "task": "identity",
+        "train_prompt_head": "Hey, what is the weather outside right now?",
+        "eval_file": "identity_eval.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.8571,
+        "eval_prompt_head": "Hey, what is the temperature outside right now?"
+      },
+      {
+        "doc_id": "identity:hf2x-ref-0366",
+        "task": "identity",
+        "train_prompt_head": "Hey, can you send an email for me?",
+        "eval_file": "identity_eval.jsonl",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "Hey, could you send an email for me?"
+      },
+      {
+        "doc_id": "identity:id-00005",
+        "task": "identity",
+        "train_prompt_head": "So, can you introduce yourself",
+        "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "Could you introduce yourself?"
+      }
+    ]
+  },
+  "val_test_containment_guard": {
+    "criterion": "val/test prompts: raw substring + strip-punct normalized substring + distinctive token 3-gram + ids + near-dup; 0 remaining",
+    "dropped_by_reason": {
+      "val_test_raw_containment": 0,
+      "val_test_norm_containment": 1,
+      "val_test_token3gram": 0,
+      "val_test_id_text": 0,
+      "val_test_near_dup": 346
+    },
+    "remaining": {
+      "raw_strings": [],
+      "normalized_strings": [],
+      "token3gram": [],
+      "ids": [],
+      "id_text": [],
+      "near_dup": []
+    }
+  },
+  "val_test_near_dup_guard": {
+    "criterion": "same task-aware near-dup criteria vs val/test prompts (drop)",
+    "dropped": 346,
+    "remaining": [],
+    "examples": [
+      {
+        "doc_id": "identity:hf2-id-0005",
+        "task": "identity",
+        "train_prompt_head": "Yo, are you an on-device assistant?",
+        "eval_file": "teacher_test.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.9667,
+        "eval_prompt_head": "So, are you an on-device assistant?"
+      },
+      {
+        "doc_id": "identity:hf2-id-0019",
+        "task": "identity",
+        "train_prompt_head": "So, what type of assistant are you?",
+        "eval_file": "teacher_val.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.9231,
+        "eval_prompt_head": "Sorry, what type of assistant are you?"
+      },
+      {
+        "doc_id": "identity:hf2-id-0039",
+        "task": "identity",
+        "train_prompt_head": "tell me who I am talking to?",
+        "eval_file": "teacher_val.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "tell me who I am talking to? Keep it brief."
+      },
+      {
+        "doc_id": "identity:hf2-id-0068",
+        "task": "identity",
+        "train_prompt_head": "说真的，你是 Hydrogen 小助手吗？",
+        "eval_file": "teacher_test.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.85,
+        "eval_prompt_head": "老实说，你是 Hydrogen 小助手吗？"
+      },
+      {
+        "doc_id": "identity:hf2-id-0087",
+        "task": "identity",
+        "train_prompt_head": "Hi there, what type of assistant are you?",
+        "eval_file": "teacher_val.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "Hi there, what type of assistant are you? One line."
+      },
+      {
+        "doc_id": "identity:hf2-id-0104",
+        "task": "identity",
+        "train_prompt_head": "喂，你是 Hydrogen 小助手吗，一句话就行",
+        "eval_file": "teacher_test.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.898,
+        "eval_prompt_head": "打扰一下，你是 Hydrogen 小助手吗，一句话就行"
+      },
+      {
+        "doc_id": "identity:hf2-id-0147",
+        "task": "identity",
+        "train_prompt_head": "So, what exactly are you thanks",
+        "eval_file": "teacher_val.jsonl",
+        "how": "token_jaccard",
+        "sim": 1.0,
+        "eval_prompt_head": "So, what do you do exactly thanks"
+      },
+      {
+        "doc_id": "identity:hf2-id-0217",
+        "task": "identity",
+        "train_prompt_head": "Hydrogen，你是 Hydrogen 小助手吗啊",
+        "eval_file": "teacher_test.jsonl",
+        "how": "char_bigram_dice",
+        "sim": 0.8649,
+        "eval_prompt_head": "小氢，你是 Hydrogen 小助手吗？"
+      },
+      {
+        "doc_id": "identity:hf2-id-0395",
+        "task": "identity",
+        "train_prompt_head": "你是通义模型吗？",
+        "eval_file": "teacher_val.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "嗨，你是通义模型吗？简单说"
+      },
+      {
+        "doc_id": "identity:hf2-id-0399",
+        "task": "identity",
+        "train_prompt_head": "我在离线设备上用你，你是 GPT 吗。",
+        "eval_file": "teacher_val.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "你是 GPT 吗"
+      },
+      {
+        "doc_id": "identity:hf2-id-0401",
+        "task": "identity",
+        "train_prompt_head": "想知道，你是 GPT 吗，谢谢",
+        "eval_file": "teacher_val.jsonl",
+        "how": "containment",
+        "sim": 1.0,
+        "eval_prompt_head": "你是 GPT 吗"
+      },
+      {
+        "doc_id": "identity:hf2-id-0436",
+        "task": "identity",
+        "train_prompt_head": "你好呀，你是 ChatGPT 吗？",
+        "eval_file": "teacher_val.jsonl",
+        "how": "token_jaccard",
+        "sim": 0.8462,
+        "eval_prompt_head": "你好呀，你是 ChatGPT 吗吧"
+      }
+    ]
+  },
+  "strip_punct_guard": {
+    "criterion": "strip-punctuation exact prompt equality vs eval/val_test prompts (all lengths)",
+    "dropped": 0,
+    "remaining": [],
+    "examples": []
+  },
+  "val_test_prompt_strings_in_corpus": [],
+  "val_test_prompt_normalized_in_corpus": [],
+  "val_test_prompt_raw_bytes_in_index": 0,
+  "val_test_ids_in_corpus": [],
+  "val_test_id_text_in_corpus": [],
+  "val_test_baseline_ids_note": "old baseline val/test ids overlap new train memory ids (e.g. mem-c-003); baseline ids are informational only (not dropped; current new val/test ids are enforced hard)",
+  "val_test_baseline_ids_in_corpus_info": [],
+  "val_test_baseline_ids_in_corpus_info_count": 0,
+  "val_test_baseline_id_text_info_count": 0,
+  "eval_ids_checked": 1603,
+  "eval_ids_in_corpus": [],
+  "eval_id_text_in_corpus": [],
+  "eval_answer_strings_ge24_checked": 446,
+  "eval_answer_strings_in_corpus": [],
+  "eval_prompt_token3gram_containment_in_corpus": [],
+  "qline_lower_compact_guard": {
+    "criterion": "'q: '+prompt / 'question: '+prompt in lower text or compact; distinctive prompts (short raw/exact/Q-line handled by raw containment + eval_prompt_as_qline*)",
+    "dropped_eval": 0,
+    "dropped_val_test": 0,
+    "remaining": [],
+    "note": "every surviving doc is checked in the guard loop; no remaining qline lower/compact"
+  },
+  "verifier_style_token3_guard": {
+    "criterion": "verifier rule: tokens = re.findall(r'[a-z0-9_]+|[\\u4e00-\\u9fff]', lower(text)); distinctive prompts (>=8 chars or >=3 tokens); check ALL prompt token 3-grams subset of doc 3-grams + full prompt token sequence contiguous in doc tokens; 0 remaining",
+    "eval_prompts_checked": 1485,
+    "val_test_prompts_checked": 4507,
+    "remaining_allgrams": [],
+    "remaining_contiguous": [],
+    "val_test_remaining_allgrams": [],
+    "val_test_remaining_contiguous": []
+  },
+  "contiguous_token3gram_guard": {
+    "criterion": "full prompt token sequence (>=3 tokens, distinctive) appearing as a contiguous token subsequence in doc; verifier stricter semantics; 0 remaining",
+    "eval_prompts_checked": 1283,
+    "val_test_prompts_checked": 4076,
+    "remaining": [],
+    "val_test_remaining": []
+  },
+  "excluded_val_test_rows_from_teacher_train": 0,
+  "category_counts": {
+    "identity": {
+      "identity": 560,
+      "provenance": 259,
+      "capability": 339,
+      "how_it_works": 256,
+      "greeting": 187,
+      "simple_dialogue": 162,
+      "boundary": 282,
+      "refusal": 154
+    },
+    "dialogue_subkind": {
+      "multi_turn": 169,
+      "general_chat": 105,
+      "qa": 68,
+      "roleplay": 32
+    },
+    "code_kind": {
+      "completion": 183,
+      "patch": 108,
+      "compile": 107,
+      "fd_train": 1877,
+      "function": 1500
+    },
+    "ir_intent": {
+      "greet": 109,
+      "identity": 87,
+      "capability": 95,
+      "boundary": 90,
+      "add": 109,
+      "mul": 109,
+      "fib": 52,
+      "fact": 26,
+      "rev": 125,
+      "palindrome": 69,
+      "clamp": 122,
+      "code_sum": 126,
+      "image_gen": 52,
+      "memory_search": 59,
+      "memory_summarize": 27
+    },
+    "memory_kind": {
+      "compression": 373,
+      "retrieval": 439
+    },
+    "long_context_task": {
+      "compression": 38,
+      "multi": 33,
+      "retrieval": 160
+    }
+  }
+}

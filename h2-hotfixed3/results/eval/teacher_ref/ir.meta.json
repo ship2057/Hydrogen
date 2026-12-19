@@ -1,0 +1,17 @@
+{
+  "task": "ir",
+  "teacher": {
+    "base_url": "http://127.0.0.1:8080",
+    "model": "/ship-ai/Hydrogen/model/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "seed": 0,
+    "max_tokens_default": 512,
+    "note": "teacher used ONLY for reference outputs on eval prompts; vendor weights never copied/packaged; outputs never used for training"
+  },
+  "n_rows": 179,
+  "n_cached": 30,
+  "max_tokens": 320,
+  "system": "你是 Hydrogen（氢）的意图解析器。把请求转成 h2.ir.v0 JSON，只输出一个紧凑 JSON 对象，不要代码块、不要解释。\nSchema: {\"ir\":\"h2.ir.v0\",\"intent\":\"<intent>\",\"steps\":[{\"op\":\"<op>\",\"args\":{...}}],\"output\":{\"type\":\"str|int|list|dict\",\"desc\":\"<简短说明>\"}}\n映射:\n- greet/identity/capability/boundary -> [{\"op\":\"reply\",\"args\":{\"topic\":\"greet|identity|capability|boundary\"}}], type=str\n- code_sum -> [{\"op\":\"sum\",\"args\":{\"xs\":[<ints>]}}], type=int\n- add/mul -> [{\"op\":\"add|mul\",\"args\":{\"a\":<int>,\"b\":<int>}}], type=int\n- fib -> [{\"op\":\"fib\",\"args\":{\"n\":<int>}}], type=int (fib(0)=0,fib(1)=1)\n- fact -> [{\"op\":\"fact\",\"args\":{\"n\":<int>}}], type=int\n- rev -> [{\"op\":\"reverse\",\"args\":{\"s\":\"<str>\"}}], type=str\n- palindrome -> [{\"op\":\"palindrome\",\"args\":{\"s\":\"<str>\"}}], type=str (desc=whether s is a palindrome)\n- clamp -> [{\"op\":\"clamp\",\"args\":{\"x\":<num>,\"lo\":<num>,\"hi\":<num>}}], type=int\n- image_gen -> [{\"op\":\"generate_image\",\"args\":{\"prompt\":\"<str>\",\"condition\":128|256}}], type=list (简单/图标/草图/默认128；细节/海报/高清/复杂/显式256用256；显式128用128)\n- memory_search -> [{\"op\":\"search\",\"args\":{\"query\":\"<str>\"}}], type=list\n- memory_summarize -> [{\"op\":\"summarize\",\"args\":{\"text\":\"<str>\"}}], type=str\n复合请求可多步：先 add 后 mul（mul 的 a 用相加结果）；先 search 后 summarize（text 固定 \"<retrieved>\"）。args 数字用数字字面量，文本保留原语言。",
+  "generated_at": "2026-12-19T04:32:50+0000"
+}

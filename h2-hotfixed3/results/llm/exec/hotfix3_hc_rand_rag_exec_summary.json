@@ -1,0 +1,103 @@
+[
+  {
+    "tag": "hotfix3_hc_rand_rag",
+    "kind": "code",
+    "set": "code_eval_promptheldout",
+    "n": 200,
+    "kinds": {
+      "none": 197,
+      "rename": 3
+    },
+    "raw_compile_rate": 1.0,
+    "raw_tested": 199,
+    "raw_test_pass": 1.0,
+    "raw_pass_all": 0.995,
+    "rep_compile_rate": 1.0,
+    "rep_tested": 198,
+    "rep_test_pass": 0.9949494949494949,
+    "rep_pass_all": 0.985
+  },
+  {
+    "tag": "hotfix3_hc_rand_rag",
+    "kind": "code",
+    "set": "code_eval_funcdisjoint",
+    "n": 150,
+    "kinds": {
+      "rename": 138,
+      "prepend_signature+trim": 1,
+      "rename+trim": 9,
+      "none": 2
+    },
+    "raw_compile_rate": 0.9533333333333334,
+    "raw_tested": 0,
+    "raw_test_pass": null,
+    "raw_pass_all": 0.0,
+    "rep_compile_rate": 0.9533333333333334,
+    "rep_tested": 141,
+    "rep_test_pass": 0.09219858156028368,
+    "rep_pass_all": 0.08666666666666667
+  },
+  {
+    "tag": "hotfix3_hc_rand_rag",
+    "kind": "code",
+    "set": "code_eval_promptheldout_renamed",
+    "n": 200,
+    "kinds": {
+      "prepend_signature+trim": 63,
+      "prepend_signature": 26,
+      "none": 96,
+      "rename": 4,
+      "rename+trim": 11
+    },
+    "raw_compile_rate": 0.275,
+    "raw_tested": 40,
+    "raw_test_pass": 0.425,
+    "raw_pass_all": 0.085,
+    "rep_compile_rate": 0.275,
+    "rep_tested": 45,
+    "rep_test_pass": 0.4,
+    "rep_pass_all": 0.09
+  },
+  {
+    "tag": "hotfix3_hc_rand_rag",
+    "kind": "code",
+    "set": "code_eval_funcdisjoint_renamed",
+    "n": 150,
+    "kinds": {
+      "prepend_signature+trim": 50,
+      "none": 90,
+      "rename": 2,
+      "prepend_signature": 3,
+      "rename+trim": 5
+    },
+    "raw_compile_rate": 0.31333333333333335,
+    "raw_tested": 38,
+    "raw_test_pass": 0.0,
+    "raw_pass_all": 0.0,
+    "rep_compile_rate": 0.32,
+    "rep_tested": 40,
+    "rep_test_pass": 0.0,
+    "rep_pass_all": 0.0
+  },
+  {
+    "tag": "hotfix3_hc_rand_rag",
+    "kind": "ir",
+    "set": "ir_eval",
+    "n": 179,
+    "balanced_tag": "hotfix3_hc_rand_rag",
+    "fallback_tag": "h2_hc_plain_ir",
+    "balanced_valid": 0.9664804469273743,
+    "balanced_intent": 0.9162011173184358,
+    "balanced_field": 0.39106145251396646,
+    "fallback_valid": 0.9217877094972067,
+    "fallback_intent": 0.659217877094972,
+    "fallback_field": 0.26256983240223464,
+    "fallback_triggered": false,
+    "routed_valid": 0.9664804469273743,
+    "routed_intent": 0.9162011173184358,
+    "thresholds": {
+      "valid": 0.92,
+      "intent": 0.65
+    }
+  }
+]

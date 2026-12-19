@@ -1,0 +1,5 @@
+75949175c020e6fc514b60a015a63a85b4ef1d86683018ad809fec4e2fde5989  ../memory/index/h2_hotfixed2_rag_raw.h2mi
+283d17055acf67c44fa3fdf6770c8887a26b652acf35259303f99395582e06f7  ../memory/index/h2_hotfixed2_rag_summary.h2mi
+ed8e3487c881cba5407d8d7c3f7f4ac82b25282b6b43b0691ea49d8fd1273e8e  ../memory/index/h2_hotfixed2_rag_broken_compress.h2mi
+1152b424410b8ac45df19fc4a4533c493ff0610427c3ba78bef7cc3fe8083f1f  ../memory/corpus/hotfixed2/doc_source_map.csv
+df675162c8a35a3f436085c8e32eff5b5c77fbb3ee9418813c455925efe63b4d  ../memory/bin/h2mem-linux-amd64

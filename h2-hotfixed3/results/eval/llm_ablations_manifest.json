@@ -1,0 +1,47 @@
+{
+  "schema": "hydrogen_h2_hotfixed3_llm_rag_ablations_v1",
+  "generated_at": "2026-12-19T08:53:44+0000",
+  "source_corpus": {
+    "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/hotfixed3/train_docs.jsonl",
+    "n_docs": 8648,
+    "sha256": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3"
+  },
+  "seed": 20261219,
+  "permute_memory": {
+    "semantics": "keep doc_id/path fixed, text entries permuted across docs (seed) before indexing; memory-entry<->doc-id bindings broken",
+    "corpus": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/results/eval/llm_rag_ablations/train_docs_permute.jsonl",
+      "n_docs": 8648,
+      "sha256": "d2341139043db3da85645b84003b85d9b34a6b1f7339a8058993573247352afe"
+    },
+    "index": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/results/eval/llm_rag_ablations/h2_hotfixed3_rag_permute.h2mi",
+      "bytes": 7930592,
+      "sha256": "b87938a927efebe91a4ff3a975350e8312f9cee25aff9d621de64be8b0be1b04"
+    }
+  },
+  "sparse": {
+    "semantics": "deterministic 50% doc subset (seed) before indexing; sparse memory availability",
+    "corpus": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/results/eval/llm_rag_ablations/train_docs_sparse.jsonl",
+      "n_docs": 4324,
+      "sha256": "acb401990a1b6168ad837765d9135ed70f8b4bdf15269ac78a26bbdd7ea0787d"
+    },
+    "index": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/results/eval/llm_rag_ablations/h2_hotfixed3_rag_sparse.h2mi",
+      "bytes": 3946921,
+      "sha256": "7d224524dc8f00af04a89dc09d750d0fcd4b86eb9af7ebd4c76d72318a4614c8"
+    }
+  },
+  "containment": {
+    "eval_prompt_or_id_hits": {
+      "permute_corpus": 0,
+      "sparse_corpus": 0,
+      "source_corpus": 0,
+      "permute_index": 0,
+      "sparse_index": 0
+    },
+    "n_patterns": 3044,
+    "pass": true
+  }
+}

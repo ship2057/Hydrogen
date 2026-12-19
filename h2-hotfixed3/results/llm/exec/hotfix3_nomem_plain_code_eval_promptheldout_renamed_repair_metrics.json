@@ -1,0 +1,152 @@
+{
+  "raw": {
+    "n": 200,
+    "compile": 182,
+    "tested": 2,
+    "test_pass": 2,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 182,
+        "tested": 2,
+        "pass": 2
+      }
+    },
+    "errors": [],
+    "compile_rate": 0.91,
+    "test_pass_rate": 1.0,
+    "pass_all_rate": 0.01
+  },
+  "repaired": {
+    "n": 200,
+    "compile": 182,
+    "tested": 181,
+    "test_pass": 155,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 182,
+        "tested": 181,
+        "pass": 155
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-ph-palindrome-t3-rn",
+        "err": "call ['zacayaz']: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-ph-fib-t0-rn",
+        "err": "call [2]: NameError: name 'b' is not defined"
+      },
+      {
+        "id": "ce-ph-count_even-t1-rn",
+        "err": "wrong args=[[15, 12, -3, 3]] got=12 exp=1"
+      },
+      {
+        "id": "ce-ph-count_even-t2-rn",
+        "err": "wrong args=[[15, 12, -3, 3]] got=12 exp=1"
+      },
+      {
+        "id": "ce-ph-count_negative-t1-rn",
+        "err": "call [[17, 14]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-abs_sum-t3-rn",
+        "err": "wrong args=[[12, 7, 3]] got=202 exp=22"
+      },
+      {
+        "id": "ce-ph-sum_squares-t3-rn",
+        "err": "wrong args=[[9, 6, 15, 16, -9]] got=292 exp=679"
+      },
+      {
+        "id": "ce-ph-sum_even-t0-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=328 exp=20"
+      },
+      {
+        "id": "ce-ph-sum_even-t1-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=328 exp=20"
+      },
+      {
+        "id": "ce-ph-sum_even-t2-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=328 exp=20"
+      },
+      {
+        "id": "ce-ph-sum_even-t3-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=0 exp=20"
+      },
+      {
+        "id": "ce-ph-digit_sum-t0-rn",
+        "err": "wrong args=[842] got=84 exp=14"
+      },
+      {
+        "id": "ce-ph-digit_sum-t1-rn",
+        "err": "wrong args=[842] got=84 exp=14"
+      },
+      {
+        "id": "ce-ph-digit_sum-t2-rn",
+        "err": "wrong args=[842] got=84 exp=14"
+      },
+      {
+        "id": "ce-ph-digit_sum-t3-rn",
+        "err": "wrong args=[842] got=84 exp=14"
+      },
+      {
+        "id": "ce-ph-is_prime-t0-rn",
+        "err": "wrong args=[441] got=True exp=False"
+      },
+      {
+        "id": "ce-ph-is_prime-t1-rn",
+        "err": "wrong args=[441] got=True exp=False"
+      },
+      {
+        "id": "ce-ph-index_of-t3-rn",
+        "err": "wrong args=[[-6, 18], 13] got=1 exp=-1"
+      },
+      {
+        "id": "ce-ph-second_largest-t0-rn",
+        "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'vals' is not defined"
+      },
+      {
+        "id": "ce-ph-second_largest-t1-rn",
+        "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'vals' is not defined"
+      },
+      {
+        "id": "ce-ph-last_word-t1-rn",
+        "err": "call ['bxa']: NameError: name 'words' is not defined"
+      },
+      {
+        "id": "ce-ph-repeat_str-t1-rn",
+        "err": "call ['bzxycQ', 701]: TypeError: repeat_str_x_x() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-ph-sum_positive-t1-rn",
+        "err": "call [[12, -8, -10, 4, -10]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-count_upper-t1-rn",
+        "err": "call ['axx']: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-ph-count_upper-t3-rn",
+        "err": "call ['axx']: NameError: name 'ch' is not defined"
+      },
+      {
+        "id": "ce-ph-first_word-t1-rn",
+        "err": "call ['baax yx']: NameError: name 'words' is not defined"
+      }
+    ],
+    "compile_rate": 0.91,
+    "test_pass_rate": 0.856353591160221,
+    "pass_all_rate": 0.775
+  },
+  "kinds": {
+    "rename": 180,
+    "none": 14,
+    "prepend_signature": 2,
+    "rename+trim": 4
+  },
+  "rows": 200
+}

@@ -1,0 +1,7 @@
+dataset,condition,runtime,index,mode,n,runs,p50_ms,p95_ms,p50_ms_runs,p95_ms_runs,mean_ms,max_ms,batch_wall_ms
+hotfixed3,full,go_inprocess,raw,auto,4809,3,2.3828,4.7393,"[2.348, 2.3784, 2.4101]","[4.7344, 4.7022, 4.777]",2.5816,7.3625,4219.15
+hotfixed3,summary,go_inprocess,summary,auto,4809,3,2.1844,4.4442,"[2.258, 2.1499, 2.1528]","[4.746, 4.3091, 4.3497]",2.3586,7.4424,3752.2
+hotfixed3,broken_compress,go_inprocess,broken_compress,auto,4809,3,1.015,2.6295,"[1.026, 1.0087, 1.0162]","[2.6877, 2.5828, 2.5838]",1.265,5.1724,2056.15
+hotfixed3,random_retrieval,go_inprocess,raw,random,4809,3,0.0766,0.2074,"[0.0769, 0.0767, 0.0765]","[0.2143, 0.2064, 0.2046]",0.0886,0.4654,186.41
+hotfixed3,full_bm25,go_inprocess,raw,bm25,4809,3,2.2274,4.545,"[2.2226, 2.2243, 2.2371]","[4.5155, 4.4649, 4.5794]",2.44,6.3784,3963.69
+hotfixed3,full,go_cli_cold,raw,auto,20,1,30.0002,33.455,,,30.4659,33.9037,

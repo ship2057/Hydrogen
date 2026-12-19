@@ -1,0 +1,65 @@
+check,value,expected,status,note
+overlap:identity:exact_prompt_in_train,0,0,PASS,n=268; near_dup(>=0.8)=0; max_jaccard=0.224
+overlap:dialogue:exact_prompt_in_train,0,0,PASS,n=112; near_dup(>=0.8)=0; max_jaccard=0.185
+overlap:ir:exact_prompt_in_train,0,0,PASS,n=179; near_dup(>=0.8)=0; max_jaccard=0.281
+overlap:code_promptheldout:exact_prompt_in_train,0,0,PASS,n=200; near_dup(>=0.8)=0; max_jaccard=0.709
+overlap:code_funcdisjoint:exact_prompt_in_train,0,0,PASS,n=150; near_dup(>=0.8)=0; max_jaccard=0.651
+overlap:memory:exact_prompt_in_train,0,0,PASS,n=110; near_dup(>=0.8)=0; max_jaccard=0.512
+overlap:code_eval_funcdisjoint_renamed:exact_prompt_in_train,0,0,PASS,n=150; near_dup(>=0.8)=0; max_jaccard=0.595
+overlap:code_eval_promptheldout_renamed:exact_prompt_in_train,0,0,PASS,n=200; near_dup(>=0.8)=0; max_jaccard=0.651
+overlap:identity_paraphrase:exact_prompt_in_train,0,0,PASS,n=106; near_dup(>=0.8)=0; max_jaccard=0.258
+overlap:dialogue_paraphrase:exact_prompt_in_train,0,0,PASS,n=40; near_dup(>=0.8)=0; max_jaccard=0.296
+overlap:ir_paraphrase:exact_prompt_in_train,0,0,PASS,n=34; near_dup(>=0.8)=0; max_jaccard=0.284
+overlap:code_paraphrase:exact_prompt_in_train,0,0,PASS,n=16; near_dup(>=0.8)=0; max_jaccard=0.125
+index:h2_hotfixed3_rag_broken_compress.h2mi:eval_full_prompt_or_id_hits,0,0,PASS,"full_prompt=0 ids=0; IR-core generic-substring hits=0 (informational, e.g. [])"
+index:h2_hotfixed3_rag_raw.h2mi:eval_full_prompt_or_id_hits,0,0,PASS,"full_prompt=0 ids=0; IR-core generic-substring hits=0 (informational, e.g. [])"
+index:h2_hotfixed3_rag_raw_llm.h2mi:eval_full_prompt_or_id_hits,0,0,PASS,"full_prompt=0 ids=0; IR-core generic-substring hits=0 (informational, e.g. [])"
+index:h2_hotfixed3_rag_summary.h2mi:eval_full_prompt_or_id_hits,0,0,PASS,"full_prompt=0 ids=0; IR-core generic-substring hits=0 (informational, e.g. [])"
+index:h2_hotfixed3_rag_permute.h2mi:eval_full_prompt_or_id_hits,0,0,PASS,"full_prompt=0 ids=0; IR-core generic-substring hits=0 (informational, e.g. [])"
+index:h2_hotfixed3_rag_sparse.h2mi:eval_full_prompt_or_id_hits,0,0,PASS,"full_prompt=0 ids=0; IR-core generic-substring hits=0 (informational, e.g. [])"
+index:final_hotfix_index_present,6,>=1,PASS,final hotfix RAG index(es) must be present & hit-free; base/early indexes are informational
+source:inference_or_model_code_eval_prompt_hits,0,0,PASS,files_scanned=136; tooling/test-script hits=5 (informational)
+model:tinyllm_hotfix2_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_hc.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_hc_rand.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_nomem.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_balanced.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_hc.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_hc_rand.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_nomem.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_early_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_hc.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_hc_rand.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_nomem.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_hc.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_hc_rand.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix2_nomem.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_balanced.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_hc.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_hc_rand.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix3_nomem.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_early_base.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_hc.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_hc_rand.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+model:tinyllm_hotfix_nomem.h2m:eval_prompt_hits,0,0,PASS,prompt_hits=0 id_hits=0
+perturbation:h2_base_tiny_llm:not_memorised,acc 0.632 -> 0.289 (drop 0.342); resp_eq=0.11,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:h2_base_tiny_llm_hc:not_memorised,acc 0.684 -> 0.605 (drop 0.079); resp_eq=0.16,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:h2_base_tiny_llm_hc_rand:not_memorised,acc 0.605 -> 0.316 (drop 0.289); resp_eq=0.11,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:teacher_qwen4:not_memorised,acc 0.000 -> 0.000 (drop 0.000); resp_eq=1.00,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_base:not_memorised,acc 0.763 -> 0.789 (drop -0.026); resp_eq=0.24,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc:not_memorised,acc 0.816 -> 0.816 (drop 0.000); resp_eq=0.24,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_broken_compress:not_memorised,acc 0.789 -> 0.816 (drop -0.026); resp_eq=0.26,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_permute_memory:not_memorised,acc 0.789 -> 0.789 (drop 0.000); resp_eq=0.24,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_rag_off:not_memorised,acc 0.000 -> 0.000 (drop 0.000); resp_eq=0.32,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_rand:not_memorised,acc 0.842 -> 0.816 (drop 0.026); resp_eq=0.26,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_random_retrieval:not_memorised,acc 0.658 -> 0.789 (drop -0.132); resp_eq=0.03,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_sparse:not_memorised,acc 0.868 -> 0.842 (drop 0.026); resp_eq=0.26,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_hc_summary_compress:not_memorised,acc 0.737 -> 0.789 (drop -0.053); resp_eq=0.29,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_hotfix_nomem:not_memorised,acc 0.763 -> 0.763 (drop 0.000); resp_eq=0.18,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_v4_base:not_memorised,acc 0.684 -> 0.763 (drop -0.079); resp_eq=0.21,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,
+perturbation:tiny_llm_v4_hc_rand:not_memorised,acc 0.763 -> 0.763 (drop 0.000); resp_eq=0.24,flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses),PASS,

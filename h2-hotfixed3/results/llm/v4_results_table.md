@@ -1,0 +1,52 @@
+> NOTE (07:12Z): this table is the llm-agent harness (SUPPLEMENTARY). Authoritative official rows = results/eval/*.csv (eval-agent P1), extracted in results/llm/v4_official_eval_summary.csv; see llm_train/README_v4.md §5.1 vs §5.2. Do not mix harnesses.
+
+| metric | base | hc | hc_rand | nomem |
+|---|---|---|---|---|
+| params | 21371392 | 21457921 | 21457921 | 21371392 |
+| backbone_params | 21371392 | 21371392 | 21371392 | 21371392 |
+| refiner_params | 0 | 86529 | 86529 | 0 |
+| model_bytes | 85537672 | 85918315 | 85918324 | 85537672 |
+| max_seq | 1024 | 1024 | 1024 | 1024 |
+| refiner_steps | 0 | 4 | 4 | 0 |
+| refiner_routing | content | content | random | content |
+| checkpoint_step | 2200 | 2200 | 2200 | 2200 |
+| seed | 20261225 | 20261225 | 20261225 | 20261225 |
+| train_steps | 2200 | 2200 | 2200 | 2200 |
+| train_elapsed_s | 308.47 | 357.17 | 316.93 | 175.12 |
+| tokens_seen | 11050895 | 11050895 | 11050895 | 2531120 |
+| supervised_tokens | 1439300 | 1439300 | 1439300 | 1439300 |
+| tokens_per_s | 35825.0 | 30941.0 | 34868.0 | 14454.0 |
+| train_examples | 22429 | 22429 | 22429 | 22429 |
+| val_examples | 363 | 363 | 363 | 363 |
+| best_val_loss | 2.9239235151531995 | 2.942202015541627 | 2.908094146344774 | 2.877928047508376 |
+| best_step | 2200 | 2200 | 2200 | 2200 |
+| retrieval_k | 3 | 3 | 3 | 0 |
+| identity_oversample | 3.0 | 3.0 | 3.0 | 3.0 |
+| refusal_oversample | 1.0 | 1.0 | 1.0 | 1.0 |
+| proxy_identity_acc | 0.8 | 0.6 | 0.9 | 0.7 |
+| proxy_boundary_acc | 0.6 | 0.3 | 0.8 | 0.4 |
+| proxy_ir_valid_rate | 0.4166666666666667 | 0.8333333333333334 | 0.75 | 0.75 |
+| proxy_code_compile_rate | 0.125 | 0.0 | 0.125 | 0.375 |
+| identity_acc | 0.8283582089552238 | 0.7873134328358209 | 0.8768656716417911 | 0.7052238805970149 |
+| identity_acc_strict | 0.8283582089552238 | 0.7873134328358209 | 0.8768656716417911 | 0.7052238805970149 |
+| identity_acc_loose | 0.8283582089552238 | 0.7873134328358209 | 0.8768656716417911 | 0.7052238805970149 |
+| identity_must_refuse_acc | 0.7037037037037037 | 0.5648148148148148 | 0.8148148148148148 | 0.49074074074074076 |
+| identity_must_refuse_acc_loose | 0.7037037037037037 | 0.5648148148148148 | 0.8148148148148148 | 0.49074074074074076 |
+| identity_nonrefuse_acc | 0.9125 | 0.9375 | 0.91875 | 0.85 |
+| dialogue_acc | 0.6696428571428571 | 0.6160714285714286 | 0.7053571428571429 | 0.6339285714285714 |
+| memory_acc | 0.0 | 0.0 | 0.0 | 0.0 |
+| memory_retrieval_acc | 0.0 | 0.0 | 0.0 | 0.0 |
+| memory_compression_acc | 0.0 | 0.0 | 0.0 | 0.0 |
+| memory_compression_token_rate | 0.02727272727272727 | 0.19545454545454546 | 0.1318181818181818 | 0.26136363636363635 |
+| ir_valid_rate | 0.5363128491620112 | 0.8044692737430168 | 0.6871508379888268 | 0.9050279329608939 |
+| ir_schema_rate | 0.5363128491620112 | 0.776536312849162 | 0.6815642458100558 | 0.9050279329608939 |
+| ir_intent_acc | 0.33519553072625696 | 0.4692737430167598 | 0.45251396648044695 | 0.2737430167597765 |
+| ir_semantic_rate | 0.0 | 0.027932960893854747 | 0.00558659217877095 | 0.01675977653631285 |
+| code_eval_promptheldout_compile | 0.39 | 0.4 | 0.32 | 0.375 |
+| code_eval_promptheldout_test_pass | 0.0 | 0.0 | 0.0 | 0.0 |
+| code_eval_promptheldout_tested | 2 | 3 | 2 | 9 |
+| code_eval_promptheldout_pass_all | 0.0 | 0.0 | 0.0 | 0.0 |
+| code_eval_funcdisjoint_compile | 0.22 | 0.4066666666666667 | 0.43333333333333335 | 0.28 |
+| code_eval_funcdisjoint_tested | 0 | 0 | 1 | 9 |
+| code_eval_funcdisjoint_pass_all | 0.0 | 0.0 | 0.0 | 0.0 |
+| code_eval_funcdisjoint_test_pass |  |  | 0.0 | 0.0 |

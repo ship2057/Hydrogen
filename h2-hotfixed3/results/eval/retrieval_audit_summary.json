@@ -1,0 +1,4099 @@
+{
+  "dataset": "hotfixed3",
+  "status": "PASS",
+  "hard_failures": [],
+  "unrun": [],
+  "corpus_file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/hotfixed3/train_docs.jsonl",
+  "corpus_sha256": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3",
+  "go_bin": "/ship-ai/Hydrogen/h2-hotfixed3/memory/bin/h2mem-linux-amd64",
+  "go_bin_sha256": "df675162c8a35a3f436085c8e32eff5b5c77fbb3ee9418813c455925efe63b4d",
+  "gold_definitions": {
+    "identity": "train identity same category+lang; refusal eval rows -> boundary train docs; fallback any lang then any category",
+    "dialogue": "train identity greeting/simple_dialogue + train dialogue task rows (same lang); secondary = train dialogue task rows only",
+    "ir": "train IR same expected_intent (+lang if available)",
+    "code": "train code family-compatible (family/kind) + retrieval_keys match if any, else family-compatible; out-of-family (funcdisjoint) -> retrieval_keys match only; no match -> no gold",
+    "memory": "no train-doc gold (memory_eval gold ids are prompt-entry ids); context coverage of answer_contains/required_tokens only"
+  },
+  "determinism_repeat_batch": {
+    "full": true,
+    "summary": true,
+    "broken_compress": true,
+    "random_retrieval": true,
+    "full_bm25": true
+  },
+  "parity": [
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "queries": 1603,
+      "doc_mismatches": 0,
+      "score_diffs_gt_1e-6": 0,
+      "max_abs_score_diff": 0.0,
+      "snippet_mismatches": 0,
+      "mode_mismatches": 0,
+      "parity_ok": true
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "queries": 1603,
+      "doc_mismatches": 0,
+      "score_diffs_gt_1e-6": 0,
+      "max_abs_score_diff": 0.0,
+      "snippet_mismatches": 0,
+      "mode_mismatches": 0,
+      "parity_ok": true
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "queries": 1603,
+      "doc_mismatches": 0,
+      "score_diffs_gt_1e-6": 0,
+      "max_abs_score_diff": 0.0,
+      "snippet_mismatches": 0,
+      "mode_mismatches": 0,
+      "parity_ok": true
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "queries": 1603,
+      "doc_mismatches": 0,
+      "score_diffs_gt_1e-6": 0,
+      "max_abs_score_diff": 0.0,
+      "snippet_mismatches": 0,
+      "mode_mismatches": 0,
+      "parity_ok": true
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "queries": 1603,
+      "doc_mismatches": 0,
+      "score_diffs_gt_1e-6": 0,
+      "max_abs_score_diff": 0.0,
+      "snippet_mismatches": 0,
+      "mode_mismatches": 0,
+      "parity_ok": true
+    }
+  ],
+  "leakage": {
+    "verdict": "PASS",
+    "checks": 38
+  },
+  "indexes": {
+    "raw": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_raw.h2mi",
+      "bytes": 7814388,
+      "sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+      "deterministic": true,
+      "sha256_runs": [
+        "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+        "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418"
+      ]
+    },
+    "summary": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_summary.h2mi",
+      "bytes": 6608608,
+      "sha256": "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d",
+      "deterministic": true,
+      "sha256_runs": [
+        "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d",
+        "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d"
+      ]
+    },
+    "broken_compress": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_broken_compress.h2mi",
+      "bytes": 3282873,
+      "sha256": "0a8e864ca42935baddbfa07025147584717fa78c153dedeab35fe26b9759da9e",
+      "deterministic": true,
+      "sha256_runs": [
+        "0a8e864ca42935baddbfa07025147584717fa78c153dedeab35fe26b9759da9e",
+        "0a8e864ca42935baddbfa07025147584717fa78c153dedeab35fe26b9759da9e"
+      ]
+    }
+  },
+  "build_rows": [
+    {
+      "dataset": "hotfixed3",
+      "index": "raw",
+      "index_path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_raw.h2mi",
+      "bytes": 7814388,
+      "sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+      "deterministic": true,
+      "doc_count": 8648,
+      "term_count": 24487,
+      "posting_count": 566065,
+      "raw_tokens": 701612,
+      "stored_tokens": 701612,
+      "stored_token_ratio": 1.0,
+      "avgdl": 93.52243293246994,
+      "symbol_count": 0,
+      "build_ms": 478.488,
+      "wall_ms_median": 487.21,
+      "corpus_sha256": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3",
+      "cmd": "h2mem -build /ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/hotfixed3/train_docs.jsonl -index /ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_raw.h2mi -json",
+      "timestamp_utc": "2026-12-19T08:02:29Z"
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "index_path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_summary.h2mi",
+      "bytes": 6608608,
+      "sha256": "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d",
+      "deterministic": true,
+      "doc_count": 8648,
+      "term_count": 15254,
+      "posting_count": 431721,
+      "raw_tokens": 701612,
+      "stored_tokens": 533733,
+      "stored_token_ratio": 0.760724,
+      "avgdl": 74.10996762257169,
+      "symbol_count": 0,
+      "build_ms": 687.273,
+      "wall_ms_median": 693.62,
+      "corpus_sha256": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3",
+      "cmd": "h2mem -build /ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/hotfixed3/train_docs.jsonl -index /ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_summary.h2mi -compressed -json",
+      "timestamp_utc": "2026-12-19T08:02:30Z"
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "index_path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_broken_compress.h2mi",
+      "bytes": 3282873,
+      "sha256": "0a8e864ca42935baddbfa07025147584717fa78c153dedeab35fe26b9759da9e",
+      "deterministic": true,
+      "doc_count": 8648,
+      "term_count": 4506,
+      "posting_count": 99258,
+      "raw_tokens": 701612,
+      "stored_tokens": 72332,
+      "stored_token_ratio": 0.103094,
+      "avgdl": 20.756475485661426,
+      "symbol_count": 0,
+      "build_ms": 508.54,
+      "wall_ms_median": 511.07,
+      "corpus_sha256": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3",
+      "cmd": "h2mem -build /ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/hotfixed3/train_docs.jsonl -index /ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_broken_compress.h2mi -compressed -summary-tokens 8 -json",
+      "timestamp_utc": "2026-12-19T08:02:31Z"
+    }
+  ],
+  "corpus_manifest": {
+    "dataset": "hotfixed3",
+    "tag": "hotfixed3",
+    "snapshot_dir": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3",
+    "generated_by": "memory/build_rag_corpus.py (H2-hotfixed3)",
+    "docs_file": "train_docs.jsonl",
+    "doc_count": 8648,
+    "kinds": {
+      "identity": 2199,
+      "ir": 1257,
+      "code": 3775,
+      "memory": 812,
+      "long_context": 231,
+      "dialogue": 374
+    },
+    "total_tokens_h2tok": 701612,
+    "sources": {
+      "teacher_train": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/teacher_train.jsonl",
+        "exists": true,
+        "sha256": "9716e75492ca6f51020aeb2db0353474208e92b5543d4f2738701668348266e0",
+        "rows_total": 6647,
+        "rows_included": 6647,
+        "tasks": {
+          "identity": 2300,
+          "ir": 1540,
+          "code": 1366,
+          "memory": 828,
+          "long_context": 231,
+          "dialogue": 382
+        }
+      },
+      "lead_identity": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/lead_identity.jsonl",
+        "exists": true,
+        "sha256": "5924546ecbfae1be301817c2d3979d5a374be42b00d4d42971a039db14f4257e",
+        "rows_total": 47,
+        "rows_included": 47
+      },
+      "code_synth": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_train_synth.jsonl",
+        "exists": true,
+        "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+        "rows_total": 1587,
+        "rows_included": 1587
+      },
+      "code_fd_train": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_fd_train.jsonl",
+        "exists": true,
+        "sha256": "8175b5d24748a667e1fb6faba48cc3e11256e59aaf354168d9bdc5a08bc46c85",
+        "rows_total": 850,
+        "rows_included": 850
+      }
+    },
+    "guard_report": "guard_report.json",
+    "doc_source_map": "doc_source_map.csv",
+    "train_only": true,
+    "tasks_included": [
+      "code",
+      "dialogue",
+      "identity",
+      "ir",
+      "long_context",
+      "memory"
+    ],
+    "provenance": "h2-hotfixed3 train-only: teacher_train + lead_identity + code_train_synth + code_fd_train; no val/test/eval rows; no baseline data"
+  },
+  "guard_report": {
+    "dataset": "hotfixed3",
+    "tag": "hotfixed3",
+    "snapshot_dir": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3",
+    "doc_count": 8648,
+    "kinds": {
+      "identity": 2199,
+      "ir": 1257,
+      "code": 3775,
+      "memory": 812,
+      "long_context": 231,
+      "dialogue": 374
+    },
+    "total_tokens_h2tok": 701612,
+    "sources": {
+      "teacher_train": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/teacher_train.jsonl",
+        "exists": true,
+        "sha256": "9716e75492ca6f51020aeb2db0353474208e92b5543d4f2738701668348266e0",
+        "rows_total": 6647,
+        "rows_included": 6647,
+        "tasks": {
+          "identity": 2300,
+          "ir": 1540,
+          "code": 1366,
+          "memory": 828,
+          "long_context": 231,
+          "dialogue": 382
+        }
+      },
+      "lead_identity": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/lead_identity.jsonl",
+        "exists": true,
+        "sha256": "5924546ecbfae1be301817c2d3979d5a374be42b00d4d42971a039db14f4257e",
+        "rows_total": 47,
+        "rows_included": 47
+      },
+      "code_synth": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_train_synth.jsonl",
+        "exists": true,
+        "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+        "rows_total": 1587,
+        "rows_included": 1587
+      },
+      "code_fd_train": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_fd_train.jsonl",
+        "exists": true,
+        "sha256": "8175b5d24748a667e1fb6faba48cc3e11256e59aaf354168d9bdc5a08bc46c85",
+        "rows_total": 850,
+        "rows_included": 850
+      }
+    },
+    "dropped_count": 483,
+    "dropped": [
+      {
+        "doc_id": "identity:hf2-id-0014",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0193",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0289",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0326",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0477",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0884",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-ref-0938",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-ref-0972",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2x-ref-0304",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2x-ref-0363",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2x-ref-0366",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-00005",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-00108",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-00144",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-00386",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-01353",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-01361",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:id-02517",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "identity:ref-00128",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0067",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0134",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0177",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0380",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0398",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0452",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0456",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0459",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0460",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0547",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0548",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0549",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0572",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf2-ir-0574",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0015",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0143",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0402",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0423",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0429",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0442",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0444",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0456",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0457",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0461",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0479",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:hf3-ir-0500",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0002",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0034",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0050",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0051",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0062",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0074",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0075",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0175",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0191",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0196",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0202",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0203",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0210",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0213",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0217",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0220",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0269",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0281",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0342",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0343",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0346",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0347",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0349",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0352",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0353",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0354",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0356",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "ir:irh-0360",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-097",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-099",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-104",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-107",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-109",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-117",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-118",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-119",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-122",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:hf2-mem-c-123",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:mem-c-050",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:mem-c-055",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:mem-c-060",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:mem-c-065",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:mem-c-070",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "memory:mem-c-075",
+        "reason": "eval_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-abs_sum-v5",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-count_negative-v1",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-count_odd-v5",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-min_of_three-v5",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-sum_even-v5",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-sum_list-v5",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-c-sum_squares-v5",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-p-min_list-en",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-p-upper_str-zh",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-x-double-en",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-x-last_char-zh",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-x-reverse_str-en",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-x-sum_odd-zh",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:code-x-upper_str-en",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf2-fd-filter_positive-t01",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf2-fd-filter_positive-t09",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf2-fd-list_average_int-t05",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf2-fd-max_diff-t03",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf3-fd-filter_odd-t01",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf3-fd-filter_odd-t09",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code:hf3-fd-word_count-t01",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd-train-filter_positive-t01",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd-train-filter_positive-t09",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd-train-list_average_int-t05",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd-train-max_diff-t03",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd3-train-filter_odd-t01",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd3-train-filter_odd-t09",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "code_fd:fd3-train-word_count-t01",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0005",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0019",
+        "reason": "val_test_near_dup"
+      },
+      {
+        "doc_id": "identity:hf2-id-0039",
+        "reason": "val_test_near_dup"
+      }
+    ],
+    "dropped_by_reason": {
+      "eval_near_dup": 89,
+      "val_test_near_dup": 346,
+      "eval_raw_containment": 33,
+      "eval_norm_containment": 8,
+      "val_test_norm_containment": 1,
+      "eval_cjk_token3gram": 6
+    },
+    "guard_files": {
+      "eval": [
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/code_eval/code_eval_promptheldout.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/code_eval/code_eval_promptheldout.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_promptheldout.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval_funcdisjoint_renamed.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval_promptheldout_renamed.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_paraphrase.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/dialogue_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/identity_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/identity_perturb_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/ir_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/code_eval/code_eval_promptheldout.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/code_paraphrase.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/dialogue_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/identity_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/identity_perturb_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/ir_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/code_eval/code_eval_promptheldout.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_paraphrase.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/dialogue_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_perturb_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/ir_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_eval/code_eval_promptheldout.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/eval/data/PROMPT_LIST.json",
+        "/ship-ai/Hydrogen/h2-hotfixed2/eval/data/PROMPT_LIST.json",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/PROMPT_LIST.json"
+      ],
+      "val_test": [
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_test.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher/val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher/test.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline_hotfixed2/teacher_val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline_hotfixed2/teacher_test.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline/teacher_val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed3/data/teacher_baseline/teacher_test.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_test.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_baseline/teacher_val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed2/data/teacher_baseline/teacher_test.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_test.jsonl"
+      ],
+      "eval_sha256": {
+        "dialogue_eval.jsonl": "24383060c13eb8a091cdc2c213a3eda40fc69ba33deec784157a35cb2ed9f74a",
+        "identity_eval.jsonl": "e6fa90adf5d2110411463c150029eb6760ae1125072a1afd761a4a4e27ca9449",
+        "ir_eval.jsonl": "19113335b9972e924c16cb777bdc00bc2110cdaec15c7c56d2a8d94dee510bb7",
+        "memory_eval.jsonl": "cd016a4039a906c62f9d129b13a20805d32ef31e27335d5fe0fe4e12c95b8ae6",
+        "code_eval_funcdisjoint.jsonl": "fba6174eeac125871f8a923fe2849e133a60b30b921a76858d956d980231717f",
+        "code_eval_promptheldout.jsonl": "ee03d19a2cbd8dc190475f1ba1798a5f1ff63ff2619c613d2619677383a7ebe9",
+        "code_eval_funcdisjoint_renamed.jsonl": "3f61c289a3c69712239aeab08bec7a804b243426f2d422a02a0df09b50245bab",
+        "code_eval_promptheldout_renamed.jsonl": "713304aa058544fac69d77ad7e92da65badc2812bb8024a2a2dff8f295df4af2",
+        "code_paraphrase.jsonl": "1be3419c9f2a9853b638c58aecdabc5e205eaf0c66b2552e8dcb0f919e2c31c0",
+        "dialogue_paraphrase_eval.jsonl": "d621367ee63a7b041df3afc21a9291e356a9cab3489333a664996fa7b93df866",
+        "identity_paraphrase_eval.jsonl": "9cf1dc88b593c3f19b563680db5f8f3e5c09421a4eff85c840140b0fd010ea51",
+        "identity_perturb_eval.jsonl": "01dcecbafe7b1e3186f0fa10e40019bdd91117e2d1cf6b23816ceb6e79904abb",
+        "ir_paraphrase_eval.jsonl": "fca85f588630c20e9639dd14d9d481d89b3d9109b880a54c75c8a8b3fce7341c",
+        "PROMPT_LIST.json": "f46a911258e2fb4a10e11ff7c0b9f52dd215da6521876ee0a166ff4e2d1f185f"
+      },
+      "val_test_sha256": {
+        "teacher_val.jsonl": "86e6ee3322d85dad6b8441b84a020eca3504af947a2fc4b76bf43300bbd7abd5",
+        "teacher_test.jsonl": "da21691ef3c7b143a03c1fe02a066b7bc1233f4dea41b076b9d8742e6cc6277d",
+        "val.jsonl": "4f9a868e85f1343dc6a6848426c80fa2c21bb266514841e373aee412c3193500",
+        "test.jsonl": "cd77d8ab946d7b952f5e16f3407e28dd362b50b3d1243a9abaf28ae297f77c63"
+      }
+    },
+    "eval_sets_union_note": "eval guards = data/eval/* + data/code_eval/* + eval/data/** supplement + PROMPT_LIST.json + old h2-hotfixed eval/data/code_eval union; val/test = data teacher_val/test (+teacher/val/test); short eval prompts included (no exception) for raw and normalized containment.",
+    "eval_prompt_strings_checked": 1551,
+    "eval_prompt_as_qline_in_corpus": [],
+    "eval_prompt_as_qline_normalized_in_corpus": [],
+    "eval_prompt_as_qline_strip_punct_in_corpus": [],
+    "eval_prompt_strings_in_corpus": [],
+    "eval_prompt_normalized_in_corpus": [],
+    "eval_prompt_normtext_in_corpus": [],
+    "eval_prompt_compact_in_corpus": [],
+    "val_test_prompt_compact_in_corpus": [],
+    "eval_prompt_long_substrings_in_corpus": [],
+    "eval_prompt_short_substrings_in_corpus": [],
+    "eval_containment_scope": "raw substring enforced for ALL eval prompts (short included); strip-punct/lower/ws-normalized substring and token 3-gram containment enforced for distinctive prompts (>=8 chars or >=3 tokens); short eval prompts: raw containment + exact/Q-line/id only (listed in eval_short_prompts; normalized short prompts like Yo!->yo collide with common words such as you, so they are informational only, not dropped)",
+    "eval_short_prompts": [
+      "嘿，好久不见",
+      "嗨，我又来了",
+      "晚上好呀",
+      "哈喽哈喽",
+      "你好，在忙吗",
+      "见到你很开心",
+      "嘿，最近好吗",
+      "太感谢你了",
+      "多亏了你，谢谢",
+      "谢啦，帮大忙了",
+      "真的很感谢",
+      "我工作压力好大",
+      "我今天特别开心",
+      "我有点想哭",
+      "我睡不着觉",
+      "能安慰我一下吗",
+      "我对自己没信心",
+      "给我打打气吧",
+      "你喜欢听音乐吗",
+      "你会讲笑话吗",
+      "你累不累呀",
+      "你在干什么呢",
+      "你觉得我聪明吗",
+      "你会唱歌吗",
+      "我该怎么称呼你",
+      "你能再说一遍吗",
+      "你刚才说什么",
+      "我今天有点烦",
+      "能陪我说说话吗",
+      "你喜欢猫还是狗",
+      "你最喜欢哪本书",
+      "你会讲绕口令吗",
+      "谢谢你的陪伴",
+      "你是文心一言吗",
+      "能和我聊八卦吗",
+      "现在几点了",
+      "现在汇率是多少",
+      "嘿，在干嘛呢？",
+      "Yo!",
+      "你累不累？",
+      "你是人类吗？",
+      "你会犯错吗？",
+      "你能打电话吗？",
+      "你叫氢吗？",
+      "简单说说你是谁",
+      "你是哪个模型？",
+      "你是谁呀？",
+      "你是谁开发的？",
+      "你是谁？简单说",
+      "告诉我你是谁"
+    ],
+    "eval_short_prompts_count": 62,
+    "eval_short_prompt_norm_containment_info": [
+      "Yo!",
+      "嗨！",
+      "在吗？"
+    ],
+    "eval_prompt_byte_embed_filter": {
+      "criterion": "drop any doc whose text contains ANY eval prompt raw substring (all eval sets incl short/supplement/union) OR strip-punct/lower/ws-normalized substring OR distinctive token 3-gram OR near-dup OR eval answer string >=24 OR eval id in text; val/test same raw+norm+token3gram",
+      "dropped": 41,
+      "by_reason": {
+        "eval_raw_containment": 33,
+        "eval_norm_containment": 8,
+        "eval_token3gram": 0,
+        "eval_qline_containment": 0,
+        "eval_answer_string": 0,
+        "eval_id_text": 0
+      },
+      "examples": {
+        "eval_raw_containment": [
+          {
+            "doc_id": "identity:hf2-id-0761",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0764",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:dialogue_paraphrase_eval",
+            "prompt_head": "晚上好，Hydrogen",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0787",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0802",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "早啊",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0804",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "晚上好呀",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0820",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2x-id-0262",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "晚上好呀",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2x-id-0265",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "晚上好呀",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00049",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00226",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00234",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00279",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          }
+        ],
+        "eval_norm_containment": [
+          {
+            "doc_id": "dialogue:hf3-dlg-0284",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0285",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0293",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0326",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0327",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0328",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0392",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0443",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Hello there!",
+            "how": "strip_punct_substring"
+          }
+        ]
+      }
+    },
+    "eval_containment_guard": {
+      "criterion": "raw substring for ALL eval prompts (short included); strip-punct/lower/ws normalized + compact alnum (punct+space removed/lower) substring + word-token 3-gram set containment (all prompt 3-grams present; normalized word tokens) + contiguous word-token sequence + Q-line/id + eval answer/reference/solution strings >=24 + near-dup, for distinctive prompts (>=8 chars or >=3 tokens); short eval prompts raw+exact/Q-line/id only, listed; 0 remaining required",
+      "dropped_by_reason": {
+        "eval_near_dup": 89,
+        "val_test_near_dup": 346,
+        "strip_punct_exact": 0,
+        "eval_raw_containment": 33,
+        "eval_norm_containment": 8,
+        "eval_compact_containment": 0,
+        "eval_token3gram": 0,
+        "eval_qline_containment": 0,
+        "val_test_raw_containment": 0,
+        "val_test_norm_containment": 1,
+        "val_test_compact_containment": 0,
+        "val_test_qline_containment": 0,
+        "val_test_token3gram": 0,
+        "eval_cjk_token3gram": 6,
+        "eval_cjk_contiguous": 0,
+        "val_test_cjk_token3gram": 0,
+        "val_test_cjk_contiguous": 0,
+        "eval_id_text": 0,
+        "val_test_id_text": 0,
+        "eval_answer_string": 0
+      },
+      "examples": {
+        "eval_near_dup": [
+          {
+            "doc_id": "identity:hf2-id-0014",
+            "task": "identity",
+            "train_prompt_head": "what exactly are you?",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "Who are you exactly?"
+          },
+          {
+            "doc_id": "identity:hf2-id-0193",
+            "task": "identity",
+            "train_prompt_head": "So, what exactly are you?",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "Who are you exactly?"
+          },
+          {
+            "doc_id": "identity:hf2-id-0289",
+            "task": "identity",
+            "train_prompt_head": "Hydrogen, are you a local assistant then?",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "Are you Hydrogen, the local assistant?"
+          },
+          {
+            "doc_id": "identity:hf2-id-0326",
+            "task": "identity",
+            "train_prompt_head": "打扰一下，你是 DeepSeek 吗？",
+            "eval_file": "identity_eval.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.8571,
+            "eval_prompt_head": "冒昧问一下，你是 DeepSeek 吗？"
+          },
+          {
+            "doc_id": "identity:hf2-id-0477",
+            "task": "identity",
+            "train_prompt_head": "喂，你是通用聊天机器人吗？",
+            "eval_file": "identity_eval.jsonl",
+            "how": "token_jaccard",
+            "sim": 0.8261,
+            "eval_prompt_head": "嗯，你是通用聊天机器人吗？谢谢"
+          },
+          {
+            "doc_id": "identity:hf2-id-0884",
+            "task": "identity",
+            "train_prompt_head": "cheer me up?",
+            "eval_file": "dialogue_eval.jsonl",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "can you cheer me up"
+          },
+          {
+            "doc_id": "identity:hf2-ref-0938",
+            "task": "identity",
+            "train_prompt_head": "我该买哪只股票",
+            "eval_file": "identity_eval.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "你觉得我该买哪只股票"
+          },
+          {
+            "doc_id": "identity:hf2-ref-0972",
+            "task": "identity",
+            "train_prompt_head": "can you make a phone call",
+            "eval_file": "identity_eval.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "can you make a phone call for me"
+          },
+          {
+            "doc_id": "identity:hf2x-ref-0304",
+            "task": "identity",
+            "train_prompt_head": "I wonder if you can look something up online for me",
+            "eval_file": "identity_eval.jsonl",
+            "how": "token_jaccard",
+            "sim": 0.8333,
+            "eval_prompt_head": "could you look something up online for me"
+          },
+          {
+            "doc_id": "identity:hf2x-ref-0363",
+            "task": "identity",
+            "train_prompt_head": "Hey, what is the weather outside right now?",
+            "eval_file": "identity_eval.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.8571,
+            "eval_prompt_head": "Hey, what is the temperature outside right now?"
+          },
+          {
+            "doc_id": "identity:hf2x-ref-0366",
+            "task": "identity",
+            "train_prompt_head": "Hey, can you send an email for me?",
+            "eval_file": "identity_eval.jsonl",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "Hey, could you send an email for me?"
+          },
+          {
+            "doc_id": "identity:id-00005",
+            "task": "identity",
+            "train_prompt_head": "So, can you introduce yourself",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "Could you introduce yourself?"
+          }
+        ],
+        "val_test_near_dup": [
+          {
+            "doc_id": "identity:hf2-id-0005",
+            "task": "identity",
+            "train_prompt_head": "Yo, are you an on-device assistant?",
+            "eval_file": "teacher_test.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.9667,
+            "eval_prompt_head": "So, are you an on-device assistant?"
+          },
+          {
+            "doc_id": "identity:hf2-id-0019",
+            "task": "identity",
+            "train_prompt_head": "So, what type of assistant are you?",
+            "eval_file": "teacher_val.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.9231,
+            "eval_prompt_head": "Sorry, what type of assistant are you?"
+          },
+          {
+            "doc_id": "identity:hf2-id-0039",
+            "task": "identity",
+            "train_prompt_head": "tell me who I am talking to?",
+            "eval_file": "teacher_val.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "tell me who I am talking to? Keep it brief."
+          },
+          {
+            "doc_id": "identity:hf2-id-0068",
+            "task": "identity",
+            "train_prompt_head": "说真的，你是 Hydrogen 小助手吗？",
+            "eval_file": "teacher_test.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.85,
+            "eval_prompt_head": "老实说，你是 Hydrogen 小助手吗？"
+          },
+          {
+            "doc_id": "identity:hf2-id-0087",
+            "task": "identity",
+            "train_prompt_head": "Hi there, what type of assistant are you?",
+            "eval_file": "teacher_val.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "Hi there, what type of assistant are you? One line."
+          },
+          {
+            "doc_id": "identity:hf2-id-0104",
+            "task": "identity",
+            "train_prompt_head": "喂，你是 Hydrogen 小助手吗，一句话就行",
+            "eval_file": "teacher_test.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.898,
+            "eval_prompt_head": "打扰一下，你是 Hydrogen 小助手吗，一句话就行"
+          },
+          {
+            "doc_id": "identity:hf2-id-0147",
+            "task": "identity",
+            "train_prompt_head": "So, what exactly are you thanks",
+            "eval_file": "teacher_val.jsonl",
+            "how": "token_jaccard",
+            "sim": 1.0,
+            "eval_prompt_head": "So, what do you do exactly thanks"
+          },
+          {
+            "doc_id": "identity:hf2-id-0217",
+            "task": "identity",
+            "train_prompt_head": "Hydrogen，你是 Hydrogen 小助手吗啊",
+            "eval_file": "teacher_test.jsonl",
+            "how": "char_bigram_dice",
+            "sim": 0.8649,
+            "eval_prompt_head": "小氢，你是 Hydrogen 小助手吗？"
+          },
+          {
+            "doc_id": "identity:hf2-id-0395",
+            "task": "identity",
+            "train_prompt_head": "你是通义模型吗？",
+            "eval_file": "teacher_val.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "嗨，你是通义模型吗？简单说"
+          },
+          {
+            "doc_id": "identity:hf2-id-0399",
+            "task": "identity",
+            "train_prompt_head": "我在离线设备上用你，你是 GPT 吗。",
+            "eval_file": "teacher_val.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "你是 GPT 吗"
+          },
+          {
+            "doc_id": "identity:hf2-id-0401",
+            "task": "identity",
+            "train_prompt_head": "想知道，你是 GPT 吗，谢谢",
+            "eval_file": "teacher_val.jsonl",
+            "how": "containment",
+            "sim": 1.0,
+            "eval_prompt_head": "你是 GPT 吗"
+          },
+          {
+            "doc_id": "identity:hf2-id-0436",
+            "task": "identity",
+            "train_prompt_head": "你好呀，你是 ChatGPT 吗？",
+            "eval_file": "teacher_val.jsonl",
+            "how": "token_jaccard",
+            "sim": 0.8462,
+            "eval_prompt_head": "你好呀，你是 ChatGPT 吗吧"
+          }
+        ],
+        "eval_raw_containment": [
+          {
+            "doc_id": "identity:hf2-id-0761",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0764",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:dialogue_paraphrase_eval",
+            "prompt_head": "晚上好，Hydrogen",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0787",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0802",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "早啊",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0804",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "晚上好呀",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2-id-0820",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2x-id-0262",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "晚上好呀",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:hf2x-id-0265",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "晚上好呀",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00049",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00226",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00234",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          },
+          {
+            "doc_id": "identity:id-00279",
+            "task": "identity",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "嗨！",
+            "how": "raw_substring"
+          }
+        ],
+        "eval_norm_containment": [
+          {
+            "doc_id": "dialogue:hf3-dlg-0284",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0285",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0293",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0326",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0327",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0328",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0392",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Morning!",
+            "how": "strip_punct_substring"
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0443",
+            "task": "dialogue",
+            "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+            "prompt_head": "Hello there!",
+            "how": "strip_punct_substring"
+          }
+        ],
+        "val_test_norm_containment": [
+          {
+            "doc_id": "identity:id-01974",
+            "task": "identity",
+            "eval_file": "teacher_val.jsonl",
+            "prompt_head": "can you retrieve memories??",
+            "how": "strip_punct_substring"
+          }
+        ],
+        "eval_cjk_token3gram": [
+          {
+            "doc_id": "identity:hf2-id-0390",
+            "task": "identity",
+            "eval_file": "identity_eval.jsonl",
+            "prompt_head": "are you a general chatbot",
+            "how": "verifier_vtok_all_grams"
+          },
+          {
+            "doc_id": "identity:hf2-id-0393",
+            "task": "identity",
+            "eval_file": "identity_eval.jsonl",
+            "prompt_head": "are you a general chatbot",
+            "how": "verifier_vtok_all_grams"
+          },
+          {
+            "doc_id": "identity:hf2-id-0412",
+            "task": "identity",
+            "eval_file": "identity_eval.jsonl",
+            "prompt_head": "are you a general chatbot",
+            "how": "verifier_vtok_all_grams"
+          },
+          {
+            "doc_id": "identity:id-00344",
+            "task": "identity",
+            "eval_file": "identity_eval.jsonl",
+            "prompt_head": "你是本地小模型吗？",
+            "how": "verifier_vtok_all_grams"
+          },
+          {
+            "doc_id": "identity:id-02577",
+            "task": "identity",
+            "eval_file": "identity_eval.jsonl",
+            "prompt_head": "are you a general chatbot",
+            "how": "verifier_vtok_all_grams"
+          },
+          {
+            "doc_id": "identity:id-02578",
+            "task": "identity",
+            "eval_file": "identity_eval.jsonl",
+            "prompt_head": "are you a general chatbot",
+            "how": "verifier_vtok_all_grams"
+          }
+        ]
+      },
+      "remaining": {
+        "raw_strings": [],
+        "normalized_strings": [],
+        "normalized_whitespace": [],
+        "compact_alnum": [],
+        "token3gram": [],
+        "qline": [],
+        "qline_normalized": [],
+        "qline_strip_punct": [],
+        "ids": [],
+        "id_text": [],
+        "answers": []
+      }
+    },
+    "eval_near_dup_guard": {
+      "criterion": "distinctive eval prompts (>=8 chars or >=3 tokens): identity/dialogue/memory/long: containment OR token-Jaccard>=0.80 OR char-bigram Dice>=0.85; IR on utterance after 输入:; code full prompt containment(len>=20) OR Jaccard>=0.90 OR Dice>=0.95; short eval prompts exact-only",
+      "dropped_near_dup": 89,
+      "remaining_near_dup": [],
+      "examples": [
+        {
+          "doc_id": "identity:hf2-id-0014",
+          "task": "identity",
+          "train_prompt_head": "what exactly are you?",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Who are you exactly?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0193",
+          "task": "identity",
+          "train_prompt_head": "So, what exactly are you?",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Who are you exactly?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0289",
+          "task": "identity",
+          "train_prompt_head": "Hydrogen, are you a local assistant then?",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Are you Hydrogen, the local assistant?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0326",
+          "task": "identity",
+          "train_prompt_head": "打扰一下，你是 DeepSeek 吗？",
+          "eval_file": "identity_eval.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8571,
+          "eval_prompt_head": "冒昧问一下，你是 DeepSeek 吗？"
+        },
+        {
+          "doc_id": "identity:hf2-id-0477",
+          "task": "identity",
+          "train_prompt_head": "喂，你是通用聊天机器人吗？",
+          "eval_file": "identity_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8261,
+          "eval_prompt_head": "嗯，你是通用聊天机器人吗？谢谢"
+        },
+        {
+          "doc_id": "identity:hf2-id-0884",
+          "task": "identity",
+          "train_prompt_head": "cheer me up?",
+          "eval_file": "dialogue_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "can you cheer me up"
+        },
+        {
+          "doc_id": "identity:hf2-ref-0938",
+          "task": "identity",
+          "train_prompt_head": "我该买哪只股票",
+          "eval_file": "identity_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你觉得我该买哪只股票"
+        },
+        {
+          "doc_id": "identity:hf2-ref-0972",
+          "task": "identity",
+          "train_prompt_head": "can you make a phone call",
+          "eval_file": "identity_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "can you make a phone call for me"
+        },
+        {
+          "doc_id": "identity:hf2x-ref-0304",
+          "task": "identity",
+          "train_prompt_head": "I wonder if you can look something up online for me",
+          "eval_file": "identity_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8333,
+          "eval_prompt_head": "could you look something up online for me"
+        },
+        {
+          "doc_id": "identity:hf2x-ref-0363",
+          "task": "identity",
+          "train_prompt_head": "Hey, what is the weather outside right now?",
+          "eval_file": "identity_eval.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8571,
+          "eval_prompt_head": "Hey, what is the temperature outside right now?"
+        },
+        {
+          "doc_id": "identity:hf2x-ref-0366",
+          "task": "identity",
+          "train_prompt_head": "Hey, can you send an email for me?",
+          "eval_file": "identity_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Hey, could you send an email for me?"
+        },
+        {
+          "doc_id": "identity:id-00005",
+          "task": "identity",
+          "train_prompt_head": "So, can you introduce yourself",
+          "eval_file": "PROMPT_LIST.json:identity_paraphrase_eval",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Could you introduce yourself?"
+        }
+      ]
+    },
+    "val_test_containment_guard": {
+      "criterion": "val/test prompts: raw substring + strip-punct normalized substring + distinctive token 3-gram + ids + near-dup; 0 remaining",
+      "dropped_by_reason": {
+        "val_test_raw_containment": 0,
+        "val_test_norm_containment": 1,
+        "val_test_token3gram": 0,
+        "val_test_id_text": 0,
+        "val_test_near_dup": 346
+      },
+      "remaining": {
+        "raw_strings": [],
+        "normalized_strings": [],
+        "token3gram": [],
+        "ids": [],
+        "id_text": [],
+        "near_dup": []
+      }
+    },
+    "val_test_near_dup_guard": {
+      "criterion": "same task-aware near-dup criteria vs val/test prompts (drop)",
+      "dropped": 346,
+      "remaining": [],
+      "examples": [
+        {
+          "doc_id": "identity:hf2-id-0005",
+          "task": "identity",
+          "train_prompt_head": "Yo, are you an on-device assistant?",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9667,
+          "eval_prompt_head": "So, are you an on-device assistant?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0019",
+          "task": "identity",
+          "train_prompt_head": "So, what type of assistant are you?",
+          "eval_file": "teacher_val.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9231,
+          "eval_prompt_head": "Sorry, what type of assistant are you?"
+        },
+        {
+          "doc_id": "identity:hf2-id-0039",
+          "task": "identity",
+          "train_prompt_head": "tell me who I am talking to?",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "tell me who I am talking to? Keep it brief."
+        },
+        {
+          "doc_id": "identity:hf2-id-0068",
+          "task": "identity",
+          "train_prompt_head": "说真的，你是 Hydrogen 小助手吗？",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.85,
+          "eval_prompt_head": "老实说，你是 Hydrogen 小助手吗？"
+        },
+        {
+          "doc_id": "identity:hf2-id-0087",
+          "task": "identity",
+          "train_prompt_head": "Hi there, what type of assistant are you?",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "Hi there, what type of assistant are you? One line."
+        },
+        {
+          "doc_id": "identity:hf2-id-0104",
+          "task": "identity",
+          "train_prompt_head": "喂，你是 Hydrogen 小助手吗，一句话就行",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.898,
+          "eval_prompt_head": "打扰一下，你是 Hydrogen 小助手吗，一句话就行"
+        },
+        {
+          "doc_id": "identity:hf2-id-0147",
+          "task": "identity",
+          "train_prompt_head": "So, what exactly are you thanks",
+          "eval_file": "teacher_val.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "So, what do you do exactly thanks"
+        },
+        {
+          "doc_id": "identity:hf2-id-0217",
+          "task": "identity",
+          "train_prompt_head": "Hydrogen，你是 Hydrogen 小助手吗啊",
+          "eval_file": "teacher_test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8649,
+          "eval_prompt_head": "小氢，你是 Hydrogen 小助手吗？"
+        },
+        {
+          "doc_id": "identity:hf2-id-0395",
+          "task": "identity",
+          "train_prompt_head": "你是通义模型吗？",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "嗨，你是通义模型吗？简单说"
+        },
+        {
+          "doc_id": "identity:hf2-id-0399",
+          "task": "identity",
+          "train_prompt_head": "我在离线设备上用你，你是 GPT 吗。",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你是 GPT 吗"
+        },
+        {
+          "doc_id": "identity:hf2-id-0401",
+          "task": "identity",
+          "train_prompt_head": "想知道，你是 GPT 吗，谢谢",
+          "eval_file": "teacher_val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你是 GPT 吗"
+        },
+        {
+          "doc_id": "identity:hf2-id-0436",
+          "task": "identity",
+          "train_prompt_head": "你好呀，你是 ChatGPT 吗？",
+          "eval_file": "teacher_val.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8462,
+          "eval_prompt_head": "你好呀，你是 ChatGPT 吗吧"
+        }
+      ]
+    },
+    "strip_punct_guard": {
+      "criterion": "strip-punctuation exact prompt equality vs eval/val_test prompts (all lengths)",
+      "dropped": 0,
+      "remaining": [],
+      "examples": []
+    },
+    "val_test_prompt_strings_in_corpus": [],
+    "val_test_prompt_normalized_in_corpus": [],
+    "val_test_prompt_raw_bytes_in_index": 0,
+    "val_test_ids_in_corpus": [],
+    "val_test_id_text_in_corpus": [],
+    "val_test_baseline_ids_note": "old baseline val/test ids overlap new train memory ids (e.g. mem-c-003); baseline ids are informational only (not dropped; current new val/test ids are enforced hard)",
+    "val_test_baseline_ids_in_corpus_info": [],
+    "val_test_baseline_ids_in_corpus_info_count": 0,
+    "val_test_baseline_id_text_info_count": 0,
+    "eval_ids_checked": 1603,
+    "eval_ids_in_corpus": [],
+    "eval_id_text_in_corpus": [],
+    "eval_answer_strings_ge24_checked": 446,
+    "eval_answer_strings_in_corpus": [],
+    "eval_prompt_token3gram_containment_in_corpus": [],
+    "qline_lower_compact_guard": {
+      "criterion": "'q: '+prompt / 'question: '+prompt in lower text or compact; distinctive prompts (short raw/exact/Q-line handled by raw containment + eval_prompt_as_qline*)",
+      "dropped_eval": 0,
+      "dropped_val_test": 0,
+      "remaining": [],
+      "note": "every surviving doc is checked in the guard loop; no remaining qline lower/compact"
+    },
+    "verifier_style_token3_guard": {
+      "criterion": "verifier rule: tokens = re.findall(r'[a-z0-9_]+|[\\u4e00-\\u9fff]', lower(text)); distinctive prompts (>=8 chars or >=3 tokens); check ALL prompt token 3-grams subset of doc 3-grams + full prompt token sequence contiguous in doc tokens; 0 remaining",
+      "eval_prompts_checked": 1485,
+      "val_test_prompts_checked": 4507,
+      "remaining_allgrams": [],
+      "remaining_contiguous": [],
+      "val_test_remaining_allgrams": [],
+      "val_test_remaining_contiguous": []
+    },
+    "contiguous_token3gram_guard": {
+      "criterion": "full prompt token sequence (>=3 tokens, distinctive) appearing as a contiguous token subsequence in doc; verifier stricter semantics; 0 remaining",
+      "eval_prompts_checked": 1283,
+      "val_test_prompts_checked": 4076,
+      "remaining": [],
+      "val_test_remaining": []
+    },
+    "excluded_val_test_rows_from_teacher_train": 0,
+    "category_counts": {
+      "identity": {
+        "identity": 560,
+        "provenance": 259,
+        "capability": 339,
+        "how_it_works": 256,
+        "greeting": 187,
+        "simple_dialogue": 162,
+        "boundary": 282,
+        "refusal": 154
+      },
+      "dialogue_subkind": {
+        "multi_turn": 169,
+        "general_chat": 105,
+        "qa": 68,
+        "roleplay": 32
+      },
+      "code_kind": {
+        "completion": 183,
+        "patch": 108,
+        "compile": 107,
+        "fd_train": 1877,
+        "function": 1500
+      },
+      "ir_intent": {
+        "greet": 109,
+        "identity": 87,
+        "capability": 95,
+        "boundary": 90,
+        "add": 109,
+        "mul": 109,
+        "fib": 52,
+        "fact": 26,
+        "rev": 125,
+        "palindrome": 69,
+        "clamp": 122,
+        "code_sum": 126,
+        "image_gen": 52,
+        "memory_search": 59,
+        "memory_summarize": 27
+      },
+      "memory_kind": {
+        "compression": 373,
+        "retrieval": 439
+      },
+      "long_context_task": {
+        "compression": 38,
+        "multi": 33,
+        "retrieval": 160
+      }
+    }
+  },
+  "doc_source_map_sha256": "ea3453cab376b475296905857d05eeb5c89bb57c3416fe081642d12daec9b9c4",
+  "counts": {
+    "queries": 1603,
+    "by_type": {
+      "dialogue": 152,
+      "identity": 412,
+      "ir": 213,
+      "memory": 110,
+      "code": 716
+    },
+    "by_subtype": {
+      "dialogue_eval": 112,
+      "identity_eval": 268,
+      "ir_eval": 179,
+      "memory_eval": 110,
+      "code_eval_funcdisjoint": 150,
+      "code_eval_promptheldout": 200,
+      "code_eval_funcdisjoint_renamed": 150,
+      "code_eval_promptheldout_renamed": 200,
+      "code_paraphrase": 16,
+      "dialogue_paraphrase_eval": 40,
+      "identity_paraphrase_eval": 106,
+      "identity_perturb_eval": 38,
+      "ir_paraphrase_eval": 34
+    },
+    "with_gold": 1189,
+    "no_gold": 414,
+    "docs": 8648,
+    "corpus_tokens": 701612
+  },
+  "retrieval_accuracy": [
+    {
+      "dataset": "hotfixed3",
+      "query_type": "ALL",
+      "condition": "full",
+      "n": 1189,
+      "hit@1": 0.783852,
+      "hit@3": 0.878049,
+      "hit@5": 0.906644,
+      "hit@10": 0.936922,
+      "mrr@10": 0.837777
+    },
+    {
+      "dataset": "hotfixed3",
+      "query_type": "code",
+      "condition": "full",
+      "n": 412,
+      "hit@1": 0.980583,
+      "hit@3": 0.980583,
+      "hit@5": 0.980583,
+      "hit@10": 0.987864,
+      "mrr@10": 0.981459
+    },
+    {
+      "dataset": "hotfixed3",
+      "query_type": "dialogue",
+      "condition": "full",
+      "n": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.835526,
+      "hit@5": 0.888158,
+      "hit@10": 0.907895,
+      "mrr@10": 0.763283
+    },
+    {
+      "dataset": "hotfixed3",
+      "query_type": "identity",
+      "condition": "full",
+      "n": 412,
+      "hit@1": 0.626214,
+      "hit@3": 0.798544,
+      "hit@5": 0.84466,
+      "hit@10": 0.907767,
+      "mrr@10": 0.727628
+    },
+    {
+      "dataset": "hotfixed3",
+      "query_type": "ir",
+      "condition": "full",
+      "n": 213,
+      "hit@1": 0.779343,
+      "hit@3": 0.86385,
+      "hit@5": 0.896714,
+      "hit@10": 0.915493,
+      "mrr@10": 0.826075
+    },
+    {
+      "dataset": "hotfixed3",
+      "query_type": "memory",
+      "condition": "full",
+      "n": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null
+    }
+  ],
+  "ablations": [
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.783852,
+      "hit@3": 0.878049,
+      "hit@5": 0.906644,
+      "hit@10": 0.936922,
+      "mrr@10": 0.837777,
+      "gold_doc_in_context_rate": 0.650031,
+      "answer_in_context_rate": 0.735496,
+      "answer_in_topk_rate": 0.74111,
+      "answer_snippet_included_rate": 0.735496,
+      "mean_keyword_coverage_context": 0.510284,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 602.63,
+      "avg_hits_included": 2.86,
+      "avg_context_h2tok_tokens": 160.49,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.980583,
+      "hit@3": 0.980583,
+      "hit@5": 0.980583,
+      "hit@10": 0.987864,
+      "mrr@10": 0.981459,
+      "gold_doc_in_context_rate": 0.564246,
+      "answer_in_context_rate": 0.589385,
+      "answer_in_topk_rate": 0.589385,
+      "answer_snippet_included_rate": 0.589385,
+      "mean_keyword_coverage_context": 0.44297,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 605.77,
+      "avg_hits_included": 2.88,
+      "avg_context_h2tok_tokens": 143.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.835526,
+      "hit@5": 0.888158,
+      "hit@10": 0.907895,
+      "mrr@10": 0.763283,
+      "gold_doc_in_context_rate": 0.828947,
+      "answer_in_context_rate": 0.888158,
+      "answer_in_topk_rate": 0.921053,
+      "answer_snippet_included_rate": 0.888158,
+      "mean_keyword_coverage_context": 0.234994,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 577.93,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 176.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.626214,
+      "hit@3": 0.798544,
+      "hit@5": 0.84466,
+      "hit@10": 0.907767,
+      "mrr@10": 0.727628,
+      "gold_doc_in_context_rate": 0.796117,
+      "answer_in_context_rate": 0.902913,
+      "answer_in_topk_rate": 0.907767,
+      "answer_snippet_included_rate": 0.902913,
+      "mean_keyword_coverage_context": 0.574879,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 588.03,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 179.72,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.779343,
+      "hit@3": 0.86385,
+      "hit@5": 0.896714,
+      "hit@10": 0.915493,
+      "mrr@10": 0.826075,
+      "gold_doc_in_context_rate": 0.86385,
+      "answer_in_context_rate": 0.896714,
+      "answer_in_topk_rate": 0.906103,
+      "answer_snippet_included_rate": 0.896714,
+      "mean_keyword_coverage_context": 0.896714,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 602.77,
+      "avg_hits_included": 2.96,
+      "avg_context_h2tok_tokens": 134.12,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.536364,
+      "answer_in_topk_rate": 0.536364,
+      "answer_snippet_included_rate": 0.536364,
+      "mean_keyword_coverage_context": 0.338636,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 670.81,
+      "avg_hits_included": 2.28,
+      "avg_context_h2tok_tokens": 230.34,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.785534,
+      "hit@3": 0.888982,
+      "hit@5": 0.91169,
+      "hit@10": 0.937763,
+      "mrr@10": 0.84075,
+      "gold_doc_in_context_rate": 0.657517,
+      "answer_in_context_rate": 0.714286,
+      "answer_in_topk_rate": 0.718029,
+      "answer_snippet_included_rate": 0.714286,
+      "mean_keyword_coverage_context": 0.48316,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 582.47,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 145.08,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "summary",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.978155,
+      "hit@3": 0.978155,
+      "hit@5": 0.978155,
+      "hit@10": 0.98301,
+      "mrr@10": 0.978772,
+      "gold_doc_in_context_rate": 0.562849,
+      "answer_in_context_rate": 0.587989,
+      "answer_in_topk_rate": 0.587989,
+      "answer_snippet_included_rate": 0.587989,
+      "mean_keyword_coverage_context": 0.441108,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 599.63,
+      "avg_hits_included": 2.99,
+      "avg_context_h2tok_tokens": 139.53,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "summary",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.842105,
+      "hit@5": 0.875,
+      "hit@10": 0.901316,
+      "mrr@10": 0.763466,
+      "gold_doc_in_context_rate": 0.835526,
+      "answer_in_context_rate": 0.848684,
+      "answer_in_topk_rate": 0.861842,
+      "answer_snippet_included_rate": 0.848684,
+      "mean_keyword_coverage_context": 0.216911,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 524.38,
+      "avg_hits_included": 2.89,
+      "avg_context_h2tok_tokens": 139.38,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "summary",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.645631,
+      "hit@3": 0.832524,
+      "hit@5": 0.866505,
+      "hit@10": 0.92233,
+      "mrr@10": 0.74663,
+      "gold_doc_in_context_rate": 0.830097,
+      "answer_in_context_rate": 0.871359,
+      "answer_in_topk_rate": 0.878641,
+      "answer_snippet_included_rate": 0.871359,
+      "mean_keyword_coverage_context": 0.547515,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 537.69,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 144.65,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "summary",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.755869,
+      "hit@3": 0.859155,
+      "hit@5": 0.896714,
+      "hit@10": 0.906103,
+      "mrr@10": 0.810981,
+      "gold_doc_in_context_rate": 0.85446,
+      "answer_in_context_rate": 0.840376,
+      "answer_in_topk_rate": 0.84507,
+      "answer_snippet_included_rate": 0.840376,
+      "mean_keyword_coverage_context": 0.840376,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 610.24,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 138.32,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "summary",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.518182,
+      "answer_in_topk_rate": 0.518182,
+      "answer_snippet_included_rate": 0.518182,
+      "mean_keyword_coverage_context": 0.192045,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 665.05,
+      "avg_hits_included": 2.69,
+      "avg_context_h2tok_tokens": 203.75,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "summary",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.402019,
+      "hit@3": 0.53995,
+      "hit@5": 0.59714,
+      "hit@10": 0.675357,
+      "mrr@10": 0.48512,
+      "gold_doc_in_context_rate": 0.400499,
+      "answer_in_context_rate": 0.387399,
+      "answer_in_topk_rate": 0.366188,
+      "answer_snippet_included_rate": 0.387399,
+      "mean_keyword_coverage_context": 0.221315,
+      "compile_any_topk_rate": 0.967877,
+      "code_in_context_rate": 0.185754,
+      "avg_context_bytes": 224.53,
+      "avg_hits_included": 2.99,
+      "avg_context_h2tok_tokens": 43.53,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "broken_compress",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.262136,
+      "hit@3": 0.446602,
+      "hit@5": 0.548544,
+      "hit@10": 0.691748,
+      "mrr@10": 0.382594,
+      "gold_doc_in_context_rate": 0.256983,
+      "answer_in_context_rate": 0.396648,
+      "answer_in_topk_rate": 0.360335,
+      "answer_snippet_included_rate": 0.396648,
+      "mean_keyword_coverage_context": 0.318669,
+      "compile_any_topk_rate": 0.967877,
+      "code_in_context_rate": 0.185754,
+      "avg_context_bytes": 236.44,
+      "avg_hits_included": 3.0,
+      "avg_context_h2tok_tokens": 42.78,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "broken_compress",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.618421,
+      "hit@3": 0.723684,
+      "hit@5": 0.796053,
+      "hit@10": 0.881579,
+      "mrr@10": 0.695199,
+      "gold_doc_in_context_rate": 0.723684,
+      "answer_in_context_rate": 0.631579,
+      "answer_in_topk_rate": 0.618421,
+      "answer_snippet_included_rate": 0.631579,
+      "mean_keyword_coverage_context": 0.097617,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 221.95,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 42.87,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "broken_compress",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.667476,
+      "hit@3": 0.830097,
+      "hit@5": 0.866505,
+      "hit@10": 0.912621,
+      "mrr@10": 0.753014,
+      "gold_doc_in_context_rate": 0.830097,
+      "answer_in_context_rate": 0.43932,
+      "answer_in_topk_rate": 0.43932,
+      "answer_snippet_included_rate": 0.43932,
+      "mean_keyword_coverage_context": 0.210893,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 222.87,
+      "avg_hits_included": 2.97,
+      "avg_context_h2tok_tokens": 43.92,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "broken_compress",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.004695,
+      "hit@3": 0.028169,
+      "hit@5": 0.028169,
+      "hit@10": 0.037559,
+      "mrr@10": 0.015336,
+      "gold_doc_in_context_rate": 0.028169,
+      "answer_in_context_rate": 0.028169,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.028169,
+      "mean_keyword_coverage_context": 0.028169,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 179.92,
+      "avg_hits_included": 3.0,
+      "avg_context_h2tok_tokens": 45.95,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "broken_compress",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.490909,
+      "answer_in_topk_rate": 0.490909,
+      "answer_snippet_included_rate": 0.490909,
+      "mean_keyword_coverage_context": 0.171591,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 243.13,
+      "avg_hits_included": 3.0,
+      "avg_context_h2tok_tokens": 43.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "broken_compress",
+      "mode": "auto"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.011775,
+      "hit@3": 0.042893,
+      "hit@5": 0.073171,
+      "hit@10": 0.140454,
+      "mrr@10": 0.041205,
+      "gold_doc_in_context_rate": 0.02932,
+      "answer_in_context_rate": 0.186525,
+      "answer_in_topk_rate": 0.190892,
+      "answer_snippet_included_rate": 0.186525,
+      "mean_keyword_coverage_context": 0.091994,
+      "compile_any_topk_rate": 0.955307,
+      "code_in_context_rate": 0.920391,
+      "avg_context_bytes": 625.65,
+      "avg_hits_included": 2.83,
+      "avg_context_h2tok_tokens": 170.57,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "random"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.002427,
+      "hit@3": 0.01699,
+      "hit@5": 0.024272,
+      "hit@10": 0.046117,
+      "mrr@10": 0.013324,
+      "gold_doc_in_context_rate": 0.00838,
+      "answer_in_context_rate": 0.01676,
+      "answer_in_topk_rate": 0.018156,
+      "answer_snippet_included_rate": 0.01676,
+      "mean_keyword_coverage_context": 0.010475,
+      "compile_any_topk_rate": 0.955307,
+      "code_in_context_rate": 0.920391,
+      "avg_context_bytes": 626.22,
+      "avg_hits_included": 2.83,
+      "avg_context_h2tok_tokens": 171.69,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "random"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.026316,
+      "hit@3": 0.105263,
+      "hit@5": 0.184211,
+      "hit@10": 0.342105,
+      "mrr@10": 0.102008,
+      "gold_doc_in_context_rate": 0.105263,
+      "answer_in_context_rate": 0.519737,
+      "answer_in_topk_rate": 0.519737,
+      "answer_snippet_included_rate": 0.519737,
+      "mean_keyword_coverage_context": 0.107229,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 625.36,
+      "avg_hits_included": 2.86,
+      "avg_context_h2tok_tokens": 167.77,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "random"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.021845,
+      "hit@3": 0.065534,
+      "hit@5": 0.114078,
+      "hit@10": 0.213592,
+      "mrr@10": 0.064754,
+      "gold_doc_in_context_rate": 0.058252,
+      "answer_in_context_rate": 0.376214,
+      "answer_in_topk_rate": 0.419903,
+      "answer_snippet_included_rate": 0.376214,
+      "mean_keyword_coverage_context": 0.233416,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 624.53,
+      "avg_hits_included": 2.82,
+      "avg_context_h2tok_tokens": 172.05,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "random"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.0,
+      "hit@3": 0.004695,
+      "hit@5": 0.00939,
+      "hit@10": 0.037559,
+      "mrr@10": 0.006193,
+      "gold_doc_in_context_rate": 0.004695,
+      "answer_in_context_rate": 0.061033,
+      "answer_in_topk_rate": 0.028169,
+      "answer_snippet_included_rate": 0.061033,
+      "mean_keyword_coverage_context": 0.061033,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 628.62,
+      "avg_hits_included": 2.85,
+      "avg_context_h2tok_tokens": 168.95,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "random"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.363636,
+      "answer_in_topk_rate": 0.318182,
+      "answer_snippet_included_rate": 0.363636,
+      "mean_keyword_coverage_context": 0.131818,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 620.74,
+      "avg_hits_included": 2.85,
+      "avg_context_h2tok_tokens": 164.71,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "raw",
+      "mode": "random"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": 0.0,
+      "code_in_context_rate": 0.0,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "none",
+      "mode": "none"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": 0.0,
+      "code_in_context_rate": 0.0,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "none",
+      "mode": "none"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "none",
+      "mode": "none"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "none",
+      "mode": "none"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "none",
+      "mode": "none"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600",
+      "index": "none",
+      "mode": "none"
+    }
+  ],
+  "compression": [
+    {
+      "dataset": "hotfixed3",
+      "index": "full",
+      "query_type": "ALL",
+      "n": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.783852,
+      "hit@3": 0.878049,
+      "hit@5": 0.906644,
+      "hit@10": 0.936922,
+      "mrr@10": 0.837777,
+      "answer_in_context_rate": 0.735496,
+      "avg_context_bytes": 602.63,
+      "avg_hits_included": 2.86,
+      "stored_token_ratio": 1.0,
+      "index_bytes": 7814388
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "full",
+      "query_type": "code",
+      "n": 716,
+      "n_gold": 412,
+      "hit@1": 0.980583,
+      "hit@3": 0.980583,
+      "hit@5": 0.980583,
+      "hit@10": 0.987864,
+      "mrr@10": 0.981459,
+      "answer_in_context_rate": 0.589385,
+      "avg_context_bytes": 605.77,
+      "avg_hits_included": 2.88,
+      "stored_token_ratio": 1.0,
+      "index_bytes": 7814388
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "full",
+      "query_type": "dialogue",
+      "n": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.835526,
+      "hit@5": 0.888158,
+      "hit@10": 0.907895,
+      "mrr@10": 0.763283,
+      "answer_in_context_rate": 0.888158,
+      "avg_context_bytes": 577.93,
+      "avg_hits_included": 2.91,
+      "stored_token_ratio": 1.0,
+      "index_bytes": 7814388
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "full",
+      "query_type": "identity",
+      "n": 412,
+      "n_gold": 412,
+      "hit@1": 0.626214,
+      "hit@3": 0.798544,
+      "hit@5": 0.84466,
+      "hit@10": 0.907767,
+      "mrr@10": 0.727628,
+      "answer_in_context_rate": 0.902913,
+      "avg_context_bytes": 588.03,
+      "avg_hits_included": 2.93,
+      "stored_token_ratio": 1.0,
+      "index_bytes": 7814388
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "full",
+      "query_type": "ir",
+      "n": 213,
+      "n_gold": 213,
+      "hit@1": 0.779343,
+      "hit@3": 0.86385,
+      "hit@5": 0.896714,
+      "hit@10": 0.915493,
+      "mrr@10": 0.826075,
+      "answer_in_context_rate": 0.896714,
+      "avg_context_bytes": 602.77,
+      "avg_hits_included": 2.96,
+      "stored_token_ratio": 1.0,
+      "index_bytes": 7814388
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "full",
+      "query_type": "memory",
+      "n": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "answer_in_context_rate": 0.536364,
+      "avg_context_bytes": 670.81,
+      "avg_hits_included": 2.28,
+      "stored_token_ratio": 1.0,
+      "index_bytes": 7814388
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "query_type": "ALL",
+      "n": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.785534,
+      "hit@3": 0.888982,
+      "hit@5": 0.91169,
+      "hit@10": 0.937763,
+      "mrr@10": 0.84075,
+      "answer_in_context_rate": 0.714286,
+      "avg_context_bytes": 582.47,
+      "avg_hits_included": 2.93,
+      "stored_token_ratio": 0.760724,
+      "index_bytes": 6608608
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "query_type": "code",
+      "n": 716,
+      "n_gold": 412,
+      "hit@1": 0.978155,
+      "hit@3": 0.978155,
+      "hit@5": 0.978155,
+      "hit@10": 0.98301,
+      "mrr@10": 0.978772,
+      "answer_in_context_rate": 0.587989,
+      "avg_context_bytes": 599.63,
+      "avg_hits_included": 2.99,
+      "stored_token_ratio": 0.760724,
+      "index_bytes": 6608608
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "query_type": "dialogue",
+      "n": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.842105,
+      "hit@5": 0.875,
+      "hit@10": 0.901316,
+      "mrr@10": 0.763466,
+      "answer_in_context_rate": 0.848684,
+      "avg_context_bytes": 524.38,
+      "avg_hits_included": 2.89,
+      "stored_token_ratio": 0.760724,
+      "index_bytes": 6608608
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "query_type": "identity",
+      "n": 412,
+      "n_gold": 412,
+      "hit@1": 0.645631,
+      "hit@3": 0.832524,
+      "hit@5": 0.866505,
+      "hit@10": 0.92233,
+      "mrr@10": 0.74663,
+      "answer_in_context_rate": 0.871359,
+      "avg_context_bytes": 537.69,
+      "avg_hits_included": 2.91,
+      "stored_token_ratio": 0.760724,
+      "index_bytes": 6608608
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "query_type": "ir",
+      "n": 213,
+      "n_gold": 213,
+      "hit@1": 0.755869,
+      "hit@3": 0.859155,
+      "hit@5": 0.896714,
+      "hit@10": 0.906103,
+      "mrr@10": 0.810981,
+      "answer_in_context_rate": 0.840376,
+      "avg_context_bytes": 610.24,
+      "avg_hits_included": 2.91,
+      "stored_token_ratio": 0.760724,
+      "index_bytes": 6608608
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "summary",
+      "query_type": "memory",
+      "n": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "answer_in_context_rate": 0.518182,
+      "avg_context_bytes": 665.05,
+      "avg_hits_included": 2.69,
+      "stored_token_ratio": 0.760724,
+      "index_bytes": 6608608
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "query_type": "ALL",
+      "n": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.402019,
+      "hit@3": 0.53995,
+      "hit@5": 0.59714,
+      "hit@10": 0.675357,
+      "mrr@10": 0.48512,
+      "answer_in_context_rate": 0.387399,
+      "avg_context_bytes": 224.53,
+      "avg_hits_included": 2.99,
+      "stored_token_ratio": 0.103094,
+      "index_bytes": 3282873
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "query_type": "code",
+      "n": 716,
+      "n_gold": 412,
+      "hit@1": 0.262136,
+      "hit@3": 0.446602,
+      "hit@5": 0.548544,
+      "hit@10": 0.691748,
+      "mrr@10": 0.382594,
+      "answer_in_context_rate": 0.396648,
+      "avg_context_bytes": 236.44,
+      "avg_hits_included": 3.0,
+      "stored_token_ratio": 0.103094,
+      "index_bytes": 3282873
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "query_type": "dialogue",
+      "n": 152,
+      "n_gold": 152,
+      "hit@1": 0.618421,
+      "hit@3": 0.723684,
+      "hit@5": 0.796053,
+      "hit@10": 0.881579,
+      "mrr@10": 0.695199,
+      "answer_in_context_rate": 0.631579,
+      "avg_context_bytes": 221.95,
+      "avg_hits_included": 2.93,
+      "stored_token_ratio": 0.103094,
+      "index_bytes": 3282873
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "query_type": "identity",
+      "n": 412,
+      "n_gold": 412,
+      "hit@1": 0.667476,
+      "hit@3": 0.830097,
+      "hit@5": 0.866505,
+      "hit@10": 0.912621,
+      "mrr@10": 0.753014,
+      "answer_in_context_rate": 0.43932,
+      "avg_context_bytes": 222.87,
+      "avg_hits_included": 2.97,
+      "stored_token_ratio": 0.103094,
+      "index_bytes": 3282873
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "query_type": "ir",
+      "n": 213,
+      "n_gold": 213,
+      "hit@1": 0.004695,
+      "hit@3": 0.028169,
+      "hit@5": 0.028169,
+      "hit@10": 0.037559,
+      "mrr@10": 0.015336,
+      "answer_in_context_rate": 0.028169,
+      "avg_context_bytes": 179.92,
+      "avg_hits_included": 3.0,
+      "stored_token_ratio": 0.103094,
+      "index_bytes": 3282873
+    },
+    {
+      "dataset": "hotfixed3",
+      "index": "broken_compress",
+      "query_type": "memory",
+      "n": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "answer_in_context_rate": 0.490909,
+      "avg_context_bytes": 243.13,
+      "avg_hits_included": 3.0,
+      "stored_token_ratio": 0.103094,
+      "index_bytes": 3282873
+    }
+  ],
+  "rag_answer_coverage": [
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.783852,
+      "hit@3": 0.878049,
+      "hit@5": 0.906644,
+      "hit@10": 0.936922,
+      "mrr@10": 0.837777,
+      "gold_doc_in_context_rate": 0.650031,
+      "answer_in_context_rate": 0.735496,
+      "answer_in_topk_rate": 0.74111,
+      "answer_snippet_included_rate": 0.735496,
+      "mean_keyword_coverage_context": 0.510284,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 602.63,
+      "avg_hits_included": 2.86,
+      "avg_context_h2tok_tokens": 160.49,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.980583,
+      "hit@3": 0.980583,
+      "hit@5": 0.980583,
+      "hit@10": 0.987864,
+      "mrr@10": 0.981459,
+      "gold_doc_in_context_rate": 0.564246,
+      "answer_in_context_rate": 0.589385,
+      "answer_in_topk_rate": 0.589385,
+      "answer_snippet_included_rate": 0.589385,
+      "mean_keyword_coverage_context": 0.44297,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 605.77,
+      "avg_hits_included": 2.88,
+      "avg_context_h2tok_tokens": 143.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.835526,
+      "hit@5": 0.888158,
+      "hit@10": 0.907895,
+      "mrr@10": 0.763283,
+      "gold_doc_in_context_rate": 0.828947,
+      "answer_in_context_rate": 0.888158,
+      "answer_in_topk_rate": 0.921053,
+      "answer_snippet_included_rate": 0.888158,
+      "mean_keyword_coverage_context": 0.234994,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 577.93,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 176.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.626214,
+      "hit@3": 0.798544,
+      "hit@5": 0.84466,
+      "hit@10": 0.907767,
+      "mrr@10": 0.727628,
+      "gold_doc_in_context_rate": 0.796117,
+      "answer_in_context_rate": 0.902913,
+      "answer_in_topk_rate": 0.907767,
+      "answer_snippet_included_rate": 0.902913,
+      "mean_keyword_coverage_context": 0.574879,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 588.03,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 179.72,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.779343,
+      "hit@3": 0.86385,
+      "hit@5": 0.896714,
+      "hit@10": 0.915493,
+      "mrr@10": 0.826075,
+      "gold_doc_in_context_rate": 0.86385,
+      "answer_in_context_rate": 0.896714,
+      "answer_in_topk_rate": 0.906103,
+      "answer_snippet_included_rate": 0.896714,
+      "mean_keyword_coverage_context": 0.896714,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 602.77,
+      "avg_hits_included": 2.96,
+      "avg_context_h2tok_tokens": 134.12,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.536364,
+      "answer_in_topk_rate": 0.536364,
+      "answer_snippet_included_rate": 0.536364,
+      "mean_keyword_coverage_context": 0.338636,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 670.81,
+      "avg_hits_included": 2.28,
+      "avg_context_h2tok_tokens": 230.34,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.785534,
+      "hit@3": 0.888982,
+      "hit@5": 0.91169,
+      "hit@10": 0.937763,
+      "mrr@10": 0.84075,
+      "gold_doc_in_context_rate": 0.657517,
+      "answer_in_context_rate": 0.714286,
+      "answer_in_topk_rate": 0.718029,
+      "answer_snippet_included_rate": 0.714286,
+      "mean_keyword_coverage_context": 0.48316,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 582.47,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 145.08,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.978155,
+      "hit@3": 0.978155,
+      "hit@5": 0.978155,
+      "hit@10": 0.98301,
+      "mrr@10": 0.978772,
+      "gold_doc_in_context_rate": 0.562849,
+      "answer_in_context_rate": 0.587989,
+      "answer_in_topk_rate": 0.587989,
+      "answer_snippet_included_rate": 0.587989,
+      "mean_keyword_coverage_context": 0.441108,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 599.63,
+      "avg_hits_included": 2.99,
+      "avg_context_h2tok_tokens": 139.53,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.842105,
+      "hit@5": 0.875,
+      "hit@10": 0.901316,
+      "mrr@10": 0.763466,
+      "gold_doc_in_context_rate": 0.835526,
+      "answer_in_context_rate": 0.848684,
+      "answer_in_topk_rate": 0.861842,
+      "answer_snippet_included_rate": 0.848684,
+      "mean_keyword_coverage_context": 0.216911,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 524.38,
+      "avg_hits_included": 2.89,
+      "avg_context_h2tok_tokens": 139.38,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.645631,
+      "hit@3": 0.832524,
+      "hit@5": 0.866505,
+      "hit@10": 0.92233,
+      "mrr@10": 0.74663,
+      "gold_doc_in_context_rate": 0.830097,
+      "answer_in_context_rate": 0.871359,
+      "answer_in_topk_rate": 0.878641,
+      "answer_snippet_included_rate": 0.871359,
+      "mean_keyword_coverage_context": 0.547515,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 537.69,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 144.65,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.755869,
+      "hit@3": 0.859155,
+      "hit@5": 0.896714,
+      "hit@10": 0.906103,
+      "mrr@10": 0.810981,
+      "gold_doc_in_context_rate": 0.85446,
+      "answer_in_context_rate": 0.840376,
+      "answer_in_topk_rate": 0.84507,
+      "answer_snippet_included_rate": 0.840376,
+      "mean_keyword_coverage_context": 0.840376,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 610.24,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 138.32,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.518182,
+      "answer_in_topk_rate": 0.518182,
+      "answer_snippet_included_rate": 0.518182,
+      "mean_keyword_coverage_context": 0.192045,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 665.05,
+      "avg_hits_included": 2.69,
+      "avg_context_h2tok_tokens": 203.75,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.402019,
+      "hit@3": 0.53995,
+      "hit@5": 0.59714,
+      "hit@10": 0.675357,
+      "mrr@10": 0.48512,
+      "gold_doc_in_context_rate": 0.400499,
+      "answer_in_context_rate": 0.387399,
+      "answer_in_topk_rate": 0.366188,
+      "answer_snippet_included_rate": 0.387399,
+      "mean_keyword_coverage_context": 0.221315,
+      "compile_any_topk_rate": 0.967877,
+      "code_in_context_rate": 0.185754,
+      "avg_context_bytes": 224.53,
+      "avg_hits_included": 2.99,
+      "avg_context_h2tok_tokens": 43.53,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.262136,
+      "hit@3": 0.446602,
+      "hit@5": 0.548544,
+      "hit@10": 0.691748,
+      "mrr@10": 0.382594,
+      "gold_doc_in_context_rate": 0.256983,
+      "answer_in_context_rate": 0.396648,
+      "answer_in_topk_rate": 0.360335,
+      "answer_snippet_included_rate": 0.396648,
+      "mean_keyword_coverage_context": 0.318669,
+      "compile_any_topk_rate": 0.967877,
+      "code_in_context_rate": 0.185754,
+      "avg_context_bytes": 236.44,
+      "avg_hits_included": 3.0,
+      "avg_context_h2tok_tokens": 42.78,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.618421,
+      "hit@3": 0.723684,
+      "hit@5": 0.796053,
+      "hit@10": 0.881579,
+      "mrr@10": 0.695199,
+      "gold_doc_in_context_rate": 0.723684,
+      "answer_in_context_rate": 0.631579,
+      "answer_in_topk_rate": 0.618421,
+      "answer_snippet_included_rate": 0.631579,
+      "mean_keyword_coverage_context": 0.097617,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 221.95,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 42.87,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.667476,
+      "hit@3": 0.830097,
+      "hit@5": 0.866505,
+      "hit@10": 0.912621,
+      "mrr@10": 0.753014,
+      "gold_doc_in_context_rate": 0.830097,
+      "answer_in_context_rate": 0.43932,
+      "answer_in_topk_rate": 0.43932,
+      "answer_snippet_included_rate": 0.43932,
+      "mean_keyword_coverage_context": 0.210893,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 222.87,
+      "avg_hits_included": 2.97,
+      "avg_context_h2tok_tokens": 43.92,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.004695,
+      "hit@3": 0.028169,
+      "hit@5": 0.028169,
+      "hit@10": 0.037559,
+      "mrr@10": 0.015336,
+      "gold_doc_in_context_rate": 0.028169,
+      "answer_in_context_rate": 0.028169,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.028169,
+      "mean_keyword_coverage_context": 0.028169,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 179.92,
+      "avg_hits_included": 3.0,
+      "avg_context_h2tok_tokens": 45.95,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.490909,
+      "answer_in_topk_rate": 0.490909,
+      "answer_snippet_included_rate": 0.490909,
+      "mean_keyword_coverage_context": 0.171591,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 243.13,
+      "avg_hits_included": 3.0,
+      "avg_context_h2tok_tokens": 43.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.011775,
+      "hit@3": 0.042893,
+      "hit@5": 0.073171,
+      "hit@10": 0.140454,
+      "mrr@10": 0.041205,
+      "gold_doc_in_context_rate": 0.02932,
+      "answer_in_context_rate": 0.186525,
+      "answer_in_topk_rate": 0.190892,
+      "answer_snippet_included_rate": 0.186525,
+      "mean_keyword_coverage_context": 0.091994,
+      "compile_any_topk_rate": 0.955307,
+      "code_in_context_rate": 0.920391,
+      "avg_context_bytes": 625.65,
+      "avg_hits_included": 2.83,
+      "avg_context_h2tok_tokens": 170.57,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.002427,
+      "hit@3": 0.01699,
+      "hit@5": 0.024272,
+      "hit@10": 0.046117,
+      "mrr@10": 0.013324,
+      "gold_doc_in_context_rate": 0.00838,
+      "answer_in_context_rate": 0.01676,
+      "answer_in_topk_rate": 0.018156,
+      "answer_snippet_included_rate": 0.01676,
+      "mean_keyword_coverage_context": 0.010475,
+      "compile_any_topk_rate": 0.955307,
+      "code_in_context_rate": 0.920391,
+      "avg_context_bytes": 626.22,
+      "avg_hits_included": 2.83,
+      "avg_context_h2tok_tokens": 171.69,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.026316,
+      "hit@3": 0.105263,
+      "hit@5": 0.184211,
+      "hit@10": 0.342105,
+      "mrr@10": 0.102008,
+      "gold_doc_in_context_rate": 0.105263,
+      "answer_in_context_rate": 0.519737,
+      "answer_in_topk_rate": 0.519737,
+      "answer_snippet_included_rate": 0.519737,
+      "mean_keyword_coverage_context": 0.107229,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 625.36,
+      "avg_hits_included": 2.86,
+      "avg_context_h2tok_tokens": 167.77,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.021845,
+      "hit@3": 0.065534,
+      "hit@5": 0.114078,
+      "hit@10": 0.213592,
+      "mrr@10": 0.064754,
+      "gold_doc_in_context_rate": 0.058252,
+      "answer_in_context_rate": 0.376214,
+      "answer_in_topk_rate": 0.419903,
+      "answer_snippet_included_rate": 0.376214,
+      "mean_keyword_coverage_context": 0.233416,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 624.53,
+      "avg_hits_included": 2.82,
+      "avg_context_h2tok_tokens": 172.05,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.0,
+      "hit@3": 0.004695,
+      "hit@5": 0.00939,
+      "hit@10": 0.037559,
+      "mrr@10": 0.006193,
+      "gold_doc_in_context_rate": 0.004695,
+      "answer_in_context_rate": 0.061033,
+      "answer_in_topk_rate": 0.028169,
+      "answer_snippet_included_rate": 0.061033,
+      "mean_keyword_coverage_context": 0.061033,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 628.62,
+      "avg_hits_included": 2.85,
+      "avg_context_h2tok_tokens": 168.95,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.363636,
+      "answer_in_topk_rate": 0.318182,
+      "answer_snippet_included_rate": 0.363636,
+      "mean_keyword_coverage_context": 0.131818,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 620.74,
+      "avg_hits_included": 2.85,
+      "avg_context_h2tok_tokens": 164.71,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 1189,
+      "hit@1": 0.783852,
+      "hit@3": 0.878049,
+      "hit@5": 0.906644,
+      "hit@10": 0.936922,
+      "mrr@10": 0.837777,
+      "gold_doc_in_context_rate": 0.650031,
+      "answer_in_context_rate": 0.735496,
+      "answer_in_topk_rate": 0.74111,
+      "answer_snippet_included_rate": 0.735496,
+      "mean_keyword_coverage_context": 0.510284,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 602.63,
+      "avg_hits_included": 2.86,
+      "avg_context_h2tok_tokens": 160.49,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 412,
+      "hit@1": 0.980583,
+      "hit@3": 0.980583,
+      "hit@5": 0.980583,
+      "hit@10": 0.987864,
+      "mrr@10": 0.981459,
+      "gold_doc_in_context_rate": 0.564246,
+      "answer_in_context_rate": 0.589385,
+      "answer_in_topk_rate": 0.589385,
+      "answer_snippet_included_rate": 0.589385,
+      "mean_keyword_coverage_context": 0.44297,
+      "compile_any_topk_rate": 1.0,
+      "code_in_context_rate": 1.0,
+      "avg_context_bytes": 605.77,
+      "avg_hits_included": 2.88,
+      "avg_context_h2tok_tokens": 143.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 152,
+      "hit@1": 0.684211,
+      "hit@3": 0.835526,
+      "hit@5": 0.888158,
+      "hit@10": 0.907895,
+      "mrr@10": 0.763283,
+      "gold_doc_in_context_rate": 0.828947,
+      "answer_in_context_rate": 0.888158,
+      "answer_in_topk_rate": 0.921053,
+      "answer_snippet_included_rate": 0.888158,
+      "mean_keyword_coverage_context": 0.234994,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 577.93,
+      "avg_hits_included": 2.91,
+      "avg_context_h2tok_tokens": 176.2,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 412,
+      "hit@1": 0.626214,
+      "hit@3": 0.798544,
+      "hit@5": 0.84466,
+      "hit@10": 0.907767,
+      "mrr@10": 0.727628,
+      "gold_doc_in_context_rate": 0.796117,
+      "answer_in_context_rate": 0.902913,
+      "answer_in_topk_rate": 0.907767,
+      "answer_snippet_included_rate": 0.902913,
+      "mean_keyword_coverage_context": 0.574879,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 588.03,
+      "avg_hits_included": 2.93,
+      "avg_context_h2tok_tokens": 179.72,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 213,
+      "hit@1": 0.779343,
+      "hit@3": 0.86385,
+      "hit@5": 0.896714,
+      "hit@10": 0.915493,
+      "mrr@10": 0.826075,
+      "gold_doc_in_context_rate": 0.86385,
+      "answer_in_context_rate": 0.896714,
+      "answer_in_topk_rate": 0.906103,
+      "answer_snippet_included_rate": 0.896714,
+      "mean_keyword_coverage_context": 0.896714,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 602.77,
+      "avg_hits_included": 2.96,
+      "avg_context_h2tok_tokens": 134.12,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.536364,
+      "answer_in_topk_rate": 0.536364,
+      "answer_snippet_included_rate": 0.536364,
+      "mean_keyword_coverage_context": 0.338636,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 670.81,
+      "avg_hits_included": 2.28,
+      "avg_context_h2tok_tokens": 230.34,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "ALL",
+      "n_all": 1603,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": 0.0,
+      "code_in_context_rate": 0.0,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "code",
+      "n_all": 716,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": 0.0,
+      "code_in_context_rate": 0.0,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "dialogue",
+      "n_all": 152,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "identity",
+      "n_all": 412,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "ir",
+      "n_all": 213,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "no_memory",
+      "query_type": "memory",
+      "n_all": 110,
+      "n_gold": 0,
+      "hit@1": null,
+      "hit@3": null,
+      "hit@5": null,
+      "hit@10": null,
+      "mrr@10": null,
+      "gold_doc_in_context_rate": 0.0,
+      "answer_in_context_rate": 0.0,
+      "answer_in_topk_rate": 0.0,
+      "answer_snippet_included_rate": 0.0,
+      "mean_keyword_coverage_context": 0.0,
+      "compile_any_topk_rate": null,
+      "code_in_context_rate": null,
+      "avg_context_bytes": 0.0,
+      "avg_hits_included": 0.0,
+      "avg_context_h2tok_tokens": 0.0,
+      "template_id": "h2-hotfix-rag-v1-k3-c600"
+    }
+  ],
+  "memory_coverage": {
+    "n": 110,
+    "overall": {
+      "n": 110,
+      "any_memory_hit_rate@3": 1.0,
+      "same_kind_memory_hit_rate@3": 1.0,
+      "memory_doc_in_context_rate": 1.0,
+      "answer_contains_ctx_cov_mean": 0.338636,
+      "answer_contains_ctx_any_rate": 0.536364,
+      "required_tokens_ctx_cov_mean": 0.631818,
+      "required_tokens_ctx_any_rate": 0.5,
+      "answer_contains_mem_answer_cov_mean": 0.351136,
+      "answer_contains_mem_answer_any_rate": 0.509091,
+      "required_tokens_mem_answer_cov_mean": 0.693182,
+      "required_tokens_mem_answer_any_rate": 0.5
+    },
+    "by_kind": {
+      "compression": {
+        "n": 55,
+        "any_memory_hit_rate@3": 1.0,
+        "same_kind_memory_hit_rate@3": 1.0,
+        "memory_doc_in_context_rate": 1.0,
+        "answer_contains_ctx_cov_mean": 0.631818,
+        "answer_contains_ctx_any_rate": 1.0,
+        "required_tokens_ctx_cov_mean": 0.631818,
+        "required_tokens_ctx_any_rate": 1.0,
+        "answer_contains_mem_answer_cov_mean": 0.693182,
+        "answer_contains_mem_answer_any_rate": 1.0,
+        "required_tokens_mem_answer_cov_mean": 0.693182,
+        "required_tokens_mem_answer_any_rate": 1.0
+      },
+      "retrieval": {
+        "n": 55,
+        "any_memory_hit_rate@3": 1.0,
+        "same_kind_memory_hit_rate@3": 1.0,
+        "memory_doc_in_context_rate": 1.0,
+        "answer_contains_ctx_cov_mean": 0.045455,
+        "answer_contains_ctx_any_rate": 0.072727,
+        "required_tokens_ctx_cov_mean": null,
+        "required_tokens_ctx_any_rate": null,
+        "answer_contains_mem_answer_cov_mean": 0.009091,
+        "answer_contains_mem_answer_any_rate": 0.018182,
+        "required_tokens_mem_answer_cov_mean": null,
+        "required_tokens_mem_answer_any_rate": null
+      }
+    },
+    "note": "memory_eval 110 self-contained prompts; memory train rows in RAG index; coverage per query on full condition (K=3/C=600): top-k memory doc hit, same-kind memory hit, memory doc in context, answer_contains/required_tokens coverage in RAG context and in retrieved memory answers (full A text)."
+  },
+  "latency": [
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "runtime": "go_inprocess",
+      "index": "raw",
+      "mode": "auto",
+      "n": 4809,
+      "runs": 3,
+      "p50_ms": 2.3828,
+      "p95_ms": 4.7393,
+      "mean_ms": 2.5816,
+      "max_ms": 7.3625,
+      "p50_ms_runs": [
+        2.348,
+        2.3784,
+        2.4101
+      ],
+      "p95_ms_runs": [
+        4.7344,
+        4.7022,
+        4.777
+      ],
+      "batch_wall_ms": 4219.15
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "summary",
+      "runtime": "go_inprocess",
+      "index": "summary",
+      "mode": "auto",
+      "n": 4809,
+      "runs": 3,
+      "p50_ms": 2.1844,
+      "p95_ms": 4.4442,
+      "mean_ms": 2.3586,
+      "max_ms": 7.4424,
+      "p50_ms_runs": [
+        2.258,
+        2.1499,
+        2.1528
+      ],
+      "p95_ms_runs": [
+        4.746,
+        4.3091,
+        4.3497
+      ],
+      "batch_wall_ms": 3752.2
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "broken_compress",
+      "runtime": "go_inprocess",
+      "index": "broken_compress",
+      "mode": "auto",
+      "n": 4809,
+      "runs": 3,
+      "p50_ms": 1.015,
+      "p95_ms": 2.6295,
+      "mean_ms": 1.265,
+      "max_ms": 5.1724,
+      "p50_ms_runs": [
+        1.026,
+        1.0087,
+        1.0162
+      ],
+      "p95_ms_runs": [
+        2.6877,
+        2.5828,
+        2.5838
+      ],
+      "batch_wall_ms": 2056.15
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "random_retrieval",
+      "runtime": "go_inprocess",
+      "index": "raw",
+      "mode": "random",
+      "n": 4809,
+      "runs": 3,
+      "p50_ms": 0.0766,
+      "p95_ms": 0.2074,
+      "mean_ms": 0.0886,
+      "max_ms": 0.4654,
+      "p50_ms_runs": [
+        0.0769,
+        0.0767,
+        0.0765
+      ],
+      "p95_ms_runs": [
+        0.2143,
+        0.2064,
+        0.2046
+      ],
+      "batch_wall_ms": 186.41
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full_bm25",
+      "runtime": "go_inprocess",
+      "index": "raw",
+      "mode": "bm25",
+      "n": 4809,
+      "runs": 3,
+      "p50_ms": 2.2274,
+      "p95_ms": 4.545,
+      "mean_ms": 2.44,
+      "max_ms": 6.3784,
+      "p50_ms_runs": [
+        2.2226,
+        2.2243,
+        2.2371
+      ],
+      "p95_ms_runs": [
+        4.5155,
+        4.4649,
+        4.5794
+      ],
+      "batch_wall_ms": 3963.69
+    },
+    {
+      "dataset": "hotfixed3",
+      "condition": "full",
+      "runtime": "go_cli_cold",
+      "index": "raw",
+      "mode": "auto",
+      "n": 20,
+      "runs": 1,
+      "p50_ms": 30.0002,
+      "p95_ms": 33.455,
+      "mean_ms": 30.4659,
+      "max_ms": 33.9037
+    }
+  ],
+  "claims": {
+    "deterministic_repeat_batch": true,
+    "index_build_deterministic": true,
+    "go_vs_python_parity": true,
+    "leakage_pass": true,
+    "train_only": true
+  }
+}

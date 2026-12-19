@@ -1,0 +1,15 @@
+{"id": "ce-fd-count_digits-t0", "response": "def count_digits(s):\n    return sum(1 for c in s if c.isdigit())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_digits-t1", "response": "def count_digits(s):\n    return sum(1 for c in s if c.isdigit())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_digits-t2", "response": "def count_digits(s):\n    return sum(1 for c in s if c.isdigit())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_digits-t3", "response": "def count_digits(s):\n    return sum(1 for c in s if c.isdigit())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_digits-t4", "response": "def count_digits(s):\n    return sum(1 for c in s if c.isdigit())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_lower-t0", "response": "def count_lower(s):\n    return sum(1 for c in s if c.islower())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_lower-t1", "response": "def count_lower(s):\n    return sum(1 for c in s if c.islower())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_lower-t2", "response": "def count_lower(s):\n    return sum(1 for c in s if c.islower())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_lower-t3", "response": "def count_lower(s):\n    return sum(1 for c in s if c.islower())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-count_lower-t4", "response": "def count_lower(s):\n    return sum(1 for c in s if c.islower())", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-sum_odd_digits-t0", "response": "def sum_odd_digits(n):\n    return sum(int(d) for d in str(n) if int(d) % 2 == 1)", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-sum_odd_digits-t1", "response": "def sum_odd_digits(n):\n    return sum(int(d) for d in str(n) if int(d) % 2 == 1)", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-sum_odd_digits-t2", "response": "def sum_odd_digits(n):\n    return sum(int(d) for d in str(n) if int(d) % 2 == 1)", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-sum_odd_digits-t3", "response": "def sum_odd_digits(n):\n    return sum(int(d) for d in str(n) if int(d) % 2 == 1)", "source": "teacher_api_cached", "task": "code_funcdisjoint"}
+{"id": "ce-fd-sum_odd_digits-t4", "response": "def sum_odd_digits(n):\n    return sum(int(d) for d in str(n) if int(d) % 2 == 1)", "source": "teacher_api_cached", "task": "code_funcdisjoint"}

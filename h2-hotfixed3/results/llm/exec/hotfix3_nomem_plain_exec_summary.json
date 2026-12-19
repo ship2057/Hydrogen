@@ -1,0 +1,102 @@
+[
+  {
+    "tag": "hotfix3_nomem_plain",
+    "kind": "code",
+    "set": "code_eval_promptheldout",
+    "n": 200,
+    "kinds": {
+      "none": 198,
+      "rename": 2
+    },
+    "raw_compile_rate": 0.91,
+    "raw_tested": 182,
+    "raw_test_pass": 0.9835164835164835,
+    "raw_pass_all": 0.895,
+    "rep_compile_rate": 0.91,
+    "rep_tested": 180,
+    "rep_test_pass": 0.9833333333333333,
+    "rep_pass_all": 0.885
+  },
+  {
+    "tag": "hotfix3_nomem_plain",
+    "kind": "code",
+    "set": "code_eval_funcdisjoint",
+    "n": 150,
+    "kinds": {
+      "rename": 93,
+      "none": 36,
+      "rename+trim": 19,
+      "prepend_signature+trim": 2
+    },
+    "raw_compile_rate": 0.6666666666666666,
+    "raw_tested": 0,
+    "raw_test_pass": null,
+    "raw_pass_all": 0.0,
+    "rep_compile_rate": 0.66,
+    "rep_tested": 98,
+    "rep_test_pass": 0.02040816326530612,
+    "rep_pass_all": 0.013333333333333334
+  },
+  {
+    "tag": "hotfix3_nomem_plain",
+    "kind": "code",
+    "set": "code_eval_promptheldout_renamed",
+    "n": 200,
+    "kinds": {
+      "rename": 180,
+      "none": 14,
+      "prepend_signature": 2,
+      "rename+trim": 4
+    },
+    "raw_compile_rate": 0.91,
+    "raw_tested": 2,
+    "raw_test_pass": 1.0,
+    "raw_pass_all": 0.01,
+    "rep_compile_rate": 0.91,
+    "rep_tested": 181,
+    "rep_test_pass": 0.856353591160221,
+    "rep_pass_all": 0.775
+  },
+  {
+    "tag": "hotfix3_nomem_plain",
+    "kind": "code",
+    "set": "code_eval_funcdisjoint_renamed",
+    "n": 150,
+    "kinds": {
+      "rename": 98,
+      "rename+trim": 9,
+      "none": 35,
+      "prepend_signature": 5,
+      "prepend_signature+trim": 3
+    },
+    "raw_compile_rate": 0.7,
+    "raw_tested": 6,
+    "raw_test_pass": 0.0,
+    "raw_pass_all": 0.0,
+    "rep_compile_rate": 0.6933333333333334,
+    "rep_tested": 102,
+    "rep_test_pass": 0.049019607843137254,
+    "rep_pass_all": 0.03333333333333333
+  },
+  {
+    "tag": "hotfix3_nomem_plain",
+    "kind": "ir",
+    "set": "ir_eval",
+    "n": 179,
+    "balanced_tag": "hotfix3_nomem_plain",
+    "fallback_tag": "h2_hc_plain_ir",
+    "balanced_valid": 0.9888268156424581,
+    "balanced_intent": 0.9553072625698324,
+    "balanced_field": 0.547486033519553,
+    "fallback_valid": 0.9217877094972067,
+    "fallback_intent": 0.659217877094972,
+    "fallback_field": 0.26256983240223464,
+    "fallback_triggered": false,
+    "routed_valid": 0.9888268156424581,
+    "routed_intent": 0.9553072625698324,
+    "thresholds": {
+      "valid": 0.92,
+      "intent": 0.65
+    }
+  }
+]

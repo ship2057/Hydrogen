@@ -1,0 +1,414 @@
+{
+  "ok": true,
+  "schema": "hydrogen_h2_hotfix_emulator_evidence_v1",
+  "device": "emulator-5554",
+  "avd": "tesseract_api34",
+  "note": "headless x86_64 AVD, Android 14 (API 34), offline (airplane mode, no default network); H2-hotfix3 APK (org.hydrogen.h2.hotfix3) built without Gradle; RAG default on K=3 C=600",
+  "offline": {
+    "raw": "airplane_mode_on=1\nActive default network: none\nconnect: Network is unreachable",
+    "default_network_none": true,
+    "ping_failed": true,
+    "ok": true
+  },
+  "apk": {
+    "name": "hydrogen-h2-hotfix3-debug.apk",
+    "bytes": 106886570,
+    "sha256": "9238366f3bfec1619db6a7e1c891402249ce470fdade4a551e83a27ea1799397"
+  },
+  "package": "org.hydrogen.h2.hotfix3",
+  "version": {
+    "versionName": "1.0-h2-hotfix3",
+    "versionCode": 4,
+    "minSdk": 26,
+    "targetSdk": 34,
+    "permissions": []
+  },
+  "cases": {
+    "selfcheck": {
+      "exit": 0,
+      "ms_wall_java": 2734,
+      "native_ms_total": null,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": null,
+      "text_raw": null,
+      "text_raw_equal_host": null,
+      "code_rename": null,
+      "code_rename_equal_host": null,
+      "tokens_equal_host": null,
+      "prompt_ids_equal_host": null,
+      "rag_on": false,
+      "augmented_prompt_equal_host": null,
+      "model_file_sha256": null,
+      "image": {
+        "png_sha256": null,
+        "png_bytes": null,
+        "ms_total": null,
+        "sha_equal_host": null,
+        "ext_sha256": null
+      }
+    },
+    "identity_rag": {
+      "exit": 0,
+      "ms_wall_java": 8340,
+      "native_ms_total": 5203.328,
+      "ms_prefill": 4607.884,
+      "ms_decode": 595.443,
+      "n_prompt": 230,
+      "n_generated": 26,
+      "text": "{\"ir\":\"identity\"}}],\"output\":{\"type\":\"Hydrogen 智能体。我不联网、不依赖云端，所有推理的产品。我不联网。",
+      "text_equal_host": true,
+      "text_raw": null,
+      "text_raw_equal_host": null,
+      "code_rename": null,
+      "code_rename_equal_host": null,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+      "host_ms_prefill": 4835.91,
+      "host_ms_decode": 670.653,
+      "host_n_generated": 26,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "ir:irh-0057",
+            "path": "teacher/ir/irh-0057",
+            "score": 23.763095
+          },
+          {
+            "doc_id": "identity:hf2-id-0163",
+            "path": "teacher/identity/hf2-id-0163",
+            "score": 20.713066
+          },
+          {
+            "doc_id": "ir:hf3-ir-0080",
+            "path": "teacher/ir/hf3-ir-0080",
+            "score": 19.978361
+          }
+        ],
+        "hits_equal_host": true
+      },
+      "contains_hydrogen": true
+    },
+    "identity_norag": {
+      "exit": 0,
+      "ms_wall_java": 4696,
+      "native_ms_total": 1713.821,
+      "ms_prefill": 42.181,
+      "ms_decode": 1671.639,
+      "n_prompt": 3,
+      "n_generated": 96,
+      "text": "�次�次�次�次�次�次floflofloenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerateenumerate",
+      "text_equal_host": true,
+      "text_raw": null,
+      "text_raw_equal_host": null,
+      "code_rename": null,
+      "code_rename_equal_host": null,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+      "host_ms_prefill": 55.017,
+      "host_ms_decode": 1895.143,
+      "host_n_generated": 96,
+      "contains_hydrogen": false
+    },
+    "ir": {
+      "exit": 0,
+      "ms_wall_java": 9260,
+      "native_ms_total": 6020.396,
+      "ms_prefill": 5087.064,
+      "ms_decode": 933.33,
+      "n_prompt": 253,
+      "n_generated": 35,
+      "text": "{\"ir\":\"h2.ir.v0\",\"intent\":\"greet\",\"steps\":[{\"op\":\"reply\",\"args\":{\"topic\":\"greet\"}}],\"output\":{\"type\":\"str\",\"desc\":\"问候回复\"}}",
+      "text_equal_host": true,
+      "text_raw": null,
+      "text_raw_equal_host": null,
+      "code_rename": null,
+      "code_rename_equal_host": null,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+      "host_ms_prefill": 4740.582,
+      "host_ms_decode": 725.756,
+      "host_n_generated": 35,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "ir:hf3-ir-0024",
+            "path": "teacher/ir/hf3-ir-0024",
+            "score": 55.635456
+          },
+          {
+            "doc_id": "ir:hf2-ir-0060",
+            "path": "teacher/ir/hf2-ir-0060",
+            "score": 55.032124
+          },
+          {
+            "doc_id": "ir:hf3-ir-0054",
+            "path": "teacher/ir/hf3-ir-0054",
+            "score": 54.589065
+          }
+        ],
+        "hits_equal_host": true
+      }
+    },
+    "code": {
+      "exit": 0,
+      "ms_wall_java": 10157,
+      "native_ms_total": 6720.403,
+      "ms_prefill": 6288.731,
+      "ms_decode": 431.671,
+      "n_prompt": 280,
+      "n_generated": 17,
+      "text": "def b, b, ch):\n    return a a\n",
+      "text_equal_host": true,
+      "text_raw": "def b, b, ch):\n    return a a\n",
+      "text_raw_equal_host": true,
+      "code_rename": {
+        "applied": false,
+        "enabled": true,
+        "from": "",
+        "requested": "concat"
+      },
+      "code_rename_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+      "host_ms_prefill": 5230.335,
+      "host_ms_decode": 356.804,
+      "host_n_generated": 17,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "code_synth:synth-repeat_str-s16",
+            "path": "code_synth/synth-repeat_str-s16",
+            "score": 87.840988
+          },
+          {
+            "doc_id": "code:hf3-fd-repeat_string-t11",
+            "path": "teacher/code/hf3-fd-repeat_string-t11",
+            "score": 84.477071
+          },
+          {
+            "doc_id": "code:hf3-fd-repeat_string-t00",
+            "path": "teacher/code/hf3-fd-repeat_string-t00",
+            "score": 80.454051
+          }
+        ],
+        "hits_equal_host": true
+      }
+    },
+    "image_dispatch": {
+      "exit": 0,
+      "ms_wall_java": 1077,
+      "native_ms_total": 152.458,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": true,
+      "text_raw": null,
+      "text_raw_equal_host": null,
+      "code_rename": null,
+      "code_rename_equal_host": null,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "host_ms_prefill": null,
+      "host_ms_decode": null,
+      "host_n_generated": null,
+      "image": {
+        "png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+        "png_bytes": 16316,
+        "ms_total": 152.458,
+        "sha_equal_host": true,
+        "ext_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+      }
+    },
+    "llm_plus_image_auto": {
+      "exit": 0,
+      "ms_wall_java": 14874,
+      "native_ms_total": 10801.093,
+      "ms_prefill": 8838.296,
+      "ms_decode": 1962.797,
+      "n_prompt": 354,
+      "n_generated": 64,
+      "text": "试试把核心的收到手菜和卡舒服。再拿免一下就够了。再就是把根轻面，别一点，视觉上的感马上就不多。再把根钟放在家的",
+      "text_equal_host": true,
+      "text_raw": null,
+      "text_raw_equal_host": null,
+      "code_rename": null,
+      "code_rename_equal_host": null,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+      "host_ms_prefill": 8098.07,
+      "host_ms_decode": 1614.868,
+      "host_n_generated": 64,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "dialogue:hf3-dlg-0259",
+            "path": "teacher/dialogue/hf3-dlg-0259",
+            "score": 32.280386
+          },
+          {
+            "doc_id": "dialogue:hf3-dlg-0258",
+            "path": "teacher/dialogue/hf3-dlg-0258",
+            "score": 25.294363
+          },
+          {
+            "doc_id": "identity:id-04128",
+            "path": "teacher/identity/id-04128",
+            "score": 25.221905
+          }
+        ],
+        "hits_equal_host": true
+      },
+      "image": {
+        "png_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575",
+        "png_bytes": 20833,
+        "ms_total": 100.037,
+        "sha_equal_host": true,
+        "ext_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575"
+      },
+      "image_route": {
+        "cue": "画",
+        "dispatched": true,
+        "policy": "auto"
+      }
+    }
+  },
+  "selfcheck": {
+    "ok": true,
+    "checks_passed": 25,
+    "checks_total": 25,
+    "platform": "android/amd64",
+    "offline": {
+      "listener": false,
+      "network_imports": false,
+      "no_external_modules": true,
+      "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+      "outbound_network_code": false
+    }
+  },
+  "summary_rows": [
+    {
+      "artifact": "hydrogen-h2-hotfix3-debug.apk (H2-hotfix3 x86_64 emulator, identity RAG on)",
+      "category": "emulator",
+      "bytes": 106886570,
+      "sha256": "9238366f3bfec1619db6a7e1c891402249ce470fdade4a551e83a27ea1799397",
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "RAG on K=3 C=600; text='{\"ir\":\"identity\"}}],\"output\":{\"type\":\"Hydrogen 智能体。我不联网、不依赖云端，所有推理的产品。我不联网。'; contains Hydrogen/氢=True; text==host=True; prefill 4607.884 ms decode 595.443 ms wall 8340 ms; selfcheck 25/25"
+    },
+    {
+      "artifact": "h2cli APK identity RAG off (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 17.6,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "no-mem-context; text==host=True; ms/token=17.6; wall 4696 ms"
+    },
+    {
+      "artifact": "h2cli APK IR smoke prompt (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "W(u) IR prompt + RAG; text==host=True tokens_eq=True; n_gen=35; wall 9260 ms"
+    },
+    {
+      "artifact": "h2cli APK code smoke prompt concat (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "code smoke + RAG + -code-rename (non-eval concat prompt); text==host=True text_raw==host=True code_rename==host=True tokens_eq=True; n_gen=17; wall 10157 ms"
+    },
+    {
+      "artifact": "h2cli APK image dispatch (libh1cli.so + h1_128.h1m, emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 152.458,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "PNG sha=14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde == host/direct H1; ms_total=152.458"
+    },
+    {
+      "artifact": "h2cli APK auto LLM(RAG)+image route (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "auto route cue=画; LLM text==host; PNG sha==host; wall 14874 ms"
+    }
+  ]
+}

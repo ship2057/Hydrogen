@@ -1,0 +1,67 @@
+{
+  "dataset": "hotfixed3",
+  "tag": "hotfixed3",
+  "snapshot_dir": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3",
+  "generated_by": "memory/build_rag_corpus.py (H2-hotfixed3)",
+  "docs_file": "train_docs.jsonl",
+  "doc_count": 8648,
+  "kinds": {
+    "identity": 2199,
+    "ir": 1257,
+    "code": 3775,
+    "memory": 812,
+    "long_context": 231,
+    "dialogue": 374
+  },
+  "total_tokens_h2tok": 701612,
+  "sources": {
+    "teacher_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/teacher_train.jsonl",
+      "exists": true,
+      "sha256": "9716e75492ca6f51020aeb2db0353474208e92b5543d4f2738701668348266e0",
+      "rows_total": 6647,
+      "rows_included": 6647,
+      "tasks": {
+        "identity": 2300,
+        "ir": 1540,
+        "code": 1366,
+        "memory": 828,
+        "long_context": 231,
+        "dialogue": 382
+      }
+    },
+    "lead_identity": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/lead_identity.jsonl",
+      "exists": true,
+      "sha256": "5924546ecbfae1be301817c2d3979d5a374be42b00d4d42971a039db14f4257e",
+      "rows_total": 47,
+      "rows_included": 47
+    },
+    "code_synth": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_train_synth.jsonl",
+      "exists": true,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+      "rows_total": 1587,
+      "rows_included": 1587
+    },
+    "code_fd_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/snapshot_hotfixed3/code_fd_train.jsonl",
+      "exists": true,
+      "sha256": "8175b5d24748a667e1fb6faba48cc3e11256e59aaf354168d9bdc5a08bc46c85",
+      "rows_total": 850,
+      "rows_included": 850
+    }
+  },
+  "guard_report": "guard_report.json",
+  "doc_source_map": "doc_source_map.csv",
+  "train_only": true,
+  "tasks_included": [
+    "code",
+    "dialogue",
+    "identity",
+    "ir",
+    "long_context",
+    "memory"
+  ],
+  "provenance": "h2-hotfixed3 train-only: teacher_train + lead_identity + code_train_synth + code_fd_train; no val/test/eval rows; no baseline data"
+}

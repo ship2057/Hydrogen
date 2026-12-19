@@ -1,0 +1,369 @@
+{
+  "raw": {
+    "n": 150,
+    "compile": 45,
+    "tested": 40,
+    "test_pass": 0,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 45,
+        "tested": 40,
+        "pass": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-count_lower-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t1-rn",
+        "err": "wrong args=['a1b2c3'] got=0 exp=3"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t1-rn",
+        "err": "call [0]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t0-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'words' is not defined"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t1-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'words' is not defined"
+      },
+      {
+        "id": "ce-fd-starts_with-t0-rn",
+        "err": "call ['hydrogen', 'hydro']: NameError: name 'hi' is not defined"
+      },
+      {
+        "id": "ce-fd-starts_with-t1-rn",
+        "err": "call ['hydrogen', 'hydro']: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-ends_with-t1-rn",
+        "err": "wrong args=['hydrogen', 'gen'] got='hydrogen' exp=True"
+      },
+      {
+        "id": "ce-fd-count_spaces-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-reverse_int-t1-rn",
+        "err": "call [0]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t1-rn",
+        "err": "wrong args=[[5]] got=0 exp=10"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t0-rn",
+        "err": "call [[]]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t1-rn",
+        "err": "call [[]]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t3-rn",
+        "err": "wrong args=[[5]] got=None exp=0"
+      },
+      {
+        "id": "ce-fd-count_divisible-t0-rn",
+        "err": "wrong args=[[1, 2, 3, 4, 5, 6], 2] got=6 exp=3"
+      },
+      {
+        "id": "ce-fd-count_divisible-t1-rn",
+        "err": "wrong args=[[1, 2, 3, 4, 5, 6], 2] got=6 exp=3"
+      },
+      {
+        "id": "ce-fd-clamp01-t0-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-clamp01-t1-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-both_true-t1-rn",
+        "err": "call [True, True]: NameError: name 'd' is not defined"
+      },
+      {
+        "id": "ce-fd-any_true-t0-rn",
+        "err": "call [True, False]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-all_positive-t1-rn",
+        "err": "call [[]]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-any_negative-t1-rn",
+        "err": "call [[]]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-any_negative-t3-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t0-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t1-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-count_substring-t1-rn",
+        "err": "call ['banana', 'an']: NameError: name 'a' is not defined"
+      },
+      {
+        "id": "ce-fd-remove_spaces-t1-rn",
+        "err": "wrong args=[''] got=0 exp=''"
+      },
+      {
+        "id": "ce-fd-flatten_pairs-t0-rn",
+        "err": "call [[]]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-mirror_list-t0-rn",
+        "err": "wrong args=[[1]] got=[1] exp=[1, 1]"
+      },
+      {
+        "id": "ce-fd-mirror_list-t1-rn",
+        "err": "wrong args=[[1]] got=[1] exp=[1, 1]"
+      },
+      {
+        "id": "ce-fd-count_consonants-t1-rn",
+        "err": "wrong args=[''] got=<built-in method count of str object at 0xb3d3f0> exp=0"
+      },
+      {
+        "id": "ce-fd-first_digit_pos-t1-rn",
+        "err": "call ['']: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t0-rn",
+        "err": "wrong args=[[1, 2, 1], 1] got=0 exp=2"
+      },
+      {
+        "id": "ce-fd-last_index_of-t1-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 'i' is not defined"
+      },
+      {
+        "id": "ce-fd-triple-t0-rn",
+        "err": "wrong args=[0] got=True exp=0"
+      },
+      {
+        "id": "ce-fd-triple-t1-rn",
+        "err": "call [0]: NameError: name 'ch' is not defined"
+      },
+      {
+        "id": "ce-fd-min_or_zero-t0-rn",
+        "err": "call [5]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-min_or_zero-t1-rn",
+        "err": "wrong args=[5] got=5 exp=0"
+      },
+      {
+        "id": "ce-fd-is_negative-t0-rn",
+        "err": "wrong args=[0] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-is_negative-t1-rn",
+        "err": "wrong args=[-1] got=False exp=True"
+      }
+    ],
+    "compile_rate": 0.3,
+    "test_pass_rate": 0.0,
+    "pass_all_rate": 0.0
+  },
+  "repaired": {
+    "n": 150,
+    "compile": 45,
+    "tested": 40,
+    "test_pass": 0,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 45,
+        "tested": 40,
+        "pass": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-count_lower-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t1-rn",
+        "err": "wrong args=['a1b2c3'] got=0 exp=3"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t1-rn",
+        "err": "call [0]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t0-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'words' is not defined"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t1-rn",
+        "err": "call ['the quick brown fox', 3]: NameError: name 'words' is not defined"
+      },
+      {
+        "id": "ce-fd-starts_with-t0-rn",
+        "err": "call ['hydrogen', 'hydro']: NameError: name 'hi' is not defined"
+      },
+      {
+        "id": "ce-fd-starts_with-t1-rn",
+        "err": "call ['hydrogen', 'hydro']: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-ends_with-t1-rn",
+        "err": "wrong args=['hydrogen', 'gen'] got='hydrogen' exp=True"
+      },
+      {
+        "id": "ce-fd-count_spaces-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-reverse_int-t1-rn",
+        "err": "call [0]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t1-rn",
+        "err": "wrong args=[[5]] got=0 exp=10"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t0-rn",
+        "err": "call [[]]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t1-rn",
+        "err": "call [[]]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t3-rn",
+        "err": "wrong args=[[5]] got=None exp=0"
+      },
+      {
+        "id": "ce-fd-count_divisible-t0-rn",
+        "err": "wrong args=[[1, 2, 3, 4, 5, 6], 2] got=6 exp=3"
+      },
+      {
+        "id": "ce-fd-count_divisible-t1-rn",
+        "err": "wrong args=[[1, 2, 3, 4, 5, 6], 2] got=6 exp=3"
+      },
+      {
+        "id": "ce-fd-clamp01-t0-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-clamp01-t1-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-both_true-t1-rn",
+        "err": "call [True, True]: NameError: name 'd' is not defined"
+      },
+      {
+        "id": "ce-fd-any_true-t0-rn",
+        "err": "call [True, False]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-all_positive-t1-rn",
+        "err": "call [[]]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-any_negative-t1-rn",
+        "err": "call [[]]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-any_negative-t3-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t0-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t1-rn",
+        "err": "call [[]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-count_substring-t1-rn",
+        "err": "call ['banana', 'an']: NameError: name 'a' is not defined"
+      },
+      {
+        "id": "ce-fd-remove_spaces-t1-rn",
+        "err": "wrong args=[''] got=0 exp=''"
+      },
+      {
+        "id": "ce-fd-flatten_pairs-t0-rn",
+        "err": "call [[]]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-mirror_list-t0-rn",
+        "err": "wrong args=[[1]] got=[1] exp=[1, 1]"
+      },
+      {
+        "id": "ce-fd-mirror_list-t1-rn",
+        "err": "wrong args=[[1]] got=[1] exp=[1, 1]"
+      },
+      {
+        "id": "ce-fd-count_consonants-t1-rn",
+        "err": "wrong args=[''] got=<built-in method count of str object at 0xb3d3f0> exp=0"
+      },
+      {
+        "id": "ce-fd-first_digit_pos-t1-rn",
+        "err": "call ['']: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t0-rn",
+        "err": "wrong args=[[1, 2, 1], 1] got=0 exp=2"
+      },
+      {
+        "id": "ce-fd-last_index_of-t1-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 'i' is not defined"
+      },
+      {
+        "id": "ce-fd-triple-t0-rn",
+        "err": "wrong args=[0] got=True exp=0"
+      },
+      {
+        "id": "ce-fd-triple-t1-rn",
+        "err": "call [0]: NameError: name 'ch' is not defined"
+      },
+      {
+        "id": "ce-fd-min_or_zero-t0-rn",
+        "err": "call [5]: NameError: name 'n' is not defined"
+      },
+      {
+        "id": "ce-fd-min_or_zero-t1-rn",
+        "err": "wrong args=[5] got=5 exp=0"
+      },
+      {
+        "id": "ce-fd-is_negative-t0-rn",
+        "err": "wrong args=[0] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-is_negative-t1-rn",
+        "err": "wrong args=[-1] got=False exp=True"
+      }
+    ],
+    "compile_rate": 0.3,
+    "test_pass_rate": 0.0,
+    "pass_all_rate": 0.0
+  },
+  "kinds": {
+    "prepend_signature+trim": 26,
+    "prepend_signature": 33,
+    "none": 90,
+    "rename+trim": 1
+  },
+  "rows": 150
+}

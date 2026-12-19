@@ -1,0 +1,157 @@
+{
+  "recorded_utc": "2026-12-19T09:18:56Z",
+  "new_r3_llm": {
+    "data_mix": "v5_balanced",
+    "description": "v5 balanced-mix raw pool (before task_target_frac sampling); trial configs apply task_target_frac balanced sampler (or natural/ablation variants); proxy bucket files val-derived with precomputed top-8 hits",
+    "data_dir": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw"
+  },
+  "old_122": {
+    "description": "carried r1/r2 rows: 108 LLM on hotfixed1 baseline data_raw (6,108 train) + 14 image round-1 set; NOT comparable to v5_balanced",
+    "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+  },
+  "image": {
+    "description": "14 carried round-1 image rows unchanged; canonical H2 r2 baseline 18.2107",
+    "data_source": "H2-MemHyper 128 (150 zh even test scenes)"
+  },
+  "files": {
+    "v5/data_raw/train.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/train.jsonl",
+      "bytes": 59237966,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "641bd7430f2b428c503a5ac96f82c46fdb876a16231e4978cc0cbfe2c6249592"
+    },
+    "v5/data_raw/val.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/val.jsonl",
+      "bytes": 2794485,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "cafbd54ef2cf27b5c357864ce1795f1d60e8435692e2b7ac1bec2890cb1a3905"
+    },
+    "v5/data_raw/test.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/test.jsonl",
+      "bytes": 2561427,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "c73cefacf87dbc6e085a503c2ad38669b5a811fab27f9f6aa4b1ba9f9f60e84b"
+    },
+    "v5/data_raw/stats.json": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/stats.json",
+      "bytes": 19731,
+      "mtime_utc": "2026-12-19T08:02:55Z",
+      "sha256": "3c331959ef2792a3c8acdada2733ffd5fffae2482f75eaa0a7cf0cabf0f70647"
+    },
+    "v5/proxy/identity.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/proxy/identity.jsonl",
+      "bytes": 81493,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "88d0e3187e913a938feb629ca9c1ee71195c164ae29986e3ed556051501ba770"
+    },
+    "v5/proxy/dialogue.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/proxy/dialogue.jsonl",
+      "bytes": 54416,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "cfa8f3bfc1e70de11d0ebd60b3b61e5587b97cb60cd1ea4118ad7e6bf93a431c"
+    },
+    "v5/proxy/ir.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/proxy/ir.jsonl",
+      "bytes": 96797,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "c92fb8b50c7f8e9554ed3c93b1f794872e1698a45f6812faefde719863bca382"
+    },
+    "v5/proxy/code.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/proxy/code.jsonl",
+      "bytes": 48892,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "ce9589a8dba8c50d94cadf5a4e074a8d78ebc5444a648b1beca0335ffadd6ee4"
+    },
+    "v5/proxy/memory.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/data_raw/proxy/memory.jsonl",
+      "bytes": 57478,
+      "mtime_utc": "2026-12-19T08:02:53Z",
+      "sha256": "63515f52a11f8da248f2a698880fae6ffed25f022f71c23efcfb26154ce4a6e1"
+    },
+    "v5/tokenizer_hotfix3.json": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/tokenizer_hotfix3.json",
+      "bytes": 48175,
+      "mtime_utc": "2026-12-19T08:03:06Z",
+      "sha256": "3be2e6ef2c2c99297e334fa776fc4adbcbf61f060acc22b2bc7d2daef13c5a19"
+    },
+    "v5/worker_canonical_llm_train_train_trial.py": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/llm_train/train_trial.py",
+      "bytes": 28499,
+      "mtime_utc": "2026-12-19T07:27:51Z",
+      "sha256": "3f837bd7a52cfd27692dd687c9e0a8893498d9bd74c5272855f4c014315a1258"
+    },
+    "r3/worker_train_trial_r3.py": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/trial_runner/worker_train_trial_r3.py",
+      "bytes": 30401,
+      "mtime_utc": "2026-12-19T08:03:32Z",
+      "sha256": "dadb6d8091b3fa676a2461b56580a4ca26caca1069ea0b00b0c30d9a2b0690a8"
+    },
+    "r3/r3_bucket_proxy.py": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/trial_runner/r3_bucket_proxy.py",
+      "bytes": 15006,
+      "mtime_utc": "2026-12-19T08:02:19Z",
+      "sha256": "7b13d12b99e8fee13a4a39b01e09797fa12452ec685f4ac0bdee13f8d9563d28"
+    },
+    "r3/make_trials_r3.py": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/trial_runner/make_trials_r3.py",
+      "bytes": 15214,
+      "mtime_utc": "2026-12-19T07:38:44Z",
+      "sha256": "aa7e98a5029157c72e7d3bbf3dbe71ecc9c70582be82813977ba4b4b3e746631"
+    },
+    "r3/main.go": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/trial_runner/main.go",
+      "bytes": 53093,
+      "mtime_utc": "2026-12-19T07:31:02Z",
+      "sha256": "5a588daf81c659df323fa6ac452f32388f88c5011d075f1c38dbffe18712fdd6"
+    },
+    "r3/bin_trial_runner": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/trial_runner/bin/trial_runner",
+      "bytes": 2248856,
+      "mtime_utc": "2026-12-19T07:31:02Z",
+      "sha256": "7f80619d4bd33a8816c287785991c5691fcb6afa742cbf266def5584f7daa981"
+    },
+    "v5/index/h2_hotfixed3_rag_raw.h2mi": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_raw.h2mi",
+      "bytes": 7814388,
+      "mtime_utc": "2026-12-19T08:02:29Z",
+      "sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418"
+    },
+    "v5/index/h2_hotfixed3_rag_summary.h2mi": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/index/h2_hotfixed3_rag_summary.h2mi",
+      "bytes": 6608608,
+      "mtime_utc": "2026-12-19T08:02:30Z",
+      "sha256": "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d"
+    },
+    "v5/corpus/doc_source_map.csv": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/corpus/hotfixed3/doc_source_map.csv",
+      "bytes": 2163399,
+      "mtime_utc": "2026-12-19T08:02:04Z",
+      "sha256": "ea3453cab376b475296905857d05eeb5c89bb57c3416fe081642d12daec9b9c4"
+    },
+    "v5/h2mem-linux-amd64": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/memory/bin/h2mem-linux-amd64",
+      "bytes": 2597016,
+      "mtime_utc": "2026-12-19T04:18:16Z",
+      "sha256": "df675162c8a35a3f436085c8e32eff5b5c77fbb3ee9418813c455925efe63b4d"
+    },
+    "old/hotfixed1_data_raw_train.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw/train.jsonl",
+      "bytes": 25323786,
+      "mtime_utc": "2026-12-19T04:38:11Z",
+      "sha256": "6950ed53b4e445f24f5fa2901a2727ab86db9e35bcd48aa33a72a6f2f0e0cd0a"
+    },
+    "old/hotfixed1_data_raw_val.jsonl": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw/val.jsonl",
+      "bytes": 724527,
+      "mtime_utc": "2026-12-19T04:38:11Z",
+      "sha256": "49037a949ec4e12dd6966c6a55e816bdd6de32b7e0a8e8363101a216c423cf33"
+    },
+    "old/hotfixed1_tokenizer_hotfix.json": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/tokenizer_hotfix.json",
+      "bytes": 48213,
+      "mtime_utc": "2026-12-19T04:38:17Z",
+      "sha256": "104871231f3b539d319268ce1b6c90551a68d9a21bcda9ff02e6983d79d3bad9"
+    }
+  },
+  "previous_recorded_utc": "2026-12-19T09:13:21Z"
+}

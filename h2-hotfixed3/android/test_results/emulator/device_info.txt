@@ -1,0 +1,7 @@
+avd=tesseract_api34
+Android SDK built for x86_64
+14
+34
+x86_64
+1
+Android/sdk_phone64_x86_64/emu64x:14/UE1A.230829.036.A1/11228894:userdebug/test-keys

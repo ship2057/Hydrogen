@@ -1,0 +1,46 @@
+# H2-hotfixed3 NPU/sudo/CANN/network availability check (Orange Pi AIPro; read-only; no system changes)
+# date_utc: 2026-12-19T07:40:07Z
+== uname
+Linux orangepiaipro 5.10.0+ #3 SMP Tue Sep 23 14:22:47 CST 2025 aarch64 aarch64 aarch64 GNU/Linux
+== nproc/mem
+3
+MemTotal:       15983844 kB
+== whoami/groups
+uid=1000(HwHiAiUser) gid=1000(HwHiAiUser) groups=1000(HwHiAiUser),1101(HwDmUser),1102(HwBaseUser)
+== sudo -n true
+sudo: a password is required
+sudo_rc=1
+== CANN
+total 16
+drwxr-xr-x  4 root       root       4096 Sep 25  2025 .
+drwxr-xr-x 13 root       root       4096 Sep 25  2025 ..
+drwxr-xr-x  3 root       root       4096 Sep 25  2025 driver
+dr-xr-x---  2 HwHiAiUser HwHiAiUser 4096 Sep 25  2025 include
+ls: cannot access '/usr/local/Ascend/ascend-toolkit': No such file or directory
+ModuleNotFoundError: No module named 'te'
+ModuleNotFoundError: No module named 'torch'
+go: not found
+== network
+curl_http=200
+== npu-smi
++--------------------------------------------------------------------------------------------------------+
+| npu-smi 25.2.0                                   Version: 25.2.0                                       |
++-------------------------------+-----------------+------------------------------------------------------+
+| NPU     Name                  | Health          | Power(W)     Temp(C)           Hugepages-Usage(page) |
+| Chip    Device                | Bus-Id          | AICore(%)    Memory-Usage(MB)                        |
++===============================+=================+======================================================+
+| 0       310B4                 | Alarm           | 0.0          74                15    / 15            |
+| 0       0                     | NA              | 0            1966 / 15609                            |
++===============================+=================+======================================================+
+== driver/dev
+drv_hsm_efuse          20480  0
+drv_power_off          16384  0
+drv_mem_ctrl           16384  0
+ascend_vdp_v4l2      2899968  1 imx219_v4l2
+videobuf2_dma_sg       20480  1 ascend_vdp_v4l2
+/dev/davinci0
+/dev/davinci_manager
+/dev/davinci_manager_docker
+PRETTY_NAME="Ubuntu 22.04 LTS"
+NAME="Ubuntu"
+Sat Dec 19 07:40:09 UTC 2026

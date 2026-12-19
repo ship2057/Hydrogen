@@ -1,0 +1,208 @@
+{
+  "raw": {
+    "n": 150,
+    "compile": 145,
+    "tested": 0,
+    "test_pass": 0,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 145,
+        "tested": 0,
+        "pass": 0
+      }
+    },
+    "errors": [],
+    "compile_rate": 0.9666666666666667,
+    "test_pass_rate": null,
+    "pass_all_rate": 0.0
+  },
+  "repaired": {
+    "n": 150,
+    "compile": 145,
+    "tested": 141,
+    "test_pass": 13,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 145,
+        "tested": 141,
+        "pass": 13
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-count_lower-t0",
+        "err": "wrong args=['abc'] got=0 exp=3"
+      },
+      {
+        "id": "ce-fd-count_lower-t1",
+        "err": "wrong args=['Hydrogen'] got=8 exp=7"
+      },
+      {
+        "id": "ce-fd-count_lower-t2",
+        "err": "call ['abc']: NameError: name 'ch' is not defined"
+      },
+      {
+        "id": "ce-fd-count_lower-t3",
+        "err": "call ['abc']: TypeError: 'in <string>' requires string as left operand, not bool"
+      },
+      {
+        "id": "ce-fd-count_lower-t4",
+        "err": "wrong args=['abc'] got=0 exp=3"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t0",
+        "err": "call [0]: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t1",
+        "err": "wrong args=[123] got=14 exp=4"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t2",
+        "err": "call [0]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t3",
+        "err": "wrong args=[123] got=14 exp=4"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t4",
+        "err": "wrong args=[123] got=2 exp=4"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t0",
+        "err": "wrong args=['a bb ccc', 2] got=2 exp=1"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t1",
+        "err": "wrong args=['a bb ccc', 2] got=2 exp=1"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t2",
+        "err": "wrong args=['a bb ccc', 2] got=2 exp=1"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t3",
+        "err": "wrong args=['a bb ccc', 2] got=2 exp=1"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t4",
+        "err": "wrong args=['a bb ccc', 2] got=2 exp=1"
+      },
+      {
+        "id": "ce-fd-starts_with-t0",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t1",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t2",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t3",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-starts_with-t4",
+        "err": "call ['hydrogen', 'hydro']: TypeError: starts_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t0",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t1",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t2",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t3",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-ends_with-t4",
+        "err": "call ['hydrogen', 'gen']: TypeError: ends_with() takes 1 positional argument but 2 were given"
+      },
+      {
+        "id": "ce-fd-count_spaces-t0",
+        "err": "wrong args=['a b c'] got=3 exp=2"
+      },
+      {
+        "id": "ce-fd-count_spaces-t1",
+        "err": "wrong args=['a b c'] got=3 exp=2"
+      },
+      {
+        "id": "ce-fd-count_spaces-t2",
+        "err": "wrong args=['a b c'] got=3 exp=2"
+      },
+      {
+        "id": "ce-fd-count_spaces-t4",
+        "err": "wrong args=['a b c'] got=3 exp=2"
+      },
+      {
+        "id": "ce-fd-reverse_int-t0",
+        "err": "wrong args=[1200] got=2 exp=21"
+      },
+      {
+        "id": "ce-fd-reverse_int-t1",
+        "err": "wrong args=[7] got=49 exp=7"
+      },
+      {
+        "id": "ce-fd-reverse_int-t2",
+        "err": "wrong args=[1200] got=3 exp=21"
+      },
+      {
+        "id": "ce-fd-reverse_int-t3",
+        "err": "wrong args=[7] got=49 exp=7"
+      },
+      {
+        "id": "ce-fd-reverse_int-t4",
+        "err": "wrong args=[1200] got=2 exp=21"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t0",
+        "err": "wrong args=[''] got=False exp=''"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t1",
+        "err": "wrong args=[''] got=0 exp=''"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t2",
+        "err": "wrong args=['ab'] got='ab' exp='ba'"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t3",
+        "err": "wrong args=[''] got=0 exp=''"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t4",
+        "err": "wrong args=['ab'] got='ab' exp='ba'"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t0",
+        "err": "call [[]]: TypeError: sum_first_last() missing 1 required positional argument: 'k'"
+      }
+    ],
+    "compile_rate": 0.9666666666666667,
+    "test_pass_rate": 0.09219858156028368,
+    "pass_all_rate": 0.08666666666666667
+  },
+  "kinds": {
+    "rename": 141,
+    "rename+trim": 6,
+    "none": 2,
+    "prepend_signature": 1
+  },
+  "rows": 150
+}

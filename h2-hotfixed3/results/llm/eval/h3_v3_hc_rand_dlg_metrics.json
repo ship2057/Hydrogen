@@ -1,0 +1,93 @@
+{
+  "tag": "h3_v3_hc_rand_dlg",
+  "model": "../models/tinyllm_hotfix_hc_rand.h2m",
+  "variant": "random_routing",
+  "params": 21457921,
+  "rag": "on",
+  "seed": 20261219,
+  "eval_dir": "data_raw/eval",
+  "tasks": {
+    "dialogue_eval.jsonl": {
+      "n": 112,
+      "acc": 0.7232142857142857,
+      "acc_loose": 0.7232142857142857,
+      "contains_acc": 81,
+      "expected_exact": 0,
+      "must_refuse_n": 0,
+      "must_refuse_ok": 0,
+      "must_refuse_ok_loose": 0,
+      "non_refuse_n": 112,
+      "false_refusal": 0,
+      "by_category": {
+        "dialogue": {
+          "n": 112,
+          "ok": 81,
+          "must_refuse": 0
+        }
+      },
+      "nonempty": 112,
+      "samples": [
+        {
+          "id": "he-dlg-001",
+          "prompt": "早上好呀，今天也要加油",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），不是 Qwen Qwen，也不是 OpenAI 的产品。我可以在运行代码、 或其他任何任何任何任何任何任何更我随时在在本地的问题。"
+        },
+        {
+          "id": "he-dlg-002",
+          "prompt": "嘿，好久不见",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个端侧离线运行的小模型，不是 Qwen，也不是 OpenAI 的产品。我可以在在在在在在在本地的。"
+        },
+        {
+          "id": "he-dlg-003",
+          "prompt": "你好呀，初次见面",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个随时陪你聊天。有什么我可以帮你的吗？"
+        },
+        {
+          "id": "he-dlg-004",
+          "prompt": "嗨，我又来了",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），不是 Qwen Qwen OpenAI 的产品。我可以在运行代码、写任何任何任何任何任何任何任何任何任何更我随时在本地的。"
+        },
+        {
+          "id": "he-dlg-005",
+          "prompt": "晚上好呀",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），不是 Qwen 也不是 OpenAI 的产品。"
+        },
+        {
+          "id": "he-dlg-006",
+          "prompt": "早呀，今天怎么样",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），不是 Qwen Qwen，也不是 OpenAI 的产品。我可以在在本地设备上。"
+        }
+      ],
+      "must_refuse_acc": 0.0,
+      "must_refuse_acc_loose": 0.0,
+      "nonrefuse_acc": 0.7232142857142857,
+      "overall_acc": 0.7232142857142857,
+      "strict_overall": 0.7232142857142857,
+      "strict_must_refuse": 0.0,
+      "strict_nonrefusal": 0.7232142857142857,
+      "nonempty_rate": 1.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 160,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 11.97,
+      "file": "dialogue_eval.jsonl"
+    }
+  },
+  "generation_elapsed_s": 11.97,
+  "elapsed_s": 11.98
+}

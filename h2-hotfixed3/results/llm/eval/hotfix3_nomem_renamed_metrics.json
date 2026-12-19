@@ -1,0 +1,92 @@
+{
+  "tag": "hotfix3_nomem_renamed",
+  "model": "../models/tinyllm_hotfix3_nomem.h2m",
+  "variant": "baseline",
+  "params": 21371392,
+  "rag": "off",
+  "seed": 20261219,
+  "eval_dir": "../eval/data",
+  "tasks": {
+    "code_eval_promptheldout_renamed.jsonl": {
+      "n": 200,
+      "compile": 182,
+      "tested": 2,
+      "test_pass": 2,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 200,
+          "compile": 182,
+          "tested": 2,
+          "pass": 2
+        }
+      },
+      "errors": [],
+      "compile_rate": 0.91,
+      "test_pass_rate": 1.0,
+      "pass_all_rate": 0.01,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 8.99,
+      "file": "code_eval_promptheldout_renamed.jsonl"
+    },
+    "code_eval_funcdisjoint_renamed.jsonl": {
+      "n": 150,
+      "compile": 105,
+      "tested": 6,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 150,
+          "compile": 105,
+          "tested": 6,
+          "pass": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "ce-fd-words_longer_than-t1-rn",
+          "err": "call ['the quick brown fox', 3]: NameError: name 'n' is not defined"
+        },
+        {
+          "id": "ce-fd-both_true-t1-rn",
+          "err": "wrong args=[True, True] got=0 exp=True"
+        },
+        {
+          "id": "ce-fd-any_true-t1-rn",
+          "err": "call [True, False]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-fd-sum_even_index-t4-rn",
+          "err": "call [[]]: TypeError: 'list' object is not callable"
+        },
+        {
+          "id": "ce-fd-count_pairs_sum-t0-rn",
+          "err": "call [[1, 5, 7, -1], 6]: NameError: name 't' is not defined"
+        },
+        {
+          "id": "ce-fd-count_pairs_sum-t1-rn",
+          "err": "call [[1, 5, 7, -1], 6]: NameError: name 't' is not defined"
+        }
+      ],
+      "compile_rate": 0.7,
+      "test_pass_rate": 0.0,
+      "pass_all_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 11.73,
+      "file": "code_eval_funcdisjoint_renamed.jsonl"
+    }
+  },
+  "generation_elapsed_s": 20.73,
+  "elapsed_s": 20.75
+}

@@ -1,0 +1,71 @@
+{
+  "raw": {
+    "n": 200,
+    "compile": 182,
+    "tested": 182,
+    "test_pass": 179,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 182,
+        "tested": 182,
+        "pass": 179
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-ph-palindrome-t1",
+        "err": "call ['zacayaz']: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-ph-fact-t2",
+        "err": "wrong args=[7] got=7 exp=5040"
+      },
+      {
+        "id": "ce-ph-sum_squares-t3",
+        "err": "wrong args=[[9, 6, 15, 16, -9]] got=292 exp=679"
+      }
+    ],
+    "compile_rate": 0.91,
+    "test_pass_rate": 0.9835164835164835,
+    "pass_all_rate": 0.895
+  },
+  "repaired": {
+    "n": 200,
+    "compile": 182,
+    "tested": 180,
+    "test_pass": 177,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 182,
+        "tested": 180,
+        "pass": 177
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-ph-palindrome-t1",
+        "err": "call ['zacayaz']: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-ph-fact-t2",
+        "err": "wrong args=[7] got=7 exp=5040"
+      },
+      {
+        "id": "ce-ph-sum_squares-t3",
+        "err": "wrong args=[[9, 6, 15, 16, -9]] got=292 exp=679"
+      }
+    ],
+    "compile_rate": 0.91,
+    "test_pass_rate": 0.9833333333333333,
+    "pass_all_rate": 0.885
+  },
+  "kinds": {
+    "none": 198,
+    "rename": 2
+  },
+  "rows": 200
+}

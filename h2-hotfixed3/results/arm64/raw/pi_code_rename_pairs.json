@@ -1,0 +1,18 @@
+{
+  "n": 1,
+  "n_applied": 0,
+  "pairs": [
+    {
+      "id": "ce-ph-add-t0",
+      "raw_text": "def add(a, b):\n    return a + b\n",
+      "renamed_text": "def add(a, b):\n    return a + b\n",
+      "code_rename": {
+        "applied": false,
+        "enabled": true,
+        "from": "add",
+        "requested": "add"
+      },
+      "tokens_equal": true
+    }
+  ]
+}

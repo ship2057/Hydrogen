@@ -1,0 +1,139 @@
+{
+  "schema": "hydrogen_h2_hotfixed3_frozen_manifest_v1",
+  "generated_at": "2026-12-19T09:08:59Z",
+  "frozen_scope": [
+    "h2-hotfixed3/eval/**",
+    "h2-hotfixed3/results/eval/**"
+  ],
+  "chosen_balanced": {
+    "variant": "tiny_llm_hotfix_hc",
+    "copy": "models/tinyllm_hotfix3_balanced.h2m",
+    "copy_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+    "hc_model_sha256": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c"
+  },
+  "selection_rule": "pre-registered llm 07:40Z weighted formula (authoritative); lead 07:43Z bucket rule = sensitivity; candidates base/hc/hc_rand (RAG-on), nomem ablation only; rules_agree=true; composite_raw hc 0.610136 > base 0.596998 > hc_rand 0.590104; composite_exec hc 0.617939 > base 0.602398 > hc_rand 0.597907",
+  "scores": {
+    "hc": {
+      "identity_strict": 0.8694,
+      "dialogue": 0.625,
+      "ir_valid": 0.9721,
+      "ir_intent": 0.9385,
+      "ir_field": 0.8169,
+      "ph_compile": 0.985,
+      "ph_pass_all": 0.985,
+      "fd_raw_pass_all": 0.0,
+      "fd_exec_pass_all": 0.0867,
+      "memory_any": 0.0
+    },
+    "base": {
+      "identity_strict": 0.8731,
+      "dialogue": 0.5357,
+      "ir_valid": 0.9944,
+      "ir_intent": 0.9497,
+      "ir_field": 0.7986,
+      "ph_compile": 1.0,
+      "ph_pass_all": 0.985,
+      "fd_raw_pass_all": 0.0,
+      "fd_exec_pass_all": 0.06,
+      "memory_any": 0.0
+    },
+    "hc_rand": {
+      "identity_strict": 0.8769,
+      "dialogue": 0.5357,
+      "ir_valid": 0.9665,
+      "ir_intent": 0.9162,
+      "ir_field": 0.7915,
+      "ph_compile": 1.0,
+      "ph_pass_all": 0.995,
+      "fd_raw_pass_all": 0.0,
+      "fd_exec_pass_all": 0.0867,
+      "memory_any": 0.0
+    },
+    "nomem_ablation": {
+      "identity_strict": 0.8134,
+      "dialogue": 0.6518,
+      "ir_valid": 0.9888,
+      "ir_intent": 0.9553,
+      "ph_pass_all": 0.895,
+      "fd_exec_pass_all": 0.02,
+      "memory_json_valid": 1.0,
+      "memory_selection_hit": 0.5091,
+      "memory_answer_all": 0.0909
+    }
+  },
+  "raw_balanced_failures": [
+    "dialogue (<75%)",
+    "memory_eval (RAG-on 0/0/0/0)"
+  ],
+  "router_fallbacks_separate": {
+    "dialogue": {
+      "model": "v3 hc_rand 48673b92",
+      "h3_index_strict": 0.7232,
+      "round1_old_index_frozen": 0.75
+    },
+    "ir": "not needed",
+    "memory": "nomem ablation only; excluded from Balanced release; JSON 1.0/sel_hit 0.5091/answer 0.0909"
+  },
+  "identity_separate": {
+    "v4_hc_rand_retained_frozen_hotfixed2": {
+      "strict": 0.8769,
+      "go_strict": 0.8769
+    },
+    "v4_hc_rand_h3_index_reeval_strict": 0.8582,
+    "v4_base_h3_index_reeval_strict": 0.7873,
+    "balanced_hc_identity_strict": 0.8694,
+    "note": "Balanced not claimed as 87; v4 identity-target retained separately"
+  },
+  "p0_retained": "P0 files retained from hotfixed2 (v3 strict@96==@160; hc_rand 82.46; Go hc_rand@96 82.46)",
+  "bug_and_rule_history": [
+    "09:04 draft scorecard selected base due to PH pass_all=0 string/int bug + Memory None; 09:07Z lead directive: PH pass_all=test_pass_rate, memory=0 defined -> hc 0.610136 > base 0.596998 > hc_rand 0.590104; balanced copy hc->base(09:05:24)->hc(09:07:22); no rule change, bug fix disclosed",
+    "candidates initially included nomem; lead 08:50Z excluded nomem (ablation only) before official scorecard"
+  ],
+  "hashes": {
+    "README.md": "008df5e3095eb8d5fe020f354c2ef6a1507b0641f9491e5974f68d671a2e5805",
+    "manifest.json": "4c0240208e5f000119d7e6ec3e057e3b46149c53a5a9135ee2965b4b30a4815a",
+    "balanced_scorecard.json": "5e0dc429d9819812d453b7b06d6e77d9e313a2965dd4b4330a58962850bb177f",
+    "balanced_scorecard.csv": "4f6c83828dc1773eca0b195a6fbac071839c9ee51251fcfeae6cde0c44762c86",
+    "identity_rows.csv": "74951921bb1e94a99cf4e42865f67856dea44e557bcda1ff3f4d6e35f4ea934e",
+    "identity.csv": "f2ab954e8d2f81888939a34d64979a04035767055b64c38ea8ec8eb460f253e6",
+    "identity_by_set.csv": "274a0d712693054569a5eb157908f6255c1a65e2bd65f71947665a986323b4f9",
+    "ir_rows.csv": "6cf90d247945b8269dfa8225a9e1b5aba4d1ba3d96eacc56a811b395f3ec4a0b",
+    "ir.csv": "45ce87be521ebba999e603471f5ece37c9a4befee196b5a0ebb8457ff2c26dee",
+    "ir_fields.csv": "1198af3fc54c6aa2c65af9cfce4410d77d48cf6ac4bcd561be49321137e71f85",
+    "code_rows.csv": "a40ccf6fcea5b8e450eb43b67632ac4b15e3b32e6b8a58974bed42afb85309b5",
+    "code.csv": "78220c7a583e4c5e56973569479dd666ad930b0ea641668db930b694f588e39d",
+    "code_by_set.csv": "8eec9015053579242f4a6daf3a595df3fc465b5943457ec869f36e882b343005",
+    "memory_rows.csv": "950a4d42a20f04add12bfc9bf7b0f43349d3bea3c7f322ce8ffee1caa3315813",
+    "memory.csv": "dbfe0fd52b406775493c093029f0ae0899a9c27cdedd40947861e9c0e49a9872",
+    "audit_no_hardcode.json": "3a69843f9e759edbe536bf76c2e8bb5b6fb58998637e871bb1ba00b76b695b93",
+    "check_final.log": "4f916a31c611d6ee240ad22e1710a52a5fae833a14baebdfe40e82eacbb50185",
+    "preds/INDEX.json": "99d0a9593da34fee86b93543e3ffbd0f62bd2f62cd98eb64f4ec5c8df7a8a676",
+    "fallback_router.json": "59f5a78cb98bc484617371abb07424ff88dcf8ed655834123cf05a73cbf37ca3",
+    "llm_ablations_manifest.json": "7f0f070580110611ed8bb740f4ac7bda8649770a589395440fc7b08a2ab78a49",
+    "runtime_manifest.json": "69bc66533450469644152c231d25cf1de7ea803c52c62043c920f45140771974",
+    "retrieval_manifest.json": "6a2fb82eb9eb634b4deba29ef742cc08120adca257c9f0ee71c6243f9e3580c3",
+    "image.csv": "539d04a3bfd8553e0b03e5daf8d5e7f18c8a1dd44d550db65c3418acd91aa57f",
+    "image_rows.csv": "19127ffa44c79c1209b3aa2dec0770ba63ab327ceb030a4e9bc6233f3f5996d0",
+    "p0_strict_maxnew.json": "cc8da8628cf83f4bc903718c3258136239124b349b5460aba36a090fea67fe28",
+    "p0_strict_sweep_rows.csv": "fb79f114367824251221f6039bce6f6f6c15384c23d54a7477671682a858e141",
+    "models/tinyllm_hotfix3_balanced.h2m": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+    "models/tinyllm_hotfix3_base.h2m": "34ba51898b5f6987a86371cd8ec0e0160711d18298901ed62909a934f0957d0e",
+    "models/tinyllm_hotfix3_hc.h2m": "08c9401a629e8dd6cafb1feeef6c74214bf3ae96a6d8b5b9681e5677edb9fb5c",
+    "models/tinyllm_hotfix3_hc_rand.h2m": "33eff960ef52e20eee434c8488db9b702c399832659b1fd377f09185c1b152ec",
+    "models/tinyllm_hotfix3_nomem.h2m": "7a1061b23e308ef23a6a4f3227b43cebf464ba1d01abe7c022c1e3001800abe3",
+    "models/tinyllm_hotfix2_hc_rand.h2m": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+    "models/tinyllm_hotfix2_base.h2m": "d06c7daed99769bae37211b8d5cf8a76f3a8dffbedd46fea068dca001725f8ce",
+    "memory/index/h2_hotfixed3_rag_raw.h2mi": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+    "memory/index/h2_hotfixed3_rag_summary.h2mi": "f7840f8c9d43d6bfc4bc52b0db31995078c7346ec3c56f429f2120172d498d3d",
+    "memory/index/h2_hotfixed3_rag_broken_compress.h2mi": "0a8e864ca42935baddbfa07025147584717fa78c153dedeab35fe26b9759da9e",
+    "memory/corpus/hotfixed3/train_docs.jsonl": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3",
+    "data/teacher_train.jsonl": "9716e75492ca6f51020aeb2db0353474208e92b5543d4f2738701668348266e0",
+    "data/teacher_val.jsonl": "4f9a868e85f1343dc6a6848426c80fa2c21bb266514841e373aee412c3193500",
+    "data/teacher_test.jsonl": "cd77d8ab946d7b952f5e16f3407e28dd362b50b3d1243a9abaf28ae297f77c63",
+    "data/all.jsonl": "9aa4ada8efb9a1b142aa1c93611b951c9a8bb342484e6932808740215cda1e54",
+    "data/code_fd_train.jsonl": "8175b5d24748a667e1fb6faba48cc3e11256e59aaf354168d9bdc5a08bc46c85",
+    "eval/data/code_eval_promptheldout_renamed.jsonl": "713304aa058544fac69d77ad7e92da65badc2812bb8024a2a2dff8f295df4af2",
+    "eval/data/code_eval_funcdisjoint_renamed.jsonl": "3f61c289a3c69712239aeab08bec7a804b243426f2d422a02a0df09b50245bab",
+    "eval/data/code_eval_rename_manifest.json": "f9ed0e22bc56d4106dd5e1b22249e8f0b2d3418a3ee778a11def5c5bc731c1ef"
+  }
+}

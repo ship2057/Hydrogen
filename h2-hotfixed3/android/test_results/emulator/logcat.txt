@@ -1,0 +1,501 @@
+--------- beginning of main
+12-19 11:03:26.830  2038  2038 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:03:27.102  2038  2062 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 11:03:28.550  2038  2062 I HydrogenH2: asset copied models/tinyllm_base.h2m bytes=85537040
+12-19 11:03:28.550  2038  2062 I HydrogenH2: 已复制 models/tinyllm_base.h2m (81 MB)
+12-19 11:03:28.775  2038  2062 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 11:03:28.775  2038  2062 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 11:03:28.827  2038  2062 I HydrogenH2: asset copied memory/h2_index_raw.h2mi bytes=11299717
+12-19 11:03:28.827  2038  2062 I HydrogenH2: 已复制 memory/h2_index_raw.h2mi (10 MB)
+12-19 11:03:28.828  2038  2062 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:03:34.815  2038  2062 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -h1cli, /data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh1cli.so, -json] exit=0 ms=5986
+12-19 11:03:34.938  2038  2062 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=5986
+12-19 11:03:46.904  2122  2122 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:03:47.022  2122  2143 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:04:04.394  2122  2143 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=17371
+12-19 11:04:04.470  2122  2143 I HydrogenH2: autorun done tag=llm exit=0 ms=17371
+12-19 11:04:06.391  2195  2195 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:04:06.477  2195  2217 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:04:07.395  2195  2217 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh1cli.so, -json] exit=0 ms=911
+12-19 11:04:07.490  2195  2217 I HydrogenH2: autorun done tag=image exit=0 ms=911
+12-19 11:04:09.537  2259  2259 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:04:09.618  2259  2282 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:04:30.952  2259  2282 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 32, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=21326
+12-19 11:04:31.180  2259  2282 I HydrogenH2: autorun done tag=auto exit=0 ms=21326
+12-19 11:04:32.962  2344  2344 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:04:33.074  2344  2367 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:04:46.939  2344  2367 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, In package queue, where is QueueEncodeLease defined?, -max-new, 16, -threads, 2, -json] exit=0 ms=13858
+12-19 11:04:47.016  2344  2367 I HydrogenH2: autorun done tag=mem exit=0 ms=13858
+12-19 11:05:16.083  2431  2431 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:05:16.193  2431  2454 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:05:20.703  2431  2454 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=4508
+12-19 11:05:20.731  2431  2454 I HydrogenH2: autorun done tag=llm_nocxt exit=0 ms=4508
+12-19 11:08:24.124  2550  2550 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:08:24.321  2550  2573 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:08:28.601  2550  2573 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=4274
+12-19 11:08:28.618  2550  2573 I HydrogenH2: autorun done tag=llm_nocxt exit=0 ms=4274
+12-19 11:08:31.747  2617  2617 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:08:31.779  2617  2638 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:08:32.185  2617  2638 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh1cli.so, -json] exit=0 ms=406
+12-19 11:08:32.224  2617  2638 I HydrogenH2: autorun done tag=image exit=0 ms=406
+12-19 11:08:38.151  2676  2676 I HydrogenH2: onCreate nativeDir=/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:08:38.198  2676  2698 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:08:45.018  2676  2698 I HydrogenH2: cmd=[/data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_base.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 16, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~xgSuAoslMCzPNzFmeJC_FQ==/org.hydrogen.h2-TNb-uNQ943XBTmTEuPdzDw==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=6819
+12-19 11:08:45.085  2676  2698 I HydrogenH2: autorun done tag=auto exit=0 ms=6819
+12-19 11:31:31.811  2883  2883 I HydrogenH2: onCreate nativeDir=/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:31:31.940  2883  2906 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 11:31:34.475  2883  2906 I HydrogenH2: asset copied models/tinyllm_hc.h2m bytes=85901891
+12-19 11:31:34.475  2883  2906 I HydrogenH2: 已复制 models/tinyllm_hc.h2m (81 MB)
+12-19 11:31:34.558  2883  2906 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 11:31:34.558  2883  2906 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 11:31:34.948  2883  2906 I HydrogenH2: asset copied memory/h2_index_raw.h2mi bytes=11307557
+12-19 11:31:34.948  2883  2906 I HydrogenH2: 已复制 memory/h2_index_raw.h2mi (10 MB)
+12-19 11:31:34.949  2883  2906 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:31:40.807  2883  2906 I HydrogenH2: cmd=[/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -h1cli, /data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=5856
+12-19 11:31:40.976  2883  2906 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=5856
+12-19 11:31:43.018  2955  2955 I HydrogenH2: onCreate nativeDir=/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:31:43.341  2955  2978 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:31:49.524  2955  2978 I HydrogenH2: cmd=[/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=6170
+12-19 11:31:49.578  2955  2978 I HydrogenH2: autorun done tag=llm_nocxt exit=0 ms=6170
+12-19 11:31:52.492  3018  3018 I HydrogenH2: onCreate nativeDir=/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:31:52.783  3018  3040 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:32:12.012  3018  3040 I HydrogenH2: cmd=[/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=19224
+12-19 11:32:12.215  3018  3040 I HydrogenH2: autorun done tag=llm exit=0 ms=19224
+12-19 11:32:15.711  3095  3095 I HydrogenH2: onCreate nativeDir=/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:32:15.904  3095  3115 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:32:17.172  3095  3115 I HydrogenH2: cmd=[/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=1266
+12-19 11:32:17.567  3095  3115 I HydrogenH2: autorun done tag=image exit=0 ms=1266
+12-19 11:32:20.661  3158  3158 I HydrogenH2: onCreate nativeDir=/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:32:20.733  3158  3183 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:32:32.792  3158  3183 I HydrogenH2: cmd=[/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 32, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=12058
+12-19 11:32:32.906  3158  3183 I HydrogenH2: autorun done tag=auto exit=0 ms=12058
+12-19 11:32:34.784  3234  3234 I HydrogenH2: onCreate nativeDir=/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:32:34.827  3234  3256 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:32:40.969  3234  3256 I HydrogenH2: cmd=[/data/app/~~E0szwGTnN67c9KlWB8YGcQ==/org.hydrogen.h2-ETdccV98paOj4gm_MiPsFg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, In package queue, where is QueueEncodeLease defined?, -max-new, 16, -threads, 2, -json] exit=0 ms=6141
+12-19 11:32:41.017  3234  3256 I HydrogenH2: autorun done tag=mem exit=0 ms=6141
+12-19 11:33:26.994  3402  3402 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:33:27.056  3402  3424 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 11:33:27.806  3402  3424 I HydrogenH2: asset copied models/tinyllm_hc.h2m bytes=85901891
+12-19 11:33:27.807  3402  3424 I HydrogenH2: 已复制 models/tinyllm_hc.h2m (81 MB)
+12-19 11:33:27.867  3402  3424 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 11:33:27.868  3402  3424 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 11:33:27.903  3402  3424 I HydrogenH2: asset copied memory/h2_index_raw.h2mi bytes=11307557
+12-19 11:33:27.904  3402  3424 I HydrogenH2: 已复制 memory/h2_index_raw.h2mi (10 MB)
+12-19 11:33:27.904  3402  3424 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:33:30.117  3402  3424 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -h1cli, /data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2213
+12-19 11:33:30.160  3402  3424 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2213
+12-19 11:33:31.171  3464  3464 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:33:31.204  3464  3487 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:33:33.227  3464  3487 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=2023
+12-19 11:33:33.239  3464  3487 I HydrogenH2: autorun done tag=llm_nocxt exit=0 ms=2023
+12-19 11:33:35.579  3522  3522 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:33:35.608  3522  3544 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:33:41.833  3522  3544 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=6224
+12-19 11:33:41.866  3522  3544 I HydrogenH2: autorun done tag=llm exit=0 ms=6224
+12-19 11:33:44.199  3584  3584 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:33:44.237  3584  3607 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:33:44.644  3584  3607 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=407
+12-19 11:33:44.681  3584  3607 I HydrogenH2: autorun done tag=image exit=0 ms=407
+12-19 11:33:46.538  3646  3646 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:33:46.578  3646  3669 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:33:53.500  3646  3669 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 32, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=6920
+12-19 11:33:53.597  3646  3669 I HydrogenH2: autorun done tag=auto exit=0 ms=6920
+12-19 11:33:54.986  3713  3713 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:33:55.030  3713  3736 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:34:01.150  3713  3736 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, In package queue, where is QueueEncodeLease defined?, -max-new, 16, -threads, 2, -json] exit=0 ms=6118
+12-19 11:34:01.181  3713  3736 I HydrogenH2: autorun done tag=mem exit=0 ms=6118
+12-19 11:34:18.221  3791  3791 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:34:18.251  3791  3814 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:34:20.370  3791  3814 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -prompt, 你是谁, -max-new, 32, -threads, 2, -json] exit=0 ms=2118
+12-19 11:34:20.390  3791  3814 I HydrogenH2: autorun done tag=llm_nocxt exit=0 ms=2118
+12-19 11:34:23.798  3853  3853 I HydrogenH2: onCreate nativeDir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2/files
+12-19 11:34:23.838  3853  3874 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 11:34:31.275  3853  3874 I HydrogenH2: cmd=[/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2/files/models/tinyllm_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2/files/memory/h2_index_raw.h2mi, -context-hits, 2, -context-chars, 400, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 16, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2/files/h2_image.png, -h1cli, /data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=7436
+12-19 11:34:31.342  3853  3874 I HydrogenH2: autorun done tag=auto exit=0 ms=7436
+12-19 12:10:55.254  4019  4019 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:10:55.305  4019  4043 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 12:10:56.337  4019  4043 I HydrogenH2: asset copied models/tinyllm_hotfix_hc.h2m bytes=85901891
+12-19 12:10:56.337  4019  4043 I HydrogenH2: 已复制 models/tinyllm_hotfix_hc.h2m (81 MB)
+12-19 12:10:56.416  4019  4043 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 12:10:56.416  4019  4043 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 12:10:56.460  4019  4043 I HydrogenH2: asset copied memory/h2_rag_raw.h2mi bytes=11307557
+12-19 12:10:56.460  4019  4043 I HydrogenH2: 已复制 memory/h2_rag_raw.h2mi (10 MB)
+12-19 12:10:56.462  4019  4043 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:10:59.388  4019  4043 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -h1cli, /data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2925
+12-19 12:10:59.447  4019  4043 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2925
+12-19 12:11:01.676  4086  4086 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:11:01.797  4086  4109 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:11:13.163  4086  4109 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=11364
+12-19 12:11:13.245  4086  4109 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=11364
+12-19 12:11:14.468  4151  4151 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:11:14.604  4151  4174 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:11:20.548  4151  4174 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=5913
+12-19 12:11:20.584  4151  4174 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=5913
+12-19 12:11:23.594  4212  4212 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:11:23.906  4212  4235 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:11:44.279  4212  4235 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 12:11:44.279  4212  4235 I HydrogenH2: 输入: 嗨，在吗
+12-19 12:11:44.279  4212  4235 I HydrogenH2: IR:
+12-19 12:11:44.279  4212  4235 I HydrogenH2: , -max-new, 128, -threads, 2, -json] exit=0 ms=20367
+12-19 12:11:44.396  4212  4235 I HydrogenH2: autorun done tag=ir exit=0 ms=20367
+12-19 12:11:46.701  4289  4289 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:11:46.875  4289  4312 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:12:03.762  4289  4312 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 add：返回 a 与 b 的和。仅输出 Python 代码，不要解释。
+12-19 12:12:03.762  4289  4312 I HydrogenH2: 函数签名: def add(a, b):
+12-19 12:12:03.762  4289  4312 I HydrogenH2: , -max-new, 160, -threads, 2, -json] exit=0 ms=16873
+12-19 12:12:03.811  4289  4312 I HydrogenH2: autorun done tag=code exit=0 ms=16873
+12-19 12:12:05.299  4362  4362 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:12:05.371  4362  4383 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:12:05.978  4362  4383 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh1cli.so, -json] exit=0 ms=607
+12-19 12:12:06.048  4362  4383 I HydrogenH2: autorun done tag=image exit=0 ms=607
+12-19 12:12:07.637  4421  4421 I HydrogenH2: onCreate nativeDir=/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:12:07.744  4421  4444 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:12:16.818  4421  4444 I HydrogenH2: cmd=[/data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~TGyL0Xc9aAYTsyGf6E8oew==/org.hydrogen.h2.hotfix-vwr2aDzrBZGu62rI__2T8A==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=9072
+12-19 12:12:16.903  4421  4444 I HydrogenH2: autorun done tag=auto exit=0 ms=9072
+12-19 12:16:40.741  4775  4775 I HydrogenH2: onCreate nativeDir=/data/app/~~D7BTzAerBFtzgxg8-7QrKQ==/org.hydrogen.h2.hotfix-wYKilwIO8wbITHFCdyek-A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:16:40.843  4775  4797 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 12:16:43.021  4775  4797 I HydrogenH2: asset copied models/tinyllm_hotfix_hc.h2m bytes=85901891
+12-19 12:16:43.021  4775  4797 I HydrogenH2: 已复制 models/tinyllm_hotfix_hc.h2m (81 MB)
+12-19 12:16:43.199  4775  4797 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 12:16:43.199  4775  4797 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 12:16:43.227  4775  4797 I HydrogenH2: asset copied memory/h2_rag_raw_llm.h2mi bytes=1270856
+12-19 12:16:43.227  4775  4797 I HydrogenH2: 已复制 memory/h2_rag_raw_llm.h2mi (1 MB)
+12-19 12:16:43.229  4775  4797 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:16:55.394  4775  4797 I HydrogenH2: cmd=[/data/app/~~D7BTzAerBFtzgxg8-7QrKQ==/org.hydrogen.h2.hotfix-wYKilwIO8wbITHFCdyek-A==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw_llm.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 16, -threads, 2, -json] exit=0 ms=12163
+12-19 12:16:55.452  4775  4797 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=12163
+12-19 12:27:12.376  4955  4955 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:12.455  4955  4979 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 12:27:13.734  4955  4979 I HydrogenH2: asset copied models/tinyllm_hotfix_hc.h2m bytes=85537872
+12-19 12:27:13.735  4955  4979 I HydrogenH2: 已复制 models/tinyllm_hotfix_hc.h2m (81 MB)
+12-19 12:27:13.840  4955  4979 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 12:27:13.840  4955  4979 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 12:27:13.855  4955  4979 I HydrogenH2: asset copied memory/h2_rag_raw_llm.h2mi bytes=1270856
+12-19 12:27:13.855  4955  4979 I HydrogenH2: 已复制 memory/h2_rag_raw_llm.h2mi (1 MB)
+12-19 12:27:13.856  4955  4979 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:27:17.081  4955  4979 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw_llm.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -h1cli, /data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh1cli.so, -json] exit=0 ms=3223
+12-19 12:27:17.157  4955  4979 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=3223
+12-19 12:27:19.172  5024  5024 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:19.256  5024  5044 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:27:25.285  5024  5044 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw_llm.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=6026
+12-19 12:27:25.322  5024  5044 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=6026
+12-19 12:27:27.651  5083  5083 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:27.714  5083  5105 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:27:31.372  5083  5105 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=3657
+12-19 12:27:31.389  5083  5105 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=3657
+12-19 12:27:34.019  5141  5141 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:34.099  5141  5164 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:27:43.361  5141  5164 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw_llm.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 12:27:43.361  5141  5164 I HydrogenH2: 输入: 嗨，在吗
+12-19 12:27:43.361  5141  5164 I HydrogenH2: IR:
+12-19 12:27:43.361  5141  5164 I HydrogenH2: , -max-new, 128, -threads, 2, -json] exit=0 ms=9262
+12-19 12:27:43.415  5141  5164 I HydrogenH2: autorun done tag=ir exit=0 ms=9262
+12-19 12:27:44.804  5206  5206 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:44.860  5206  5229 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:27:54.516  5206  5229 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw_llm.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 add：返回 a 与 b 的和。仅输出 Python 代码，不要解释。
+12-19 12:27:54.516  5206  5229 I HydrogenH2: 函数签名: def add(a, b):
+12-19 12:27:54.516  5206  5229 I HydrogenH2: , -max-new, 160, -threads, 2, -json] exit=0 ms=9654
+12-19 12:27:54.563  5206  5229 I HydrogenH2: autorun done tag=code exit=0 ms=9654
+12-19 12:27:55.581  5269  5269 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:55.646  5269  5292 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:27:56.356  5269  5292 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh1cli.so, -json] exit=0 ms=710
+12-19 12:27:56.413  5269  5292 I HydrogenH2: autorun done tag=image exit=0 ms=710
+12-19 12:27:58.418  5332  5332 I HydrogenH2: onCreate nativeDir=/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:27:58.511  5332  5353 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:28:07.271  5332  5353 I HydrogenH2: cmd=[/data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_rag_raw_llm.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~MdNU92EX1C97WkZ5RV8BRw==/org.hydrogen.h2.hotfix-a5_UGLaFQkdymE5cwZnrhQ==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=8758
+12-19 12:28:07.368  5332  5353 I HydrogenH2: autorun done tag=auto exit=0 ms=8758
+12-19 12:57:08.330  5516  5516 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:08.371  5516  5538 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 12:57:08.992  5516  5538 I HydrogenH2: asset copied models/tinyllm_hotfix_hc.h2m bytes=85918275
+12-19 12:57:08.992  5516  5538 I HydrogenH2: 已复制 models/tinyllm_hotfix_hc.h2m (81 MB)
+12-19 12:57:09.071  5516  5538 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 12:57:09.071  5516  5538 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 12:57:09.088  5516  5538 I HydrogenH2: asset copied memory/h2_hotfix_rag_raw.h2mi bytes=2620491
+12-19 12:57:09.088  5516  5538 I HydrogenH2: 已复制 memory/h2_hotfix_rag_raw.h2mi (2 MB)
+12-19 12:57:09.088  5516  5538 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:11.011  5516  5538 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -h1cli, /data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh1cli.so, -json] exit=0 ms=1922
+12-19 12:57:11.056  5516  5538 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=1922
+12-19 12:57:12.607  5580  5580 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:12.647  5580  5602 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:17.665  5580  5602 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=5018
+12-19 12:57:17.695  5580  5602 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=5018
+12-19 12:57:18.973  5641  5641 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:19.008  5641  5664 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:21.727  5641  5664 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=2718
+12-19 12:57:21.764  5641  5664 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=2718
+12-19 12:57:23.291  5698  5698 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:23.330  5698  5721 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:28.958  5698  5721 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 12:57:28.958  5698  5721 I HydrogenH2: 输入: 嗨，在吗
+12-19 12:57:28.958  5698  5721 I HydrogenH2: IR:
+12-19 12:57:28.958  5698  5721 I HydrogenH2: , -max-new, 128, -threads, 2, -json] exit=0 ms=5625
+12-19 12:57:28.992  5698  5721 I HydrogenH2: autorun done tag=ir exit=0 ms=5625
+12-19 12:57:29.803  5758  5758 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:29.834  5758  5780 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:35.471  5758  5780 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 add：返回 a 与 b 的和。仅输出 Python 代码，不要解释。
+12-19 12:57:35.471  5758  5780 I HydrogenH2: 函数签名: def add(a, b):
+12-19 12:57:35.471  5758  5780 I HydrogenH2: , -max-new, 160, -threads, 2, -json] exit=0 ms=5636
+12-19 12:57:35.523  5758  5780 I HydrogenH2: autorun done tag=code exit=0 ms=5636
+12-19 12:57:36.198  5815  5815 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:36.230  5815  5838 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:36.740  5815  5838 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh1cli.so, -json] exit=0 ms=509
+12-19 12:57:36.826  5815  5838 I HydrogenH2: autorun done tag=image exit=0 ms=509
+12-19 12:57:38.528  5876  5876 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 12:57:38.581  5876  5899 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 12:57:44.016  5876  5899 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=5434
+12-19 12:57:44.077  5876  5899 I HydrogenH2: autorun done tag=auto exit=0 ms=5434
+12-19 13:01:28.598  5974  5974 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 13:01:28.655  5974  5997 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:01:33.883  5974  5997 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 64, -threads, 2, -json] exit=0 ms=5227
+12-19 13:01:33.937  5974  5997 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=5227
+12-19 13:01:37.193  6042  6042 I HydrogenH2: onCreate nativeDir=/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix/files
+12-19 13:01:37.232  6042  6063 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:01:42.649  6042  6063 I HydrogenH2: cmd=[/data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/tinyllm_hotfix_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix/files/memory/h2_hotfix_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 32, -threads, 2, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix/files/h2_image.png, -h1cli, /data/app/~~oPPDw-z-2f8ap2mxuuA_Aw==/org.hydrogen.h2.hotfix--Hbzr5va5Mwd0Xi13z_y1w==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=5415
+12-19 13:01:42.733  6042  6063 I HydrogenH2: autorun done tag=auto exit=0 ms=5415
+12-19 13:56:00.448  6192  6192 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:00.502  6192  6215 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 13:56:01.661  6192  6215 I HydrogenH2: asset copied models/tinyllm_hotfix2_hc.h2m bytes=85918275
+12-19 13:56:01.662  6192  6215 I HydrogenH2: 已复制 models/tinyllm_hotfix2_hc.h2m (81 MB)
+12-19 13:56:02.000  6192  6215 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 13:56:02.000  6192  6215 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 13:56:02.051  6192  6215 I HydrogenH2: asset copied memory/h2_hotfixed2_rag_raw.h2mi bytes=2620491
+12-19 13:56:02.052  6192  6215 I HydrogenH2: 已复制 memory/h2_hotfixed2_rag_raw.h2mi (2 MB)
+12-19 13:56:02.053  6192  6215 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:56:05.000  6192  6215 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -h1cli, /data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2942
+12-19 13:56:05.048  6192  6215 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2942
+12-19 13:56:06.857  6258  6258 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:06.899  6258  6281 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:56:14.761  6258  6281 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 160, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=7861
+12-19 13:56:14.807  6258  6281 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=7861
+12-19 13:56:15.555  6321  6321 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:15.612  6321  6342 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:56:21.946  6321  6342 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 160, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=6325
+12-19 13:56:21.980  6321  6342 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=6325
+12-19 13:56:24.048  6383  6383 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:24.107  6383  6404 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:56:32.544  6383  6404 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 13:56:32.544  6383  6404 I HydrogenH2: 输入: 嗨，在吗
+12-19 13:56:32.544  6383  6404 I HydrogenH2: IR:
+12-19 13:56:32.544  6383  6404 I HydrogenH2: , -max-new, 256, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=8436
+12-19 13:56:32.590  6383  6404 I HydrogenH2: autorun done tag=ir exit=0 ms=8436
+12-19 13:56:34.714  6448  6448 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:34.776  6448  6468 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:56:43.961  6448  6468 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 add：返回 a 与 b 的和。仅输出 Python 代码，不要解释。
+12-19 13:56:43.961  6448  6468 I HydrogenH2: 函数签名: def add(a, b):
+12-19 13:56:43.961  6448  6468 I HydrogenH2: , -max-new, 320, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=9183
+12-19 13:56:44.036  6448  6468 I HydrogenH2: autorun done tag=code exit=0 ms=9183
+12-19 13:56:45.691  6511  6511 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:45.771  6511  6533 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:56:46.689  6511  6533 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix2/files/h2_image.png, -h1cli, /data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh1cli.so, -json] exit=0 ms=916
+12-19 13:56:46.783  6511  6533 I HydrogenH2: autorun done tag=image exit=0 ms=916
+12-19 13:56:48.306  6572  6572 I HydrogenH2: onCreate nativeDir=/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 13:56:48.438  6572  6593 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 13:57:00.417  6572  6593 I HydrogenH2: cmd=[/data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix2/files/h2_image.png, -h1cli, /data/app/~~DtXp3FQth351Jy0o3OzhSg==/org.hydrogen.h2.hotfix2-XepiwgIhYXK3wOLMUOo8dA==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=11977
+12-19 13:57:00.508  6572  6593 I HydrogenH2: autorun done tag=auto exit=0 ms=11977
+12-19 14:58:22.293  6783  6783 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:58:22.346  6783  6805 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 14:58:23.441  6783  6805 I HydrogenH2: asset copied models/tinyllm_hotfix2_hc_rand.h2m bytes=85918324
+12-19 14:58:23.441  6783  6805 I HydrogenH2: 已复制 models/tinyllm_hotfix2_hc_rand.h2m (81 MB)
+12-19 14:58:23.554  6783  6805 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 14:58:23.554  6783  6805 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 14:58:23.592  6783  6805 I HydrogenH2: asset copied memory/h2_hotfixed2_rag_raw.h2mi bytes=5118420
+12-19 14:58:23.592  6783  6805 I HydrogenH2: 已复制 memory/h2_hotfixed2_rag_raw.h2mi (4 MB)
+12-19 14:58:23.593  6783  6805 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:58:26.406  6783  6805 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -h1cli, /data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2813
+12-19 14:58:26.513  6783  6805 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2813
+12-19 14:58:28.877  6848  6848 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:58:28.955  6848  6871 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:58:35.689  6848  6871 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=6731
+12-19 14:58:35.722  6848  6871 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=6731
+12-19 14:58:37.660  6909  6909 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:58:37.713  6909  6933 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:58:41.329  6909  6933 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=3615
+12-19 14:58:41.362  6909  6933 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=3615
+12-19 14:58:42.149  6966  6966 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:58:42.191  6966  6989 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:58:49.017  6966  6989 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 14:58:49.017  6966  6989 I HydrogenH2: 输入: 嗨，在吗
+12-19 14:58:49.017  6966  6989 I HydrogenH2: IR:
+12-19 14:58:49.017  6966  6989 I HydrogenH2: , -max-new, 256, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=6824
+12-19 14:58:49.099  6966  6989 I HydrogenH2: autorun done tag=ir exit=0 ms=6824
+12-19 14:58:50.863  7028  7028 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:58:50.933  7028  7050 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:59:04.814  7028  7050 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 concat：返回两个字符串 s1 与 s2 拼接后的结果。仅输出 Python 代码，不要解释。
+12-19 14:59:04.814  7028  7050 I HydrogenH2: 函数签名: def concat(s1, s2):
+12-19 14:59:04.814  7028  7050 I HydrogenH2: , -max-new, 320, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=13878
+12-19 14:59:04.931  7028  7050 I HydrogenH2: autorun done tag=code exit=0 ms=13878
+12-19 14:59:07.455  7099  7099 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:59:07.496  7099  7122 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:59:08.019  7099  7122 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix2/files/h2_image.png, -h1cli, /data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh1cli.so, -json] exit=0 ms=522
+12-19 14:59:08.063  7099  7122 I HydrogenH2: autorun done tag=image exit=0 ms=522
+12-19 14:59:09.986  7161  7161 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 14:59:10.043  7161  7183 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 14:59:17.181  7161  7183 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix2/files/h2_image.png, -h1cli, /data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=7135
+12-19 14:59:17.313  7161  7183 I HydrogenH2: autorun done tag=auto exit=0 ms=7135
+12-19 15:01:13.278  7250  7250 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 15:01:13.334  7250  7273 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:01:19.162  7250  7273 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=5826
+12-19 15:01:19.234  7250  7273 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=5826
+12-19 15:01:23.134  7319  7319 I HydrogenH2: onCreate nativeDir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix2/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix2/files
+12-19 15:01:23.201  7319  7340 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:01:31.146  7319  7340 I HydrogenH2: cmd=[/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/tinyllm_hotfix2_hc_rand.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix2/files/memory/h2_hotfixed2_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix2/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix2/files/h2_image.png, -h1cli, /data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=7940
+12-19 15:01:31.228  7319  7340 I HydrogenH2: autorun done tag=auto exit=0 ms=7940
+12-19 15:29:57.858  7461  7461 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:29:57.927  7461  7485 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 15:29:59.567  7461  7485 I HydrogenH2: asset copied models/tinyllm_hotfix3_balanced.h2m bytes=85918324
+12-19 15:29:59.568  7461  7485 I HydrogenH2: 已复制 models/tinyllm_hotfix3_balanced.h2m (81 MB)
+12-19 15:29:59.940  7461  7485 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 15:29:59.943  7461  7485 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 15:30:00.042  7461  7485 I HydrogenH2: asset copied memory/h2_hotfixed3_rag_raw.h2mi bytes=5118420
+12-19 15:30:00.043  7461  7485 I HydrogenH2: 已复制 memory/h2_hotfixed3_rag_raw.h2mi (4 MB)
+12-19 15:30:00.045  7461  7485 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:30:03.669  7461  7485 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -h1cli, /data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=3620
+12-19 15:30:03.729  7461  7485 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=3620
+12-19 15:30:04.823  7528  7528 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:30:04.930  7528  7552 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:30:13.102  7528  7552 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=8169
+12-19 15:30:13.170  7528  7552 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=8169
+12-19 15:30:15.282  7593  7593 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:30:15.332  7593  7615 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:30:20.295  7593  7615 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=4962
+12-19 15:30:20.325  7593  7615 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=4962
+12-19 15:30:22.192  7652  7652 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:30:22.268  7652  7674 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:30:31.519  7652  7674 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 15:30:31.519  7652  7674 I HydrogenH2: 输入: 嗨，在吗
+12-19 15:30:31.519  7652  7674 I HydrogenH2: IR:
+12-19 15:30:31.519  7652  7674 I HydrogenH2: , -max-new, 256, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=9249
+12-19 15:30:31.600  7652  7674 I HydrogenH2: autorun done tag=ir exit=0 ms=9249
+12-19 15:30:33.045  7716  7716 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:30:33.144  7716  7740 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:30:53.892  7716  7740 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 concat：返回两个字符串 s1 与 s2 拼接后的结果。仅输出 Python 代码，不要解释。
+12-19 15:30:53.892  7716  7740 I HydrogenH2: 函数签名: def concat(s1, s2):
+12-19 15:30:53.892  7716  7740 I HydrogenH2: , -max-new, 320, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -code-rename, -json] exit=0 ms=20746
+12-19 15:30:53.992  7716  7740 I HydrogenH2: autorun done tag=code exit=0 ms=20746
+12-19 15:30:55.883  7794  7794 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:30:55.962  7794  7815 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:30:56.797  7794  7815 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=816
+12-19 15:30:56.860  7794  7815 I HydrogenH2: autorun done tag=image exit=0 ms=816
+12-19 15:30:58.526  7853  7853 I HydrogenH2: onCreate nativeDir=/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 15:30:58.614  7853  7876 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 15:31:10.294  7853  7876 I HydrogenH2: cmd=[/data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~orLU48i_RT3Syt16ytTR0A==/org.hydrogen.h2.hotfix3-8zbDvP5k_BVIQ7xlJux_fg==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=11678
+12-19 15:31:10.433  7853  7876 I HydrogenH2: autorun done tag=auto exit=0 ms=11678
+12-19 16:08:30.039  8046  8046 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:08:30.119  8046  8069 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 16:08:31.432  8046  8069 I HydrogenH2: asset copied models/tinyllm_hotfix3_balanced.h2m bytes=85918324
+12-19 16:08:31.432  8046  8069 I HydrogenH2: 已复制 models/tinyllm_hotfix3_balanced.h2m (81 MB)
+12-19 16:08:31.531  8046  8069 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 16:08:31.531  8046  8069 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 16:08:31.593  8046  8069 I HydrogenH2: asset copied memory/h2_hotfixed3_rag_raw.h2mi bytes=7814388
+12-19 16:08:31.593  8046  8069 I HydrogenH2: 已复制 memory/h2_hotfixed3_rag_raw.h2mi (7 MB)
+12-19 16:08:31.594  8046  8069 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:08:34.552  8046  8069 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -h1cli, /data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2956
+12-19 16:08:34.612  8046  8069 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2956
+12-19 16:08:36.689  8112  8112 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:08:36.769  8112  8134 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:08:45.454  8112  8134 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=8684
+12-19 16:08:45.500  8112  8134 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=8684
+12-19 16:08:47.416  8174  8174 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:08:47.476  8174  8197 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:08:52.225  8174  8197 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=4747
+12-19 16:08:52.256  8174  8197 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=4747
+12-19 16:08:53.926  8234  8234 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:08:54.000  8234  8258 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:09:03.262  8234  8258 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 16:09:03.262  8234  8258 I HydrogenH2: 输入: 嗨，在吗
+12-19 16:09:03.262  8234  8258 I HydrogenH2: IR:
+12-19 16:09:03.262  8234  8258 I HydrogenH2: , -max-new, 256, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=9260
+12-19 16:09:03.325  8234  8258 I HydrogenH2: autorun done tag=ir exit=0 ms=9260
+12-19 16:09:04.746  8299  8299 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:09:04.824  8299  8322 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:09:15.859  8299  8322 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 concat：返回两个字符串 s1 与 s2 拼接后的结果。仅输出 Python 代码，不要解释。
+12-19 16:09:15.859  8299  8322 I HydrogenH2: 函数签名: def concat(s1, s2):
+12-19 16:09:15.859  8299  8322 I HydrogenH2: , -max-new, 320, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -code-rename, -json] exit=0 ms=11033
+12-19 16:09:15.913  8299  8322 I HydrogenH2: autorun done tag=code exit=0 ms=11033
+12-19 16:09:17.461  8364  8364 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:09:17.523  8364  8387 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:09:18.332  8364  8387 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh1cli.so, -json] exit=0 ms=808
+12-19 16:09:18.427  8364  8387 I HydrogenH2: autorun done tag=image exit=0 ms=808
+12-19 16:09:20.101  8425  8425 I HydrogenH2: onCreate nativeDir=/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:09:20.169  8425  8447 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:09:32.255  8425  8447 I HydrogenH2: cmd=[/data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~L-mF4BYr_YLF91sxwBnsAw==/org.hydrogen.h2.hotfix3-WhBaQtFteeVpiFlkRRlt2g==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=12084
+12-19 16:09:32.353  8425  8447 I HydrogenH2: autorun done tag=auto exit=0 ms=12084
+12-19 16:34:07.014  8608  8608 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:07.095  8608  8630 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 16:34:08.409  8608  8630 I HydrogenH2: asset copied models/tinyllm_hotfix3_balanced.h2m bytes=85918238
+12-19 16:34:08.409  8608  8630 I HydrogenH2: 已复制 models/tinyllm_hotfix3_balanced.h2m (81 MB)
+12-19 16:34:08.627  8608  8630 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 16:34:08.627  8608  8630 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 16:34:08.701  8608  8630 I HydrogenH2: asset copied memory/h2_hotfixed3_rag_raw.h2mi bytes=7814388
+12-19 16:34:08.701  8608  8630 I HydrogenH2: 已复制 memory/h2_hotfixed3_rag_raw.h2mi (7 MB)
+12-19 16:34:08.702  8608  8630 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:34:11.412  8608  8630 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -h1cli, /data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2710
+12-19 16:34:11.466  8608  8630 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2710
+12-19 16:34:13.375  8674  8674 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:13.440  8674  8698 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:34:22.016  8674  8698 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=8574
+12-19 16:34:22.061  8674  8698 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=8574
+12-19 16:34:24.304  8739  8739 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:24.372  8739  8762 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:34:29.097  8739  8762 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=4724
+12-19 16:34:29.127  8739  8762 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=4724
+12-19 16:34:30.891  8800  8800 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:30.946  8800  8820 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:34:40.425  8800  8820 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 16:34:40.425  8800  8820 I HydrogenH2: 输入: 嗨，在吗
+12-19 16:34:40.425  8800  8820 I HydrogenH2: IR:
+12-19 16:34:40.425  8800  8820 I HydrogenH2: , -max-new, 256, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=9478
+12-19 16:34:40.481  8800  8820 I HydrogenH2: autorun done tag=ir exit=0 ms=9478
+12-19 16:34:41.965  8861  8861 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:42.076  8861  8884 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:34:51.336  8861  8884 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 concat：返回两个字符串 s1 与 s2 拼接后的结果。仅输出 Python 代码，不要解释。
+12-19 16:34:51.336  8861  8884 I HydrogenH2: 函数签名: def concat(s1, s2):
+12-19 16:34:51.336  8861  8884 I HydrogenH2: , -max-new, 320, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -code-rename, -json] exit=0 ms=9240
+12-19 16:34:51.388  8861  8884 I HydrogenH2: autorun done tag=code exit=0 ms=9240
+12-19 16:34:52.485  8924  8924 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:52.546  8924  8946 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:34:53.362  8924  8946 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=816
+12-19 16:34:53.429  8924  8946 I HydrogenH2: autorun done tag=image exit=0 ms=816
+12-19 16:34:55.277  8986  8986 I HydrogenH2: onCreate nativeDir=/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:34:55.356  8986  9006 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:35:08.106  8986  9006 I HydrogenH2: cmd=[/data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~2sRgqc2V9O6oOtgzDThOsQ==/org.hydrogen.h2.hotfix3-gGNCwXAnGqqOeM1b3t3Veg==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=12747
+12-19 16:35:08.212  8986  9006 I HydrogenH2: autorun done tag=auto exit=0 ms=12747
+12-19 16:46:25.507  9172  9172 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:46:25.585  9172  9194 I HydrogenH2: 首次启动：复制模型与索引到应用私有目录（约 104 MB，请稍候）…
+12-19 16:46:26.882  9172  9194 I HydrogenH2: asset copied models/tinyllm_hotfix3_balanced.h2m bytes=85918238
+12-19 16:46:26.913  9172  9194 I HydrogenH2: 已复制 models/tinyllm_hotfix3_balanced.h2m (81 MB)
+12-19 16:46:27.207  9172  9194 I HydrogenH2: asset copied models/h1_128.h1m bytes=7706355
+12-19 16:46:27.207  9172  9194 I HydrogenH2: 已复制 models/h1_128.h1m (7 MB)
+12-19 16:46:27.323  9172  9194 I HydrogenH2: asset copied memory/h2_hotfixed3_rag_raw.h2mi bytes=7814388
+12-19 16:46:27.323  9172  9194 I HydrogenH2: 已复制 memory/h2_hotfixed3_rag_raw.h2mi (7 MB)
+12-19 16:46:27.324  9172  9194 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:46:30.060  9172  9194 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -selfcheck, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -h1cli, /data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=2734
+12-19 16:46:30.118  9172  9194 I HydrogenH2: autorun done tag=selfcheck exit=0 ms=2734
+12-19 16:46:31.836  9237  9237 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:46:31.900  9237  9260 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:46:40.242  9237  9260 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=8340
+12-19 16:46:40.290  9237  9260 I HydrogenH2: autorun done tag=identity_rag exit=0 ms=8340
+12-19 16:46:42.636  9302  9302 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:46:42.996  9302  9323 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:46:47.698  9302  9323 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -no-mem-context, -prompt, 你是谁, -max-new, 96, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=4696
+12-19 16:46:47.728  9302  9323 I HydrogenH2: autorun done tag=identity_norag exit=0 ms=4696
+12-19 16:46:49.127  9359  9359 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:46:49.267  9359  9381 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:46:58.529  9359  9381 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 任务: 将意图转换为 Hypercube IR JSON
+12-19 16:46:58.529  9359  9381 I HydrogenH2: 输入: 嗨，在吗
+12-19 16:46:58.529  9359  9381 I HydrogenH2: IR:
+12-19 16:46:58.529  9359  9381 I HydrogenH2: , -max-new, 256, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json] exit=0 ms=9260
+12-19 16:46:58.583  9359  9381 I HydrogenH2: autorun done tag=ir exit=0 ms=9260
+12-19 16:46:59.814  9422  9422 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:46:59.935  9422  9446 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:47:10.093  9422  9446 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请实现函数 concat：返回两个字符串 s1 与 s2 拼接后的结果。仅输出 Python 代码，不要解释。
+12-19 16:47:10.093  9422  9446 I HydrogenH2: 函数签名: def concat(s1, s2):
+12-19 16:47:10.093  9422  9446 I HydrogenH2: , -max-new, 320, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -code-rename, -json] exit=0 ms=10157
+12-19 16:47:10.144  9422  9446 I HydrogenH2: autorun done tag=code exit=0 ms=10157
+12-19 16:47:12.221  9487  9487 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:47:12.486  9487  9510 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:47:13.572  9487  9510 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -prompt, 红色圆形, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh1cli.so, -json] exit=0 ms=1077
+12-19 16:47:13.649  9487  9510 I HydrogenH2: autorun done tag=image exit=0 ms=1077
+12-19 16:47:14.936  9546  9546 I HydrogenH2: onCreate nativeDir=/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h2.hotfix3/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h2.hotfix3/files
+12-19 16:47:15.031  9546  9569 I HydrogenH2: 资源就绪：模型/索引已复制到应用私有目录
+12-19 16:47:29.918  9546  9569 I HydrogenH2: cmd=[/data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh2cli.so, -llm-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/tinyllm_hotfix3_balanced.h2m, -mem-index, /data/user/0/org.hydrogen.h2.hotfix3/files/memory/h2_hotfixed3_rag_raw.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 请画一个红色圆形在蓝色背景上, -max-new, 64, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json, -image-model, /data/user/0/org.hydrogen.h2.hotfix3/files/models/h1_128.h1m, -out, /data/user/0/org.hydrogen.h2.hotfix3/files/h2_image.png, -h1cli, /data/app/~~cOawuiljArydcmFRRV2NnA==/org.hydrogen.h2.hotfix3-SJx_OcxMqNZX17LXSzAdsg==/lib/x86_64/libh1cli.so, -image-route, auto] exit=0 ms=14874
+12-19 16:47:30.042  9546  9569 I HydrogenH2: autorun done tag=auto exit=0 ms=14874

@@ -1,0 +1,410 @@
+{
+  "formula": "equal-weight mean over present buckets: identity=proxy_identity_acc; dialogue=proxy_dialogue_acc; ir=mean(proxy_ir_valid_rate,proxy_ir_intent_acc); code=mean(proxy_code_compile_rate,proxy_code_unit_rate) (compile if unit None); memory=proxy_memory_acc",
+  "selection": "highest proxy_task_composite among completed/early_stopped v5_balanced rows; val_loss only early stop; old 122 rows and image excluded from R3 ranking",
+  "data_version": "v5_balanced",
+  "buckets": {
+    "identity": [
+      {
+        "trial_id": "llm_r3_g0_041",
+        "origin": "initial",
+        "score": 0.9,
+        "composite": 0.205,
+        "status": "completed",
+        "rank_comp": 26
+      },
+      {
+        "trial_id": "llm_r3_g0_002",
+        "origin": "initial",
+        "score": 0.7,
+        "composite": 0.215,
+        "status": "completed",
+        "rank_comp": 16
+      },
+      {
+        "trial_id": "llm_r3_g0_085",
+        "origin": "initial",
+        "score": 0.6,
+        "composite": 0.215,
+        "status": "completed",
+        "rank_comp": 17
+      },
+      {
+        "trial_id": "llm_r3_g0_081",
+        "origin": "initial",
+        "score": 0.6,
+        "composite": 0.205,
+        "status": "completed",
+        "rank_comp": 30
+      },
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.28500000000000003,
+        "status": "completed",
+        "rank_comp": 1
+      }
+    ],
+    "dialogue": [
+      {
+        "trial_id": "llm_r3_g0_083",
+        "origin": "initial",
+        "score": 0.875,
+        "composite": 0.275,
+        "status": "completed",
+        "rank_comp": 2
+      },
+      {
+        "trial_id": "llm_r3_g0_014",
+        "origin": "initial",
+        "score": 0.875,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 3
+      },
+      {
+        "trial_id": "llm_r3_g0_043",
+        "origin": "initial",
+        "score": 0.875,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 4
+      },
+      {
+        "trial_id": "llm_r3_g0_020",
+        "origin": "initial",
+        "score": 0.75,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 6
+      },
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "score": 0.625,
+        "composite": 0.28500000000000003,
+        "status": "completed",
+        "rank_comp": 1
+      }
+    ],
+    "ir": [
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 5
+      },
+      {
+        "trial_id": "llm_r3_g0_000",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 7
+      },
+      {
+        "trial_id": "llm_r3_g0_004",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.16,
+        "status": "completed",
+        "rank_comp": 38
+      },
+      {
+        "trial_id": "llm_r3_g0_091",
+        "origin": "initial",
+        "score": 0.45,
+        "composite": 0.17,
+        "status": "completed",
+        "rank_comp": 36
+      },
+      {
+        "trial_id": "llm_r3_g0_068",
+        "origin": "initial",
+        "score": 0.45,
+        "composite": 0.11000000000000001,
+        "status": "completed",
+        "rank_comp": 51
+      }
+    ],
+    "code": [
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "score": 0.25,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 5
+      },
+      {
+        "trial_id": "llm_r3_g0_006",
+        "origin": "initial",
+        "score": 0.25,
+        "composite": 0.215,
+        "status": "completed",
+        "rank_comp": 15
+      },
+      {
+        "trial_id": "llm_r3_g0_095",
+        "origin": "initial",
+        "score": 0.25,
+        "composite": 0.06999999999999999,
+        "status": "completed",
+        "rank_comp": 79
+      },
+      {
+        "trial_id": "llm_r3_g0_027",
+        "origin": "initial",
+        "score": 0.1875,
+        "composite": 0.057499999999999996,
+        "status": "completed",
+        "rank_comp": 83
+      },
+      {
+        "trial_id": "llm_r3_g0_000",
+        "origin": "initial",
+        "score": 0.125,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 7
+      }
+    ],
+    "memory": [
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.28500000000000003,
+        "status": "completed",
+        "rank_comp": 1
+      },
+      {
+        "trial_id": "llm_r3_g0_083",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.275,
+        "status": "completed",
+        "rank_comp": 2
+      },
+      {
+        "trial_id": "llm_r3_g0_014",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 3
+      },
+      {
+        "trial_id": "llm_r3_g0_043",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 4
+      },
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 5
+      }
+    ]
+  },
+  "best_overall": {
+    "trial_id": "llm_r3_g0_056",
+    "origin": "initial",
+    "task_composite": 0.28500000000000003,
+    "buckets": {
+      "identity": 0.5,
+      "dialogue": 0.625,
+      "ir": 0.3,
+      "code": 0.0,
+      "memory": 0.0
+    },
+    "val_loss": 3.489149592709862,
+    "status": "completed"
+  },
+  "best_initial": {
+    "trial_id": "llm_r3_g0_056",
+    "task_composite": 0.28500000000000003,
+    "buckets": {
+      "identity": 0.5,
+      "dialogue": 0.625,
+      "ir": 0.3,
+      "code": 0.0,
+      "memory": 0.0
+    }
+  },
+  "best_evolved": null,
+  "prereg_anchor": {
+    "trial_id": "llm_r3_g0_000",
+    "task_composite": 0.25,
+    "buckets": {
+      "identity": 0.5,
+      "dialogue": 0.125,
+      "ir": 0.5,
+      "code": 0.125,
+      "memory": 0.0
+    },
+    "rank": 7,
+    "val_loss": 3.2254240617171352
+  },
+  "prereg_weighted_proxy": {
+    "formula": "0.30*IR_score+0.30*Code_score+0.20*Memory_score+0.20*Dialogue (identity excluded; proxy mapping: IR=0.4valid+0.4intent+0.2semantic; Code=0.4compile+0.6unit; Memory=0.5retr+0.5comp; Dialogue=acc)",
+    "leaders_top10": [
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "prereg_proxy": 0.21299999999999997,
+        "task_composite": 0.25
+      },
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "prereg_proxy": 0.197,
+        "task_composite": 0.28500000000000003
+      },
+      {
+        "trial_id": "llm_r3_g0_000",
+        "origin": "initial",
+        "prereg_proxy": 0.1945,
+        "task_composite": 0.25
+      },
+      {
+        "trial_id": "llm_r3_g0_017",
+        "origin": "initial",
+        "prereg_proxy": 0.185,
+        "task_composite": 0.175
+      },
+      {
+        "trial_id": "llm_r3_g0_083",
+        "origin": "initial",
+        "prereg_proxy": 0.17500000000000002,
+        "task_composite": 0.275
+      },
+      {
+        "trial_id": "llm_r3_g0_014",
+        "origin": "initial",
+        "prereg_proxy": 0.17500000000000002,
+        "task_composite": 0.255
+      },
+      {
+        "trial_id": "llm_r3_g0_043",
+        "origin": "initial",
+        "prereg_proxy": 0.17500000000000002,
+        "task_composite": 0.255
+      },
+      {
+        "trial_id": "llm_r3_g0_031",
+        "origin": "initial",
+        "prereg_proxy": 0.152,
+        "task_composite": 0.22749999999999998
+      },
+      {
+        "trial_id": "llm_r3_g0_020",
+        "origin": "initial",
+        "prereg_proxy": 0.15000000000000002,
+        "task_composite": 0.25
+      },
+      {
+        "trial_id": "llm_r3_g0_006",
+        "origin": "initial",
+        "prereg_proxy": 0.14800000000000002,
+        "task_composite": 0.215
+      }
+    ],
+    "best_overall": {
+      "trial_id": "llm_r3_g0_001",
+      "origin": "initial",
+      "prereg_proxy": 0.21299999999999997,
+      "task_composite": 0.25
+    },
+    "best_evolved": null,
+    "anchor_g0_000": {
+      "trial_id": "llm_r3_g0_000",
+      "prereg_proxy": 0.1945,
+      "task_composite": 0.25,
+      "rank": 3
+    }
+  },
+  "ablation_summary": {
+    "no_refiner": {
+      "n": 100,
+      "mean_delta": -0.01146666666666667,
+      "median_delta": 0.0,
+      "n_positive": 37,
+      "n_zero": 17,
+      "n_negative": 46
+    },
+    "random_routing": {
+      "n": 100,
+      "mean_delta": -0.00946666666666667,
+      "median_delta": 0.0,
+      "n_positive": 38,
+      "n_zero": 20,
+      "n_negative": 42
+    },
+    "no_rag": {
+      "n": 100,
+      "mean_delta": 0.10128333333333334,
+      "median_delta": 0.1,
+      "n_positive": 78,
+      "n_zero": 8,
+      "n_negative": 14
+    }
+  },
+  "best_overall_final": {
+    "trial_id": "llm_r3_g0_056",
+    "task_composite": 0.28500000000000003,
+    "buckets": {
+      "identity": 0.5,
+      "dialogue": 0.625,
+      "ir": 0.3,
+      "code": 0.0,
+      "memory": 0.0
+    },
+    "val_loss": 3.489149592709862,
+    "ckpt": {
+      "path": "/ship-ai/Hydrogen/h2-hotfixed3/results/trials/worker_out/llm_r3_g0_056/best.pt",
+      "bytes": 85883717,
+      "sha256": "fd63099339aec53fe1e84ebfbe61a90edc6acb8efb91b49d75e59b56cb8c0a87"
+    },
+    "origin": "initial",
+    "parents": null
+  },
+  "trial_best_vs_prereg": {
+    "prereg_balanced_reference": "h3 s2 configs_h3_*_s2.json: task_target_frac {identity .14, dialogue .11, ir .27, code .275, memory .125, long .08}, identity_short_only=true, epoch_size 14000, steps 1600 bs16xga2 (after s1 1200 steps IR/code), lr 8e-4, min_lr 5e-5, warmup 100, wd .1, refiner T4/n8/content tau1 ent/bal .01 alpha .1, k3/600, seed 20261225. Trial anchor llm_r3_g0_000 = same hyperparams/sampling adapted to trial budget (600 micro steps b8/g4 = 150 opt steps, no init_from).",
+    "anchor_trial": {
+      "trial_id": "llm_r3_g0_000",
+      "task_composite": 0.25,
+      "buckets": {
+        "identity": 0.5,
+        "dialogue": 0.125,
+        "ir": 0.5,
+        "code": 0.125,
+        "memory": 0.0
+      },
+      "rank": 7,
+      "val_loss": 3.2254240617171352
+    },
+    "trial_best": {
+      "trial_id": "llm_r3_g0_056",
+      "origin": "initial",
+      "task_composite": 0.28500000000000003,
+      "buckets": {
+        "identity": 0.5,
+        "dialogue": 0.625,
+        "ir": 0.3,
+        "code": 0.0,
+        "memory": 0.0
+      },
+      "val_loss": 3.489149592709862,
+      "status": "completed"
+    },
+    "comparison": "different budget from pre-reg final (trial 150 opt steps vs pre-reg 2-stage 800+600 opt steps); if trial-best differs materially from pre-reg (e.g. no refiner/random routing), llm retrains a Balanced-TrialBest; otherwise pre-reg is released. Documented in README r3."
+  }
+}

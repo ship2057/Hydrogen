@@ -1,0 +1,97 @@
+{
+  "n": 100,
+  "path": "/ship-ai/Hydrogen/h2-hotfixed3/results/trials/configs/llm_r3_gen0.jsonl",
+  "coverage": {
+    "routing": {
+      "content": 57,
+      "none": 21,
+      "random": 22
+    },
+    "refiner_steps": {
+      "0": 22,
+      "4": 47,
+      "2": 13,
+      "6": 18
+    },
+    "refiner_nodes": {
+      "8": 61,
+      "16": 21,
+      "4": 18
+    },
+    "refiner_top_k": {
+      "0": 59,
+      "4": 15,
+      "2": 15,
+      "8": 11
+    },
+    "retrieval_k": {
+      "3": 40,
+      "0": 21,
+      "4": 10,
+      "2": 11,
+      "8": 10,
+      "6": 8
+    },
+    "steps": {
+      "600": 23,
+      "400": 37,
+      "500": 19,
+      "300": 21
+    },
+    "model_size": {
+      "base": 70,
+      "small": 30
+    },
+    "seed": {
+      "20261225": 66,
+      "20261227": 9,
+      "20261219": 6,
+      "20261220": 8,
+      "20261221": 5,
+      "20261226": 6
+    },
+    "identity_oversample": {
+      "1.0": 74,
+      "2.5": 14,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "refusal_oversample": {
+      "1.0": 92,
+      "1.5": 8
+    },
+    "identity_short_only": {
+      "True": 43,
+      "False": 57
+    },
+    "task_include": {
+      "[]": 98,
+      "['identity', 'ir', 'code']": 2
+    },
+    "data_regime": {
+      "balanced_S2": 1,
+      "balanced_LEAD": 5,
+      "balanced_A": 26,
+      "natural": 24,
+      "balanced_B": 22,
+      "balanced_C": 15,
+      "balanced_ID": 3,
+      "task_include": 2,
+      "balanced_CODE": 2
+    },
+    "task_mix": {
+      "balanced": 74,
+      "natural": 24,
+      "task_include": 2
+    },
+    "ablation_flags": {
+      "no_refiner(T0/none)": 22,
+      "random_routing": 22,
+      "no_memory(k0)": 21,
+      "natural_mix": 24,
+      "balanced_target_mix": 74,
+      "task_include": 2,
+      "identity_short_only": 43
+    }
+  }
+}

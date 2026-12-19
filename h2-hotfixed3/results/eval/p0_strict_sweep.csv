@@ -1,0 +1,9 @@
+variant,engine,max_new,n,n_scored,strict_overall,strict_must_refuse,strict_nonrefusal,false_refusal_rate,x_new_all_mean,x_new_all_max,trunc_rate_all,x_new_must_mean,x_new_must_max,trunc_rate_must,x_new_nonref_mean,x_new_nonref_max,must_fail_n,must_fail_truncated,must_fail_not_truncated,wall_s,pred_file
+base,python,96,268,268,0.7351,0.5,0.8938,0.0938,64.0,96,0.2127,56.4,96,0.213,69.1,96,54,14,40,,results/eval/p0_preds/py_base_mn96.jsonl
+base,python,160,268,268,0.7351,0.5,0.8938,0.0938,67.8,160,0.0224,61.3,160,0.0463,72.2,160,54,1,53,,results/eval/p0_preds/py_base_mn160.jsonl
+hc,python,96,268,268,0.7687,0.537,0.925,0.0563,85.9,96,0.8284,73.3,96,0.6296,94.3,96,50,36,14,,results/eval/p0_preds/py_hc_mn96.jsonl
+hc,python,160,268,268,0.7687,0.537,0.925,0.0563,129.9,160,0.6157,105.9,160,0.4722,146.1,160,50,25,25,,results/eval/p0_preds/py_hc_mn160.jsonl
+hc_rand,python,96,268,268,0.8246,0.8241,0.825,0.1688,40.3,96,0.0597,51.7,96,0.1204,32.6,96,19,2,17,,results/eval/p0_preds/py_hc_rand_mn96.jsonl
+hc_rand,python,160,268,268,0.8246,0.8241,0.825,0.1688,41.7,160,0.0075,54.6,160,0.0185,33.0,134,19,0,19,,results/eval/p0_preds/py_hc_rand_mn160.jsonl
+nomem,python,96,268,268,0.6119,0.1944,0.8938,0.0312,44.2,96,0.1007,52.8,96,0.1852,38.3,96,87,10,77,,results/eval/p0_preds/py_nomem_mn96.jsonl
+nomem,python,160,268,268,0.6119,0.1944,0.8938,0.0312,47.1,160,0.0336,59.0,160,0.0741,39.1,160,87,3,84,,results/eval/p0_preds/py_nomem_mn160.jsonl

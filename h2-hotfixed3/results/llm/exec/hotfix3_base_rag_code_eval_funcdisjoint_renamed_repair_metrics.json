@@ -1,0 +1,316 @@
+{
+  "raw": {
+    "n": 150,
+    "compile": 35,
+    "tested": 33,
+    "test_pass": 0,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 35,
+        "tested": 33,
+        "pass": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-count_digits-t0-rn",
+        "err": "call ['']: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t1-rn",
+        "err": "call ['']: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t4-rn",
+        "err": "wrong args=[''] got='' exp=0"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t1-rn",
+        "err": "call [0]: NameError: name 'xstotal' is not defined"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t0-rn",
+        "err": "wrong args=['the quick brown fox', 3] got=None exp=2"
+      },
+      {
+        "id": "ce-fd-reverse_int-t1-rn",
+        "err": "wrong args=[0] got='' exp=0"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t1-rn",
+        "err": "call ['']: NameError: name 'i' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t0-rn",
+        "err": "wrong args=[[]] got=-1 exp=0"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t1-rn",
+        "err": "wrong args=[[5]] got=5 exp=10"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t3-rn",
+        "err": "wrong args=[[]] got=None exp=0"
+      },
+      {
+        "id": "ce-fd-count_divisible-t1-rn",
+        "err": "wrong args=[[1, 2, 3, 4, 5, 6], 2] got=6 exp=3"
+      },
+      {
+        "id": "ce-fd-clamp01-t1-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-any_true-t1-rn",
+        "err": "wrong args=[False, False] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-all_positive-t0-rn",
+        "err": "wrong args=[[1, 0, 3]] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-all_positive-t1-rn",
+        "err": "wrong args=[[1, 2, 3]] got=False exp=True"
+      },
+      {
+        "id": "ce-fd-any_negative-t0-rn",
+        "err": "call [[]]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-any_negative-t1-rn",
+        "err": "wrong args=[[]] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t0-rn",
+        "err": "wrong args=[[]] got=None exp=-1"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t1-rn",
+        "err": "wrong args=[[]] got=None exp=-1"
+      },
+      {
+        "id": "ce-fd-count_substring-t1-rn",
+        "err": "call ['banana', 'an']: NameError: name 'a' is not defined"
+      },
+      {
+        "id": "ce-fd-remove_spaces-t1-rn",
+        "err": "call ['']: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-flatten_pairs-t1-rn",
+        "err": "wrong args=[[]] got=None exp=[]"
+      },
+      {
+        "id": "ce-fd-mirror_list-t1-rn",
+        "err": "call [[]]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-first_digit_pos-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t0-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t1-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t2-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-fd-count_pairs_sum-t0-rn",
+        "err": "wrong args=[[1, 5, 7, -1], 6] got=12 exp=2"
+      },
+      {
+        "id": "ce-fd-count_pairs_sum-t1-rn",
+        "err": "wrong args=[[1, 5, 7, -1], 6] got=1 exp=2"
+      },
+      {
+        "id": "ce-fd-triple-t1-rn",
+        "err": "call [0]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-triple-t4-rn",
+        "err": "wrong args=[3] got=3 exp=9"
+      },
+      {
+        "id": "ce-fd-min_or_zero-t1-rn",
+        "err": "call [5]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-is_negative-t1-rn",
+        "err": "wrong args=[0] got=True exp=False"
+      }
+    ],
+    "compile_rate": 0.23333333333333334,
+    "test_pass_rate": 0.0,
+    "pass_all_rate": 0.0
+  },
+  "repaired": {
+    "n": 150,
+    "compile": 36,
+    "tested": 34,
+    "test_pass": 0,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 150,
+        "compile": 36,
+        "tested": 34,
+        "pass": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-fd-count_digits-t0-rn",
+        "err": "call ['']: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t1-rn",
+        "err": "call ['']: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-count_digits-t4-rn",
+        "err": "wrong args=[''] got='' exp=0"
+      },
+      {
+        "id": "ce-fd-sum_odd_digits-t1-rn",
+        "err": "call [0]: NameError: name 'xstotal' is not defined"
+      },
+      {
+        "id": "ce-fd-words_longer_than-t0-rn",
+        "err": "wrong args=['the quick brown fox', 3] got=None exp=2"
+      },
+      {
+        "id": "ce-fd-reverse_int-t1-rn",
+        "err": "wrong args=[0] got='' exp=0"
+      },
+      {
+        "id": "ce-fd-swap_first_last-t1-rn",
+        "err": "call ['']: NameError: name 'i' is not defined"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t0-rn",
+        "err": "wrong args=[[]] got=-1 exp=0"
+      },
+      {
+        "id": "ce-fd-sum_first_last-t1-rn",
+        "err": "wrong args=[[5]] got=5 exp=10"
+      },
+      {
+        "id": "ce-fd-max_adjacent_sum-t3-rn",
+        "err": "wrong args=[[]] got=None exp=0"
+      },
+      {
+        "id": "ce-fd-count_divisible-t1-rn",
+        "err": "wrong args=[[1, 2, 3, 4, 5, 6], 2] got=6 exp=3"
+      },
+      {
+        "id": "ce-fd-clamp01-t1-rn",
+        "err": "call [-1]: NameError: name 'lo' is not defined"
+      },
+      {
+        "id": "ce-fd-any_true-t1-rn",
+        "err": "wrong args=[False, False] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-all_positive-t0-rn",
+        "err": "wrong args=[[1, 0, 3]] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-all_positive-t1-rn",
+        "err": "wrong args=[[1, 2, 3]] got=False exp=True"
+      },
+      {
+        "id": "ce-fd-any_negative-t0-rn",
+        "err": "call [[]]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-any_negative-t1-rn",
+        "err": "wrong args=[[]] got=True exp=False"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t0-rn",
+        "err": "wrong args=[[]] got=None exp=-1"
+      },
+      {
+        "id": "ce-fd-find_first_negative-t1-rn",
+        "err": "wrong args=[[]] got=None exp=-1"
+      },
+      {
+        "id": "ce-fd-count_substring-t1-rn",
+        "err": "call ['banana', 'an']: NameError: name 'a' is not defined"
+      },
+      {
+        "id": "ce-fd-remove_spaces-t1-rn",
+        "err": "call ['']: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-flatten_pairs-t1-rn",
+        "err": "wrong args=[[]] got=None exp=[]"
+      },
+      {
+        "id": "ce-fd-mirror_list-t1-rn",
+        "err": "call [[]]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-first_digit_pos-t1-rn",
+        "err": "call ['']: NameError: name 'xs' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t0-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t1-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-fd-last_index_of-t2-rn",
+        "err": "call [[1, 2, 1], 1]: NameError: name 't' is not defined"
+      },
+      {
+        "id": "ce-fd-count_pairs_sum-t0-rn",
+        "err": "wrong args=[[1, 5, 7, -1], 6] got=12 exp=2"
+      },
+      {
+        "id": "ce-fd-count_pairs_sum-t1-rn",
+        "err": "wrong args=[[1, 5, 7, -1], 6] got=1 exp=2"
+      },
+      {
+        "id": "ce-fd-triple-t0-rn",
+        "err": "wrong args=[0] got=None exp=0"
+      },
+      {
+        "id": "ce-fd-triple-t1-rn",
+        "err": "call [0]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-triple-t4-rn",
+        "err": "wrong args=[3] got=3 exp=9"
+      },
+      {
+        "id": "ce-fd-min_or_zero-t1-rn",
+        "err": "call [5]: NameError: name 'out' is not defined"
+      },
+      {
+        "id": "ce-fd-is_negative-t1-rn",
+        "err": "wrong args=[0] got=True exp=False"
+      }
+    ],
+    "compile_rate": 0.24,
+    "test_pass_rate": 0.0,
+    "pass_all_rate": 0.0
+  },
+  "kinds": {
+    "prepend_signature+trim": 34,
+    "none": 90,
+    "prepend_signature": 26
+  },
+  "rows": 150
+}

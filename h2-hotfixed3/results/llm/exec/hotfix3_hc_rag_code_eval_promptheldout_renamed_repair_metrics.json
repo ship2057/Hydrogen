@@ -1,0 +1,265 @@
+{
+  "raw": {
+    "n": 200,
+    "compile": 89,
+    "tested": 83,
+    "test_pass": 56,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 89,
+        "tested": 83,
+        "pass": 56
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-ph-mul-t0-rn",
+        "err": "wrong args=[12, 9] got=21 exp=108"
+      },
+      {
+        "id": "ce-ph-mul-t1-rn",
+        "err": "wrong args=[12, 9] got=21 exp=108"
+      },
+      {
+        "id": "ce-ph-sum_list-t1-rn",
+        "err": "call [[9, 7, 6, 6]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-reverse_str-t1-rn",
+        "err": "call ['yzaQ']: TypeError: can't multiply sequence by non-int of type 'str'"
+      },
+      {
+        "id": "ce-ph-palindrome-t0-rn",
+        "err": "call ['zacayaz']: NameError: name 'c' is not defined"
+      },
+      {
+        "id": "ce-ph-fact-t1-rn",
+        "err": "call [7]: UnboundLocalError: cannot access local variable 'i' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-fib-t1-rn",
+        "err": "wrong args=[2] got=(0, 1, 0, 1) exp=1"
+      },
+      {
+        "id": "ce-ph-count_odd-t3-rn",
+        "err": "call [[-1]]: AttributeError: 'list' object attribute 'count' is read-only"
+      },
+      {
+        "id": "ce-ph-min_list-t1-rn",
+        "err": "call [[-8, -8]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-abs_sum-t0-rn",
+        "err": "wrong args=[[12, 7, 3]] got=202 exp=22"
+      },
+      {
+        "id": "ce-ph-abs_sum-t1-rn",
+        "err": "wrong args=[[20, 13, 6, -5]] got=34 exp=44"
+      },
+      {
+        "id": "ce-ph-sum_squares-t1-rn",
+        "err": "wrong args=[[-4, 6, -10, -2]] got=-10 exp=156"
+      },
+      {
+        "id": "ce-ph-product_list-t1-rn",
+        "err": "call [[6, 6, 12, 15]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-sum_even-t0-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=604 exp=20"
+      },
+      {
+        "id": "ce-ph-sum_even-t1-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=604 exp=20"
+      },
+      {
+        "id": "ce-ph-max_of_three-t0-rn",
+        "err": "wrong args=[0, -3, 1] got=-3 exp=1"
+      },
+      {
+        "id": "ce-ph-digit_sum-t0-rn",
+        "err": "wrong args=[842] got=True exp=14"
+      },
+      {
+        "id": "ce-ph-digit_sum-t1-rn",
+        "err": "wrong args=[842] got=84 exp=14"
+      },
+      {
+        "id": "ce-ph-is_prime-t1-rn",
+        "err": "wrong args=[670] got=True exp=False"
+      },
+      {
+        "id": "ce-ph-index_of-t0-rn",
+        "err": "wrong args=[[-6, 18], 13] got=13 exp=-1"
+      },
+      {
+        "id": "ce-ph-index_of-t1-rn",
+        "err": "call [[-6, 18], 13]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-remove_dups-t1-rn",
+        "err": "call [[18, 6, -6, 6, 3, -2]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-second_largest-t0-rn",
+        "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'vals' is not defined"
+      },
+      {
+        "id": "ce-ph-second_largest-t1-rn",
+        "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'vals' is not defined"
+      },
+      {
+        "id": "ce-ph-is_sorted-t1-rn",
+        "err": "call [[8, 13, 0, -5]]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-ph-sum_positive-t1-rn",
+        "err": "call [[12, -8, -10, 4, -10]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-first_word-t0-rn",
+        "err": "call ['baax yx']: NameError: name 'words' is not defined"
+      }
+    ],
+    "compile_rate": 0.445,
+    "test_pass_rate": 0.6746987951807228,
+    "pass_all_rate": 0.28
+  },
+  "repaired": {
+    "n": 200,
+    "compile": 89,
+    "tested": 83,
+    "test_pass": 56,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 89,
+        "tested": 83,
+        "pass": 56
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-ph-mul-t0-rn",
+        "err": "wrong args=[12, 9] got=21 exp=108"
+      },
+      {
+        "id": "ce-ph-mul-t1-rn",
+        "err": "wrong args=[12, 9] got=21 exp=108"
+      },
+      {
+        "id": "ce-ph-sum_list-t1-rn",
+        "err": "call [[9, 7, 6, 6]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-reverse_str-t1-rn",
+        "err": "call ['yzaQ']: TypeError: can't multiply sequence by non-int of type 'str'"
+      },
+      {
+        "id": "ce-ph-palindrome-t0-rn",
+        "err": "call ['zacayaz']: NameError: name 'c' is not defined"
+      },
+      {
+        "id": "ce-ph-fact-t1-rn",
+        "err": "call [7]: UnboundLocalError: cannot access local variable 'i' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-fib-t1-rn",
+        "err": "wrong args=[2] got=(0, 1, 0, 1) exp=1"
+      },
+      {
+        "id": "ce-ph-count_odd-t3-rn",
+        "err": "call [[-1]]: AttributeError: 'list' object attribute 'count' is read-only"
+      },
+      {
+        "id": "ce-ph-min_list-t1-rn",
+        "err": "call [[-8, -8]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-abs_sum-t0-rn",
+        "err": "wrong args=[[12, 7, 3]] got=202 exp=22"
+      },
+      {
+        "id": "ce-ph-abs_sum-t1-rn",
+        "err": "wrong args=[[20, 13, 6, -5]] got=34 exp=44"
+      },
+      {
+        "id": "ce-ph-sum_squares-t1-rn",
+        "err": "wrong args=[[-4, 6, -10, -2]] got=-10 exp=156"
+      },
+      {
+        "id": "ce-ph-product_list-t1-rn",
+        "err": "call [[6, 6, 12, 15]]: UnboundLocalError: cannot access local variable 'x' where it is not associated with a value"
+      },
+      {
+        "id": "ce-ph-sum_even-t0-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=604 exp=20"
+      },
+      {
+        "id": "ce-ph-sum_even-t1-rn",
+        "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=604 exp=20"
+      },
+      {
+        "id": "ce-ph-max_of_three-t0-rn",
+        "err": "wrong args=[0, -3, 1] got=-3 exp=1"
+      },
+      {
+        "id": "ce-ph-digit_sum-t0-rn",
+        "err": "wrong args=[842] got=True exp=14"
+      },
+      {
+        "id": "ce-ph-digit_sum-t1-rn",
+        "err": "wrong args=[842] got=84 exp=14"
+      },
+      {
+        "id": "ce-ph-is_prime-t1-rn",
+        "err": "wrong args=[670] got=True exp=False"
+      },
+      {
+        "id": "ce-ph-index_of-t0-rn",
+        "err": "wrong args=[[-6, 18], 13] got=13 exp=-1"
+      },
+      {
+        "id": "ce-ph-index_of-t1-rn",
+        "err": "call [[-6, 18], 13]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-remove_dups-t1-rn",
+        "err": "call [[18, 6, -6, 6, 3, -2]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-second_largest-t0-rn",
+        "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'vals' is not defined"
+      },
+      {
+        "id": "ce-ph-second_largest-t1-rn",
+        "err": "call [[13, -16, 4, -2, 16]]: NameError: name 'vals' is not defined"
+      },
+      {
+        "id": "ce-ph-is_sorted-t1-rn",
+        "err": "call [[8, 13, 0, -5]]: NameError: name 's' is not defined"
+      },
+      {
+        "id": "ce-ph-sum_positive-t1-rn",
+        "err": "call [[12, -8, -10, 4, -10]]: NameError: name 'x' is not defined"
+      },
+      {
+        "id": "ce-ph-first_word-t0-rn",
+        "err": "call ['baax yx']: NameError: name 'words' is not defined"
+      }
+    ],
+    "compile_rate": 0.445,
+    "test_pass_rate": 0.6746987951807228,
+    "pass_all_rate": 0.28
+  },
+  "kinds": {
+    "prepend_signature": 62,
+    "none": 100,
+    "prepend_signature+trim": 36,
+    "rename+trim": 2
+  },
+  "rows": 200
+}

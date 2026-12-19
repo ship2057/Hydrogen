@@ -1,0 +1,329 @@
+{
+  "n_total": 222,
+  "n_old_llm": 108,
+  "n_new_llm": 100,
+  "n_new_ranked": 100,
+  "n_image": 14,
+  "statuses": {
+    "completed": 211,
+    "early_stopped": 11
+  },
+  "composite_recompute_maxdiff": 0.0,
+  "best_r3": {
+    "trial_id": "llm_r3_g0_056",
+    "origin": "initial",
+    "task_composite": 0.28500000000000003,
+    "buckets": {
+      "identity": 0.5,
+      "dialogue": 0.625,
+      "ir": 0.3,
+      "code": 0.0,
+      "memory": 0.0
+    },
+    "val_loss": 3.489149592709862,
+    "status": "completed"
+  },
+  "best_by_bucket": {
+    "identity": [
+      {
+        "trial_id": "llm_r3_g0_041",
+        "origin": "initial",
+        "score": 0.9,
+        "composite": 0.205,
+        "status": "completed",
+        "rank_comp": 26
+      },
+      {
+        "trial_id": "llm_r3_g0_002",
+        "origin": "initial",
+        "score": 0.7,
+        "composite": 0.215,
+        "status": "completed",
+        "rank_comp": 16
+      },
+      {
+        "trial_id": "llm_r3_g0_085",
+        "origin": "initial",
+        "score": 0.6,
+        "composite": 0.215,
+        "status": "completed",
+        "rank_comp": 17
+      },
+      {
+        "trial_id": "llm_r3_g0_081",
+        "origin": "initial",
+        "score": 0.6,
+        "composite": 0.205,
+        "status": "completed",
+        "rank_comp": 30
+      },
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.28500000000000003,
+        "status": "completed",
+        "rank_comp": 1
+      }
+    ],
+    "dialogue": [
+      {
+        "trial_id": "llm_r3_g0_083",
+        "origin": "initial",
+        "score": 0.875,
+        "composite": 0.275,
+        "status": "completed",
+        "rank_comp": 2
+      },
+      {
+        "trial_id": "llm_r3_g0_014",
+        "origin": "initial",
+        "score": 0.875,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 3
+      },
+      {
+        "trial_id": "llm_r3_g0_043",
+        "origin": "initial",
+        "score": 0.875,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 4
+      },
+      {
+        "trial_id": "llm_r3_g0_020",
+        "origin": "initial",
+        "score": 0.75,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 6
+      },
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "score": 0.625,
+        "composite": 0.28500000000000003,
+        "status": "completed",
+        "rank_comp": 1
+      }
+    ],
+    "ir": [
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 5
+      },
+      {
+        "trial_id": "llm_r3_g0_000",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 7
+      },
+      {
+        "trial_id": "llm_r3_g0_004",
+        "origin": "initial",
+        "score": 0.5,
+        "composite": 0.16,
+        "status": "completed",
+        "rank_comp": 38
+      },
+      {
+        "trial_id": "llm_r3_g0_091",
+        "origin": "initial",
+        "score": 0.45,
+        "composite": 0.17,
+        "status": "completed",
+        "rank_comp": 36
+      },
+      {
+        "trial_id": "llm_r3_g0_068",
+        "origin": "initial",
+        "score": 0.45,
+        "composite": 0.11000000000000001,
+        "status": "completed",
+        "rank_comp": 51
+      }
+    ],
+    "code": [
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "score": 0.25,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 5
+      },
+      {
+        "trial_id": "llm_r3_g0_006",
+        "origin": "initial",
+        "score": 0.25,
+        "composite": 0.215,
+        "status": "completed",
+        "rank_comp": 15
+      },
+      {
+        "trial_id": "llm_r3_g0_095",
+        "origin": "initial",
+        "score": 0.25,
+        "composite": 0.06999999999999999,
+        "status": "completed",
+        "rank_comp": 79
+      },
+      {
+        "trial_id": "llm_r3_g0_027",
+        "origin": "initial",
+        "score": 0.1875,
+        "composite": 0.057499999999999996,
+        "status": "completed",
+        "rank_comp": 83
+      },
+      {
+        "trial_id": "llm_r3_g0_000",
+        "origin": "initial",
+        "score": 0.125,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 7
+      }
+    ],
+    "memory": [
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.28500000000000003,
+        "status": "completed",
+        "rank_comp": 1
+      },
+      {
+        "trial_id": "llm_r3_g0_083",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.275,
+        "status": "completed",
+        "rank_comp": 2
+      },
+      {
+        "trial_id": "llm_r3_g0_014",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 3
+      },
+      {
+        "trial_id": "llm_r3_g0_043",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.255,
+        "status": "completed",
+        "rank_comp": 4
+      },
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "score": 0.0,
+        "composite": 0.25,
+        "status": "completed",
+        "rank_comp": 5
+      }
+    ]
+  },
+  "prereg_weighted_proxy": {
+    "formula": "0.30*IR_score+0.30*Code_score+0.20*Memory_score+0.20*Dialogue (identity excluded; proxy mapping: IR=0.4valid+0.4intent+0.2semantic; Code=0.4compile+0.6unit; Memory=0.5retr+0.5comp; Dialogue=acc)",
+    "leaders_top10": [
+      {
+        "trial_id": "llm_r3_g0_001",
+        "origin": "initial",
+        "prereg_proxy": 0.21299999999999997,
+        "task_composite": 0.25
+      },
+      {
+        "trial_id": "llm_r3_g0_056",
+        "origin": "initial",
+        "prereg_proxy": 0.197,
+        "task_composite": 0.28500000000000003
+      },
+      {
+        "trial_id": "llm_r3_g0_000",
+        "origin": "initial",
+        "prereg_proxy": 0.1945,
+        "task_composite": 0.25
+      },
+      {
+        "trial_id": "llm_r3_g0_017",
+        "origin": "initial",
+        "prereg_proxy": 0.185,
+        "task_composite": 0.175
+      },
+      {
+        "trial_id": "llm_r3_g0_083",
+        "origin": "initial",
+        "prereg_proxy": 0.17500000000000002,
+        "task_composite": 0.275
+      },
+      {
+        "trial_id": "llm_r3_g0_014",
+        "origin": "initial",
+        "prereg_proxy": 0.17500000000000002,
+        "task_composite": 0.255
+      },
+      {
+        "trial_id": "llm_r3_g0_043",
+        "origin": "initial",
+        "prereg_proxy": 0.17500000000000002,
+        "task_composite": 0.255
+      },
+      {
+        "trial_id": "llm_r3_g0_031",
+        "origin": "initial",
+        "prereg_proxy": 0.152,
+        "task_composite": 0.22749999999999998
+      },
+      {
+        "trial_id": "llm_r3_g0_020",
+        "origin": "initial",
+        "prereg_proxy": 0.15000000000000002,
+        "task_composite": 0.25
+      },
+      {
+        "trial_id": "llm_r3_g0_006",
+        "origin": "initial",
+        "prereg_proxy": 0.14800000000000002,
+        "task_composite": 0.215
+      }
+    ],
+    "best_overall": {
+      "trial_id": "llm_r3_g0_001",
+      "origin": "initial",
+      "prereg_proxy": 0.21299999999999997,
+      "task_composite": 0.25
+    },
+    "best_evolved": null,
+    "anchor_g0_000": {
+      "trial_id": "llm_r3_g0_000",
+      "prereg_proxy": 0.1945,
+      "task_composite": 0.25,
+      "rank": 3
+    }
+  },
+  "old_best_by_val_loss": {
+    "trial_id": "llm_g2_cro_0120",
+    "val_loss": 5.070276572731031
+  },
+  "image_baseline": {
+    "trial_id": "baseline_h2_r2",
+    "psnr": 18.21073228333465,
+    "ssim": 0.6858195243279139
+  },
+  "image_best_trial": {
+    "trial_id": "img_t04_T0",
+    "psnr": 15.18653568669497
+  }
+}

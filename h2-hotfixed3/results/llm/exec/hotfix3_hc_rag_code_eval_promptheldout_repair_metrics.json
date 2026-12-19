@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "n": 200,
+    "compile": 198,
+    "tested": 197,
+    "test_pass": 197,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 198,
+        "tested": 197,
+        "pass": 197
+      }
+    },
+    "errors": [],
+    "compile_rate": 0.99,
+    "test_pass_rate": 1.0,
+    "pass_all_rate": 0.985
+  },
+  "repaired": {
+    "n": 200,
+    "compile": 198,
+    "tested": 196,
+    "test_pass": 195,
+    "no_test": 0,
+    "by_kind": {
+      "function": {
+        "n": 200,
+        "compile": 198,
+        "tested": 196,
+        "pass": 195
+      }
+    },
+    "errors": [
+      {
+        "id": "ce-ph-count_char-t1",
+        "err": "wrong args=['az', 'x'] got=None exp=0"
+      }
+    ],
+    "compile_rate": 0.99,
+    "test_pass_rate": 0.9948979591836735,
+    "pass_all_rate": 0.975
+  },
+  "kinds": {
+    "none": 197,
+    "rename": 2,
+    "rename+trim": 1
+  },
+  "rows": 200
+}

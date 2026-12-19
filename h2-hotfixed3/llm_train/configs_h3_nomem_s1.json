@@ -1,0 +1,43 @@
+{
+  "tag": "h3_nomem_s1",
+  "data_dir": "data_raw",
+  "tokenizer": "tokenizer_hotfix3.json",
+  "steps": 1200,
+  "batch_size": 16,
+  "grad_accum": 2,
+  "lr": 0.001,
+  "min_lr": 0.0002,
+  "warmup": 150,
+  "weight_decay": 0.1,
+  "grad_clip": 1,
+  "eval_every": 300,
+  "log_every": 100,
+  "early_stop": 0,
+  "retrieval_k": 0,
+  "retrieval_chars": 600,
+  "max_seq": 1024,
+  "task_include": [
+    "ir",
+    "code"
+  ],
+  "task_target_frac": {
+    "ir": 0.5,
+    "code": 0.5
+  },
+  "epoch_size": 8000,
+  "identity_short_only": false,
+  "init_from": "",
+  "identity_oversample": 1,
+  "refusal_oversample": 1,
+  "proxy_eval": false,
+  "seed": 20261225,
+  "dtype": "bf16",
+  "use_refiner": false,
+  "refiner_steps": 0,
+  "refiner_nodes": 8,
+  "refiner_dim": 64,
+  "routing": "content",
+  "entropy_lambda": 0.01,
+  "balance_lambda": 0.01,
+  "alpha_init": 0.1
+}

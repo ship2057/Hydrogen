@@ -1,0 +1,100 @@
+[
+  {
+    "tag": "hotfix3_base_rag",
+    "kind": "code",
+    "set": "code_eval_promptheldout",
+    "n": 200,
+    "kinds": {
+      "none": 198,
+      "rename": 2
+    },
+    "raw_compile_rate": 1.0,
+    "raw_tested": 200,
+    "raw_test_pass": 0.985,
+    "raw_pass_all": 0.985,
+    "rep_compile_rate": 1.0,
+    "rep_tested": 198,
+    "rep_test_pass": 0.9848484848484849,
+    "rep_pass_all": 0.975
+  },
+  {
+    "tag": "hotfix3_base_rag",
+    "kind": "code",
+    "set": "code_eval_funcdisjoint",
+    "n": 150,
+    "kinds": {
+      "prepend_signature+trim": 2,
+      "rename": 137,
+      "rename+trim": 10,
+      "none": 1
+    },
+    "raw_compile_rate": 0.94,
+    "raw_tested": 0,
+    "raw_test_pass": null,
+    "raw_pass_all": 0.0,
+    "rep_compile_rate": 0.94,
+    "rep_tested": 137,
+    "rep_test_pass": 0.06569343065693431,
+    "rep_pass_all": 0.06
+  },
+  {
+    "tag": "hotfix3_base_rag",
+    "kind": "code",
+    "set": "code_eval_promptheldout_renamed",
+    "n": 200,
+    "kinds": {
+      "prepend_signature+trim": 47,
+      "prepend_signature": 51,
+      "none": 100,
+      "rename+trim": 2
+    },
+    "raw_compile_rate": 0.27,
+    "raw_tested": 52,
+    "raw_test_pass": 0.6538461538461539,
+    "raw_pass_all": 0.17,
+    "rep_compile_rate": 0.28,
+    "rep_tested": 54,
+    "rep_test_pass": 0.6296296296296297,
+    "rep_pass_all": 0.17
+  },
+  {
+    "tag": "hotfix3_base_rag",
+    "kind": "code",
+    "set": "code_eval_funcdisjoint_renamed",
+    "n": 150,
+    "kinds": {
+      "prepend_signature+trim": 34,
+      "none": 90,
+      "prepend_signature": 26
+    },
+    "raw_compile_rate": 0.23333333333333334,
+    "raw_tested": 33,
+    "raw_test_pass": 0.0,
+    "raw_pass_all": 0.0,
+    "rep_compile_rate": 0.24,
+    "rep_tested": 34,
+    "rep_test_pass": 0.0,
+    "rep_pass_all": 0.0
+  },
+  {
+    "tag": "hotfix3_base_rag",
+    "kind": "ir",
+    "set": "ir_eval",
+    "n": 179,
+    "balanced_tag": "hotfix3_base_rag",
+    "fallback_tag": "h2_hc_plain_ir",
+    "balanced_valid": 0.994413407821229,
+    "balanced_intent": 0.9497206703910615,
+    "balanced_field": 0.29608938547486036,
+    "fallback_valid": 0.9217877094972067,
+    "fallback_intent": 0.659217877094972,
+    "fallback_field": 0.26256983240223464,
+    "fallback_triggered": false,
+    "routed_valid": 0.994413407821229,
+    "routed_intent": 0.9497206703910615,
+    "thresholds": {
+      "valid": 0.92,
+      "intent": 0.65
+    }
+  }
+]
