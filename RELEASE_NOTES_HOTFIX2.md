@@ -37,4 +37,6 @@
 
 ## Publish status
 
-- main/tag pushed; **GitHub Release/Prerelease NOT created** (no gh/GITHUB_TOKEN/HTTPS credentials; unauthenticated POST 401). APK (sha `fd6d7ffa…`, 106,440,105 B) **not uploaded**; maintainer must create Pre-release in GitHub web and upload APK, or provide token to retry.
+- **main pushed:** commit `9613e8e83bbf378299b2af35e57ee75c1af0e55ea810a327ba802e41700e5fe4` (`feat: Hydrogen H2-hotfixed2 experimental dual-release...`); **tag pushed:** `v0.2.2-h2-hotfixed2` → `9613e8e` (verified with `git ls-remote`).
+- **GitHub Release/Prerelease NOT created:** no `gh`, no `GH_TOKEN`/`GITHUB_TOKEN`, no HTTPS credentials. Unauthenticated `POST /repos/ship2057/Hydrogen/releases` at 2026-12-19T07:23:36Z returned **401 Requires authentication**; `GET /releases/tags/v0.2.2-h2-hotfixed2` returned **404**; existing releases remain `v0.2.0-h2` and `v0.1.0-h1`.
+- **APK not uploaded** (sha `fd6d7ffa…`, 106,440,105 B; local `h2-hotfixed2/android/dist/hydrogen-h2-hotfix2-debug.apk`, excluded from Git). Maintainer: create Pre-release in GitHub web for tag `v0.2.2-h2-hotfixed2`, title `Hydrogen H2-hotfixed2 v0.2.2 (Experimental, PARTIAL PASS)`, paste this body, upload APK; or provide token to retry API.
