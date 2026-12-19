@@ -1,0 +1,83 @@
+{
+ "args": {
+  "modes": "learned,fixed,random,none",
+  "N": 64,
+  "M": 16,
+  "K": 64,
+  "V": 64,
+  "d": 64,
+  "hidden": 128,
+  "T": 6,
+  "batch": 256,
+  "steps": 12000,
+  "lr": 0.003,
+  "log_every": 2000,
+  "eval_batches": 20,
+  "threads": 16,
+  "seed": 20261219,
+  "out": "results/main_m16_t6_v2.json",
+  "cpu": false
+ },
+ "results": [
+  {
+   "mode": "learned",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 12000,
+   "eval_acc": 0.8880859375,
+   "eval_loss": 0.31345479339361193,
+   "elapsed_s": 238.94814085960388,
+   "threads": 16,
+   "seed": 20261219
+  },
+  {
+   "mode": "fixed",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 12000,
+   "eval_acc": 0.8861328125,
+   "eval_loss": 0.24920058697462083,
+   "elapsed_s": 179.79139232635498,
+   "threads": 16,
+   "seed": 20261219
+  },
+  {
+   "mode": "random",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 12000,
+   "eval_acc": 0.381640625,
+   "eval_loss": 2.759944498538971,
+   "elapsed_s": 168.28067016601562,
+   "threads": 16,
+   "seed": 20261219
+  },
+  {
+   "mode": "none",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 12000,
+   "eval_acc": 0.0310546875,
+   "eval_loss": 4.106959176063538,
+   "elapsed_s": 90.00870776176453,
+   "threads": 16,
+   "seed": 20261219
+  }
+ ]
+}

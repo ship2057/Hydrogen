@@ -1,0 +1,38 @@
+{
+ "args": {
+  "modes": "fixed",
+  "N": 64,
+  "M": 16,
+  "K": 64,
+  "V": 64,
+  "d": 64,
+  "hidden": 128,
+  "T": 6,
+  "batch": 256,
+  "steps": 16000,
+  "lr": 0.003,
+  "log_every": 4000,
+  "eval_batches": 40,
+  "threads": 16,
+  "seed": 20261219,
+  "out": "results/main_fixed16k.json",
+  "cpu": false
+ },
+ "results": [
+  {
+   "mode": "fixed",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 16000,
+   "eval_acc": 0.888671875,
+   "eval_loss": 0.23805130384862422,
+   "elapsed_s": 241.78944277763367,
+   "threads": 16,
+   "seed": 20261219
+  }
+ ]
+}

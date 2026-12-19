@@ -1,0 +1,38 @@
+{
+ "args": {
+  "modes": "learned",
+  "N": 64,
+  "M": 16,
+  "K": 64,
+  "V": 64,
+  "d": 64,
+  "hidden": 128,
+  "T": 6,
+  "batch": 128,
+  "steps": 300,
+  "lr": 0.003,
+  "log_every": 100,
+  "eval_batches": 4,
+  "threads": 16,
+  "seed": 20261219,
+  "out": "results/smoke.json",
+  "cpu": false
+ },
+ "results": [
+  {
+   "mode": "learned",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 95750,
+   "steps": 300,
+   "eval_acc": 0.09375,
+   "eval_loss": 3.9212045669555664,
+   "elapsed_s": 3.9561660289764404,
+   "threads": 16,
+   "seed": 20261219
+  }
+ ]
+}

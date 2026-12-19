@@ -1,0 +1,29 @@
+[learned] step=2000/12000 loss=0.4174 acc=0.879 elapsed=40.5s
+[learned] step=4000/12000 loss=0.2369 acc=0.902 elapsed=80.1s
+[learned] step=6000/12000 loss=0.3165 acc=0.867 elapsed=119.8s
+[learned] step=8000/12000 loss=0.1991 acc=0.906 elapsed=159.5s
+[learned] step=10000/12000 loss=0.2466 acc=0.906 elapsed=199.1s
+[learned] step=12000/12000 loss=0.2840 acc=0.883 elapsed=238.7s
+RESULT {"mode": "learned", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 12000, "eval_acc": 0.8880859375, "eval_loss": 0.31345479339361193, "elapsed_s": 238.94814085960388, "threads": 16, "seed": 20261219}
+[fixed] step=2000/12000 loss=0.3251 acc=0.879 elapsed=30.0s
+[fixed] step=4000/12000 loss=0.2739 acc=0.859 elapsed=59.9s
+[fixed] step=6000/12000 loss=0.2376 acc=0.895 elapsed=89.8s
+[fixed] step=8000/12000 loss=0.1639 acc=0.906 elapsed=119.7s
+[fixed] step=10000/12000 loss=0.2162 acc=0.879 elapsed=149.6s
+[fixed] step=12000/12000 loss=0.2262 acc=0.906 elapsed=179.5s
+RESULT {"mode": "fixed", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 12000, "eval_acc": 0.8861328125, "eval_loss": 0.24920058697462083, "elapsed_s": 179.79139232635498, "threads": 16, "seed": 20261219}
+[random] step=2000/12000 loss=3.0800 acc=0.301 elapsed=28.0s
+[random] step=4000/12000 loss=2.7047 acc=0.395 elapsed=56.0s
+[random] step=6000/12000 loss=2.4738 acc=0.438 elapsed=84.0s
+[random] step=8000/12000 loss=2.7499 acc=0.371 elapsed=112.0s
+[random] step=10000/12000 loss=2.7649 acc=0.383 elapsed=140.0s
+[random] step=12000/12000 loss=2.8659 acc=0.379 elapsed=168.0s
+RESULT {"mode": "random", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 12000, "eval_acc": 0.381640625, "eval_loss": 2.759944498538971, "elapsed_s": 168.28067016601562, "threads": 16, "seed": 20261219}
+[none] step=2000/12000 loss=4.1182 acc=0.027 elapsed=15.0s
+[none] step=4000/12000 loss=4.1368 acc=0.035 elapsed=30.0s
+[none] step=6000/12000 loss=4.1349 acc=0.016 elapsed=44.9s
+[none] step=8000/12000 loss=4.0838 acc=0.039 elapsed=59.9s
+[none] step=10000/12000 loss=4.1306 acc=0.016 elapsed=74.9s
+[none] step=12000/12000 loss=4.1234 acc=0.043 elapsed=89.9s
+RESULT {"mode": "none", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 12000, "eval_acc": 0.0310546875, "eval_loss": 4.106959176063538, "elapsed_s": 90.00870776176453, "threads": 16, "seed": 20261219}
+WROTE results/main_m16_t6_v2.json

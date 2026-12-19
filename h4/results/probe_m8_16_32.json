@@ -1,0 +1,15 @@
+{
+ "ckpt": "results/model_learned.pt",
+ "params": 97286,
+ "N": 64,
+ "T": 6,
+ "d": 64,
+ "Ms": {
+  "8": 0.94580078125,
+  "16": 0.88828125,
+  "32": 0.776171875
+ },
+ "context_off_acc": 0.01552734375,
+ "kv_cache": "none: no attention/KV; state = payload N*d + context rows; recomputed T steps per query",
+ "state_bytes_est": 16384
+}

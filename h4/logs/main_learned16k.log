@@ -1,0 +1,6 @@
+[learned] step=4000/16000 loss=0.2976 acc=0.879 elapsed=80.0s
+[learned] step=8000/16000 loss=0.1979 acc=0.887 elapsed=159.1s
+[learned] step=12000/16000 loss=0.2907 acc=0.895 elapsed=238.1s
+[learned] step=16000/16000 loss=0.2785 acc=0.859 elapsed=317.0s
+RESULT {"mode": "learned", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 16000, "eval_acc": 0.89111328125, "eval_loss": 0.2648942586034536, "elapsed_s": 317.4833903312683, "threads": 16, "seed": 20261219}
+WROTE results/main_learned16k.json

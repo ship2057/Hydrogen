@@ -1,0 +1,38 @@
+{
+ "args": {
+  "modes": "learned",
+  "N": 64,
+  "M": 16,
+  "K": 64,
+  "V": 64,
+  "d": 64,
+  "hidden": 128,
+  "T": 6,
+  "batch": 256,
+  "steps": 16000,
+  "lr": 0.003,
+  "log_every": 4000,
+  "eval_batches": 40,
+  "threads": 16,
+  "seed": 20261219,
+  "out": "results/main_learned16k.json",
+  "cpu": false
+ },
+ "results": [
+  {
+   "mode": "learned",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 16000,
+   "eval_acc": 0.89111328125,
+   "eval_loss": 0.2648942586034536,
+   "elapsed_s": 317.4833903312683,
+   "threads": 16,
+   "seed": 20261219
+  }
+ ]
+}

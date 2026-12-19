@@ -1,0 +1,6 @@
+[fixed] step=4000/16000 loss=0.2783 acc=0.879 elapsed=60.9s
+[fixed] step=8000/16000 loss=0.1682 acc=0.902 elapsed=121.1s
+[fixed] step=12000/16000 loss=0.2304 acc=0.895 elapsed=181.2s
+[fixed] step=16000/16000 loss=0.2926 acc=0.875 elapsed=241.2s
+RESULT {"mode": "fixed", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 16000, "eval_acc": 0.888671875, "eval_loss": 0.23805130384862422, "elapsed_s": 241.78944277763367, "threads": 16, "seed": 20261219}
+WROTE results/main_fixed16k.json

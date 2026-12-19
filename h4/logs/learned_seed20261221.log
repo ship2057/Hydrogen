@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/ship-ai/Hydrogen/h4/h4_signpost.py", line 177, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/ship-ai/Hydrogen/h4/h4_signpost.py", line 174, in main
+    run(mode,args,out)
+  File "/ship-ai/Hydrogen/h4/h4_signpost.py", line 139, in run
+    keys,vals,q,dst,y=task.sample(args.batch,dev)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ship-ai/Hydrogen/h4/h4_signpost.py", line 19, in sample
+    keys=torch.full((B,N), K, dtype=torch.long, device=device)   # K = empty
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: invalid kernel file
+Search for `hipErrorInvalidKernelFile' in https://rocm.docs.amd.com/projects/HIP/en/latest/index.html for more information.
+Device-side assertion tracking was not enabled by user.

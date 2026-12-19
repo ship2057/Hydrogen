@@ -1,0 +1,12 @@
+[fixed] step=1000/4000 loss=0.2389 acc=0.875 elapsed=15.6s
+[fixed] step=2000/4000 loss=0.3130 acc=0.895 elapsed=30.6s
+[fixed] step=3000/4000 loss=0.2104 acc=0.883 elapsed=45.7s
+[fixed] step=4000/4000 loss=0.2620 acc=0.883 elapsed=60.7s
+RESULT {"mode": "fixed", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 95750, "steps": 4000, "eval_acc": 0.9017578125, "eval_loss": 0.23037146180868148, "elapsed_s": 60.96581149101257, "threads": 16, "seed": 20261219}
+[learned] step=1000/4000 loss=3.8711 acc=0.133 elapsed=19.9s
+[learned] step=2000/4000 loss=3.2110 acc=0.344 elapsed=39.8s
+[learned] step=3000/4000 loss=2.1260 acc=0.582 elapsed=59.6s
+[learned] step=4000/4000 loss=1.6575 acc=0.664 elapsed=79.4s
+RESULT {"mode": "learned", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 95750, "steps": 4000, "eval_acc": 0.6818359375, "eval_loss": 1.5334718644618988, "elapsed_s": 79.69484901428223, "threads": 16, "seed": 20261219}
+[random] step=1000/4000 loss=2.8916 acc=0.352 elapsed=13.9s
+[random] step=2000/4000 loss=3.0814 acc=0.309 elapsed=27.9s
