@@ -1,0 +1,6 @@
+dataset,condition,queries,doc_mismatches,score_diffs_gt_1e-6,max_abs_score_diff,snippet_mismatches,mode_mismatches,parity_ok
+hotfixed,full,1253,0,0,0.0,0,0,True
+hotfixed,summary,1253,0,0,0.0,0,0,True
+hotfixed,broken_compress,1253,0,0,0.0,0,0,True
+hotfixed,random_retrieval,1253,0,0,0.0,0,0,True
+hotfixed,full_bm25,1253,0,0,0.0,0,0,True

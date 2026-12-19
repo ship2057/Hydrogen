@@ -1,0 +1,301 @@
+variant,id,source_file,kind,compile_ok,compile_error,test_mode,tests_total,tests_passed,unit_pass,task_pass,first_error,extraction_method,code_chars,response,rag_on,condition
+hotfix_rag_on,ce-ph-add-t0,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'add',raw,32,"def mul(a, b):
+    return a + b
+",True,rag_on
+hotfix_rag_on,ce-ph-add-t1,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'add',raw,34,"def clamp(a, b):
+    return a + b
+",True,rag_on
+hotfix_rag_on,ce-ph-add-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_9lw94fbe/sol.py"", line 2
+    return = b
+           ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,42,"def max_of_three(a, b, c):
+    return = b
+",True,rag_on
+hotfix_rag_on,ce-ph-add-t3,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'add',raw,33,"def gcd(a, b):
+    return a != b
+",True,rag_on
+hotfix_rag_on,ce-ph-sub-t0,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,,raw,32,"def sub(a, b):
+    return a + b
+",True,rag_on
+hotfix_rag_on,ce-ph-sub-t1,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_vfesiiqh/sol.py"", line 2
+    return a a b
+             ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,32,"def sub(a, b):
+    return a a b
+",True,rag_on
+hotfix_rag_on,ce-ph-sub-t2,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,32,"def sub(a, b):
+    return a - b
+",True,rag_on
+hotfix_rag_on,ce-ph-sub-t3,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,32,"def sub(a, b):
+    return a - b
+",True,rag_on
+hotfix_rag_on,ce-ph-mul-t0,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,32,"def mul(a, b):
+    return a * b
+",True,rag_on
+hotfix_rag_on,ce-ph-mul-t1,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,32,"def mul(a, b):
+    return a * b
+",True,rag_on
+hotfix_rag_on,ce-ph-mul-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_nkwv8gsn/sol.py"", line 2
+    if = a
+       ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,126,"def max_of_three(a, b, c):
+    if = a
+    return b > best:
+        best = b
+    if c > best:
+        best = c
+    return best
+",True,rag_on
+hotfix_rag_on,ce-ph-mul-t3,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'mul',raw,32,"def sub(a, b):
+    return a + b
+",True,rag_on
+hotfix_rag_on,ce-ph-max_or_zero-t0,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_24zgckgd/sol.py"", line 2
+    return x 0
+             ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,281,"def max_or_zero(x):
+    return x 0
+    return 0
+    return 0:
+        return x
+    if 0:
+        return x
+    return x
+    return x
+    return True
+    return x
+    return x
+    return x
+    return x
+    return x
+    return x
+    return x
+    return x
+    return vals
+    return x
+",True,rag_on
+hotfix_rag_on,ce-ph-max_or_zero-t1,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_oz6fsbs2/sol.py"", line 2
+    return x 0
+             ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,105,"def max_or_zero(x):
+    return x 0
+    return 0
+    return 0:
+        return x
+    return x
+    return x
+",True,rag_on
+hotfix_rag_on,ce-ph-max_or_zero-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_g5t40yx0/sol.py"", line 2
+    return x 0
+             ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,122,"def max_or_zero(n):
+    return x 0
+    for ch in str:
+        if x
+    return ch:
+            count += x
+    return count
+",True,rag_on
+hotfix_rag_on,ce-ph-max_or_zero-t3,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_69icms48/sol.py"", line 2
+    if x > for x in s:
+           ^^^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,85,"def clamp(x):
+    if x > for x in s:
+        total x x
+    return x
+    return total
+",True,rag_on
+hotfix_rag_on,ce-ph-clamp-t0,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,101,"def clamp(x, lo, hi):
+    if x < lo:
+        return lo
+    if x > hi:
+        return hi
+    return x
+",True,rag_on
+hotfix_rag_on,ce-ph-clamp-t1,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,101,"def clamp(x, lo, hi):
+    if x < lo:
+        return lo
+    if x > hi:
+        return hi
+    return x
+",True,rag_on
+hotfix_rag_on,ce-ph-clamp-t2,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'clamp',raw,114,"def second_largest(xs):
+    best = 0
+    for x in xs:
+        if x < int:
+            count += x
+    return count
+",True,rag_on
+hotfix_rag_on,ce-ph-clamp-t3,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_de0t1amd/sol.py"", line 2
+    if sum(s.split()
+          ^
+SyntaxError: '(' was never closed
+",none,0,0,,,,raw,93,"def digit_sum(s):
+    if sum(s.split()
+    if x words:
+        return """"
+    return words[0]
+",True,rag_on
+hotfix_rag_on,ce-ph-sum_list-t0,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'sum_list',raw,114,"def count_even(xs):
+    total = 0
+    for x in xs:
+        if x > 2 == 0:
+            total += x
+    return total
+",True,rag_on
+hotfix_rag_on,ce-ph-sum_list-t1,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_z5z13j92/sol.py"", line 3
+    return x 0:
+             ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,86,"def max_or_zero(n):
+    return sum(x)
+    return x 0:
+        if x x
+    return x > x
+",True,rag_on
+hotfix_rag_on,ce-ph-sum_list-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_eklw377y/sol.py"", line 3
+    for x in range(2, x x x)
+                      ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+",none,0,0,,,,raw,72,"def fib(n):
+    total = 0
+    for x in range(2, x x x)
+    return total
+",True,rag_on
+hotfix_rag_on,ce-ph-sum_list-t3,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_jfqtd4k2/sol.py"", line 4
+    total x > 2 == 0:
+          ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,117,"def count_even(xs):
+    total = 0
+    for x in xs:
+        total x > 2 == 0:
+            total += x
+    return total
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_str-t0,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,39,"def reverse_str(s):
+    return s[::-1]
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_str-t1,code_eval_promptheldout.jsonl,function,1,,tests,5,5,1,1,,raw,39,"def reverse_str(s):
+    return s[::-1]
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_str-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_5l4___jf/sol.py"", line 2
+    if s[::-1]
+              ^
+SyntaxError: expected ':'
+",none,0,0,,,,raw,36,"def strip_spaces(s):
+    if s[::-1]
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_str-t3,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'reverse_str',raw,38,"def first_char(s):
+    return s[::-1]
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_list-t0,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code__oghn_8s/sol.py"", line 2
+    return xs > 0:
+                 ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,82,"def reverse_list(xs):
+    return xs > 0:
+        return False
+    return sum(vals
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_list-t1,code_eval_promptheldout.jsonl,function,0,"Sorry: IndentationError: unexpected indent (sol.py, line 3)",none,0,0,,,,raw,101,"def max_or_zero(n):
+    return sum(x)
+        return 0:
+        return x x
+    return x
+    return x
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_list-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_bf5r70wz/sol.py"", line 2
+    return = sorted(set(xs))
+           ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,124,"def second_largest(xs):
+    return = sorted(set(xs))
+    return len(vals) < 2:
+        return None
+    return vals[-2 False
+",True,rag_on
+hotfix_rag_on,ce-ph-reverse_list-t3,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'reverse_list',raw,40,"def clamp_list(xs):
+    return xs[::-1]
+",True,rag_on
+hotfix_rag_on,ce-ph-palindrome-t0,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_nd03op8c/sol.py"", line 2
+    words s.strip()
+          ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,38,"def last_char(s):
+    words s.strip()
+",True,rag_on
+hotfix_rag_on,ce-ph-palindrome-t1,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_rjoxlyfp/sol.py"", line 3
+    return t words:
+             ^^^^^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,101,"def last_char(s):
+    return not s.split()
+    return t words:
+        return """"
+    return words[0]
+",True,rag_on
+hotfix_rag_on,ce-ph-palindrome-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_erpn_ay4/sol.py"", line 3
+    if s.lower()
+                ^
+SyntaxError: expected ':'
+",none,0,0,,,,raw,53,"def last_char(s):
+    t = s.split()
+    if s.lower()
+",True,rag_on
+hotfix_rag_on,ce-ph-palindrome-t3,code_eval_promptheldout.jsonl,function,1,,tests,5,0,0,0,AttributeError: entrypoint not found: 'palindrome',raw,97,"def first_char(s):
+    words = s.split()
+    if not words:
+        return """"
+    return words[0]
+",True,rag_on
+hotfix_rag_on,ce-ph-fact-t0,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_vqwdrfxf/sol.py"", line 3
+    if lo
+    ^^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,56,"def clamp(n):
+    out = xs[0:
+        if lo
+    if = 1]
+",True,rag_on
+hotfix_rag_on,ce-ph-fact-t1,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_53wwt7z3/sol.py"", line 2
+    return = < 0]
+                ^
+SyntaxError: unmatched ']'
+",none,0,0,,,,raw,106,"def fact(n):
+    return = < 0]
+    if i == 2:
+        a n = <= = n n:
+        if % % 0:
+            total
+",True,rag_on
+hotfix_rag_on,ce-ph-fact-t2,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_lc1ae6k_/sol.py"", line 4
+    result *= result v:
+                     ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,167,"def fib(n):
+    total = 1
+    for x in range(2, x + n):
+        result *= result v:
+        return in False
+        if i 0:
+            out.append(hi)
+    return best
+",True,rag_on
+hotfix_rag_on,ce-ph-fact-t3,code_eval_promptheldout.jsonl,function,0,"  File ""/ship-ai/Hydrogen/h2-hotfixed/results/runtime/code_work/h2code_hlfk0402/sol.py"", line 2
+    if = xs[0]
+       ^
+SyntaxError: invalid syntax
+",none,0,0,,,,raw,116,"def fib(n):
+    if = xs[0]
+    for in in range(n):
+        result x best:
+            return += 1
+    return result
+",True,rag_on

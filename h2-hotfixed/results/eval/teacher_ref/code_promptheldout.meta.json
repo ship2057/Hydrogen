@@ -1,0 +1,17 @@
+{
+  "task": "code_promptheldout",
+  "teacher": {
+    "base_url": "http://127.0.0.1:8080",
+    "model": "/ship-ai/Hydrogen/model/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "seed": 0,
+    "max_tokens_default": 512,
+    "note": "teacher used ONLY for reference outputs on eval prompts; vendor weights never copied/packaged; outputs never used for training"
+  },
+  "n_rows": 200,
+  "n_cached": 20,
+  "max_tokens": 384,
+  "system": "你是 Hydrogen（氢）的代码模块。只输出可运行的 Python 函数代码，不要解释、不要 Markdown 代码块。仅使用 Python 标准库。",
+  "generated_at": "2026-12-19T04:32:58+0000"
+}

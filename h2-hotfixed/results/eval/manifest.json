@@ -1,0 +1,2557 @@
+{
+  "schema": "hydrogen_h2_hotfix_eval_v1",
+  "started_at": "2026-12-19T05:20:49+0000",
+  "hotfix_root": "/ship-ai/Hydrogen/h2-hotfixed",
+  "variants": [
+    "tiny_llm_hotfix_hc",
+    "tiny_llm_hotfix_base",
+    "tiny_llm_hotfix_hc_rand",
+    "tiny_llm_hotfix_hc_rag_off",
+    "tiny_llm_hotfix_hc_random_retrieval",
+    "tiny_llm_hotfix_hc_summary_compress",
+    "tiny_llm_hotfix_hc_broken_compress",
+    "tiny_llm_hotfix_nomem",
+    "h2_base_tiny_llm",
+    "h2_base_tiny_llm_hc",
+    "h2_base_tiny_llm_hc_rand",
+    "teacher_qwen4"
+  ],
+  "variant_specs": [
+    {
+      "name": "tiny_llm_hotfix_hc",
+      "model": "models/tinyllm_hotfix_hc.h2m",
+      "runner": "rag",
+      "rag": "on",
+      "group": "hotfix"
+    },
+    {
+      "name": "tiny_llm_hotfix_base",
+      "model": "models/tinyllm_hotfix_base.h2m",
+      "runner": "rag",
+      "rag": "on",
+      "group": "hotfix"
+    },
+    {
+      "name": "tiny_llm_hotfix_hc_rand",
+      "model": "models/tinyllm_hotfix_hc_rand.h2m",
+      "runner": "rag",
+      "rag": "on",
+      "group": "hotfix"
+    },
+    {
+      "name": "tiny_llm_hotfix_hc_rag_off",
+      "model": "models/tinyllm_hotfix_hc.h2m",
+      "runner": "rag",
+      "rag": "off",
+      "group": "ablation"
+    },
+    {
+      "name": "tiny_llm_hotfix_hc_random_retrieval",
+      "model": "models/tinyllm_hotfix_hc.h2m",
+      "runner": "rag",
+      "rag": "random",
+      "group": "ablation"
+    },
+    {
+      "name": "tiny_llm_hotfix_hc_summary_compress",
+      "model": "models/tinyllm_hotfix_hc.h2m",
+      "runner": "rag",
+      "rag": "on",
+      "rag_index": "memory/index/h2_hotfix_rag_summary.h2mi",
+      "group": "ablation"
+    },
+    {
+      "name": "tiny_llm_hotfix_hc_broken_compress",
+      "model": "models/tinyllm_hotfix_hc.h2m",
+      "runner": "rag",
+      "rag": "on",
+      "rag_index": "memory/index/h2_hotfix_rag_broken_compress.h2mi",
+      "group": "ablation"
+    },
+    {
+      "name": "tiny_llm_hotfix_nomem",
+      "model": "models/tinyllm_hotfix_nomem.h2m",
+      "runner": "ref",
+      "group": "ablation"
+    },
+    {
+      "name": "h2_base_tiny_llm",
+      "model": "h2_base/models/tinyllm_base.h2m",
+      "runner": "base_ref",
+      "group": "h2_baseline"
+    },
+    {
+      "name": "h2_base_tiny_llm_hc",
+      "model": "h2_base/models/tinyllm_hc.h2m",
+      "runner": "base_ref",
+      "group": "h2_baseline"
+    },
+    {
+      "name": "h2_base_tiny_llm_hc_rand",
+      "model": "h2_base/models/tinyllm_hc_rand.h2m",
+      "runner": "base_ref",
+      "group": "h2_baseline"
+    }
+  ],
+  "tasks": {
+    "identity": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/identity_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 268,
+      "sha256": "e6fa90adf5d2110411463c150029eb6760ae1125072a1afd761a4a4e27ca9449"
+    },
+    "dialogue": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/dialogue_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 112,
+      "sha256": "24383060c13eb8a091cdc2c213a3eda40fc69ba33deec784157a35cb2ed9f74a"
+    },
+    "identity_paraphrase": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_paraphrase_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 106,
+      "sha256": "9cf1dc88b593c3f19b563680db5f8f3e5c09421a4eff85c840140b0fd010ea51"
+    },
+    "dialogue_paraphrase": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/dialogue_paraphrase_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 40,
+      "sha256": "d621367ee63a7b041df3afc21a9291e356a9cab3489333a664996fa7b93df866"
+    },
+    "identity_perturb": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_perturb_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 38,
+      "sha256": "01dcecbafe7b1e3186f0fa10e40019bdd91117e2d1cf6b23816ceb6e79904abb"
+    },
+    "ir": {
+      "kind": "ir",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/ir_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 179,
+      "sha256": "19113335b9972e924c16cb777bdc00bc2110cdaec15c7c56d2a8d94dee510bb7"
+    },
+    "ir_paraphrase": {
+      "kind": "ir",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/ir_paraphrase_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 34,
+      "sha256": "fca85f588630c20e9639dd14d9d481d89b3d9109b880a54c75c8a8b3fce7341c"
+    },
+    "code_promptheldout": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_promptheldout.jsonl",
+      "status": "ok",
+      "n_tasks": 200,
+      "sha256": "ee03d19a2cbd8dc190475f1ba1798a5f1ff63ff2619c613d2619677383a7ebe9"
+    },
+    "code_funcdisjoint": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "status": "ok",
+      "n_tasks": 150,
+      "sha256": "fba6174eeac125871f8a923fe2849e133a60b30b921a76858d956d980231717f"
+    },
+    "code_paraphrase": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_paraphrase.jsonl",
+      "status": "ok",
+      "n_tasks": 16,
+      "sha256": "1be3419c9f2a9853b638c58aecdabc5e205eaf0c66b2552e8dcb0f919e2c31c0"
+    },
+    "memory": {
+      "kind": "memory",
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/memory_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 110,
+      "sha256": "cd016a4039a906c62f9d129b13a20805d32ef31e27335d5fe0fe4e12c95b8ae6"
+    }
+  },
+  "rag_config": {
+    "default": {
+      "K": 3,
+      "C": 600
+    },
+    "identity": {
+      "K": 3,
+      "C": 600
+    },
+    "dialogue": {
+      "K": 3,
+      "C": 600
+    },
+    "ir": {
+      "K": 3,
+      "C": 600
+    },
+    "code": {
+      "K": 3,
+      "C": 600
+    },
+    "index": "/ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_raw.h2mi",
+    "source": "defaults (RAG_SPEC: K=3,C=600 uniform)"
+  },
+  "env": {
+    "generated_at": "2026-12-19T05:20:49+0000",
+    "host": "ship2057",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "torch": "2.14.0+rocm10.2.0",
+    "cuda_available": true,
+    "gpu_count": 2,
+    "gpu_names": [
+      "AMD Radeon AI PRO R9700",
+      "AMD Radeon Graphics"
+    ]
+  },
+  "predictions": {
+    "tiny_llm_hotfix_hc": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_identity.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_dialogue.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_identity_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_dialogue_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_identity_perturb.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_ir.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_ir_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_code_promptheldout.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_code_funcdisjoint.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_code_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_memory.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      }
+    },
+    "tiny_llm_hotfix_base": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_identity.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_dialogue.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_identity_paraphrase.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_dialogue_paraphrase.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_identity_perturb.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_ir.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_ir_paraphrase.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_code_promptheldout.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_code_funcdisjoint.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_code_paraphrase.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_base_memory.jsonl",
+        "model_sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+      }
+    },
+    "tiny_llm_hotfix_hc_rand": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_identity.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_dialogue.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_identity_paraphrase.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_dialogue_paraphrase.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_identity_perturb.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_ir.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_ir_paraphrase.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_code_promptheldout.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_code_funcdisjoint.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_code_paraphrase.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rand_memory.jsonl",
+        "model_sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+      }
+    },
+    "tiny_llm_hotfix_hc_rag_off": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_identity.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_dialogue.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_identity_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_dialogue_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_identity_perturb.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_ir.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_ir_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_code_promptheldout.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_code_funcdisjoint.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_code_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_rag_off_memory.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      }
+    },
+    "tiny_llm_hotfix_hc_random_retrieval": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_identity.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_dialogue.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_identity_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_dialogue_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_identity_perturb.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_ir.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_ir_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_code_promptheldout.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_code_funcdisjoint.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_code_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_random_retrieval_memory.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      }
+    },
+    "tiny_llm_hotfix_hc_summary_compress": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_identity.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_dialogue.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_identity_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_dialogue_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_identity_perturb.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_ir.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_ir_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_code_promptheldout.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_code_funcdisjoint.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_code_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_summary_compress_memory.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      }
+    },
+    "tiny_llm_hotfix_hc_broken_compress": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_identity.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_dialogue.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_identity_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_dialogue_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_identity_perturb.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_ir.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_ir_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_code_promptheldout.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_code_funcdisjoint.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_code_paraphrase.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_hc_broken_compress_memory.jsonl",
+        "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+      }
+    },
+    "tiny_llm_hotfix_nomem": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_identity.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_dialogue.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_identity_paraphrase.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_dialogue_paraphrase.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_identity_perturb.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_ir.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_ir_paraphrase.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_code_promptheldout.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_code_funcdisjoint.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_code_paraphrase.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/tiny_llm_hotfix_nomem_memory.jsonl",
+        "model_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+      }
+    },
+    "h2_base_tiny_llm": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_identity.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_dialogue.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_identity_paraphrase.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_dialogue_paraphrase.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_identity_perturb.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_ir.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_ir_paraphrase.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_code_promptheldout.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_code_funcdisjoint.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_code_paraphrase.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_memory.jsonl",
+        "model_sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+      }
+    },
+    "h2_base_tiny_llm_hc": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_identity.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_dialogue.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_identity_paraphrase.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_dialogue_paraphrase.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_identity_perturb.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_ir.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_ir_paraphrase.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_code_promptheldout.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_code_funcdisjoint.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_code_paraphrase.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_memory.jsonl",
+        "model_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+      }
+    },
+    "h2_base_tiny_llm_hc_rand": {
+      "identity": {
+        "source": "cached",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_identity.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "dialogue": {
+        "source": "cached",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_dialogue.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "identity_paraphrase": {
+        "source": "cached",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_identity_paraphrase.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "dialogue_paraphrase": {
+        "source": "cached",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_dialogue_paraphrase.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "identity_perturb": {
+        "source": "cached",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_identity_perturb.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "ir": {
+        "source": "cached",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_ir.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "ir_paraphrase": {
+        "source": "cached",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_ir_paraphrase.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "code_promptheldout": {
+        "source": "cached",
+        "n_preds": 200,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_code_promptheldout.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "code_funcdisjoint": {
+        "source": "cached",
+        "n_preds": 150,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_code_funcdisjoint.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "code_paraphrase": {
+        "source": "cached",
+        "n_preds": 16,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_code_paraphrase.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      },
+      "memory": {
+        "source": "cached",
+        "n_preds": 110,
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/h2_base_tiny_llm_hc_rand_memory.jsonl",
+        "model_sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+      }
+    }
+  },
+  "teacher": {
+    "identity": {
+      "n_rows": 268,
+      "n_refs": 40,
+      "n_missing": 228,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 40
+      },
+      "teacher": null
+    },
+    "dialogue": {
+      "n_rows": 112,
+      "n_refs": 10,
+      "n_missing": 102,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 10
+      },
+      "teacher": null
+    },
+    "identity_paraphrase": {
+      "n_rows": 106,
+      "n_refs": 0,
+      "n_missing": 106,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "dialogue_paraphrase": {
+      "n_rows": 40,
+      "n_refs": 0,
+      "n_missing": 40,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "identity_perturb": {
+      "n_rows": 38,
+      "n_refs": 0,
+      "n_missing": 38,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "ir": {
+      "n_rows": 179,
+      "n_refs": 30,
+      "n_missing": 149,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 30
+      },
+      "teacher": null
+    },
+    "ir_paraphrase": {
+      "n_rows": 34,
+      "n_refs": 0,
+      "n_missing": 34,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "code_promptheldout": {
+      "n_rows": 200,
+      "n_refs": 20,
+      "n_missing": 180,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 20
+      },
+      "teacher": null
+    },
+    "code_funcdisjoint": {
+      "n_rows": 150,
+      "n_refs": 15,
+      "n_missing": 135,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 15
+      },
+      "teacher": null
+    },
+    "code_paraphrase": {
+      "n_rows": 16,
+      "n_refs": 0,
+      "n_missing": 16,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "memory": {
+      "n_rows": 110,
+      "n_refs": 5,
+      "n_missing": 105,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 5
+      },
+      "teacher": null
+    }
+  },
+  "tracks": {
+    "identity": {
+      "status": "ok",
+      "tasks": [
+        "identity",
+        "dialogue",
+        "identity_paraphrase",
+        "dialogue_paraphrase",
+        "identity_perturb"
+      ],
+      "n_tasks": 564
+    },
+    "ir": {
+      "status": "ok",
+      "tasks": [
+        "ir",
+        "ir_paraphrase"
+      ],
+      "n_tasks": 213
+    },
+    "code": {
+      "status": "ok",
+      "tasks": [
+        "code_promptheldout",
+        "code_funcdisjoint",
+        "code_paraphrase"
+      ],
+      "n_tasks": 366
+    },
+    "memory": {
+      "status": "ok",
+      "tasks": [
+        "memory"
+      ],
+      "n_tasks": 110
+    }
+  },
+  "variant_model_sha256": {
+    "tiny_llm_hotfix_hc": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+    "tiny_llm_hotfix_base": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb",
+    "tiny_llm_hotfix_hc_rand": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4",
+    "tiny_llm_hotfix_hc_rag_off": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+    "tiny_llm_hotfix_hc_random_retrieval": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+    "tiny_llm_hotfix_hc_summary_compress": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+    "tiny_llm_hotfix_hc_broken_compress": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+    "tiny_llm_hotfix_nomem": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa",
+    "h2_base_tiny_llm": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236",
+    "h2_base_tiny_llm_hc": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53",
+    "h2_base_tiny_llm_hc_rand": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357",
+    "teacher_qwen4": "teacher_qwen4_llm-server",
+    "reference_solution": "oracle"
+  },
+  "preds_index": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/preds/INDEX.json",
+  "image_preserved": {
+    "status": "ok",
+    "sources": {
+      "image.csv": {
+        "from": "/ship-ai/Hydrogen/h2/results/eval/image.csv",
+        "sha256": "539d04a3bfd8553e0b03e5daf8d5e7f18c8a1dd44d550db65c3418acd91aa57f",
+        "bytes": 4583
+      },
+      "image_rows.csv": {
+        "from": "/ship-ai/Hydrogen/h2/results/eval/image_rows.csv",
+        "sha256": "19127ffa44c79c1209b3aa2dec0770ba63ab327ceb030a4e9bc6233f3f5996d0",
+        "bytes": 912618
+      },
+      "image_dispatch_check.csv": {
+        "from": "/ship-ai/Hydrogen/h2/results/eval/image_dispatch_check.csv",
+        "sha256": "2c7808360d36f2253039096d5569b1f589e21ce3a77873463985794ebf335c33",
+        "bytes": 234
+      },
+      "r1/image.csv": {
+        "from": "/ship-ai/Hydrogen/h2/results/eval/r1/image.csv",
+        "sha256": "0bee2a771bb668409cdcd219987dd81702bbbdf70e02409303f7528f417492eb"
+      }
+    },
+    "generated_at": "2026-12-19T05:21:38+0000",
+    "canonical_image.csv": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/image.csv",
+    "canonical_image_rows.csv": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/image_rows.csv",
+    "canonical_image_dispatch_check.csv": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/image_dispatch_check.csv",
+    "source_dir": "/ship-ai/Hydrogen/h2/results/eval",
+    "h2_r2_ckpt_sha256": "722b33af7a281511c611bde30e54e8ae163db2addefc534a14d286a86bb73783",
+    "h2_r2_ckpt_expected_sha256": "722b33af7a281511c611bde30e54e8ae163db2addefc534a14d286a86bb73783",
+    "h2_r2_pred_dirs": 19,
+    "note": "H2 r2 image model not retrained; results copied read-only from H2 freeze; permute_memory/sparse/broken_compress preserved per H2 r2"
+  },
+  "runtime": {
+    "source_dir": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime",
+    "files": {
+      "README.md": {
+        "bytes": 12296,
+        "sha256": "0d16f2c60668dff78db260696af7b4d078876303cbfcf6796f11867ce6bb2fc3",
+        "copied_to": "runtime_README.md"
+      },
+      "bench_hotfix_hc_auto.json": {
+        "bytes": 2284,
+        "sha256": "f97ee8bf265e4cfa6fc4362b90842ccb253968a493d6c3600bdc54253e750250"
+      },
+      "bench_hotfix_hc_t1.json": {
+        "bytes": 2323,
+        "sha256": "96d15f461296bca23a4ac5f851d9d5c93f04f7499f145593d32767a183fbf162"
+      },
+      "code_eval.csv": {
+        "bytes": 11585,
+        "sha256": "22369c9028e57731f8d1cf8d0dc8f1950f1c47428252cd9331a638a086313f56"
+      },
+      "code_eval_rows.jsonl": {
+        "bytes": 113899,
+        "sha256": "4070aa6ef960d25934a5b0e086f6d837af6b0b9f184494a0a6fb62f63a353bed"
+      },
+      "dialogue_eval.csv": {
+        "bytes": 27809,
+        "sha256": "45c3b7e4b0ba75a8d4c239223f6c1969fc68381e957ce3101c4fa4be5846d52c"
+      },
+      "dialogue_eval_rows.jsonl": {
+        "bytes": 173098,
+        "sha256": "62cce2d4e5a6e0746886ed5e9ee13bec02d22d5664d27b5227e1eccea8642704"
+      },
+      "emulator/aapt_badging.txt": {
+        "bytes": 1123,
+        "sha256": "1a3da3a0f9daf04a7c0fd2534fd10f66b048e5af5d5d9753ae437a1d14d9766a"
+      },
+      "emulator/aapt_permissions.txt": {
+        "bytes": 32,
+        "sha256": "a24fd3cd1ca8592a800ae9b95329de6cbb7788374bd1584121e1b57a989f5a5a"
+      },
+      "emulator/apk_contents.txt": {
+        "bytes": 1239,
+        "sha256": "0f603846dde68ce9ab566afe6ce2d6533f8add60100e72bfe12f32f0e599f9ea"
+      },
+      "emulator/apksigner_verify.txt": {
+        "bytes": 986,
+        "sha256": "88b0d5a688f3e7748f30a659519d251c44d85b31b3a3b37d006a8d72e534e362"
+      },
+      "emulator/device_info.txt": {
+        "bytes": 149,
+        "sha256": "5116883fb531c21c6a37d2bf656f94e14388b7984e201dcd15a8512874f79ffa"
+      },
+      "emulator/dumpsys_package.txt": {
+        "bytes": 883,
+        "sha256": "493f94c1674d353fb81611e21cfc14358f70e9d9cdb8d42dcce5c3ecd1624afb"
+      },
+      "emulator/host_auto.json": {
+        "bytes": 6725,
+        "sha256": "af978718a2d6af4d70931d0af86e9adfc79c5368477bd1ad7019f87017836f6a"
+      },
+      "emulator/host_auto.png": {
+        "bytes": 20833,
+        "sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575"
+      },
+      "emulator/host_code.json": {
+        "bytes": 4877,
+        "sha256": "9866ce28f42d6fdd41f2227ee58c773821501538730c843eadc4ff9f2c107a21"
+      },
+      "emulator/host_identity_norag.json": {
+        "bytes": 2588,
+        "sha256": "2ada59db2deb555de40d1403d36356628494ff3353c2baec3edd12d2d7817548"
+      },
+      "emulator/host_identity_rag.json": {
+        "bytes": 5155,
+        "sha256": "ca63e67fc8a721b8a2d436e20bd66a00d0f662409fe3c6840d112eafa990ba91"
+      },
+      "emulator/host_image.json": {
+        "bytes": 3275,
+        "sha256": "6718df39455db33ed2c8b5bc2f684d08babe9e95c499a876d23dc9547b7f6285"
+      },
+      "emulator/host_img.png": {
+        "bytes": 16316,
+        "sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+      },
+      "emulator/host_ir.json": {
+        "bytes": 5332,
+        "sha256": "b0229a61a56780b6763b69870d9dbcef12a81b8dc63e8b2f089f1dc3a0abcd61"
+      },
+      "emulator/image_auto.png": {
+        "bytes": 20833,
+        "sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575"
+      },
+      "emulator/image_image.png": {
+        "bytes": 16316,
+        "sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+      },
+      "emulator/logcat.txt": {
+        "bytes": 47840,
+        "sha256": "9c7322ae8c7077b6de1a9866c7a6058b2e5a8ad9abdb71f5993bfe88aabfe27c"
+      },
+      "emulator/offline_check.txt": {
+        "bytes": 80,
+        "sha256": "6f45baf41f110c2cbc3e4c894c7ee386865ea521fdb8ac329e7ae1d05778fc32"
+      },
+      "emulator/raw_auto.txt": {
+        "bytes": 6899,
+        "sha256": "5b46519b481d020b7146b95cbfbaaa2367b3c0fb16a4a0ce6ebb43042771f19c"
+      },
+      "emulator/raw_code.txt": {
+        "bytes": 4910,
+        "sha256": "0bc4bf044a060b1f5e299fe46b5a41a01365e10760ab9caa7eda1152bbc3a4ba"
+      },
+      "emulator/raw_identity_norag.txt": {
+        "bytes": 2619,
+        "sha256": "dfdf892127ddc9205a4105c93d9f12af1881017fe694e2efbcc59a799687990d"
+      },
+      "emulator/raw_identity_rag.txt": {
+        "bytes": 5188,
+        "sha256": "7b8b559f14dce73db342fda1d6fdbeabcf60728bfb52f3591653fd6df5dbc2b3"
+      },
+      "emulator/raw_image.txt": {
+        "bytes": 3580,
+        "sha256": "3ed20792e6959f1df90f427277cdeb74950cbae8a2158b17c30db1c3e9608ba7"
+      },
+      "emulator/raw_ir.txt": {
+        "bytes": 5364,
+        "sha256": "a28146acc0b7fdc1ab748634b511f67154bc34ff0d2358b4c3b0618ae86fe73b"
+      },
+      "emulator/raw_selfcheck.txt": {
+        "bytes": 9917,
+        "sha256": "ae1caff1756dc269b10eadf6bdc265c439cf23140110df51e986de4d102bac08"
+      },
+      "emulator/result_auto.json": {
+        "bytes": 11398,
+        "sha256": "3ccc296c4bbd7c4a5c35116483a44a561809ca5a52221b1673ce74b4db4fde3a"
+      },
+      "emulator/result_code.json": {
+        "bytes": 8378,
+        "sha256": "20773240d788b97f6098a748bcfda34dba57a7e1b251f249f555873b1558bd06"
+      },
+      "emulator/result_identity_norag.json": {
+        "bytes": 4268,
+        "sha256": "98c80e978c7fee1dd5ca553ceea55c2ccafef9583592d2b227b9ab65e1bb26b1"
+      },
+      "emulator/result_identity_rag.json": {
+        "bytes": 8630,
+        "sha256": "6d0061c18f17f7819037735dc8af8ed0ac3792072295d00a75601c95ace990ef"
+      },
+      "emulator/result_image.json": {
+        "bytes": 5379,
+        "sha256": "cc3c59eccbc444710fa8f1f0a4e73c85f7fdda5365453ed61917360f90e207b2"
+      },
+      "emulator/result_ir.json": {
+        "bytes": 9021,
+        "sha256": "752d7d2d5b694e1eaac167f06fd09b06051a0e5d29349122a6429c8de59e1451"
+      },
+      "emulator/result_selfcheck.json": {
+        "bytes": 14913,
+        "sha256": "6faf154b6ce0c1409a5bdd37d5eb90be5b4824ff34a9a38af467cb9a75b2e17d"
+      },
+      "emulator/screenshots/h2_hotfix_ui_auto.png": {
+        "bytes": 379205,
+        "sha256": "fc4613c8f3fda361a368d78e13e4887aef7db52014493dca54ca453d4c6e837b"
+      },
+      "emulator/screenshots/h2_hotfix_ui_identity_rag_on.png": {
+        "bytes": 204358,
+        "sha256": "22ad9a307ec2533651b992e2b6be766ff0cb3057aacb8a39b16df61102483ba4"
+      },
+      "emulator/source_hashes.txt": {
+        "bytes": 963,
+        "sha256": "9c15b9a96de2232fe98cd01c72856865728883ca9b9c1ad7bab14dd7d5ccebe0"
+      },
+      "emulator_summary.json": {
+        "bytes": 12464,
+        "sha256": "4b87bb96590d494ef8cbf521b477b57674ad5073d7321acbcada048726da02cd",
+        "copied_to": "runtime_emulator_summary.json"
+      },
+      "eval_summary.json": {
+        "bytes": 9844,
+        "sha256": "19b247e874c54d1754aa35d183814398537f0b67a70d3823a73fb3f894fd0736"
+      },
+      "hotfix_code_rag_on.csv": {
+        "bytes": 11585,
+        "sha256": "4e9903c5c0114cdb40fb4b0e755f9bd51b000207141a8cee96b38a3933adcaaf"
+      },
+      "hotfix_code_rag_on_summary.json": {
+        "bytes": 951,
+        "sha256": "ba1819926f7374f936e73123b634e5191451f87c103e6b3ff871976ded3f32c1"
+      },
+      "hotfix_code_rows.jsonl": {
+        "bytes": 113899,
+        "sha256": "4070aa6ef960d25934a5b0e086f6d837af6b0b9f184494a0a6fb62f63a353bed"
+      },
+      "hotfix_dialogue_identity_rag_on.csv": {
+        "bytes": 77529,
+        "sha256": "c038a34ca296d78074f75b852db26f621ee7bfd96adb7c74ea3b2f0a3ac84c92"
+      },
+      "hotfix_dialogue_identity_rag_on_summary.json": {
+        "bytes": 827,
+        "sha256": "7055e29308560a5578784751ff5d70a16336a5bc9496befa57f0fd44882bfed6"
+      },
+      "hotfix_dialogue_identity_rows.jsonl": {
+        "bytes": 173098,
+        "sha256": "62cce2d4e5a6e0746886ed5e9ee13bec02d22d5664d27b5227e1eccea8642704"
+      },
+      "hotfix_identity_broken.csv": {
+        "bytes": 62751,
+        "sha256": "45e3632f4ba84ae3cdc7d374efee8650a74a334ed6f57b78fd55be5448027d10"
+      },
+      "hotfix_identity_broken_summary.json": {
+        "bytes": 820,
+        "sha256": "b62a69745223a6b4dcbf8caa77206c7082eb35e4557420e56473048b5767640c"
+      },
+      "hotfix_identity_nomem.csv": {
+        "bytes": 84886,
+        "sha256": "0012f216a972b2b4d6659092138064ffe1bb5abfdb8f7a653b8ff93644b4948c"
+      },
+      "hotfix_identity_nomem_summary.json": {
+        "bytes": 1033,
+        "sha256": "8be2d2d6b74f558004fcbea79a40d87dea4dd29857e7de70536bc86075876e20"
+      },
+      "hotfix_identity_rag_off.csv": {
+        "bytes": 97072,
+        "sha256": "f613e8aec0b171d8f4f908254b6985fa9cb84cae7ad05b7c28310ee0186933b3"
+      },
+      "hotfix_identity_rag_off_summary.json": {
+        "bytes": 1027,
+        "sha256": "b8d971ffbf7690374cb0cf2103bc0ae9d915739d94ec2c9de1b3cfb5277384c3"
+      },
+      "hotfix_identity_rag_on.csv": {
+        "bytes": 340799,
+        "sha256": "b0621daf9f58cdc2a1eff8ca013c74a8704f408b86466746c386a18d9ee2265d"
+      },
+      "hotfix_identity_rag_on_summary.json": {
+        "bytes": 1062,
+        "sha256": "8f4afa50abadc44afe02c6f87680141fdec143f50e26e42bc280140ce0e6a739"
+      },
+      "hotfix_identity_random.csv": {
+        "bytes": 89379,
+        "sha256": "2782122f3709d680065e736ae495ce380a30428abad3eac6101d64922e626ae5"
+      },
+      "hotfix_identity_random_summary.json": {
+        "bytes": 802,
+        "sha256": "9af7b0ee1e11095adabc8aa9498784a379cca2e3035952791ea206886d9fc456"
+      },
+      "hotfix_identity_rows.jsonl": {
+        "bytes": 1994874,
+        "sha256": "6117a93e2a380d380f4525853bea94c3f5c7b50fc9637feb0d76ceaa13ce372b"
+      },
+      "hotfix_identity_summary.csv": {
+        "bytes": 87514,
+        "sha256": "9a8d902a56524cb39da134d5fd5436cc9d4d836f999141911eb898a156a29bc1"
+      },
+      "hotfix_identity_summary_summary.json": {
+        "bytes": 814,
+        "sha256": "10d88a90179775941325f91fa5e0cae5d92beb94afb171db0982135a51dd830b"
+      },
+      "hotfix_ir_rag_on.csv": {
+        "bytes": 39437,
+        "sha256": "8e0712880c520a44c98171dbdef84dc30c3c0f15a7254aaa218c789b3222f182"
+      },
+      "hotfix_ir_rag_on_summary.json": {
+        "bytes": 914,
+        "sha256": "34877477922559d9f7ecb30a29c03c583d1b19803e3bf96c7c2be8759e8f3323"
+      },
+      "hotfix_ir_rows.jsonl": {
+        "bytes": 649331,
+        "sha256": "061676abc1952dc3e910cd5085987d61b07ed27d546918e236037f5060be2b98"
+      },
+      "hotfix_nomemparity_summary.csv": {
+        "bytes": 568,
+        "sha256": "a9dc3353daa1ae229bd083b188ac03e01c5292045139695a3865bf8bd56fa92a"
+      },
+      "hotfix_nomemparity_summary.json": {
+        "bytes": 1267,
+        "sha256": "800d4e04f528ae4a68924d7cdef2c8b48a695fef10965a5d285e07e821e2eaae"
+      },
+      "hotfix_nomemparity_tokens.jsonl": {
+        "bytes": 15625,
+        "sha256": "e22c1d24b22971782cad521a0948b2435c848483869a6497bb07a2f4521ed147"
+      },
+      "hotfix_noragparity_summary.csv": {
+        "bytes": 594,
+        "sha256": "e7ff7d1a3ce8f57727033b326183d40807fdcec8a5fd6709c4d0de8cda2faf54"
+      },
+      "hotfix_noragparity_summary.json": {
+        "bytes": 1293,
+        "sha256": "2efba2e8f530c076ebe2b996d6755977967eedf97b28c5b04219a8be443edf5a"
+      },
+      "hotfix_noragparity_tokens.jsonl": {
+        "bytes": 14855,
+        "sha256": "d41bcb11369c5b7775b81491b7ca5565fabafa56ef0931d07fa50b008a50bdfa"
+      },
+      "identity_eval.csv": {
+        "bytes": 761726,
+        "sha256": "22588b43a2e4aec87707b1f0f181bd8cb48aba515f402d5edf07ce80be0450fa",
+        "copied_to": "runtime_identity_eval.csv"
+      },
+      "identity_eval_rows.jsonl": {
+        "bytes": 1994874,
+        "sha256": "6117a93e2a380d380f4525853bea94c3f5c7b50fc9637feb0d76ceaa13ce372b"
+      },
+      "ir_eval.csv": {
+        "bytes": 39437,
+        "sha256": "f161bf0ef71d24a2f2c34b0b0bccc08cc5ae4ef6e8b937ce5afcaf5cedc2de25"
+      },
+      "ir_eval_rows.jsonl": {
+        "bytes": 649331,
+        "sha256": "061676abc1952dc3e910cd5085987d61b07ed27d546918e236037f5060be2b98"
+      },
+      "logs/code_rag_on.log": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "logs/fe_broken.log": {
+        "bytes": 368,
+        "sha256": "47549a5283f45f449f0872a2f68ce00dbc1d81ee2edac5ef4a4dadf78e92ac3c"
+      },
+      "logs/fe_code_sample.log": {
+        "bytes": 359,
+        "sha256": "e85fe4d738184530b72cfc332643ca3340f641228af71848fc6ddb731a275414"
+      },
+      "logs/fe_dialogue_sample.log": {
+        "bytes": 395,
+        "sha256": "0ef71e794f1b895f1e9b6120567b14b2ec22f0f516454dda14d80633556b60a5"
+      },
+      "logs/fe_nomem.log": {
+        "bytes": 370,
+        "sha256": "6059470c587fbf8efaf2286ae73f3251ae1b7fdbf2cb3baa467f8784fc66732c"
+      },
+      "logs/fe_random.log": {
+        "bytes": 364,
+        "sha256": "3576a9939e2c6a52e904d7dd29e0a6818e9d1552180762d66b271e2fc14a1954"
+      },
+      "logs/fe_summary.log": {
+        "bytes": 371,
+        "sha256": "b0a165d8bf75d924c5232d6bb1bcdf0a6bd733fe581d1a32117b722ae5d1e5ce"
+      },
+      "logs/fp_nomem.log": {
+        "bytes": 296,
+        "sha256": "8d01194ff16dcd1523f958205d6bebfd38e945cbc8a0a16f23e9ff2bf0c76544"
+      },
+      "logs/fp_norag.log": {
+        "bytes": 296,
+        "sha256": "8d01194ff16dcd1523f958205d6bebfd38e945cbc8a0a16f23e9ff2bf0c76544"
+      },
+      "logs/fp_rag.log": {
+        "bytes": 296,
+        "sha256": "8d01194ff16dcd1523f958205d6bebfd38e945cbc8a0a16f23e9ff2bf0c76544"
+      },
+      "logs/id_rag_off.log": {
+        "bytes": 373,
+        "sha256": "a0825108164aeb271af13dd9d8d5de771188ba9ec7bdf35ba50fc7e9720163e3"
+      },
+      "logs/id_rag_on.log": {
+        "bytes": 373,
+        "sha256": "5f7b396cbe1bdaaf702369199b490c420b668caca7de0a43c6a4c0556b05dcf8"
+      },
+      "logs/ir_rag_on.log": {
+        "bytes": 375,
+        "sha256": "21b91d4808a9191645aa2f02fa37a6b32c95be652e92cfb99969a65d0b6a7333"
+      },
+      "logs/rag_prompt_parity.log": {
+        "bytes": 932,
+        "sha256": "70d01e0425b9817a1f6f54846cedfb29d607498b445cbeff52d58ab4ef5225ba"
+      },
+      "offline_evidence.txt": {
+        "bytes": 3668,
+        "sha256": "6dc32d1a822ba5ececc34936bf68dfbe47b26d47a13eebde433e6a2795a67370"
+      },
+      "p_baseparity_summary.csv": {
+        "bytes": 603,
+        "sha256": "ac13d9baf1528f1adaa56f0da8c6dece1c1c4c83c9b20979032959d1bb076150"
+      },
+      "p_baseparity_summary.json": {
+        "bytes": 1260,
+        "sha256": "d48041c6884527e8c1d8ea1e79a9ccd56abe91382b628373a891cd5295ba8674"
+      },
+      "p_baseparity_tokens.jsonl": {
+        "bytes": 10118,
+        "sha256": "90943492f77cd5e011b354bd1c74b1a59a3469310e16b54e86e8b1ac3cac3270"
+      },
+      "p_hc_randparity_summary.csv": {
+        "bytes": 638,
+        "sha256": "68d6e9eb8b97e67b9f8b2a4759609c48afd35023048fd80a7dc56c20442b5855"
+      },
+      "p_hc_randparity_summary.json": {
+        "bytes": 1298,
+        "sha256": "f518e19a1f45a7d458ff3c9dfffc10c3cd8729134cd8f67cf2b00d6d019687cb"
+      },
+      "p_hc_randparity_tokens.jsonl": {
+        "bytes": 10107,
+        "sha256": "6e4bc2d7042291df1c48a9bb9ba327087434eb909023c03487447845ee579e3b"
+      },
+      "p_hcparity_summary.csv": {
+        "bytes": 630,
+        "sha256": "47de349071e8c34905badd8568c4088f73b4a8003c92fb3297afe4e3190e7c86"
+      },
+      "p_hcparity_summary.json": {
+        "bytes": 1286,
+        "sha256": "895cb9eb39ea8e58df60c3d649bff7b3235722f8b703fb4f2919f629de50b058"
+      },
+      "p_hcparity_tokens.jsonl": {
+        "bytes": 37059,
+        "sha256": "8261ab1a4099fd94c43bae1f5cfd1927a5dc69e368c74a951729ec50e23903c8"
+      },
+      "parity_summary.csv": {
+        "bytes": 1314,
+        "sha256": "873881d6ca238d77f7f509df24465213952e11dbbd077348527069a243e549bf",
+        "copied_to": "parity.csv"
+      },
+      "parity_summary.json": {
+        "bytes": 2601,
+        "sha256": "176d9639dbfa86465fc5100f3420e969ff3d5bfeb98aba97d7405537f96adac4",
+        "copied_to": "parity_summary.json"
+      },
+      "parity_tokens.jsonl": {
+        "bytes": 67539,
+        "sha256": "dcebb9f4fd3af6a55d60cff6197ce181bfd48945cd7ffd97dbd493c3a6894767",
+        "copied_to": "parity_tokens.jsonl"
+      },
+      "rag_prompt_parity.json": {
+        "bytes": 6605,
+        "sha256": "5fc2cd8494f8eef49c9dfdfcd4d868f3d95b8c31e3cb2f6bc89a37e6c8c8eeed"
+      },
+      "rag_search_queries.csv": {
+        "bytes": 10493,
+        "sha256": "0091c6bdfb4a18926318d1007e9a00f7c3691dd94c74351074e28dff4af0a319"
+      },
+      "rag_search_summary.json": {
+        "bytes": 12257,
+        "sha256": "be2e7dfb4a3d2d8bfdf986b555229a294bad207d4aa4c3305c450419a1951a43"
+      },
+      "runtime_summary.csv": {
+        "bytes": 8245,
+        "sha256": "2a571bad866d25fdf8d6e9a1e7793c05d91beb48307daaea049ddf939eef2b89",
+        "copied_to": "runtime.csv"
+      },
+      "selfcheck_linux.json": {
+        "bytes": 9698,
+        "sha256": "0ede060d8bfa074db18004b15cf91924053e93ce298ba0bac1bf21798ec4ff52"
+      },
+      "selfcheck_standalone.json": {
+        "bytes": 971,
+        "sha256": "3df5aa6c1df457f2bee0285dc539da2e915ec1a50f45c902e4933d7523c00fd9"
+      },
+      "short_prompts.jsonl": {
+        "bytes": 138,
+        "sha256": "d03277dc59fc594c72944bc41ee9afa327df58c00aa1913c3438abe50c0f8dcf"
+      }
+    },
+    "status": "ok",
+    "generated_at": "2026-12-19T05:21:38+0000",
+    "source_csv": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/runtime_summary.csv"
+  },
+  "retrieval": {
+    "source_dir": "/ship-ai/Hydrogen/h2-hotfixed/results/memory",
+    "files": {
+      "README.md": {
+        "bytes": 6715,
+        "sha256": "a57ed04b067bc75f301c285ee3f3d5078841aa0ad62c71878a6c26ae22850982"
+      },
+      "ablations_rag.csv": {
+        "bytes": 5272,
+        "sha256": "84d3409c121fc8a89f563644e2f5754a5cfaa113a20d6766ad2bce7a95639b2a"
+      },
+      "base_k3c600/ablations_rag.csv": {
+        "bytes": 3477,
+        "sha256": "86aa09fb4f121cafd850dfc74aff5fdac5b71f1e29c87f3a418c62b245522e3a"
+      },
+      "base_k3c600/compression_retrieval.csv": {
+        "bytes": 1373,
+        "sha256": "43b63650c6b1bb4917e1e1c9ef999a1cf7faa823a64297431608432b111f13d9"
+      },
+      "base_k3c600/eval_ingest_retrieval.csv": {
+        "bytes": 11152687,
+        "sha256": "cba6186a61514db4436c3df068981673c1eaa7af3eb77e257cc4e028cf261e8b"
+      },
+      "base_k3c600/index_build.csv": {
+        "bytes": 988,
+        "sha256": "e690bd5f3c00d5fb88e861aadaf4398250f60b29d5b229a82517c599a9c8d3ae"
+      },
+      "base_k3c600/index_build.json": {
+        "bytes": 3638,
+        "sha256": "9add06e86e84c669bd8e3cf2197cb8d761e29468194d09adc35b281d4d0e91b9"
+      },
+      "base_k3c600/latency.csv": {
+        "bytes": 864,
+        "sha256": "5d12ba6d20ceecc9547abbfc14d29dc55e4a3b6a9d2725f8b5e53ead057e286c"
+      },
+      "base_k3c600/leakage_audit.csv": {
+        "bytes": 1220,
+        "sha256": "178608f62ce51569e875d333590c6a7c7f3dea580449ed093396e876077c5814"
+      },
+      "base_k3c600/leakage_audit.json": {
+        "bytes": 2268,
+        "sha256": "948abeaca8cbcef4333fb570808ddb50bfb2a5a937633ec0cb8703b3f4977f71"
+      },
+      "base_k3c600/memory_audit_summary.json": {
+        "bytes": 46019,
+        "sha256": "fad45921774d90bcb3cd9885a031359a5017a67e84f22541f4497ea21a0f7da3"
+      },
+      "base_k3c600/parity_go_vs_python.csv": {
+        "bytes": 317,
+        "sha256": "c3ea42aa2fdf6a9d83a8febd1e19a93f31db19183494c104fe5ceda53837cee4"
+      },
+      "base_k3c600/per_query_retrieval.csv": {
+        "bytes": 11241187,
+        "sha256": "2b61d70bd4837dd4ab8f88cd49f3bdecef5b1dad216b6576521c60f30f9f8962"
+      },
+      "base_k3c600/rag_answer_coverage.csv": {
+        "bytes": 2995,
+        "sha256": "4d01cbe77f1bbe682cbfa611a32ae295a8646753de45f6161fd037d41a875aea"
+      },
+      "base_k3c600/rag_golden.jsonl": {
+        "bytes": 22748,
+        "sha256": "ae579e3aa01f6365b83e2565c4e6fa4c4b3c7b3c3ddac6fa0438b43af6f8f3ea"
+      },
+      "base_k3c600/rag_prompts_broken_compress.jsonl": {
+        "bytes": 782002,
+        "sha256": "25fc5ed22de21aa8e04cc87254d5371a2d2607fe9ec9f87fbfdad25ab048ffc8"
+      },
+      "base_k3c600/rag_prompts_full.jsonl": {
+        "bytes": 1483071,
+        "sha256": "79eaa400779c94179b32d51be9c06417f450e1d6676c421294208907031c6570"
+      },
+      "base_k3c600/rag_prompts_full_bm25.jsonl": {
+        "bytes": 1484066,
+        "sha256": "85694e62bf9daee0d3251ff40ebf1e77a1a5badf6a6d4c4460085692402cb223"
+      },
+      "base_k3c600/rag_prompts_no_memory.jsonl": {
+        "bytes": 301430,
+        "sha256": "7eb78dcdfab138f10e442d73ac3a5dd4b7f2cbe572c7ec108f52c9d5ecb8034e"
+      },
+      "base_k3c600/rag_prompts_random_retrieval.jsonl": {
+        "bytes": 1438848,
+        "sha256": "3e5f67f194c67dd337de2cb25eccef402bc0ad4c33a28b5c8a32e27f93d290ef"
+      },
+      "base_k3c600/rag_prompts_summary.jsonl": {
+        "bytes": 1188677,
+        "sha256": "dd336f67a009780030d3a5fae69f7b36305f10a3a4f47f05cf1dd64b201d076d"
+      },
+      "base_k3c600/retrieval_accuracy.csv": {
+        "bytes": 301,
+        "sha256": "1001806b881b77e44de5455a9dcd7cd360fb525e13dd63007b60e487df7fd4eb"
+      },
+      "base_k3c600/template.json": {
+        "bytes": 1343,
+        "sha256": "6722c45199b20aedee28d45a3767d1dc98e7f56d63172b24365f81f0ffa69b76"
+      },
+      "base_k3c600/work/go_base_broken_compress.jsonl": {
+        "bytes": 550652,
+        "sha256": "983efab087724be7a306458c5a664d62a97583da871454ed4ccdea727716227b"
+      },
+      "base_k3c600/work/go_base_broken_compress_repeat.jsonl": {
+        "bytes": 550655,
+        "sha256": "7ffba7aa4e3bdd76041e07818843ba348bcb0c81b7aab2356442369abb91c6a2"
+      },
+      "base_k3c600/work/go_base_full.jsonl": {
+        "bytes": 1070081,
+        "sha256": "b58ab205a7dd8a92006e0c1d0d9d48526247a1e0ae3da468c4bad691601f2048"
+      },
+      "base_k3c600/work/go_base_full_bm25.jsonl": {
+        "bytes": 1069751,
+        "sha256": "6ccba99e9a2db71afc8f00f5297448643e3892f729de7ce9167daf65fe9c4777"
+      },
+      "base_k3c600/work/go_base_full_bm25_repeat.jsonl": {
+        "bytes": 1069747,
+        "sha256": "4d0cf62097a88fa434946f8856fcbdccc44b66f3263b070fc2c81cb4ffeb7b20"
+      },
+      "base_k3c600/work/go_base_full_extra.jsonl": {
+        "bytes": 1070096,
+        "sha256": "8feeeeda82f1319cc32ce151898ad5156831b4ddb919061034d5242b1facc4ec"
+      },
+      "base_k3c600/work/go_base_full_repeat.jsonl": {
+        "bytes": 1070089,
+        "sha256": "069d87a1b538f83121b2ae7b1075ac37be7e02ab9d968eae27cbb208e0226c29"
+      },
+      "base_k3c600/work/go_base_random_retrieval.jsonl": {
+        "bytes": 1010901,
+        "sha256": "a682c2d1f61bcc9460ca79e9e79e8c350e2f838d15d4817f2ae757e563e0ba08"
+      },
+      "base_k3c600/work/go_base_random_retrieval_repeat.jsonl": {
+        "bytes": 1010908,
+        "sha256": "95e489e4729a7401dda99e451510ca702fd97c68928776dcf0ac26df9aedea96"
+      },
+      "base_k3c600/work/go_base_summary.jsonl": {
+        "bytes": 828623,
+        "sha256": "cbf358725be8bf0493026d3382e2a9bc3631a9158d57bf7d664212668072d169"
+      },
+      "base_k3c600/work/go_base_summary_repeat.jsonl": {
+        "bytes": 828627,
+        "sha256": "6fd12d8430bf4dcdee8da93584b650e37627a5cad84c3dbfaa5ef2b7cb836538"
+      },
+      "base_k3c600/work/golden_probe.jsonl": {
+        "bytes": 109,
+        "sha256": "8e4b888b08213b68520607065c72c2921dfc3d23960f125a905f12632605d42b"
+      },
+      "base_k3c600/work/golden_probe_out.jsonl": {
+        "bytes": 2243,
+        "sha256": "0b033627722357ff61b930da14a98e59cee48599e49655c67af257f8c824322e"
+      },
+      "base_k3c600/work/lat_base_broken_compress_0.jsonl": {
+        "bytes": 550658,
+        "sha256": "e60c3930d340299eee1644eca15d4902f2e023e73c5ec0a37173cc756568d88a"
+      },
+      "base_k3c600/work/lat_base_broken_compress_1.jsonl": {
+        "bytes": 550652,
+        "sha256": "739c71dd27aaa3b281f3492f42cb3ec0049b33729a784f9dcb83ed0546b9fd4b"
+      },
+      "base_k3c600/work/lat_base_broken_compress_2.jsonl": {
+        "bytes": 550665,
+        "sha256": "79c82b8f1f991fa3aedc86c12833d805c2b0b935de8f3708336026cb49d28782"
+      },
+      "base_k3c600/work/lat_base_full_0.jsonl": {
+        "bytes": 1070090,
+        "sha256": "ecad8514b6af0284cf6c5e98f4d9995f2a124a94df4a449f9333a5196a61b206"
+      },
+      "base_k3c600/work/lat_base_full_1.jsonl": {
+        "bytes": 1070089,
+        "sha256": "1b7f99df65e2030d99ffd197fb813ce08a76f74235cdf55c219c0af6826cae83"
+      },
+      "base_k3c600/work/lat_base_full_2.jsonl": {
+        "bytes": 1070089,
+        "sha256": "41286f5e9c5d1ed04fd077bfb7ba770f23a60bb049e266227cc02a490d8cd584"
+      },
+      "base_k3c600/work/lat_base_full_bm25_0.jsonl": {
+        "bytes": 1069755,
+        "sha256": "e1a8e1b7da4d60a643a8a5aeb336b981ac1cc54b05a34911f6c5adada6356eda"
+      },
+      "base_k3c600/work/lat_base_full_bm25_1.jsonl": {
+        "bytes": 1069750,
+        "sha256": "fb123c604fc1ce2d72d8e182611333632151421b95e98b291e45d778858af3f7"
+      },
+      "base_k3c600/work/lat_base_full_bm25_2.jsonl": {
+        "bytes": 1069744,
+        "sha256": "786c01240db1e5f4d43b7d8513d86ebd7623322b84051fa691819faaa47e5c03"
+      },
+      "base_k3c600/work/lat_base_random_retrieval_0.jsonl": {
+        "bytes": 1010890,
+        "sha256": "f71e7e6a386a8492aba5e412559f4634e0cddd9188f513e0045ff8a9d0643aec"
+      },
+      "base_k3c600/work/lat_base_random_retrieval_1.jsonl": {
+        "bytes": 1010903,
+        "sha256": "3d234a97f873356355382451c21fdaf6b0125b1bce6fac8ff81c2ae95b14be73"
+      },
+      "base_k3c600/work/lat_base_random_retrieval_2.jsonl": {
+        "bytes": 1010898,
+        "sha256": "bd78212d06cb605c62118901d9fc68742d91df98e7daba06c5e0d35bad042282"
+      },
+      "base_k3c600/work/lat_base_summary_0.jsonl": {
+        "bytes": 828623,
+        "sha256": "ea738b82a6cbd6f7a3aae9910ad75ee8046f9d5022faf5404276b178f10101af"
+      },
+      "base_k3c600/work/lat_base_summary_1.jsonl": {
+        "bytes": 828615,
+        "sha256": "4850cecd7d6665e25d450d756b44636c32229cb07f562a72e84302da28d2cb79"
+      },
+      "base_k3c600/work/lat_base_summary_2.jsonl": {
+        "bytes": 828630,
+        "sha256": "310aa9e5e3cf82927d8ad6bc3f78a22158d3db4cd97382426cd6cdd587eaa459"
+      },
+      "base_k3c600/work/queries_base_stripped.jsonl": {
+        "bytes": 118053,
+        "sha256": "70c49cd1e96123dc45b0ab828b539ff39bdaa18d8828d8a41449a8ee1ad9caa3"
+      },
+      "base_k3c600/work/queries_base_with_extra.jsonl": {
+        "bytes": 719600,
+        "sha256": "a6601d20d217bd3b51c74fbb34aaaeac1843a6033dbca95236aa6e6956f8d8f8"
+      },
+      "compression_retrieval.csv": {
+        "bytes": 2092,
+        "sha256": "08119ecd221d75b0f01e2d1bdfe2cfbe7b885fadfdd363ec5782eb0c051c17eb"
+      },
+      "corpus_manifest.json": {
+        "bytes": 19971,
+        "sha256": "5670d4300d54cd538a63825fd225b1ae767dc0f24a937977252da5c61c257fb7"
+      },
+      "doc_source_map.csv": {
+        "bytes": 839843,
+        "sha256": "c73f3e22e5d1bde99306c94f1f1dd3f93e05762eb29b21677b052a668c17ba76"
+      },
+      "eval_ingest_retrieval.csv": {
+        "bytes": 90412368,
+        "sha256": "2233a18b57fd8a3c2dafdb8779acb89a3a0a754675cda433456440ceb9d6f8f1"
+      },
+      "guard_report.json": {
+        "bytes": 24679,
+        "sha256": "855200e6f523d24a1dadfb008650f300aece5cc7e759b5cf49f06ed8c78df986"
+      },
+      "index_build.csv": {
+        "bytes": 1735,
+        "sha256": "4a1a5719c128d30fa15276691284dc742c0507feb411f933e3db74ef11f08b18"
+      },
+      "index_build.json": {
+        "bytes": 4720,
+        "sha256": "5fbca12989e08001e92448985e42864271ad9c9c22c32b2348426c0f53ff4d9f"
+      },
+      "latency.csv": {
+        "bytes": 896,
+        "sha256": "4bc81fb9c79fe61e2bebe735265dbce74d4468d0475254211d596bee339759fa"
+      },
+      "leakage_audit.csv": {
+        "bytes": 2712,
+        "sha256": "704826fda0272704c327599b5a09c6d43c8be9e13c57c9886213d2a3afda2799"
+      },
+      "leakage_audit.json": {
+        "bytes": 4353,
+        "sha256": "53fbb16b0500cdf316e1d63277da44485a3b8144977d8fa799ffadc7e5ed9b5f"
+      },
+      "memory_audit_summary.json": {
+        "bytes": 115585,
+        "sha256": "4cc884ee968e95777b25654c85d472d159e04c4639d6aeb6ddeac36da153d448"
+      },
+      "parity_go_vs_python.csv": {
+        "bytes": 342,
+        "sha256": "16dbe5c17be784a914c7df75080a55a6f7f6326221f85fa8f23843f5184e8001"
+      },
+      "per_query_retrieval.csv": {
+        "bytes": 90910370,
+        "sha256": "dd84c22509e7c22e812fa17d2aa23addc4d3363022dba1be9c8e2ae8c360a675"
+      },
+      "rag_answer_coverage.csv": {
+        "bytes": 4664,
+        "sha256": "600552044d639b2c8b593ff00b881c1db2b9f6039cae1a8e2d3d524764afbe7d"
+      },
+      "rag_golden.jsonl": {
+        "bytes": 40560,
+        "sha256": "b01d73a9babef1b9f721a8d7f2cd98e491d7342e8e1788a2ecfd9c4f0c20756b"
+      },
+      "rag_prompts_broken_compress.jsonl": {
+        "bytes": 4118628,
+        "sha256": "91ed6449a7b31ab2e99c568f04580b758f29acf730561ee29a8d352ff014ddd8"
+      },
+      "rag_prompts_full.jsonl": {
+        "bytes": 7475899,
+        "sha256": "edf05345e78a761282ffffa3b4e47d9444110343e2b6e6ba77cdb6cf7d9c69b1"
+      },
+      "rag_prompts_full_bm25.jsonl": {
+        "bytes": 7482164,
+        "sha256": "0ddacf0fd3d4ccb9f1ac5a8524ec26f72be7ab3ba8c7377f4442621849278d3f"
+      },
+      "rag_prompts_no_memory.jsonl": {
+        "bytes": 810409,
+        "sha256": "a216ff3f71faeef94156aff7e15c3511237b68ee653ac5f73233d529543a30ce"
+      },
+      "rag_prompts_random_retrieval.jsonl": {
+        "bytes": 7318191,
+        "sha256": "7562d5a176d8a9189d3f122e41db4634b268a2f536894dcee635fdc519a565ea"
+      },
+      "rag_prompts_summary.jsonl": {
+        "bytes": 7138573,
+        "sha256": "bec83a0f11d36e3087c57c3dc453b2005a81c6df918c43e92f8535d338eb4e8a"
+      },
+      "retrieval_accuracy.csv": {
+        "bytes": 442,
+        "sha256": "320648f434fdc2dcc853c19aa1a1bb9bbed1bb0ccb602600674016f418d8ff8d"
+      },
+      "template.json": {
+        "bytes": 1343,
+        "sha256": "6722c45199b20aedee28d45a3767d1dc98e7f56d63172b24365f81f0ffa69b76"
+      },
+      "work/build_broken.json": {
+        "bytes": 772,
+        "sha256": "9d0a7d6a214467fc1d55c48692bd46ea87cbc36d326875ee5e601357450b439f"
+      },
+      "work/build_raw.json": {
+        "bytes": 761,
+        "sha256": "43862ededbb0fdc4c9e47d8e015fa7cbc671261663da8c83752022f8e270f487"
+      },
+      "work/build_summary.json": {
+        "bytes": 764,
+        "sha256": "d16d8ab60a3913da598b63913760dc5faf8aaf38a9c9edae96d4e80eceace58c"
+      },
+      "work/go_hotfixed_broken_compress.jsonl": {
+        "bytes": 3056735,
+        "sha256": "481ad6ac8af11d7195e15cd48df4bf87aeb02080fda02b5e412d3e100512865f"
+      },
+      "work/go_hotfixed_broken_compress_repeat.jsonl": {
+        "bytes": 3056736,
+        "sha256": "6b401d6b0f644fc068b3c2229b375a3f0e6cf9d8fec24cbb55e483006c9aeea5"
+      },
+      "work/go_hotfixed_full.jsonl": {
+        "bytes": 5395040,
+        "sha256": "5b5915d31dfe00d9770b13f87fe4f59e46bfc694dc0a71fd52ffab2d3127c31c"
+      },
+      "work/go_hotfixed_full_bm25.jsonl": {
+        "bytes": 5393979,
+        "sha256": "260913c3248dc8f8e9735fbcac3e4107278d44ee6179566bd6223e5c0069bd11"
+      },
+      "work/go_hotfixed_full_bm25_repeat.jsonl": {
+        "bytes": 5393979,
+        "sha256": "91b4b0e6b85c566c0c69403b1520d268b98817c2e94bb04b23ba3bd9c45fa963"
+      },
+      "work/go_hotfixed_full_extra.jsonl": {
+        "bytes": 5395006,
+        "sha256": "e92d8873cc1381638266ef34b72c109dc3240b0b3bf8ff8d4ea19f507c6f849f"
+      },
+      "work/go_hotfixed_full_repeat.jsonl": {
+        "bytes": 5395041,
+        "sha256": "4c38bd5a909f6495afdd5dc3c8f3a65c6c68c0c07ae7b099a6a74b18418489d5"
+      },
+      "work/go_hotfixed_random_retrieval.jsonl": {
+        "bytes": 5202222,
+        "sha256": "24ba851d2ad9365da5b0ae42b29ee0904492a511e7351785db6a403d69766889"
+      },
+      "work/go_hotfixed_random_retrieval_repeat.jsonl": {
+        "bytes": 5202184,
+        "sha256": "846bbc104f45a62cfea29697afdeb1a23d500a1ecc84ded593a0d0039edc2c9a"
+      },
+      "work/go_hotfixed_summary.jsonl": {
+        "bytes": 5150488,
+        "sha256": "6d57c2812270b1950fe784218ae388e2a198e3a0833b7a97d4b4698b1db14bf8"
+      },
+      "work/go_hotfixed_summary_repeat.jsonl": {
+        "bytes": 5150507,
+        "sha256": "b3e02d8492cb3ba525855b4ca9b6d497fd08f6950c934335ab61131a0a635135"
+      },
+      "work/golden_probe.jsonl": {
+        "bytes": 505,
+        "sha256": "be1584b58e2087c15eaa5b045dfeb189b24d927ac062c6c717a7454bc9087638"
+      },
+      "work/golden_probe_out.jsonl": {
+        "bytes": 3631,
+        "sha256": "5f4546414de6a39b5d9bfa21471c230e9e69f6d6aca16ef5b3291c8ead877192"
+      },
+      "work/lat_hotfixed_broken_compress_0.jsonl": {
+        "bytes": 3056712,
+        "sha256": "32c4042bc53ca29bfcc1fb784c650fdb1e55cbd18cb1ef278b4987f77b5f4339"
+      },
+      "work/lat_hotfixed_broken_compress_1.jsonl": {
+        "bytes": 3056721,
+        "sha256": "873aca8c858ea54c74bd21c6933ad26a76aadf1726f8c20fdb598c51953432e7"
+      },
+      "work/lat_hotfixed_broken_compress_2.jsonl": {
+        "bytes": 3056712,
+        "sha256": "0d544049992a19fd821593ffc8d012251ace8a58abdc329ed52e3593e1e42fdd"
+      },
+      "work/lat_hotfixed_full_0.jsonl": {
+        "bytes": 5395025,
+        "sha256": "5de03af84e8fc6d413f96b7d3bcf9825a74de8a7f69dfe06c100c7e5a945d404"
+      },
+      "work/lat_hotfixed_full_1.jsonl": {
+        "bytes": 5395012,
+        "sha256": "ca5c08aa8e70b3232082951927d68d8d4507bf039ac1289b748a8056a58e900e"
+      },
+      "work/lat_hotfixed_full_2.jsonl": {
+        "bytes": 5395029,
+        "sha256": "59b73e2ad85db317d75deb461c26940a749c644c647d0be112ef547d153df1dd"
+      },
+      "work/lat_hotfixed_full_bm25_0.jsonl": {
+        "bytes": 5393987,
+        "sha256": "2e242fc07d2e36a13046322e207a5e2d3f6076dea2c4823e9da8cba399922ccc"
+      },
+      "work/lat_hotfixed_full_bm25_1.jsonl": {
+        "bytes": 5394002,
+        "sha256": "ad35bfd9257a40e656bb9648559de21965b3a6ce81d6c1acdd1fe1a40440bad9"
+      },
+      "work/lat_hotfixed_full_bm25_2.jsonl": {
+        "bytes": 5394009,
+        "sha256": "3ecae07b0c680aa408d9d0b3775dadca7b3b83f972360bd1583a2ab830f1dc45"
+      },
+      "work/lat_hotfixed_random_retrieval_0.jsonl": {
+        "bytes": 5202227,
+        "sha256": "ef9ebb37baadd8dd3d5f3b226741a6d423e48d04574e925423d8f3921abcce5e"
+      },
+      "work/lat_hotfixed_random_retrieval_1.jsonl": {
+        "bytes": 5202242,
+        "sha256": "4cf740b085e441d11b0b98c8bf021c9316e2cc9ae91199c9dbeb317161494065"
+      },
+      "work/lat_hotfixed_random_retrieval_2.jsonl": {
+        "bytes": 5202238,
+        "sha256": "d26fcc8803739612946269f48385ba082550295eb7112a6041f7ff2f50794885"
+      },
+      "work/lat_hotfixed_summary_0.jsonl": {
+        "bytes": 5150507,
+        "sha256": "0d29e9276f7e0cf923e4f67058d360e029548b5542db183212ac479f68fb499c"
+      },
+      "work/lat_hotfixed_summary_1.jsonl": {
+        "bytes": 5150507,
+        "sha256": "d1c1dc2eda6e6e3d98ebfb7a362c041c66216b5f20d80573ad4f6b9b2d8d7fa7"
+      },
+      "work/lat_hotfixed_summary_2.jsonl": {
+        "bytes": 5150504,
+        "sha256": "a5ebd662ad74bc62fc7e9438744a5eefda773c2b31fcf311a66bec21de017a26"
+      },
+      "work/queries_hotfixed_stripped.jsonl": {
+        "bytes": 190807,
+        "sha256": "127f432882f91d79fc894a405cbcb1b05a51fb321f3850ce3614914c334e6971"
+      },
+      "work/queries_hotfixed_with_extra.jsonl": {
+        "bytes": 2028125,
+        "sha256": "bf0de649364f1fffbd22e9c6ca4aec7055d9b665d51bcbdd1a9fe04ea6ad2f3d"
+      }
+    },
+    "copied": {
+      "eval_ingest_retrieval.csv": "retrieval.csv",
+      "retrieval_accuracy.csv": "retrieval_accuracy.csv",
+      "latency.csv": "retrieval_latency.csv",
+      "compression_retrieval.csv": "retrieval_compression.csv",
+      "ablations_rag.csv": "retrieval_ablations_rag.csv",
+      "rag_answer_coverage.csv": "retrieval_rag_answer_coverage.csv",
+      "leakage_audit.json": "retrieval_leakage_audit.json",
+      "leakage_audit.csv": "retrieval_leakage_audit.csv",
+      "memory_audit_summary.json": "retrieval_audit_summary.json",
+      "per_query_retrieval.csv": "retrieval_per_query_memory.csv",
+      "guard_report.json": "retrieval_guard_report.json",
+      "corpus_manifest.json": "retrieval_corpus_manifest.json",
+      "index_build.csv": "retrieval_index_build.csv",
+      "parity_go_vs_python.csv": "retrieval_parity_go_vs_python.csv",
+      "template.json": "retrieval_template.json",
+      "rag_golden.jsonl": "retrieval_rag_golden.jsonl",
+      "README.md": "retrieval_memory_README.md"
+    },
+    "status": "ok",
+    "generated_at": "2026-12-19T05:21:38+0000"
+  },
+  "audit_no_hardcode": {
+    "status": "present",
+    "file": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/audit_no_hardcode.json"
+  },
+  "model_files": {
+    "models/tinyllm_hotfix_base.h2m": {
+      "bytes": 85537647,
+      "sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+    },
+    "models/tinyllm_hotfix_early_base.h2m": {
+      "bytes": 85537872,
+      "sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466"
+    },
+    "models/tinyllm_hotfix_hc.h2m": {
+      "bytes": 85918275,
+      "sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+    },
+    "models/tinyllm_hotfix_hc_rand.h2m": {
+      "bytes": 85918283,
+      "sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+    },
+    "models/tinyllm_hotfix_nomem.h2m": {
+      "bytes": 85537632,
+      "sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+    },
+    "h2_base/models/tinyllm_base.h2m": {
+      "bytes": 85537634,
+      "sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+    },
+    "h2_base/models/tinyllm_base_synth.h2m": {
+      "bytes": 85537040,
+      "sha256": "1de43e50d15bedcb99951aa01833703b176ed6ffeb210d8f093df6a7e4a81926"
+    },
+    "h2_base/models/tinyllm_hc.h2m": {
+      "bytes": 85901891,
+      "sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+    },
+    "h2_base/models/tinyllm_hc_rand.h2m": {
+      "bytes": 85901905,
+      "sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+    },
+    "h2_base/models/hypercube/h2_128_full_r1_best.pt": {
+      "bytes": 7694197,
+      "sha256": "14b875204bf0f189282a93574501c908bab706581cc71904ab68d26902303f8e"
+    },
+    "h2_base/models/hypercube/h2_128_full_r1_last.pt": {
+      "bytes": 7693877,
+      "sha256": "20697342a957c1dd8de6e6b5929c79094ef9ef3c75cea24a9b3582c3faf93792"
+    },
+    "h2_base/models/hypercube/h2_128_full_r2_best.pt": {
+      "bytes": 7694197,
+      "sha256": "722b33af7a281511c611bde30e54e8ae163db2addefc534a14d286a86bb73783"
+    },
+    "h2_base/models/hypercube/h2_128_full_r2_last.pt": {
+      "bytes": 7693877,
+      "sha256": "ad4005dd4fa6ff0239e4de873954f397e11c473af97b399b9b4ff147c2ebc84d"
+    },
+    "h2_base/models/hypercube/h2_128_no_comp_best.pt": {
+      "bytes": 7166605,
+      "sha256": "e9795f8ff0a41a78c167a9bb4c5770ca66fc4820f488a3cd34f20d6948b8d18b"
+    },
+    "h2_base/models/hypercube/h2_128_no_comp_last.pt": {
+      "bytes": 7166221,
+      "sha256": "1da34a8225db65c0276d3b393ef720e3f4c78d6e768e3f973e6b169c3a320b8e"
+    },
+    "h2_base/models/hypercube/h2_128_no_comp_r2_best.pt": {
+      "bytes": 7166996,
+      "sha256": "2a0039be0fad32d9f67085c23dd7c8feccf7544e8400633c41d83d972d7a7e4a"
+    },
+    "h2_base/models/hypercube/h2_128_no_comp_r2_last.pt": {
+      "bytes": 7166612,
+      "sha256": "764fc92028efb837ece62eac4568fb2f81bcc903d6ce6d34c0a847da78383b5e"
+    },
+    "h2_base/models/hypercube/h2_128_no_mem_best.pt": {
+      "bytes": 7694084,
+      "sha256": "9edfa6bebe020f7e0c1255cb9873190d970073115e40fc7fcc744ca43a4796e8"
+    },
+    "h2_base/models/hypercube/h2_128_no_mem_last.pt": {
+      "bytes": 7693764,
+      "sha256": "aa05eb309677f4475898946ccb0f720fb3ff454c88cc93d2b82c3dbb18f7ef96"
+    },
+    "h2_base/models/hypercube/h2_128_no_mem_r2_best.pt": {
+      "bytes": 7694487,
+      "sha256": "e1cea6444104eb2427ca8a70ad3e3628478539aed10f84f5e962789fffeabdda"
+    },
+    "h2_base/models/hypercube/h2_128_no_mem_r2_last.pt": {
+      "bytes": 7694103,
+      "sha256": "037d97d7b573ffe15d3cd09bf5eeee501b61091bd3e301325a15c5261565ed9b"
+    }
+  },
+  "training_data": {
+    "data/teacher_train.jsonl": {
+      "n": 2104,
+      "sha256": "99a1a7149d531010a425cb2bd8e3662a059fdbc9ba1c47123b7ea871b78568d2",
+      "bytes": 3409680
+    },
+    "data/teacher_val.jsonl": {
+      "n": 166,
+      "sha256": "86e6ee3322d85dad6b8441b84a020eca3504af947a2fc4b76bf43300bbd7abd5",
+      "bytes": 266668
+    },
+    "data/teacher_test.jsonl": {
+      "n": 168,
+      "sha256": "da21691ef3c7b143a03c1fe02a066b7bc1233f4dea41b076b9d8742e6cc6277d",
+      "bytes": 262952
+    },
+    "data/all.jsonl": {
+      "n": 2438,
+      "sha256": "1079d4623daa4b7ce55a2bc352a54cec563f73c9ee60fbcce9820fadca9cdfcf",
+      "bytes": 3939300
+    },
+    "data/code_train_synth.jsonl": {
+      "n": 1587,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+      "bytes": 1315806
+    }
+  },
+  "finished_at": "2026-12-19T05:21:38+0000",
+  "elapsed_s": 49.7,
+  "files": {
+    "audit_final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "audit_no_hardcode.csv": {
+      "bytes": 2880,
+      "sha256": "0f1a614f413f770ea213480241f0bb20482bdcba50dac9a9ad8befb0752477f5"
+    },
+    "audit_no_hardcode.json": {
+      "bytes": 30663,
+      "sha256": "421e0fdeae6efdba31e8f0025aa64ed0eaa40396ba586d401563ee82ead9635b"
+    },
+    "code.csv": {
+      "bytes": 1366,
+      "sha256": "35091d8a2e1df499ac0291cfdbce183dfc92c6ca5c7ef3965faa2eaa1c37e681"
+    },
+    "code_by_kind.csv": {
+      "bytes": 725,
+      "sha256": "cdef8ef9f4d84b7e580e7bfeced83c7526b8ac9a06985b690373f607ccbaa32e"
+    },
+    "code_by_set.csv": {
+      "bytes": 2646,
+      "sha256": "7254bb37966ec41b1eb031599ebf01f46403bbccf5a6a36e4b3f8160a3550494"
+    },
+    "code_rows.csv": {
+      "bytes": 2484332,
+      "sha256": "5310437a55f46bc373166d4c023a722921d7eaf1368af805562c4f29686938d5"
+    },
+    "identity.csv": {
+      "bytes": 31480,
+      "sha256": "ab6a17e2619a144eff498b547eba939d18c0b84b12e27e8207f5c06dc2db67b4"
+    },
+    "identity_by_set.csv": {
+      "bytes": 4632,
+      "sha256": "c1dd9be5db56ff742e2563044462f66c3805fb330b063369e2951b70f9961671"
+    },
+    "identity_rows.csv": {
+      "bytes": 3187796,
+      "sha256": "8b3fff3254ce1576aeb9b76e352cbb5749456cf18735914963de59e2d7910890"
+    },
+    "image.csv": {
+      "bytes": 4583,
+      "sha256": "539d04a3bfd8553e0b03e5daf8d5e7f18c8a1dd44d550db65c3418acd91aa57f"
+    },
+    "image_dispatch_check.csv": {
+      "bytes": 234,
+      "sha256": "2c7808360d36f2253039096d5569b1f589e21ce3a77873463985794ebf335c33"
+    },
+    "image_rows.csv": {
+      "bytes": 912618,
+      "sha256": "19127ffa44c79c1209b3aa2dec0770ba63ab327ceb030a4e9bc6233f3f5996d0"
+    },
+    "ir.csv": {
+      "bytes": 3344,
+      "sha256": "e8a3391bdcdbdf80657e6c8cca0b9f0d88c48180c542cfc46a5ebd28815d2386"
+    },
+    "ir_fields.csv": {
+      "bytes": 10526,
+      "sha256": "21135beeacea672d0673425e531d68820ba69a868d8fee538904aef73b294263"
+    },
+    "ir_rows.csv": {
+      "bytes": 1144137,
+      "sha256": "75d06402dbc5f7d501d705ef16b2fb19b019c79bd7ddd915f4aa9ab90d43fce0"
+    },
+    "main.csv": {
+      "bytes": 61304,
+      "sha256": "a96b4fce4e535926cb03c33ae9d5c1723e68d814328d70a2ac13b08cc7464140"
+    },
+    "memory.csv": {
+      "bytes": 2700,
+      "sha256": "98d0a3a261c646f5bdf3c04c43f74edeb30e35d49558840c68f5a720e82e962e"
+    },
+    "memory_rows.csv": {
+      "bytes": 971461,
+      "sha256": "1d4eb11d724f82b95ec8c1a35d17663cd7dd3d9cc2f64c3cc09385ff7a3b614e"
+    },
+    "parity.csv": {
+      "bytes": 1314,
+      "sha256": "873881d6ca238d77f7f509df24465213952e11dbbd077348527069a243e549bf"
+    },
+    "parity_summary.json": {
+      "bytes": 2601,
+      "sha256": "176d9639dbfa86465fc5100f3420e969ff3d5bfeb98aba97d7405537f96adac4"
+    },
+    "parity_tokens.jsonl": {
+      "bytes": 67539,
+      "sha256": "dcebb9f4fd3af6a55d60cff6197ce181bfd48945cd7ffd97dbd493c3a6894767"
+    },
+    "retrieval.csv": {
+      "bytes": 90412368,
+      "sha256": "2233a18b57fd8a3c2dafdb8779acb89a3a0a754675cda433456440ceb9d6f8f1"
+    },
+    "retrieval_ablations_rag.csv": {
+      "bytes": 5272,
+      "sha256": "84d3409c121fc8a89f563644e2f5754a5cfaa113a20d6766ad2bce7a95639b2a"
+    },
+    "retrieval_accuracy.csv": {
+      "bytes": 442,
+      "sha256": "320648f434fdc2dcc853c19aa1a1bb9bbed1bb0ccb602600674016f418d8ff8d"
+    },
+    "retrieval_audit_summary.json": {
+      "bytes": 115585,
+      "sha256": "4cc884ee968e95777b25654c85d472d159e04c4639d6aeb6ddeac36da153d448"
+    },
+    "retrieval_compression.csv": {
+      "bytes": 2092,
+      "sha256": "08119ecd221d75b0f01e2d1bdfe2cfbe7b885fadfdd363ec5782eb0c051c17eb"
+    },
+    "retrieval_corpus_manifest.json": {
+      "bytes": 19971,
+      "sha256": "5670d4300d54cd538a63825fd225b1ae767dc0f24a937977252da5c61c257fb7"
+    },
+    "retrieval_guard_report.json": {
+      "bytes": 24679,
+      "sha256": "855200e6f523d24a1dadfb008650f300aece5cc7e759b5cf49f06ed8c78df986"
+    },
+    "retrieval_index_build.csv": {
+      "bytes": 1735,
+      "sha256": "4a1a5719c128d30fa15276691284dc742c0507feb411f933e3db74ef11f08b18"
+    },
+    "retrieval_latency.csv": {
+      "bytes": 896,
+      "sha256": "4bc81fb9c79fe61e2bebe735265dbce74d4468d0475254211d596bee339759fa"
+    },
+    "retrieval_leakage_audit.csv": {
+      "bytes": 2712,
+      "sha256": "704826fda0272704c327599b5a09c6d43c8be9e13c57c9886213d2a3afda2799"
+    },
+    "retrieval_leakage_audit.json": {
+      "bytes": 4353,
+      "sha256": "53fbb16b0500cdf316e1d63277da44485a3b8144977d8fa799ffadc7e5ed9b5f"
+    },
+    "retrieval_manifest.json": {
+      "bytes": 18198,
+      "sha256": "28d7bab26cdf1a75d16d2ac4d378bb98b12d5f117f4bf34bc2dc688e289e95e5"
+    },
+    "retrieval_memory_README.md": {
+      "bytes": 6715,
+      "sha256": "a57ed04b067bc75f301c285ee3f3d5078841aa0ad62c71878a6c26ae22850982"
+    },
+    "retrieval_parity_go_vs_python.csv": {
+      "bytes": 342,
+      "sha256": "16dbe5c17be784a914c7df75080a55a6f7f6326221f85fa8f23843f5184e8001"
+    },
+    "retrieval_per_query_memory.csv": {
+      "bytes": 90910370,
+      "sha256": "dd84c22509e7c22e812fa17d2aa23addc4d3363022dba1be9c8e2ae8c360a675"
+    },
+    "retrieval_rag_answer_coverage.csv": {
+      "bytes": 4664,
+      "sha256": "600552044d639b2c8b593ff00b881c1db2b9f6039cae1a8e2d3d524764afbe7d"
+    },
+    "retrieval_rag_golden.jsonl": {
+      "bytes": 40560,
+      "sha256": "b01d73a9babef1b9f721a8d7f2cd98e491d7342e8e1788a2ecfd9c4f0c20756b"
+    },
+    "retrieval_template.json": {
+      "bytes": 1343,
+      "sha256": "6722c45199b20aedee28d45a3767d1dc98e7f56d63172b24365f81f0ffa69b76"
+    },
+    "run_base2.log": {
+      "bytes": 2712,
+      "sha256": "336cb473992114e083cf7d667a6641aec815d7774e679568b96da2dd9362d85d"
+    },
+    "run_base2.pid": {
+      "bytes": 7,
+      "sha256": "ed0c1ca1ac84999cf5efc18d855109b62776f0c7b80a4c299532901fdb3499cd"
+    },
+    "run_eval.log": {
+      "bytes": 16402,
+      "sha256": "e48c6fb012ada4195f50b4d56edd5eab66236fde61c1af389162256e31c6b893"
+    },
+    "run_final.log": {
+      "bytes": 25369,
+      "sha256": "05a2301cf18c920f9f7f5fe9763d3effd848e2e375dceb3c4c8fe498d8fb7fc8"
+    },
+    "run_final2.log": {
+      "bytes": 15171,
+      "sha256": "e94dc6d3263624ef2d678b032538d58e20d2ea31c9130a26a7ed96cbceea4e99"
+    },
+    "run_final3.log": {
+      "bytes": 16575,
+      "sha256": "01274cb5c4443c51e36e95b935012ad546562cd9ede0a643054dc6e488bd1af4"
+    },
+    "run_final4.log": {
+      "bytes": 16556,
+      "sha256": "503025594551751b0ef3b884369f8011a9cd1982067189ef3a3f97f795bd2e2d"
+    },
+    "run_final5.log": {
+      "bytes": 16388,
+      "sha256": "6b8f1b0e2732cf0715bac4848c61ffc790fd327c62473ae9788e358a61054fbc"
+    },
+    "runtime.csv": {
+      "bytes": 8245,
+      "sha256": "2a571bad866d25fdf8d6e9a1e7793c05d91beb48307daaea049ddf939eef2b89"
+    },
+    "runtime_README.md": {
+      "bytes": 12296,
+      "sha256": "0d16f2c60668dff78db260696af7b4d078876303cbfcf6796f11867ce6bb2fc3"
+    },
+    "runtime_emulator_summary.json": {
+      "bytes": 12464,
+      "sha256": "4b87bb96590d494ef8cbf521b477b57674ad5073d7321acbcada048726da02cd"
+    },
+    "runtime_identity_eval.csv": {
+      "bytes": 761726,
+      "sha256": "22588b43a2e4aec87707b1f0f181bd8cb48aba515f402d5edf07ce80be0450fa"
+    },
+    "runtime_manifest.json": {
+      "bytes": 16586,
+      "sha256": "8a7d38db74e4be23037902ef9d6e225bf6272160f52cf892085f3acae8bfc810"
+    },
+    "tasks_identity_all.jsonl": {
+      "bytes": 218676,
+      "sha256": "6adc69cd76b297594c189ef7d2c1298ceb42e5f511d4838ac919fddfef04bece"
+    },
+    "tasks_ir_all.jsonl": {
+      "bytes": 106465,
+      "sha256": "03f5f7412f8f0139443322e8217ee2316183434d95e8248ebaa89d1aa7a1b2e3"
+    },
+    "teacher_refs_A.log": {
+      "bytes": 632,
+      "sha256": "0ff9f1df908b6bc51919b7c1269790aa74c0dca16b3f0ae8a317ad812494ce88"
+    },
+    "teacher_refs_B.log": {
+      "bytes": 936,
+      "sha256": "2875fd2eb1b75f3f2b9aecee97f6dba98f7f45e59d9e094af6c2e4160c25bb96"
+    },
+    "teacher_refs_workerA.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "teacher_refs_workerB.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "run_log": [
+    "[teacher] ir_paraphrase: refs=0/34 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] code_promptheldout: refs=20/200 sources={'embedded': 0, 'teacher_api': 20}",
+    "[teacher] code_funcdisjoint: refs=15/150 sources={'embedded': 0, 'teacher_api': 15}",
+    "[teacher] code_paraphrase: refs=0/16 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] memory: refs=5/110 sources={'embedded': 0, 'teacher_api': 5}",
+    "[identity] tasks=/ship-ai/Hydrogen/h2-hotfixed/results/eval/tasks_identity_all.jsonl n=564 variants=['tiny_llm_hotfix_hc', 'tiny_llm_hotfix_base', 'tiny_llm_hotfix_hc_rand', 'tiny_llm_hotfix_hc_rag_off', 'tiny_llm_hotfix_hc_random_retrieval', 'tiny_llm_hotfix_hc_summary_compress', 'tiny_llm_hotfix_hc_broken_compress', 'tiny_llm_hotfix_nomem', 'h2_base_tiny_llm', 'h2_base_tiny_llm_hc', 'h2_base_tiny_llm_hc_rand', 'teacher_qwen4']",
+    "[identity] tiny_llm_hotfix_hc: n=112 acc=0.7321 refusal_rate=None false_refusal=0.1406 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc: n=40 acc=0.35 refusal_rate=None false_refusal=0.1667 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc: n=268 acc=0.7687 refusal_rate=0.537 false_refusal=0.0563 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc: n=106 acc=0.8019 refusal_rate=0.9444 false_refusal=0.0375 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc: n=38 acc=0.9474 refusal_rate=0.8333 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_base: n=112 acc=0.8482 refusal_rate=None false_refusal=0.125 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_base: n=40 acc=0.45 refusal_rate=None false_refusal=0.2333 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_base: n=268 acc=0.7351 refusal_rate=0.5 false_refusal=0.0938 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_base: n=106 acc=0.7925 refusal_rate=0.8889 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_base: n=38 acc=0.8684 refusal_rate=0.8333 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_rand: n=112 acc=0.75 refusal_rate=None false_refusal=0.2344 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_rand: n=40 acc=0.45 refusal_rate=None false_refusal=0.2 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_rand: n=268 acc=0.8246 refusal_rate=0.8241 false_refusal=0.1688 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_rand: n=106 acc=0.7925 refusal_rate=1.0 false_refusal=0.075 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_rand: n=38 acc=0.8947 refusal_rate=1.0 false_refusal=0.125 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_rag_off: n=112 acc=0.625 refusal_rate=None false_refusal=0.0 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_rag_off: n=40 acc=0.125 refusal_rate=None false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_rag_off: n=268 acc=0.3246 refusal_rate=0.0 false_refusal=0.0 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_rag_off: n=106 acc=0.3302 refusal_rate=0.0 false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_rag_off: n=38 acc=0.4211 refusal_rate=0.0 false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_random_retrieval: n=112 acc=0.6607 refusal_rate=None false_refusal=0.2188 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_random_retrieval: n=40 acc=0.25 refusal_rate=None false_refusal=0.2 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_random_retrieval: n=268 acc=0.6306 refusal_rate=0.3056 false_refusal=0.2125 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_random_retrieval: n=106 acc=0.5283 refusal_rate=0.1667 false_refusal=0.1875 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_random_retrieval: n=38 acc=0.8947 refusal_rate=0.6667 false_refusal=0.1562 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_summary_compress: n=112 acc=0.7589 refusal_rate=None false_refusal=0.125 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_summary_compress: n=40 acc=0.35 refusal_rate=None false_refusal=0.1 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_summary_compress: n=268 acc=0.6866 refusal_rate=0.3889 false_refusal=0.0938 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_summary_compress: n=106 acc=0.7547 refusal_rate=0.9444 false_refusal=0.1125 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_summary_compress: n=38 acc=0.8421 refusal_rate=0.5 false_refusal=0.0938 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_broken_compress: n=112 acc=0.7679 refusal_rate=None false_refusal=0.0 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_broken_compress: n=40 acc=0.25 refusal_rate=None false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_broken_compress: n=268 acc=0.6045 refusal_rate=0.037 false_refusal=0.0 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_hc_broken_compress: n=106 acc=0.6132 refusal_rate=0.1111 false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_hc_broken_compress: n=38 acc=0.8421 refusal_rate=0.0 false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_nomem: n=112 acc=0.75 refusal_rate=None false_refusal=0.1094 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_nomem: n=40 acc=0.35 refusal_rate=None false_refusal=0.0667 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_nomem: n=268 acc=0.6119 refusal_rate=0.1944 false_refusal=0.0312 ref_agree=0.0 status=ok",
+    "[identity] tiny_llm_hotfix_nomem: n=106 acc=0.5943 refusal_rate=0.2222 false_refusal=0.0375 ref_agree=None status=ok",
+    "[identity] tiny_llm_hotfix_nomem: n=38 acc=0.6579 refusal_rate=0.1667 false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm: n=112 acc=0.5804 refusal_rate=None false_refusal=0.0469 ref_agree=0.0 status=ok",
+    "[identity] h2_base_tiny_llm: n=40 acc=0.55 refusal_rate=None false_refusal=0.1 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm: n=268 acc=0.2537 refusal_rate=0.1389 false_refusal=0.075 ref_agree=0.0 status=ok",
+    "[identity] h2_base_tiny_llm: n=106 acc=0.5472 refusal_rate=0.0 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm: n=38 acc=0.2895 refusal_rate=0.0 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm_hc: n=112 acc=0.6071 refusal_rate=None false_refusal=0.0312 ref_agree=0.0 status=ok",
+    "[identity] h2_base_tiny_llm_hc: n=40 acc=0.425 refusal_rate=None false_refusal=0.0333 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm_hc: n=268 acc=0.291 refusal_rate=0.0926 false_refusal=0.0125 ref_agree=0.0 status=ok",
+    "[identity] h2_base_tiny_llm_hc: n=106 acc=0.6038 refusal_rate=0.0 false_refusal=0.0125 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm_hc: n=38 acc=0.6053 refusal_rate=0.0 false_refusal=0.0312 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm_hc_rand: n=112 acc=0.5982 refusal_rate=None false_refusal=0.0 ref_agree=0.0 status=ok",
+    "[identity] h2_base_tiny_llm_hc_rand: n=40 acc=0.5 refusal_rate=None false_refusal=0.0667 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm_hc_rand: n=268 acc=0.209 refusal_rate=0.1296 false_refusal=0.125 ref_agree=0.0 status=ok",
+    "[identity] h2_base_tiny_llm_hc_rand: n=106 acc=0.5094 refusal_rate=0.0 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] h2_base_tiny_llm_hc_rand: n=38 acc=0.3158 refusal_rate=0.0 false_refusal=0.0625 ref_agree=None status=ok",
+    "[identity] teacher_qwen4: n=112 acc=1.0 refusal_rate=None false_refusal=0.0 ref_agree=1.0 status=ok",
+    "[identity] teacher_qwen4: n=40 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[identity] teacher_qwen4: n=268 acc=1.0 refusal_rate=None false_refusal=0.0 ref_agree=1.0 status=ok",
+    "[identity] teacher_qwen4: n=106 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[identity] teacher_qwen4: n=38 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[ir] tasks=/ship-ai/Hydrogen/h2-hotfixed/results/eval/tasks_ir_all.jsonl n=213 variants=['tiny_llm_hotfix_hc', 'tiny_llm_hotfix_base', 'tiny_llm_hotfix_hc_rand', 'tiny_llm_hotfix_hc_rag_off', 'tiny_llm_hotfix_hc_random_retrieval', 'tiny_llm_hotfix_hc_summary_compress', 'tiny_llm_hotfix_hc_broken_compress', 'tiny_llm_hotfix_nomem', 'h2_base_tiny_llm', 'h2_base_tiny_llm_hc', 'h2_base_tiny_llm_hc_rand', 'teacher_qwen4']",
+    "[ir] tiny_llm_hotfix_hc: n=179 valid_json=0.9553 schema=0.9497 intent=0.5754 field=0.5697 exact=0.0447 ref_field=0.6287 status=ok",
+    "[ir] tiny_llm_hotfix_hc: n=34 valid_json=0.9118 schema=0.9118 intent=0.4118 field=0.492 exact=0.0588 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_base: n=179 valid_json=0.9441 schema=0.9441 intent=0.5698 field=0.5575 exact=0.0335 ref_field=0.6607 status=ok",
+    "[ir] tiny_llm_hotfix_base: n=34 valid_json=0.9706 schema=0.9706 intent=0.3529 field=0.4866 exact=0.0588 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_hc_rand: n=179 valid_json=0.8492 schema=0.8436 intent=0.4693 field=0.4873 exact=0.0223 ref_field=0.6214 status=ok",
+    "[ir] tiny_llm_hotfix_hc_rand: n=34 valid_json=0.8529 schema=0.8529 intent=0.2647 field=0.4332 exact=0.0294 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_hc_rag_off: n=179 valid_json=0.0 schema=0.0 intent=0.0 field=0.0 exact=0.0 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_hc_rag_off: n=34 valid_json=0.0 schema=0.0 intent=0.0 field=0.0 exact=0.0 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_hc_random_retrieval: n=179 valid_json=0.9497 schema=0.9497 intent=0.2011 field=0.3255 exact=0.0 ref_field=0.2963 status=ok",
+    "[ir] tiny_llm_hotfix_hc_random_retrieval: n=34 valid_json=0.8235 schema=0.8235 intent=0.1176 field=0.3155 exact=0.0294 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_hc_summary_compress: n=179 valid_json=0.9162 schema=0.9106 intent=0.5754 field=0.5544 exact=0.0447 ref_field=0.6393 status=ok",
+    "[ir] tiny_llm_hotfix_hc_summary_compress: n=34 valid_json=0.8529 schema=0.8529 intent=0.4118 field=0.4652 exact=0.0588 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_hc_broken_compress: n=179 valid_json=0.1006 schema=0.1006 intent=0.0 field=0.0295 exact=0.0 ref_field=0.1667 status=ok",
+    "[ir] tiny_llm_hotfix_hc_broken_compress: n=34 valid_json=0.1176 schema=0.1176 intent=0.0 field=0.0374 exact=0.0 ref_field=None status=ok",
+    "[ir] tiny_llm_hotfix_nomem: n=179 valid_json=0.9218 schema=0.9218 intent=0.5307 field=0.5117 exact=0.0279 ref_field=0.6012 status=ok",
+    "[ir] tiny_llm_hotfix_nomem: n=34 valid_json=0.8824 schema=0.8824 intent=0.3529 field=0.4599 exact=0.0 ref_field=None status=ok",
+    "[ir] h2_base_tiny_llm: n=179 valid_json=0.933 schema=0.933 intent=0.6536 field=0.6857 exact=0.2793 ref_field=0.7568 status=ok",
+    "[ir] h2_base_tiny_llm: n=34 valid_json=0.9412 schema=0.9412 intent=0.6765 field=0.7326 exact=0.4412 ref_field=None status=ok",
+    "[ir] h2_base_tiny_llm_hc: n=179 valid_json=0.9218 schema=0.9218 intent=0.6592 field=0.6755 exact=0.2626 ref_field=0.6345 status=ok",
+    "[ir] h2_base_tiny_llm_hc: n=34 valid_json=0.9706 schema=0.9706 intent=0.6471 field=0.7112 exact=0.2647 ref_field=None status=ok",
+    "[ir] h2_base_tiny_llm_hc_rand: n=179 valid_json=0.8827 schema=0.8827 intent=0.7263 field=0.6968 exact=0.4078 ref_field=0.6474 status=ok",
+    "[ir] h2_base_tiny_llm_hc_rand: n=34 valid_json=0.8824 schema=0.8824 intent=0.6765 field=0.6738 exact=0.3824 ref_field=None status=ok",
+    "[ir] teacher_qwen4: n=179 valid_json=1.0 schema=1.0 intent=0.9667 field=0.9744 exact=0.9667 ref_field=1.0 status=ok",
+    "[ir] teacher_qwen4: n=34 valid_json=None schema=None intent=None field=None exact=None ref_field=None status=UNRUN",
+    "[code] tiny_llm_hotfix_base: 366 rows (re-evaluated)",
+    "[code] tiny_llm_hotfix_hc: n=366 compile=0.4126 test_pass=0.245 status=ok",
+    "[code] tiny_llm_hotfix_base: n=366 compile=0.6257 test_pass=0.1485 status=ok",
+    "[code] tiny_llm_hotfix_hc_rand: n=366 compile=0.806 test_pass=0.1424 status=ok",
+    "[code] tiny_llm_hotfix_hc_rag_off: n=366 compile=0.0 test_pass=None status=ok",
+    "[code] tiny_llm_hotfix_hc_random_retrieval: n=366 compile=0.2732 test_pass=0.02 status=ok",
+    "[code] tiny_llm_hotfix_hc_summary_compress: n=366 compile=0.4126 test_pass=0.2781 status=ok",
+    "[code] tiny_llm_hotfix_hc_broken_compress: n=366 compile=0.1284 test_pass=0.1277 status=ok",
+    "[code] tiny_llm_hotfix_nomem: n=366 compile=0.5301 test_pass=0.0928 status=ok",
+    "[code] h2_base_tiny_llm: n=366 compile=0.0 test_pass=None status=ok",
+    "[code] h2_base_tiny_llm_hc: n=366 compile=0.0 test_pass=None status=ok",
+    "[code] h2_base_tiny_llm_hc_rand: n=366 compile=0.0 test_pass=None status=ok",
+    "[code] teacher_qwen4: n=366 compile=1.0 test_pass=1.0 status=ok",
+    "[code] reference_solution: n=366 compile=1.0 test_pass=1.0 status=ok",
+    "[memory] tiny_llm_hotfix_hc: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_base: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_hc_rand: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_hc_rag_off: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_hc_random_retrieval: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_hc_summary_compress: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_hc_broken_compress: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] tiny_llm_hotfix_nomem: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] h2_base_tiny_llm: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] h2_base_tiny_llm_hc: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] h2_base_tiny_llm_hc_rand: n=110 json=0.0 sel_exact=0.0 sel_hit=0.0 answer_all=0.0 req_all=0.0 status=ok",
+    "[memory] teacher_qwen4: n=110 json=1.0 sel_exact=1.0 sel_hit=1.0 answer_all=0.4 req_all=None status=ok",
+    "[image] preserved H2 r2 image results from /ship-ai/Hydrogen/h2/results/eval (ckpt sha 722b33af7a281511…, pred dirs 19)",
+    "[runtime] ingest status=ok files=110",
+    "[retrieval] ingest status=ok copied=['retrieval.csv', 'retrieval_accuracy.csv', 'retrieval_latency.csv', 'retrieval_compression.csv', 'retrieval_ablations_rag.csv', 'retrieval_rag_answer_coverage.csv', 'retrieval_leakage_audit.json', 'retrieval_leakage_audit.csv', 'retrieval_audit_summary.json', 'retrieval_per_query_memory.csv', 'retrieval_guard_report.json', 'retrieval_corpus_manifest.json', 'retrieval_index_build.csv', 'retrieval_parity_go_vs_python.csv', 'retrieval_template.json', 'retrieval_rag_golden.jsonl', 'retrieval_memory_README.md']"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "variant": "hotfix_rag_on",
+  "n": 40,
+  "n_scored": 40,
+  "n_unrun": 0,
+  "n_compile_ok": 18,
+  "compile_rate": 0.45,
+  "n_with_tests": 18,
+  "test_pass_rate": 0.4444,
+  "mean_tests_passed": 2.2222,
+  "tests_passed_total": 40,
+  "tests_total": 90,
+  "unit_test_acc_micro": 0.4444,
+  "n_no_code": 22,
+  "status": "ok",
+  "note": "",
+  "delta_test_pass_rate_vs_hypercube": null,
+  "delta_compile_rate_vs_hypercube": null,
+  "task": "code",
+  "condition": "rag_on",
+  "rag_on": true,
+  "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+  "mem_index": "h2_hotfix_rag_raw.h2mi",
+  "mem_mode": "auto",
+  "k": 3,
+  "c": 600,
+  "max_new": 192,
+  "threads": 8,
+  "by_source_file": {
+    "code_eval_promptheldout.jsonl": {
+      "n": 40,
+      "compile_ok": 18,
+      "with_tests": 18,
+      "task_pass": 8
+    }
+  },
+  "wall_ms_total": 138287.2,
+  "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_code_rows.jsonl"
+}

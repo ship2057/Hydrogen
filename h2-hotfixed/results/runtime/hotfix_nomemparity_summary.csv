@@ -1,0 +1,2 @@
+model,variant,file_sha256,weights_sha256,params,use_refiner,rag_on,rag_index,rag_index_sha256,rag_k,rag_c,n_prompts,max_new,tolerance,prompt_ids_exact_pct,gen_exact_pct,argmax_match_pct,max_abs_logit_diff,rag_prompt_exact_pct,status,note
+tinyllm_hotfix_nomem.h2m,baseline,8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa,c0cb5206fa022dbe3f98060dee95993282a2853f043a71399d64d084e71ada8b,21371392,False,False,,,0,0,10,32,0.01,100.0,100.0,100.0,2.704471740733183e-05,,PASS,RAG off (plain prompt); status recomputed from parity_tokens.jsonl (all row ok)

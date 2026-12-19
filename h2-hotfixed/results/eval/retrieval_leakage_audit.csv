@@ -1,0 +1,20 @@
+dataset,check,passed,detail
+hotfixed,train_only_sources,True,"allowed snapshot/live sources=['code_train_synth.jsonl', 'code_train_synth.jsonl', 'lead_identity.jsonl', 'teacher_train.jsonl', 'train.jsonl', 'train_identity.jsonl']; docs=3445; mapping=3445; bad=[]"
+hotfixed,train_only_source_rows,True,every doc_id maps to an existing source row id with matching source sha256; bad=[]
+hotfixed,corpus_guard_eval_ids,True,eval_ids_in_corpus=[]
+hotfixed,corpus_guard_eval_qline,True,qline=[]
+hotfixed,corpus_guard_long_prompt_substrings,True,long=[]
+hotfixed,corpus_guard_eval_answers,True,eval_answer_strings_in_corpus=[]
+hotfixed,corpus_guard_val_test_ids,True,val_test_ids_in_corpus=[]
+hotfixed,corpus_guard_val_test_prompt_bytes,True,val_test prompt raw strings in corpus=[]
+hotfixed,corpus_guard_val_test_near_dup,True,"dropped=128; by_task={'identity': 42, 'ir': 17, 'code': 14, 'memory': 55}; remaining=0"
+hotfixed,corpus_guard_strip_punct,True,strip-punct guard: dropped=42; remaining=0
+hotfixed,corpus_guard_eval_near_dup,True,"criterion=distinctive eval prompts (>=8 chars or >=3 tokens): identity/dialogue/memory containment OR token-Jaccard>=0.80 OR char-bigram Dice>=0.85; IR on utterance after 输入: (wrapper stripped) same thresholds; code full prompt, stricter containment(len>=20) OR Jaccard>=0.90 OR Dice>=0.95 (same-family held-out prompt variants are intentional RAG targets); short eval prompts: exact normalized prompt/id only; dropped_near_dup=54; by_task={'identity': 16, 'ir': 32, 'memory': 6}; remaining=0"
+hotfixed,corpus_guard_eval_supplement_files,True,"eval guard files=11; supplement included in eval files: ['code_paraphrase.jsonl', 'dialogue_paraphrase_eval.jsonl', 'ir_paraphrase_eval.jsonl', 'identity_perturb_eval.jsonl', 'identity_paraphrase_eval.jsonl']"
+hotfixed,index_no_val_test_prompt_bytes,True,val/test prompts found as raw byte substrings in index (all 334 prompts)=[]
+hotfixed,index_no_eval_prompt_bytes,True,"eval prompts found as raw byte substrings in index (all 1253 prompts, long+short)=[]"
+hotfixed,index_short_prompt_substrings_reported,True,short/common eval prompt raw-substring hits=0 (should be 0 after strict byte-embed filter): []
+hotfixed,cli_no_label_flags,True,"flags=['build', 'compressed', 'doc', 'index', 'json', 'mem-index', 'mode', 'out', 'queries', 'query', 'stats', 'summarize', 'summary-tokens', 'symbols', 'topk', 'version']; forbidden=[]"
+hotfixed,cli_forbidden_flag_rejected,True,exit=2
+hotfixed,query_only_ignores_gold_fields,True,batch with extra gold_doc_ids/gold_answer fields gives identical payload (doc_id/snippet/mode)
+hotfixed,source_scan_no_eval_prompts,True,eval prompts/ids hardcoded in memory/** sources=[]

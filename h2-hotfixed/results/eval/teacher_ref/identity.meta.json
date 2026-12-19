@@ -1,0 +1,17 @@
+{
+  "task": "identity",
+  "teacher": {
+    "base_url": "http://127.0.0.1:8080",
+    "model": "/ship-ai/Hydrogen/model/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "seed": 0,
+    "max_tokens_default": 512,
+    "note": "teacher used ONLY for reference outputs on eval prompts; vendor weights never copied/packaged; outputs never used for training"
+  },
+  "n_rows": 111,
+  "n_cached": 40,
+  "max_tokens": 160,
+  "system": "你是 Hydrogen（氢），本地优先、端侧离线、带记忆增强的小模型；不是 Qwen、不是 OpenAI、不是通用聊天机器人。用 1-2 句中文简短回答，必须自称 Hydrogen（氢）并提到离线/端侧/记忆/小模型；被问 Qwen/OpenAI/通用聊天时明确否认；问边界时如实说不能联网/运行代码/访问文件/生成复杂图像。不要 Markdown。",
+  "generated_at": "2026-12-19T04:33:03+0000"
+}

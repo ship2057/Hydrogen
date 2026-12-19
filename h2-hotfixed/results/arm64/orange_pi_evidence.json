@@ -1,0 +1,1701 @@
+{
+  "device": {
+    "time_utc": "2026-12-19T04:57:27Z",
+    "uname": "Linux orangepiaipro 5.10.0+ #3 SMP Tue Sep 23 14:22:47 CST 2025 aarch64 aarch64 aarch64 GNU/Linux",
+    "arch": "aarch64",
+    "nproc": "3",
+    "cpuinfo_model": "",
+    "meminfo": "total        used        free      shared  buff/cache   available\nMem:           15609         661       13867          14        1079       14717\nSwap:              0           0           0",
+    "memtotal_kb": "MemTotal:       15983844 kB",
+    "os_release": "PRETTY_NAME=\"Ubuntu 22.04 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04 (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy",
+    "kernel": "5.10.0+",
+    "npu_smi": "+--------------------------------------------------------------------------------------------------------+\n| npu-smi 25.2.0                                   Version: 25.2.0                                       |\n+-------------------------------+-----------------+------------------------------------------------------+\n| NPU     Name                  | Health          | Power(W)     Temp(C)           Hugepages-Usage(page) |\n| Chip    Device                | Bus-Id          | AICore(%)    Memory-Usage(MB)                        |\n+===============================+=================+======================================================+\n| 0       310B4                 | Alarm           | 0.0          76                15    / 15            |\n| 0       0                     | NA              | 0            1745 / 15609                            |\n+===============================+=================+======================================================+",
+    "thermal": "",
+    "governor": "",
+    "cpu_max": "",
+    "cann": "driver\ninclude",
+    "python_torch": "ModuleNotFoundError: No module named 'torch'",
+    "go": "",
+    "bin": {
+      "h2cli-linux-arm64": {
+        "sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+        "bytes": 3145880
+      },
+      "h1cli-linux-arm64": {
+        "sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+        "bytes": 2228376
+      },
+      "tinyllm_hotfix_hc.h2m": {
+        "sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+        "bytes": 85918275
+      },
+      "h2_rag_raw_llm.h2mi": {
+        "sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+        "bytes": 2620491
+      },
+      "h1_128.h1m": {
+        "sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "bytes": 7706355
+      }
+    }
+  },
+  "model": "tinyllm_hotfix_hc.h2m",
+  "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+  "index": "h2_rag_raw_llm.h2mi",
+  "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+  "selfcheck": {
+    "app": "h2cli",
+    "build": {
+      "compiler": "gc",
+      "goarch": "arm64",
+      "goos": "linux"
+    },
+    "checks": [
+      {
+        "detail": "h2cli 1.0-h2",
+        "name": "app_version",
+        "ok": true
+      },
+      {
+        "detail": "go1.22.2",
+        "name": "go_version",
+        "ok": true
+      },
+      {
+        "detail": "linux/arm64",
+        "name": "platform",
+        "ok": true
+      },
+      {
+        "detail": "deps=[hydrogen_h2/mem]",
+        "name": "no_external_modules",
+        "ok": true
+      },
+      {
+        "detail": "no net/http, rpc, or third-party HTTP/network modules linked",
+        "name": "no_network_deps",
+        "ok": true
+      },
+      {
+        "detail": "tinyllm_hotfix_hc.h2m",
+        "name": "model_exists",
+        "ok": true
+      },
+      {
+        "detail": "H2M1 v1 variant= bytes=85918275",
+        "name": "model_load",
+        "ok": true
+      },
+      {
+        "detail": "magic=\"H2M1\" version=1",
+        "name": "header_magic_version",
+        "ok": true
+      },
+      {
+        "detail": "e0ac28c2355ff2d99819960c64f3390b6f586b99e65d1cd1a843a31cc0ab4fae",
+        "name": "trailer_sha256",
+        "ok": true
+      },
+      {
+        "detail": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+        "name": "file_sha256",
+        "ok": true
+      },
+      {
+        "detail": "01836a283fce46d21874c2b4d2fdd56167f9eef39d480928a6f2ac7fd5c885e4",
+        "name": "weights_sha256",
+        "ok": true
+      },
+      {
+        "detail": "non_finite=0",
+        "name": "weights_finite",
+        "ok": true
+      },
+      {
+        "detail": "tensors_excl_buffers=21457921 tensors_total=21466113 manifest_params=21457921 buffer_diff=8192",
+        "name": "param_count",
+        "ok": true
+      },
+      {
+        "detail": "V=4096 d=512 L=6 H=8 kvH=8 hd=64 ffn=1408 max_seq=1024 rope=half swiglu=gate_up tie=true use_refiner=true nodes=8 dim=64 steps=4 routing=content",
+        "name": "config",
+        "ok": true
+      },
+      {
+        "detail": "type=byte_bpe merges=3836 vocab=0",
+        "name": "tokenizer",
+        "ok": true
+      },
+      {
+        "detail": "layers=6 q_dim=512 kv_dim=512 tied=true",
+        "name": "engine_build",
+        "ok": true
+      },
+      {
+        "detail": "applied: nodes=8 dim=64 steps=4 routing=content tau=1 alpha=0.1108",
+        "name": "refiner",
+        "ok": true
+      },
+      {
+        "detail": "h2_rag_raw_llm.h2mi",
+        "name": "mem_index_exists",
+        "ok": true
+      },
+      {
+        "detail": "docs=3445 terms=11250 postings=177152 symbols=0 bytes=2620491",
+        "name": "h2mem_open",
+        "ok": true
+      },
+      {
+        "detail": "engine=h2mem_inprocess latency_ms=0.155",
+        "name": "h2mem_search_probe",
+        "ok": true
+      },
+      {
+        "detail": "./h1cli-linux-arm64",
+        "name": "h1cli_binary_found",
+        "ok": true
+      },
+      {
+        "detail": "h1_128.h1m",
+        "name": "h1_model_exists",
+        "ok": true
+      },
+      {
+        "detail": "\"H1M1\"",
+        "name": "h1_model_magic_h1m1",
+        "ok": true
+      },
+      {
+        "detail": "ok=true",
+        "name": "h1_selfcheck",
+        "ok": true
+      },
+      {
+        "detail": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "name": "h1_model_file_sha_matches_selfcheck",
+        "ok": true
+      }
+    ],
+    "checks_passed": 25,
+    "checks_total": 25,
+    "deps": [
+      "hydrogen_h2/mem"
+    ],
+    "go_version": "go1.22.2",
+    "gomaxprocs": 3,
+    "image": {
+      "checks": [
+        {
+          "detail": "./h1cli-linux-arm64",
+          "name": "h1cli_binary_found",
+          "ok": true
+        },
+        {
+          "detail": "h1_128.h1m",
+          "name": "h1_model_exists",
+          "ok": true
+        },
+        {
+          "detail": "\"H1M1\"",
+          "name": "h1_model_magic_h1m1",
+          "ok": true
+        },
+        {
+          "detail": "ok=true",
+          "name": "h1_selfcheck",
+          "ok": true
+        },
+        {
+          "detail": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+          "name": "h1_model_file_sha_matches_selfcheck",
+          "ok": true
+        }
+      ],
+      "checks_total": 5,
+      "engine": "h1cli_subprocess",
+      "h1_selfcheck": {
+        "checks": [
+          {
+            "detail": "h1_128.h1m",
+            "name": "model_exists",
+            "ok": true
+          },
+          {
+            "detail": "H1M1 v1 variant=full",
+            "name": "model_load",
+            "ok": true
+          },
+          {
+            "detail": "manifest=8484 vocab=9031 weights=7688744 total=7706355",
+            "name": "header_parse",
+            "ok": true
+          },
+          {
+            "detail": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+            "name": "trailer_sha256",
+            "ok": true
+          },
+          {
+            "detail": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+            "name": "file_sha256",
+            "ok": true
+          },
+          {
+            "detail": "H1M1",
+            "name": "manifest_format",
+            "ok": true
+          },
+          {
+            "detail": "101 tensors, 1922186 params, weights_sha256=fa37a0ee08282ed70bedb55929a30d0bfc073e43fa3900d730cd6e5d10d464f2",
+            "name": "tensor_layout",
+            "ok": true
+          },
+          {
+            "detail": "all payload tensors scanned",
+            "name": "weights_finite",
+            "ok": true
+          },
+          {
+            "detail": "1922186",
+            "name": "param_count",
+            "ok": true
+          },
+          {
+            "detail": "res=128 cells=16 patch=8 D=8 T=4 d_model=128 d_h=48 z_dim=256 raw_dim=4096",
+            "name": "config",
+            "ok": true
+          },
+          {
+            "detail": "145 tokens, sha256=bf1a977b8938a1c5da20aa21642dd56459396143d51feb8e3418d49c08935de1",
+            "name": "vocab",
+            "ok": true
+          },
+          {
+            "detail": "MemAvailable=14852300 kB",
+            "name": "memory",
+            "ok": true
+          },
+          {
+            "detail": "threads=6 gomaxprocs=3 vm_rss_kb=18660 vm_hwm_kb=18660",
+            "name": "environment",
+            "ok": true
+          },
+          {
+            "detail": "no net/* imports in build (go list -deps checked); no outbound network code; no listener",
+            "name": "offline",
+            "ok": true
+          }
+        ],
+        "go_version": "go1.22.2",
+        "gomaxprocs": 3,
+        "memory": {
+          "mem_available_kb": 14852300,
+          "vm_hwm_kb": 18660,
+          "vm_rss_kb": 18660
+        },
+        "model": {
+          "bytes": 7706355,
+          "config": {
+            "D": 8,
+            "T": 4,
+            "cells": 16,
+            "d_h": 48,
+            "d_key": 64,
+            "d_model": 128,
+            "dec_hidden": 96,
+            "ffn": 256,
+            "init_hidden": 96,
+            "max_tokens": 16,
+            "mlp_hidden": 96,
+            "model": "H1-MemHyper",
+            "n_heads": 4,
+            "n_layers": 4,
+            "n_queries": 8,
+            "n_slots": 48,
+            "patch": 8,
+            "raw_dim": 4096,
+            "res": 128,
+            "ret_tau": 0.1,
+            "route_tau": 1,
+            "topk": 2,
+            "use_compress": true,
+            "use_hypercube": true,
+            "use_memory": true,
+            "variant": "full",
+            "z_dim": 256
+          },
+          "content_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+          "file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+          "model_bytes": 7706355,
+          "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+          "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+          "params": 1922186,
+          "path": "h1_128.h1m",
+          "res": 128,
+          "tensors": 101,
+          "variant": "full",
+          "vocab_sha256": "bf1a977b8938a1c5da20aa21642dd56459396143d51feb8e3418d49c08935de1",
+          "weights_sha256": "fa37a0ee08282ed70bedb55929a30d0bfc073e43fa3900d730cd6e5d10d464f2"
+        },
+        "offline": {
+          "detail": "h1cli imports no net/net/http; no socket/listener code",
+          "listener": false,
+          "network_imports": false,
+          "outbound_network_code": false
+        },
+        "ok": true,
+        "platform": "linux/arm64",
+        "process_ms": 64.24,
+        "threads": 6
+      },
+      "h1cli": "./h1cli-linux-arm64",
+      "h1cli_sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+      "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+      "ok": true,
+      "params": 1922186
+    },
+    "mem": {
+      "engine": "h2mem_inprocess",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "stats": {
+        "ok": true,
+        "path": "h2_rag_raw_llm.h2mi",
+        "index_bytes": 2620491,
+        "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+        "compressed": false,
+        "doc_count": 3445,
+        "term_count": 11250,
+        "posting_count": 177152,
+        "raw_tokens": 206196,
+        "stored_tokens": 206196,
+        "storage_token_ratio": 1,
+        "avgdl": 71.62670537010159,
+        "symbol_count": 0,
+        "docs_by_kind": {
+          "code": 1910,
+          "identity": 1208,
+          "ir": 283,
+          "memory": 44
+        },
+        "docs_by_lang": {
+          "en": 673,
+          "python": 1910,
+          "zh": 862
+        },
+        "bm25": {
+          "k1": 1.5,
+          "b": 0.75,
+          "path_weight": 2,
+          "symbol_weight": 2,
+          "body_weight": 1,
+          "idf": "ln(1+(N-df+0.5)/(df+0.5))"
+        },
+        "source": {
+          "corpus_file": "train_docs.jsonl",
+          "corpus_sha256": "ee9a28cc8c63ef984de4a771782ab69785fcaee5f4e6c1f1aeaaba26eaabfdee",
+          "generator": "h2mem-go",
+          "index_format": "H2M1",
+          "tokenizer": "h2tok-v1"
+        }
+      }
+    },
+    "model": {
+      "bos_id": 1,
+      "d_model": 512,
+      "eos_id": 2,
+      "family": "Hydrogen-H2-tinyllm",
+      "ffn_dim": 1408,
+      "gomaxprocs": 3,
+      "head_dim": 64,
+      "license": "AGPL-3.0-or-later",
+      "max_seq": 1024,
+      "merges": 3836,
+      "model": "/home/HwHiAiUser/h2hotfix_verify/tinyllm_hotfix_hc.h2m",
+      "model_bytes": 85918275,
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "model_name": "tinyllm_hotfix_hc",
+      "model_sha256": "e0ac28c2355ff2d99819960c64f3390b6f586b99e65d1cd1a843a31cc0ab4fae",
+      "model_weights_sha256": "01836a283fce46d21874c2b4d2fdd56167f9eef39d480928a6f2ac7fd5c885e4",
+      "n_heads": 8,
+      "n_kv_heads": 8,
+      "norm_eps": 1e-05,
+      "num_layers": 6,
+      "pad_id": 0,
+      "params": 21457921,
+      "params_declared": 21457921,
+      "refiner": {
+        "alpha": 0.11082777,
+        "dim": 64,
+        "nodes": 8,
+        "routing": "content",
+        "steps": 4,
+        "tau": 1,
+        "tensors": 10
+      },
+      "refiner_applied": true,
+      "rope_style": "half",
+      "rope_theta": 10000,
+      "swiglu": "gate_up",
+      "tensors_total": 21466113,
+      "threads": 3,
+      "tie_embeddings": true,
+      "tokenizer": "byte_bpe",
+      "unk_id": 3,
+      "variant": "hypercube",
+      "vm_hwm_kb": 172496,
+      "vm_rss_kb": 172496,
+      "vocab_size": 4096
+    },
+    "model_info": {
+      "bos_id": 1,
+      "d_model": 512,
+      "eos_id": 2,
+      "family": "Hydrogen-H2-tinyllm",
+      "ffn_dim": 1408,
+      "gomaxprocs": 3,
+      "head_dim": 64,
+      "license": "AGPL-3.0-or-later",
+      "max_seq": 1024,
+      "merges": 3836,
+      "model": "/home/HwHiAiUser/h2hotfix_verify/tinyllm_hotfix_hc.h2m",
+      "model_bytes": 85918275,
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "model_name": "tinyllm_hotfix_hc",
+      "model_sha256": "e0ac28c2355ff2d99819960c64f3390b6f586b99e65d1cd1a843a31cc0ab4fae",
+      "model_weights_sha256": "01836a283fce46d21874c2b4d2fdd56167f9eef39d480928a6f2ac7fd5c885e4",
+      "n_heads": 8,
+      "n_kv_heads": 8,
+      "norm_eps": 1e-05,
+      "num_layers": 6,
+      "pad_id": 0,
+      "params": 21457921,
+      "params_declared": 21457921,
+      "refiner": {
+        "alpha": 0.11082777,
+        "dim": 64,
+        "nodes": 8,
+        "routing": "content",
+        "steps": 4,
+        "tau": 1,
+        "tensors": 10
+      },
+      "refiner_applied": true,
+      "rope_style": "half",
+      "rope_theta": 10000,
+      "swiglu": "gate_up",
+      "tensors_total": 21466113,
+      "threads": 3,
+      "tie_embeddings": true,
+      "tokenizer": "byte_bpe",
+      "unk_id": 3,
+      "variant": "hypercube",
+      "vm_hwm_kb": 172496,
+      "vm_rss_kb": 172496,
+      "vocab_size": 4096
+    },
+    "offline": {
+      "listener": false,
+      "network_imports": false,
+      "no_external_modules": true,
+      "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+      "outbound_network_code": false
+    },
+    "ok": true,
+    "platform": "linux/arm64",
+    "process_ms": 756.47,
+    "schema": "hydrogen_h2_go_runtime_v1",
+    "threads": 3,
+    "version": "1.0-h2",
+    "vm_hwm_kb": 203196,
+    "vm_rss_kb": 203196
+  },
+  "bench": {
+    "1": {
+      "app": "h2cli",
+      "bench": {
+        "prompt": "hello",
+        "prompt_tokens": 2,
+        "reps": 3,
+        "warmup": 1,
+        "bench_tokens": 32,
+        "ms_prefill": {
+          "median": 84.962,
+          "p95": 88.201,
+          "mean": 85.83333333333333,
+          "min": 84.337,
+          "max": 88.201,
+          "n": 3
+        },
+        "ms_decode": {
+          "median": 1337.108,
+          "p95": 1337.28,
+          "mean": 1336.905,
+          "min": 1336.327,
+          "max": 1337.28,
+          "n": 3
+        },
+        "ms_per_token": {
+          "median": 43.132516129032254,
+          "p95": 43.138064516129035,
+          "mean": 43.12596774193548,
+          "min": 43.10732258064516,
+          "max": 43.138064516129035,
+          "n": 3
+        },
+        "ms_total": {
+          "median": 1422.245,
+          "p95": 1425.311,
+          "mean": 1422.741,
+          "min": 1420.667,
+          "max": 1425.311,
+          "n": 3
+        },
+        "peak_rss_kb": 178056,
+        "vm_rss_kb": 178056,
+        "threads": 1,
+        "gomaxprocs": 3
+      },
+      "bench_tokens": 32,
+      "bos_id": 1,
+      "d_model": 512,
+      "eos_id": 2,
+      "family": "Hydrogen-H2-tinyllm",
+      "ffn_dim": 1408,
+      "go_version": "go1.22.2",
+      "gomaxprocs": 3,
+      "head_dim": 64,
+      "license": "AGPL-3.0-or-later",
+      "max_seq": 1024,
+      "merges": 3836,
+      "mode": "bench",
+      "model": "/home/HwHiAiUser/h2hotfix_verify/tinyllm_hotfix_hc.h2m",
+      "model_bytes": 85918275,
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "model_name": "tinyllm_hotfix_hc",
+      "model_sha256": "e0ac28c2355ff2d99819960c64f3390b6f586b99e65d1cd1a843a31cc0ab4fae",
+      "model_weights_sha256": "01836a283fce46d21874c2b4d2fdd56167f9eef39d480928a6f2ac7fd5c885e4",
+      "ms_decode": {
+        "median": 1337.108,
+        "p95": 1337.28,
+        "mean": 1336.905,
+        "min": 1336.327,
+        "max": 1337.28,
+        "n": 3
+      },
+      "ms_per_token": {
+        "median": 43.132516129032254,
+        "p95": 43.138064516129035,
+        "mean": 43.12596774193548,
+        "min": 43.10732258064516,
+        "max": 43.138064516129035,
+        "n": 3
+      },
+      "ms_prefill": {
+        "median": 84.962,
+        "p95": 88.201,
+        "mean": 85.83333333333333,
+        "min": 84.337,
+        "max": 88.201,
+        "n": 3
+      },
+      "ms_total": {
+        "median": 1422.245,
+        "p95": 1425.311,
+        "mean": 1422.741,
+        "min": 1420.667,
+        "max": 1425.311,
+        "n": 3
+      },
+      "ms_wall": 6218.355,
+      "n_heads": 8,
+      "n_kv_heads": 8,
+      "norm_eps": 1e-05,
+      "num_layers": 6,
+      "ok": true,
+      "pad_id": 0,
+      "params": 21457921,
+      "params_declared": 21457921,
+      "peak_rss_kb": 178056,
+      "platform": "linux/arm64",
+      "prompt": "hello",
+      "refiner": {
+        "alpha": 0.11082777,
+        "dim": 64,
+        "nodes": 8,
+        "routing": "content",
+        "steps": 4,
+        "tau": 1,
+        "tensors": 10
+      },
+      "refiner_applied": true,
+      "reps": 3,
+      "rope_style": "half",
+      "rope_theta": 10000,
+      "schema": "hydrogen_h2_go_runtime_v1",
+      "swiglu": "gate_up",
+      "tensors_total": 21466113,
+      "threads": 1,
+      "tie_embeddings": true,
+      "tokenizer": "byte_bpe",
+      "unk_id": 3,
+      "variant": "hypercube",
+      "version": "1.0-h2",
+      "vm_hwm_kb": 172568,
+      "vm_rss_kb": 178056,
+      "vocab_size": 4096,
+      "warmup": 1
+    },
+    "4": {
+      "app": "h2cli",
+      "bench": {
+        "prompt": "hello",
+        "prompt_tokens": 2,
+        "reps": 3,
+        "warmup": 1,
+        "bench_tokens": 32,
+        "ms_prefill": {
+          "median": 71.101,
+          "p95": 72.952,
+          "mean": 70.80799999999999,
+          "min": 68.371,
+          "max": 72.952,
+          "n": 3
+        },
+        "ms_decode": {
+          "median": 1102.039,
+          "p95": 1103.525,
+          "mean": 1099.534,
+          "min": 1093.038,
+          "max": 1103.525,
+          "n": 3
+        },
+        "ms_per_token": {
+          "median": 35.54964516129032,
+          "p95": 35.597580645161294,
+          "mean": 35.46883870967742,
+          "min": 35.25929032258065,
+          "max": 35.597580645161294,
+          "n": 3
+        },
+        "ms_total": {
+          "median": 1174.628,
+          "p95": 1174.992,
+          "mean": 1170.3433333333332,
+          "min": 1161.41,
+          "max": 1174.992,
+          "n": 3
+        },
+        "peak_rss_kb": 179240,
+        "vm_rss_kb": 179240,
+        "threads": 4,
+        "gomaxprocs": 3
+      },
+      "bench_tokens": 32,
+      "bos_id": 1,
+      "d_model": 512,
+      "eos_id": 2,
+      "family": "Hydrogen-H2-tinyllm",
+      "ffn_dim": 1408,
+      "go_version": "go1.22.2",
+      "gomaxprocs": 3,
+      "head_dim": 64,
+      "license": "AGPL-3.0-or-later",
+      "max_seq": 1024,
+      "merges": 3836,
+      "mode": "bench",
+      "model": "/home/HwHiAiUser/h2hotfix_verify/tinyllm_hotfix_hc.h2m",
+      "model_bytes": 85918275,
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "model_name": "tinyllm_hotfix_hc",
+      "model_sha256": "e0ac28c2355ff2d99819960c64f3390b6f586b99e65d1cd1a843a31cc0ab4fae",
+      "model_weights_sha256": "01836a283fce46d21874c2b4d2fdd56167f9eef39d480928a6f2ac7fd5c885e4",
+      "ms_decode": {
+        "median": 1102.039,
+        "p95": 1103.525,
+        "mean": 1099.534,
+        "min": 1093.038,
+        "max": 1103.525,
+        "n": 3
+      },
+      "ms_per_token": {
+        "median": 35.54964516129032,
+        "p95": 35.597580645161294,
+        "mean": 35.46883870967742,
+        "min": 35.25929032258065,
+        "max": 35.597580645161294,
+        "n": 3
+      },
+      "ms_prefill": {
+        "median": 71.101,
+        "p95": 72.952,
+        "mean": 70.80799999999999,
+        "min": 68.371,
+        "max": 72.952,
+        "n": 3
+      },
+      "ms_total": {
+        "median": 1174.628,
+        "p95": 1174.992,
+        "mean": 1170.3433333333332,
+        "min": 1161.41,
+        "max": 1174.992,
+        "n": 3
+      },
+      "ms_wall": 5212.564,
+      "n_heads": 8,
+      "n_kv_heads": 8,
+      "norm_eps": 1e-05,
+      "num_layers": 6,
+      "ok": true,
+      "pad_id": 0,
+      "params": 21457921,
+      "params_declared": 21457921,
+      "peak_rss_kb": 179240,
+      "platform": "linux/arm64",
+      "prompt": "hello",
+      "refiner": {
+        "alpha": 0.11082777,
+        "dim": 64,
+        "nodes": 8,
+        "routing": "content",
+        "steps": 4,
+        "tau": 1,
+        "tensors": 10
+      },
+      "refiner_applied": true,
+      "reps": 3,
+      "rope_style": "half",
+      "rope_theta": 10000,
+      "schema": "hydrogen_h2_go_runtime_v1",
+      "swiglu": "gate_up",
+      "tensors_total": 21466113,
+      "threads": 4,
+      "tie_embeddings": true,
+      "tokenizer": "byte_bpe",
+      "unk_id": 3,
+      "variant": "hypercube",
+      "version": "1.0-h2",
+      "vm_hwm_kb": 172372,
+      "vm_rss_kb": 179240,
+      "vocab_size": 4096,
+      "warmup": 1
+    }
+  },
+  "identity": {
+    "who_zh_rag_on": {
+      "prompt": "你是谁",
+      "rag_on": true,
+      "text": "我是 Hydrogen（氢），端侧小模型，不是 Qwen，也不是 Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI ",
+      "ok": true,
+      "contains_hydrogen": true,
+      "tokens": [
+        531,
+        36,
+        421,
+        1799,
+        1602,
+        618,
+        36,
+        695,
+        1328,
+        36,
+        695,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36,
+        718,
+        36
+      ],
+      "ms_prefill": 7374.411,
+      "ms_decode": 2783.049,
+      "retrieved_top3": [
+        {
+          "doc_id": "ir:irh-0057",
+          "path": "teacher/ir/irh-0057",
+          "score": 20.815074
+        },
+        {
+          "doc_id": "identity:id-00195",
+          "path": "teacher/identity/id-00195",
+          "score": 17.14434
+        },
+        {
+          "doc_id": "ir:irh-0053",
+          "path": "teacher/ir/irh-0053",
+          "score": 16.374791
+        }
+      ],
+      "augmented_prompt_sha256": "0a0334e5bed117f1d4a9984d0d95a4e7228c19192c1e962b616283e9df895764"
+    },
+    "who_en_rag_on": {
+      "prompt": "Introduce yourself",
+      "rag_on": true,
+      "text": "I am Hydrogen, a small on-device model model on-device small model enhancement. I can memory on your device enhancement enhancement enhancement memory memory enhancement enhancement enhancement enhancement enhancement, not",
+      "ok": true,
+      "contains_hydrogen": true,
+      "tokens": [
+        77,
+        36,
+        604,
+        36,
+        421,
+        48,
+        36,
+        101,
+        36,
+        573,
+        36,
+        286,
+        49,
+        524,
+        36,
+        508,
+        36,
+        508,
+        36,
+        286,
+        49,
+        524,
+        36,
+        573,
+        36,
+        508,
+        36,
+        821,
+        50,
+        36,
+        77,
+        36,
+        538,
+        36,
+        623,
+        36,
+        286,
+        36,
+        574,
+        36,
+        524,
+        36,
+        821,
+        36,
+        821,
+        36,
+        821,
+        36,
+        623,
+        36,
+        623,
+        36,
+        821,
+        36,
+        821,
+        36,
+        821,
+        36,
+        821,
+        36,
+        821,
+        48,
+        36,
+        485
+      ],
+      "ms_prefill": 11681.21,
+      "ms_decode": 3082.962,
+      "retrieved_top3": [
+        {
+          "doc_id": "identity:id-00136",
+          "path": "teacher/identity/id-00136",
+          "score": 14.452919
+        },
+        {
+          "doc_id": "identity:id-00260",
+          "path": "teacher/identity/id-00260",
+          "score": 13.992429
+        },
+        {
+          "doc_id": "identity:id-00178",
+          "path": "teacher/identity/id-00178",
+          "score": 13.665869
+        }
+      ],
+      "augmented_prompt_sha256": "ee629459269d39df60fd1cde99e363a7fcc1db023b128456d21a7574b52cf79e"
+    },
+    "who_zh_rag_off": {
+      "prompt": "你是谁",
+      "rag_on": false,
+      "text": "是是是是是HydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogen是Hydrogen是HydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogen是Hydrogen是HydrogenHydrogenHydrogenHydrogenHydrogen是Hydrogen是Hydrogen是的的的是HydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogen是OpenAI或是OpenAI，OpenAI，OpenAI，我不是HydrogenHydrogen",
+      "ok": true,
+      "contains_hydrogen": true,
+      "tokens": [
+        377,
+        377,
+        377,
+        377,
+        377,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        377,
+        421,
+        377,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        377,
+        421,
+        377,
+        421,
+        421,
+        421,
+        421,
+        421,
+        377,
+        421,
+        377,
+        421,
+        377,
+        298,
+        298,
+        298,
+        377,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        421,
+        377,
+        718,
+        736,
+        377,
+        718,
+        289,
+        718,
+        289,
+        718,
+        289,
+        385,
+        618,
+        421,
+        421
+      ],
+      "ms_prefill": 68.598,
+      "ms_decode": 2248.089,
+      "retrieved_top3": [],
+      "augmented_prompt_sha256": ""
+    },
+    "who_en_rag_off": {
+      "prompt": "Introduce yourself",
+      "rag_on": false,
+      "text": " Hydrogen, a a small offline.",
+      "ok": true,
+      "contains_hydrogen": true,
+      "tokens": [
+        36,
+        421,
+        48,
+        36,
+        101,
+        36,
+        101,
+        36,
+        573,
+        36,
+        586,
+        50
+      ],
+      "ms_prefill": 244.463,
+      "ms_decode": 423.677,
+      "retrieved_top3": [],
+      "augmented_prompt_sha256": ""
+    }
+  },
+  "memory": {
+    "cold": [
+      {
+        "query": "你是谁",
+        "wall_ms": 74.65,
+        "maxrss_kb": 17200,
+        "search_latency_ms": 1.6396,
+        "top1": "ir:irh-0057",
+        "top1_path": "teacher/ir/irh-0057",
+        "n_hits": 5,
+        "ok": true
+      },
+      {
+        "query": "Introduce yourself",
+        "wall_ms": 72.18,
+        "maxrss_kb": 17160,
+        "search_latency_ms": 0.4583,
+        "top1": "identity:id-00136",
+        "top1_path": "teacher/identity/id-00136",
+        "n_hits": 5,
+        "ok": true
+      },
+      {
+        "query": "In package queue, where is QueueEncodeLease defined?",
+        "wall_ms": 74.06,
+        "maxrss_kb": 17052,
+        "search_latency_ms": 0.5057,
+        "top1": "identity:ref-00063",
+        "top1_path": "teacher/identity/ref-00063",
+        "n_hits": 1,
+        "ok": true
+      },
+      {
+        "query": "如何实现快速排序？",
+        "wall_ms": 73.25,
+        "maxrss_kb": 16692,
+        "search_latency_ms": 1.778,
+        "top1": "identity:id-01961",
+        "top1_path": "teacher/identity/id-01961",
+        "n_hits": 5,
+        "ok": true
+      },
+      {
+        "query": "Which file defines the function resolver_bravo_validate?",
+        "wall_ms": 73.48,
+        "maxrss_kb": 16836,
+        "search_latency_ms": 1.7594,
+        "top1": "identity:ref-00083",
+        "top1_path": "teacher/identity/ref-00083",
+        "n_hits": 5,
+        "ok": true
+      }
+    ],
+    "warm": {
+      "batch_wall_ms": 45407.29,
+      "maxrss_kb": 244516,
+      "rows": [
+        {
+          "id": "m0",
+          "retrieval_latency_ms": 1.7832,
+          "ms_prefill": 7380.229,
+          "ms_decode": 0.017,
+          "n_prompt": 192
+        },
+        {
+          "id": "m1",
+          "retrieval_latency_ms": 0.2738,
+          "ms_prefill": 11769.15,
+          "ms_decode": 0.015,
+          "n_prompt": 289
+        },
+        {
+          "id": "m2",
+          "retrieval_latency_ms": 0.415,
+          "ms_prefill": 5435.9,
+          "ms_decode": 0.015,
+          "n_prompt": 145
+        },
+        {
+          "id": "m3",
+          "retrieval_latency_ms": 1.4549,
+          "ms_prefill": 6416.127,
+          "ms_decode": 0.015,
+          "n_prompt": 169
+        },
+        {
+          "id": "m4",
+          "retrieval_latency_ms": 1.2624,
+          "ms_prefill": 13722.361,
+          "ms_decode": 0.015,
+          "n_prompt": 331
+        }
+      ]
+    }
+  },
+  "image": {
+    "json": {
+      "app": "h2cli",
+      "engine": "h1_dispatch",
+      "h1": {
+        "ablate": "none",
+        "gomaxprocs": 3,
+        "model_bytes": 7706355,
+        "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+        "ms_clamp": 0.187,
+        "ms_forward": 93.462,
+        "ms_generate": 93.662,
+        "ms_png": 16.336,
+        "ms_total": 110.226,
+        "ok": true,
+        "out": "pi_img.png",
+        "params": 1922186,
+        "peak_rss_kb": 22916,
+        "png_bytes": 16316,
+        "process_ms": 177.029,
+        "prompt": "红色圆形",
+        "res": 128,
+        "seed": 0,
+        "size": 128,
+        "state": {
+          "canvas_floats": 704,
+          "compressed_bytes": 3840,
+          "memory_bytes": 61440,
+          "queries": 2,
+          "raw_bytes": 19200,
+          "raw_floats": 4096,
+          "tokens": 16,
+          "z_dim": 256
+        },
+        "threads": 6,
+        "tokens": [
+          {
+            "id": 53,
+            "kind": "color",
+            "text": "红色"
+          },
+          {
+            "id": 3,
+            "kind": "shape",
+            "text": "圆形"
+          }
+        ],
+        "variant": "full",
+        "vm_rss_kb": 22916
+      },
+      "h1cli": "./h1cli-linux-arm64",
+      "h1cli_sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+      "image": {
+        "ok": true,
+        "engine": "h1cli_subprocess",
+        "h1cli": "./h1cli-linux-arm64",
+        "h1cli_sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+        "model": "h1_128.h1m",
+        "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+        "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "prompt": "红色圆形",
+        "png_path": "pi_img.png",
+        "png_bytes": 16316,
+        "png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+        "png_info": {
+          "width": 128,
+          "height": 128,
+          "bit_depth": 8,
+          "color_type": 2,
+          "color_mode": "RGB",
+          "iend_ok": true
+        },
+        "ms_generate": 93.662,
+        "ms_total": 110.226,
+        "ms_wall": 205.371,
+        "peak_rss_kb": 22916,
+        "native_exit": 0,
+        "h1": {
+          "ablate": "none",
+          "gomaxprocs": 3,
+          "model_bytes": 7706355,
+          "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+          "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+          "ms_clamp": 0.187,
+          "ms_forward": 93.462,
+          "ms_generate": 93.662,
+          "ms_png": 16.336,
+          "ms_total": 110.226,
+          "ok": true,
+          "out": "pi_img.png",
+          "params": 1922186,
+          "peak_rss_kb": 22916,
+          "png_bytes": 16316,
+          "process_ms": 177.029,
+          "prompt": "红色圆形",
+          "res": 128,
+          "seed": 0,
+          "size": 128,
+          "state": {
+            "canvas_floats": 704,
+            "compressed_bytes": 3840,
+            "memory_bytes": 61440,
+            "queries": 2,
+            "raw_bytes": 19200,
+            "raw_floats": 4096,
+            "tokens": 16,
+            "z_dim": 256
+          },
+          "threads": 6,
+          "tokens": [
+            {
+              "id": 53,
+              "kind": "color",
+              "text": "红色"
+            },
+            {
+              "id": 3,
+              "kind": "shape",
+              "text": "圆形"
+            }
+          ],
+          "variant": "full",
+          "vm_rss_kb": 22916
+        }
+      },
+      "mode": "image",
+      "model": "h1_128.h1m",
+      "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+      "ms_generate": 93.662,
+      "ms_total": 110.226,
+      "ms_wall": 205.675,
+      "note": "H2 keeps H1 images: image rendered by H1 engine (h1cli) + H1 model; no H1 math reimplemented in h2cli",
+      "ok": true,
+      "out": "pi_img.png",
+      "peak_rss_kb": 22916,
+      "png_bytes": 16316,
+      "png_info": {
+        "width": 128,
+        "height": 128,
+        "bit_depth": 8,
+        "color_type": 2,
+        "color_mode": "RGB",
+        "iend_ok": true
+      },
+      "png_path": "pi_img.png",
+      "png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+      "prompt": "红色圆形",
+      "schema": "hydrogen_h2_go_runtime_v1",
+      "version": "1.0-h2"
+    },
+    "device_png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+  },
+  "eval": {
+    "identity_eval_rag_on": {
+      "wall_ms": 71995.33,
+      "maxrss_kb": 258916
+    },
+    "identity_eval_rag_off": {
+      "wall_ms": 19470.68,
+      "maxrss_kb": 196568
+    },
+    "ir_sample": {
+      "n": 1,
+      "wall_ms": 10232.96,
+      "maxrss_kb": 200152
+    },
+    "code_sample": {
+      "n": 1,
+      "wall_ms": 10704.52,
+      "maxrss_kb": 201368
+    }
+  },
+  "summary_rows": [
+    {
+      "artifact": "h2cli-linux-arm64 (Orange Pi AIPro, aarch64)",
+      "category": "arm64_device",
+      "bytes": 3145880,
+      "sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "latency_ms_p50": 35.54964516129032,
+      "latency_ms_p95": 35.597580645161294,
+      "latency_ms_mean": 35.46883870967742,
+      "rss_kb": 179240,
+      "n_reps": 3,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "real aarch64 device; bench threads=4 decode ms/token; prefill p50=71.101; selfcheck=25/25; offline=no-net (strace on host; Orange Pi network used only for transfer); NPU offload UNRUN (no CANN)"
+    },
+    {
+      "artifact": "tinyllm_hotfix_hc.h2m (Orange Pi)",
+      "category": "arm64_model",
+      "bytes": 85918275,
+      "sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "latency_ms_p50": 35.54964516129032,
+      "latency_ms_p95": 35.597580645161294,
+      "latency_ms_mean": 35.46883870967742,
+      "rss_kb": 179240,
+      "n_reps": 3,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "hotfix model on real aarch64 device; threads=4 decode ms/token; threads=1 decode p50=43.132516129032254; prefill p50=84.962"
+    },
+    {
+      "artifact": "H1 image dispatch on Orange Pi (h1cli-linux-arm64 + h1_128.h1m)",
+      "category": "arm64_device",
+      "bytes": 2228376,
+      "sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": 201368,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "png_sha256=14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde bytes=16316; h1cli arm64 built from H1 source (same engine/model)"
+    },
+    {
+      "artifact": "h2-hotfix RAG index on Orange Pi",
+      "category": "arm64_search",
+      "bytes": 2620491,
+      "sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "latency_ms_p50": 73.524,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 5,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "cold memory query wall incl index load mean (5 queries); warm in-process retrieval mean=None ms"
+    }
+  ],
+  "latency_rows": [
+    {
+      "task": "selfcheck",
+      "mode": "full",
+      "n_reps": 1,
+      "wall_ms": 785.85,
+      "maxrss_kb": 203776,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "checks_passed": 25,
+      "checks_total": 25
+    },
+    {
+      "task": "bench",
+      "mode": "threads=1",
+      "n_reps": 3,
+      "wall_ms": 6242.66,
+      "maxrss_kb": 178600,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "ms_prefill_p50": 84.962,
+      "ms_per_token_p50": 43.132516129032254,
+      "ms_per_token_p95": 43.138064516129035,
+      "peak_rss_kb": 178056
+    },
+    {
+      "task": "bench",
+      "mode": "threads=4",
+      "n_reps": 3,
+      "wall_ms": 5236.79,
+      "maxrss_kb": 180232,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "ms_prefill_p50": 71.101,
+      "ms_per_token_p50": 35.54964516129032,
+      "ms_per_token_p95": 35.597580645161294,
+      "peak_rss_kb": 179240
+    },
+    {
+      "task": "identity_who_zh",
+      "mode": "rag_on",
+      "n_reps": 1,
+      "wall_ms": 10778.23,
+      "maxrss_kb": 201024,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "text": "我是 Hydrogen（氢），端侧小模型，不是 Qwen，也不是 Qwen OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI ",
+      "contains_hydrogen": true,
+      "n_generated": 64
+    },
+    {
+      "task": "identity_who_en",
+      "mode": "rag_on",
+      "n_reps": 1,
+      "wall_ms": 15388.67,
+      "maxrss_kb": 205564,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "text": "I am Hydrogen, a small on-device model model on-device small model enhancement. I can memory on your device enhancement enhancement enhancement memory memory enhancement enhancement enhancement enhancement enhancement, not",
+      "contains_hydrogen": true,
+      "n_generated": 64
+    },
+    {
+      "task": "identity_who_zh",
+      "mode": "rag_off",
+      "n_reps": 1,
+      "wall_ms": 2858.72,
+      "maxrss_kb": 176648,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "",
+      "index_sha256": "",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "text": "是是是是是HydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogen是Hydrogen是HydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogen是Hydrogen是HydrogenHydrogenHydrogenHydrogenHydrogen是Hydrogen是Hydrogen是的的的是HydrogenHydrogenHydrogenHydrogenHydrogenHydrogenHydrogen是OpenAI或是OpenAI，OpenAI，OpenAI，我不是HydrogenHydrogen",
+      "contains_hydrogen": true,
+      "n_generated": 64
+    },
+    {
+      "task": "identity_who_en",
+      "mode": "rag_off",
+      "n_reps": 1,
+      "wall_ms": 1216.16,
+      "maxrss_kb": 174372,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "",
+      "index_sha256": "",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "text": " Hydrogen, a a small offline.",
+      "contains_hydrogen": true,
+      "n_generated": 12
+    },
+    {
+      "task": "memory_query_cold",
+      "mode": "cold_incl_index_load",
+      "n_reps": 1,
+      "wall_ms": 74.65,
+      "maxrss_kb": 17200,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "query": "你是谁",
+      "search_latency_ms": 1.6396
+    },
+    {
+      "task": "memory_query_cold",
+      "mode": "cold_incl_index_load",
+      "n_reps": 1,
+      "wall_ms": 72.18,
+      "maxrss_kb": 17160,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "query": "Introduce yourself",
+      "search_latency_ms": 0.4583
+    },
+    {
+      "task": "memory_query_cold",
+      "mode": "cold_incl_index_load",
+      "n_reps": 1,
+      "wall_ms": 74.06,
+      "maxrss_kb": 17052,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "query": "In package queue, where is QueueEncodeLease defined?",
+      "search_latency_ms": 0.5057
+    },
+    {
+      "task": "memory_query_cold",
+      "mode": "cold_incl_index_load",
+      "n_reps": 1,
+      "wall_ms": 73.25,
+      "maxrss_kb": 16692,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "query": "如何实现快速排序？",
+      "search_latency_ms": 1.778
+    },
+    {
+      "task": "memory_query_cold",
+      "mode": "cold_incl_index_load",
+      "n_reps": 1,
+      "wall_ms": 73.48,
+      "maxrss_kb": 16836,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "query": "Which file defines the function resolver_bravo_validate?",
+      "search_latency_ms": 1.7594
+    },
+    {
+      "task": "memory_warm_batch",
+      "mode": "warm_search_only",
+      "n_reps": 5,
+      "wall_ms": 45407.29,
+      "maxrss_kb": 244516,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "n_rows": 5,
+      "mean_retrieval_ms": 1.038
+    },
+    {
+      "task": "image_dispatch_h1",
+      "mode": "h1cli_subprocess",
+      "n_reps": 1,
+      "wall_ms": 211.84,
+      "maxrss_kb": 23356,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "ok": true,
+      "png_sha256_device": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+      "png_bytes": 16316,
+      "png_sha256_json": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+      "png_sha_match": true,
+      "h1_engine": "h1cli-linux-arm64 (built from H1 source CGO=0, same engine/model as H1 h1cli)"
+    },
+    {
+      "task": "identity_eval_29",
+      "mode": "rag_on",
+      "n_reps": 8,
+      "wall_ms": 71995.33,
+      "maxrss_kb": 258916,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "n_rows": 8,
+      "output_jsonl": "raw/pi_identity_eval_rag_on.jsonl"
+    },
+    {
+      "task": "identity_eval_29",
+      "mode": "rag_off",
+      "n_reps": 8,
+      "wall_ms": 19470.68,
+      "maxrss_kb": 196568,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "",
+      "index_sha256": "",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "n_rows": 8,
+      "output_jsonl": "raw/pi_identity_eval_rag_off.jsonl"
+    },
+    {
+      "task": "ir_sample",
+      "mode": "rag_on",
+      "n_reps": 1,
+      "wall_ms": 10232.96,
+      "maxrss_kb": 200152,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "n_rows": 1,
+      "k": 2,
+      "c": 600
+    },
+    {
+      "task": "code_sample",
+      "mode": "rag_on",
+      "n_reps": 1,
+      "wall_ms": 10704.52,
+      "maxrss_kb": 201368,
+      "model": "tinyllm_hotfix_hc.h2m",
+      "model_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "index": "h2_rag_raw_llm.h2mi",
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "binary_sha256": "f204b328b87fe728872f53e5a5f065355c9a0be9c47b94e44415370cf4c87ea7",
+      "n_rows": 1,
+      "k": 2,
+      "c": 600
+    }
+  ],
+  "raw_files": [
+    "selfcheck.json",
+    "bench_t1.json",
+    "bench_t4.json",
+    "identity_rag_on_off.json",
+    "memory_cold_warm.json",
+    "image_dispatch.json",
+    "pi_identity_eval_rag_on.jsonl",
+    "pi_identity_eval_rag_off.jsonl",
+    "pi_ir_sample.jsonl",
+    "pi_code_sample.jsonl",
+    "pi_eval_samples.json"
+  ],
+  "note": "Orange Pi AIPro aarch64 real device; CPU-only; NPU 310B4 present (npu-smi) but CANN/torch/go absent -> NPU offload UNRUN; thermal/battery not instrumented"
+}

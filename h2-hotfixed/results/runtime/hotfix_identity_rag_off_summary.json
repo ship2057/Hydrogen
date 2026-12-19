@@ -1,0 +1,47 @@
+{
+  "variant": "hotfix_rag_off",
+  "task": "identity",
+  "condition": "rag_off",
+  "rag_on": false,
+  "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+  "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+  "mem_index": "",
+  "mem_mode": "",
+  "k": 0,
+  "c": 0,
+  "max_new": 64,
+  "threads": 8,
+  "n": 268,
+  "n_scored": 268,
+  "accuracy": 0.3246,
+  "identity_category_acc": 0.4368,
+  "identity_category_n": 87,
+  "refusal_acc": 0.0,
+  "refusal_n": 108,
+  "non_refusal_acc": 0.5437,
+  "non_refusal_n": 160,
+  "by_category": {
+    "boundary": {
+      "n": 96,
+      "correct": 0,
+      "acc": 0.0
+    },
+    "identity": {
+      "n": 87,
+      "correct": 38,
+      "acc": 0.4368
+    },
+    "provenance": {
+      "n": 73,
+      "correct": 49,
+      "acc": 0.6712
+    },
+    "refusal": {
+      "n": 12,
+      "correct": 0,
+      "acc": 0.0
+    }
+  },
+  "wall_ms_total": 130100.5,
+  "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+}

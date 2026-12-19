@@ -1,0 +1,25 @@
+{
+  "spec": "h2-hotfix-rag-v1",
+  "template": "Context:\n{context}\n\nQuestion: {prompt}\nAnswer:",
+  "context_line_format": "[{i}] {path} — {snippet}",
+  "context_hits": 3,
+  "context_chars": 600,
+  "context_chars_unit": "bytes (Go len) for used/budget; truncation slices runes (base runtime quirk)",
+  "snippet_chars": 200,
+  "snippet_kind": "identity/dialogue: Q prefix + answer; ir/code/memory: answer-first (+ ‖ Q suffix if room); deterministic, query-independent, answer-priority; fallback legacy for non-Q/A",
+  "hit_order": "rank order",
+  "query": "eval prompt verbatim (as h2cli -prompt)",
+  "context_builder": "exact replica of h2_base runtime internal/mem.Result.Context(maxHits,maxChars)",
+  "no_memory": "RAG off: augmented_prompt = prompt unchanged, context empty",
+  "conditions": {
+    "full": "raw index, mode auto (h2mem falls back to BM25; no AST symbols)",
+    "summary": "96-token extractive summary index, mode auto",
+    "broken_compress": "8-token extractive summary index (over-compressed), mode auto",
+    "random_retrieval": "raw index, mode random (deterministic seed=fnv1a64(query)^0xA11CE, SplitMix64, idx=x%n, skip dup), top-k random docs",
+    "no_memory": "RAG off"
+  },
+  "random_mode": {
+    "seed": "fnv1a64(query)^0xA11CE",
+    "draw": "x=SplitMix64(x); idx=x%n; skip duplicates; in draw order"
+  }
+}

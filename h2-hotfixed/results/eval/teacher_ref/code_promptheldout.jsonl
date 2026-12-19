@@ -1,0 +1,20 @@
+{"id": "ce-ph-add-t0", "response": "def add(a, b):\n    return a + b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-add-t1", "response": "def add(a, b):\n    return a + b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-add-t2", "response": "def add(a, b):\n    return a + b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-add-t3", "response": "def add(a, b):\n    return a + b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-clamp-t0", "response": "def clamp(x, lo, hi):\n    if x < lo:\n        return lo\n    if x > hi:\n        return hi\n    return x", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-clamp-t1", "response": "def clamp(x, lo, hi):\n    return max(lo, min(hi, x))", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-clamp-t2", "response": "def clamp(x, lo, hi):\n    if x < lo:\n        return lo\n    if x > hi:\n        return hi\n    return x", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-clamp-t3", "response": "def clamp(x, lo, hi):\n    return max(lo, min(hi, x))", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-max_or_zero-t0", "response": "def max_or_zero(x):\n    return x if x > 0 else 0", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-max_or_zero-t1", "response": "def max_or_zero(x):\n    return x if x > 0 else 0", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-max_or_zero-t2", "response": "def max_or_zero(x):\n    return x if x > 0 else 0", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-max_or_zero-t3", "response": "def max_or_zero(x):\n    return x if x > 0 else 0", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-mul-t0", "response": "def mul(a, b):\n    return a * b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-mul-t1", "response": "def mul(a, b):\n    return a * b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-mul-t2", "response": "def mul(a, b):\n    return a * b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-mul-t3", "response": "def mul(a, b):\n    return a * b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-sub-t0", "response": "def sub(a, b):\n    return a - b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-sub-t1", "response": "def sub(a, b):\n    return a - b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-sub-t2", "response": "def sub(a, b):\n    return a - b", "source": "teacher_api_cached", "task": "code_promptheldout"}
+{"id": "ce-ph-sub-t3", "response": "def sub(a, b):\n    return a - b", "source": "teacher_api_cached", "task": "code_promptheldout"}

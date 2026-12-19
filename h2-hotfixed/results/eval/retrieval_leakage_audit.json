@@ -1,0 +1,120 @@
+{
+  "dataset": "hotfixed",
+  "checks": [
+    {
+      "dataset": "hotfixed",
+      "check": "train_only_sources",
+      "passed": true,
+      "detail": "allowed snapshot/live sources=['code_train_synth.jsonl', 'code_train_synth.jsonl', 'lead_identity.jsonl', 'teacher_train.jsonl', 'train.jsonl', 'train_identity.jsonl']; docs=3445; mapping=3445; bad=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "train_only_source_rows",
+      "passed": true,
+      "detail": "every doc_id maps to an existing source row id with matching source sha256; bad=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_eval_ids",
+      "passed": true,
+      "detail": "eval_ids_in_corpus=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_eval_qline",
+      "passed": true,
+      "detail": "qline=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_long_prompt_substrings",
+      "passed": true,
+      "detail": "long=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_eval_answers",
+      "passed": true,
+      "detail": "eval_answer_strings_in_corpus=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_val_test_ids",
+      "passed": true,
+      "detail": "val_test_ids_in_corpus=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_val_test_prompt_bytes",
+      "passed": true,
+      "detail": "val_test prompt raw strings in corpus=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_val_test_near_dup",
+      "passed": true,
+      "detail": "dropped=128; by_task={'identity': 42, 'ir': 17, 'code': 14, 'memory': 55}; remaining=0"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_strip_punct",
+      "passed": true,
+      "detail": "strip-punct guard: dropped=42; remaining=0"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_eval_near_dup",
+      "passed": true,
+      "detail": "criterion=distinctive eval prompts (>=8 chars or >=3 tokens): identity/dialogue/memory containment OR token-Jaccard>=0.80 OR char-bigram Dice>=0.85; IR on utterance after 输入: (wrapper stripped) same thresholds; code full prompt, stricter containment(len>=20) OR Jaccard>=0.90 OR Dice>=0.95 (same-family held-out prompt variants are intentional RAG targets); short eval prompts: exact normalized prompt/id only; dropped_near_dup=54; by_task={'identity': 16, 'ir': 32, 'memory': 6}; remaining=0"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "corpus_guard_eval_supplement_files",
+      "passed": true,
+      "detail": "eval guard files=11; supplement included in eval files: ['code_paraphrase.jsonl', 'dialogue_paraphrase_eval.jsonl', 'ir_paraphrase_eval.jsonl', 'identity_perturb_eval.jsonl', 'identity_paraphrase_eval.jsonl']"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "index_no_val_test_prompt_bytes",
+      "passed": true,
+      "detail": "val/test prompts found as raw byte substrings in index (all 334 prompts)=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "index_no_eval_prompt_bytes",
+      "passed": true,
+      "detail": "eval prompts found as raw byte substrings in index (all 1253 prompts, long+short)=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "index_short_prompt_substrings_reported",
+      "passed": true,
+      "detail": "short/common eval prompt raw-substring hits=0 (should be 0 after strict byte-embed filter): []"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "cli_no_label_flags",
+      "passed": true,
+      "detail": "flags=['build', 'compressed', 'doc', 'index', 'json', 'mem-index', 'mode', 'out', 'queries', 'query', 'stats', 'summarize', 'summary-tokens', 'symbols', 'topk', 'version']; forbidden=[]"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "cli_forbidden_flag_rejected",
+      "passed": true,
+      "detail": "exit=2"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "query_only_ignores_gold_fields",
+      "passed": true,
+      "detail": "batch with extra gold_doc_ids/gold_answer fields gives identical payload (doc_id/snippet/mode)"
+    },
+    {
+      "dataset": "hotfixed",
+      "check": "source_scan_no_eval_prompts",
+      "passed": true,
+      "detail": "eval prompts/ids hardcoded in memory/** sources=[]"
+    }
+  ],
+  "verdict": "PASS"
+}

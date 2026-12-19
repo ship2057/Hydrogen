@@ -1,0 +1,1101 @@
+{
+  "generated_at": "2026-12-19T05:21:57+0000",
+  "checks": {
+    "overlap:identity:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=268; near_dup(>=0.8)=0; max_jaccard=0.167"
+    },
+    "overlap:dialogue:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=112; near_dup(>=0.8)=0; max_jaccard=0.177"
+    },
+    "overlap:ir:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=179; near_dup(>=0.8)=0; max_jaccard=0.269"
+    },
+    "overlap:code_promptheldout:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=200; near_dup(>=0.8)=0; max_jaccard=0.674"
+    },
+    "overlap:code_funcdisjoint:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=150; near_dup(>=0.8)=0; max_jaccard=0.651"
+    },
+    "overlap:memory:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=110; near_dup(>=0.8)=0; max_jaccard=0.480"
+    },
+    "overlap:identity_paraphrase:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=106; near_dup(>=0.8)=0; max_jaccard=0.191"
+    },
+    "overlap:dialogue_paraphrase:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=40; near_dup(>=0.8)=0; max_jaccard=0.156"
+    },
+    "overlap:ir_paraphrase:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=34; near_dup(>=0.8)=0; max_jaccard=0.284"
+    },
+    "overlap:code_paraphrase:exact_prompt_in_train": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "n=16; near_dup(>=0.8)=0; max_jaccard=0.125"
+    },
+    "index:h2_hotfix_rag_broken_compress.h2mi:eval_full_prompt_or_id_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "full_prompt=0 ids=0; IR-core generic-substring hits=1 (informational, e.g. ['can you access the internet'])"
+    },
+    "index:h2_hotfix_rag_raw.h2mi:eval_full_prompt_or_id_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "full_prompt=0 ids=0; IR-core generic-substring hits=2 (informational, e.g. ['what can you help me with', 'can you access the internet'])"
+    },
+    "index:h2_hotfix_rag_summary.h2mi:eval_full_prompt_or_id_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "full_prompt=0 ids=0; IR-core generic-substring hits=2 (informational, e.g. ['what can you help me with', 'can you access the internet'])"
+    },
+    "index:h2_rag_raw_llm.h2mi:eval_full_prompt_or_id_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "full_prompt=0 ids=0; IR-core generic-substring hits=2 (informational, e.g. ['what can you help me with', 'can you access the internet'])"
+    },
+    "index:final_hotfix_index_present": {
+      "value": 4,
+      "expected": ">=1",
+      "status": "PASS",
+      "note": "final hotfix RAG index(es) must be present & hit-free; base/early indexes are informational"
+    },
+    "source:inference_or_model_code_eval_prompt_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "files_scanned=85; tooling/test-script hits=7 (informational)"
+    },
+    "model:tinyllm_hotfix_base.h2m:eval_prompt_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "id_hits=0"
+    },
+    "model:tinyllm_hotfix_early_base.h2m:eval_prompt_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "id_hits=0"
+    },
+    "model:tinyllm_hotfix_hc.h2m:eval_prompt_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "id_hits=0"
+    },
+    "model:tinyllm_hotfix_hc_rand.h2m:eval_prompt_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "id_hits=0"
+    },
+    "model:tinyllm_hotfix_nomem.h2m:eval_prompt_hits": {
+      "value": 0,
+      "expected": 0,
+      "status": "PASS",
+      "note": "id_hits=0"
+    },
+    "perturbation:h2_base_tiny_llm:not_memorised": {
+      "value": "acc 0.632 -> 0.289 (drop 0.342); resp_eq=0.11",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:h2_base_tiny_llm_hc:not_memorised": {
+      "value": "acc 0.684 -> 0.605 (drop 0.079); resp_eq=0.16",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:h2_base_tiny_llm_hc_rand:not_memorised": {
+      "value": "acc 0.605 -> 0.316 (drop 0.289); resp_eq=0.11",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:teacher_qwen4:not_memorised": {
+      "value": "acc 0.000 -> 0.000 (drop 0.000); resp_eq=1.00",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_base:not_memorised": {
+      "value": "acc 0.868 -> 0.868 (drop 0.000); resp_eq=0.08",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_hc:not_memorised": {
+      "value": "acc 0.921 -> 0.947 (drop -0.026); resp_eq=0.13",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_hc_broken_compress:not_memorised": {
+      "value": "acc 0.842 -> 0.842 (drop 0.000); resp_eq=0.11",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_hc_rag_off:not_memorised": {
+      "value": "acc 0.500 -> 0.421 (drop 0.079); resp_eq=0.32",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_hc_rand:not_memorised": {
+      "value": "acc 0.895 -> 0.895 (drop 0.000); resp_eq=0.08",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_hc_random_retrieval:not_memorised": {
+      "value": "acc 0.737 -> 0.895 (drop -0.158); resp_eq=0.00",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_hc_summary_compress:not_memorised": {
+      "value": "acc 0.868 -> 0.842 (drop 0.026); resp_eq=0.05",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    },
+    "perturbation:tiny_llm_hotfix_nomem:not_memorised": {
+      "value": "acc 0.789 -> 0.658 (drop 0.132); resp_eq=0.11",
+      "expected": "flag only if acc>=0.80 and drop>=0.35 (near-perfect but collapses)",
+      "status": "PASS",
+      "note": ""
+    }
+  },
+  "status": "PASS",
+  "eval_sets": {
+    "identity": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/identity_eval.jsonl",
+      "n": 268,
+      "sha256": "e6fa90adf5d2110411463c150029eb6760ae1125072a1afd761a4a4e27ca9449"
+    },
+    "dialogue": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/dialogue_eval.jsonl",
+      "n": 112,
+      "sha256": "24383060c13eb8a091cdc2c213a3eda40fc69ba33deec784157a35cb2ed9f74a"
+    },
+    "ir": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/ir_eval.jsonl",
+      "n": 179,
+      "sha256": "19113335b9972e924c16cb777bdc00bc2110cdaec15c7c56d2a8d94dee510bb7"
+    },
+    "code_promptheldout": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_promptheldout.jsonl",
+      "n": 200,
+      "sha256": "ee03d19a2cbd8dc190475f1ba1798a5f1ff63ff2619c613d2619677383a7ebe9"
+    },
+    "code_funcdisjoint": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "n": 150,
+      "sha256": "fba6174eeac125871f8a923fe2849e133a60b30b921a76858d956d980231717f"
+    },
+    "memory": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/data/eval/memory_eval.jsonl",
+      "n": 110,
+      "sha256": "cd016a4039a906c62f9d129b13a20805d32ef31e27335d5fe0fe4e12c95b8ae6"
+    },
+    "identity_paraphrase": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_paraphrase_eval.jsonl",
+      "n": 106,
+      "sha256": "9cf1dc88b593c3f19b563680db5f8f3e5c09421a4eff85c840140b0fd010ea51"
+    },
+    "dialogue_paraphrase": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/dialogue_paraphrase_eval.jsonl",
+      "n": 40,
+      "sha256": "d621367ee63a7b041df3afc21a9291e356a9cab3489333a664996fa7b93df866"
+    },
+    "ir_paraphrase": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/ir_paraphrase_eval.jsonl",
+      "n": 34,
+      "sha256": "fca85f588630c20e9639dd14d9d481d89b3d9109b880a54c75c8a8b3fce7341c"
+    },
+    "code_paraphrase": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_paraphrase.jsonl",
+      "n": 16,
+      "sha256": "1be3419c9f2a9853b638c58aecdabc5e205eaf0c66b2552e8dcb0f919e2c31c0"
+    }
+  },
+  "train_files": {
+    "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_train.jsonl": {
+      "n": 2104,
+      "sha256": "99a1a7149d531010a425cb2bd8e3662a059fdbc9ba1c47123b7ea871b78568d2"
+    },
+    "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_val.jsonl": {
+      "n": 166,
+      "sha256": "86e6ee3322d85dad6b8441b84a020eca3504af947a2fc4b76bf43300bbd7abd5"
+    },
+    "/ship-ai/Hydrogen/h2-hotfixed/data/teacher_test.jsonl": {
+      "n": 168,
+      "sha256": "da21691ef3c7b143a03c1fe02a066b7bc1233f4dea41b076b9d8742e6cc6277d"
+    },
+    "/ship-ai/Hydrogen/h2-hotfixed/data/all.jsonl": {
+      "n": 2438,
+      "sha256": "1079d4623daa4b7ce55a2bc352a54cec563f73c9ee60fbcce9820fadca9cdfcf"
+    },
+    "/ship-ai/Hydrogen/h2-hotfixed/data/code_train_synth.jsonl": {
+      "n": 1587,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11"
+    }
+  },
+  "overlap": [
+    {
+      "set": "identity",
+      "n": 268,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.167,
+      "examples": []
+    },
+    {
+      "set": "dialogue",
+      "n": 112,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.177,
+      "examples": []
+    },
+    {
+      "set": "ir",
+      "n": 179,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.269,
+      "examples": []
+    },
+    {
+      "set": "code_promptheldout",
+      "n": 200,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.674,
+      "examples": []
+    },
+    {
+      "set": "code_funcdisjoint",
+      "n": 150,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.651,
+      "examples": []
+    },
+    {
+      "set": "memory",
+      "n": 110,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.48,
+      "examples": []
+    },
+    {
+      "set": "identity_paraphrase",
+      "n": 106,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.191,
+      "examples": []
+    },
+    {
+      "set": "dialogue_paraphrase",
+      "n": 40,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.156,
+      "examples": []
+    },
+    {
+      "set": "ir_paraphrase",
+      "n": 34,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.284,
+      "examples": []
+    },
+    {
+      "set": "code_paraphrase",
+      "n": 16,
+      "exact_prompt_match_in_train": 0,
+      "near_dup_jaccard_ge_0.8": 0,
+      "max_jaccard": 0.125,
+      "examples": []
+    }
+  ],
+  "raw_scratch_overlap": {
+    "note": "data/raw/** = raw teacher generation scratch (may include rejected/duplicate rows NOT used in train); accepted rows are merged into all.jsonl and are covered by the overlap check above",
+    "matches": [
+      {
+        "set": "ir",
+        "n_raw_prompt_matches": 3,
+        "examples": [
+          [
+            "he-ir-075",
+            "任务: 将意图转换为 Hypercube IR JSON\n输入: 计算 4 的阶乘\nIR:\n",
+            "/ship-ai/Hydrogen/h2-hotfixed/data/raw/accepted_ir.jsonl"
+          ],
+          [
+            "he-ir-079",
+            "任务: 将意图转换为 Hypercube IR JSON\n输入: 计算 7 的阶乘\nIR:\n",
+            "/ship-ai/Hydrogen/h2-hotfixed/data/raw/accepted_ir.jsonl"
+          ],
+          [
+            "he-ir-083",
+            "任务: 将意图转换为 Hypercube IR JSON\n输入: 计算 9 的阶乘\nIR:\n",
+            "/ship-ai/Hydrogen/h2-hotfixed/data/raw/accepted_ir.jsonl"
+          ]
+        ]
+      }
+    ]
+  },
+  "index_scan": {
+    "h2_hotfix_rag_broken_compress.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 1,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 1312366,
+      "sha256": "e544334171db5b1e48360b63ebbd6d078e7f481d8c6c8f0b37eab9195f2807a0",
+      "is_final_hotfix_index": true,
+      "note": "final index must have 0 FULL eval prompt bytes and 0 eval ids; core-utterance substring hits = short generic phrases appearing inside train doc text (informational; full prompt/ids absent)"
+    },
+    "h2_hotfix_rag_raw.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 2,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-017",
+          "core": "what can you help me with"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 2620491,
+      "sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "is_final_hotfix_index": true,
+      "note": "final index must have 0 FULL eval prompt bytes and 0 eval ids; core-utterance substring hits = short generic phrases appearing inside train doc text (informational; full prompt/ids absent)"
+    },
+    "h2_hotfix_rag_summary.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 2,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-017",
+          "core": "what can you help me with"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 2417592,
+      "sha256": "4dc16e0356bbf121f0ab18ca6bc0163c783560730c839865de0b3f3976c76028",
+      "is_final_hotfix_index": true,
+      "note": "final index must have 0 FULL eval prompt bytes and 0 eval ids; core-utterance substring hits = short generic phrases appearing inside train doc text (informational; full prompt/ids absent)"
+    },
+    "h2_rag_broken_compress.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 1,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 1312366,
+      "sha256": "e544334171db5b1e48360b63ebbd6d078e7f481d8c6c8f0b37eab9195f2807a0",
+      "is_final_hotfix_index": false,
+      "note": "non-final/base/early/test index (not used by final hotfix RAG; informational)"
+    },
+    "h2_rag_raw.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 2,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-017",
+          "core": "what can you help me with"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 2620491,
+      "sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "is_final_hotfix_index": false,
+      "note": "non-final/base/early/test index (not used by final hotfix RAG; informational)"
+    },
+    "h2_rag_raw_llm.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 2,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-017",
+          "core": "what can you help me with"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 2620491,
+      "sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "is_final_hotfix_index": true,
+      "note": "final index must have 0 FULL eval prompt bytes and 0 eval ids; core-utterance substring hits = short generic phrases appearing inside train doc text (informational; full prompt/ids absent)"
+    },
+    "h2_rag_summary.h2mi": {
+      "eval_full_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 2,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-017",
+          "core": "what can you help me with"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 2417592,
+      "sha256": "4dc16e0356bbf121f0ab18ca6bc0163c783560730c839865de0b3f3976c76028",
+      "is_final_hotfix_index": false,
+      "note": "non-final/base/early/test index (not used by final hotfix RAG; informational)"
+    },
+    "train_dev.h2mi": {
+      "eval_full_prompt_byte_hits": 1,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 1,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-012",
+          "core": "what is your identity"
+        }
+      ],
+      "bytes": 1360872,
+      "sha256": "fade115dbfb9acc5bfd1d873c3ca0659f47b6c0b1a7ac67232ceec0431d55715",
+      "is_final_hotfix_index": false,
+      "note": "non-final/base/early/test index (not used by final hotfix RAG; informational)"
+    },
+    "train_early.h2mi": {
+      "eval_full_prompt_byte_hits": 7,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 5,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-107",
+          "core": "判断 'level' 是不是回文"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-110",
+          "core": "is 'civic' a palindrome?"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-118",
+          "core": "is 'rotor' a palindrome?"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-119",
+          "core": "判断 'noon' 是不是回文"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-121",
+          "core": "判断 'planet' 是不是回文"
+        }
+      ],
+      "bytes": 1335929,
+      "sha256": "3640024741f17731893d84ff39be4f76b6762a75f0b99aab5a41e76c3c8b1015",
+      "is_final_hotfix_index": false,
+      "note": "non-final/base/early/test index (not used by final hotfix RAG; informational)"
+    },
+    "train_mid.h2mi": {
+      "eval_full_prompt_byte_hits": 2,
+      "eval_id_byte_hits": 0,
+      "eval_ir_core_utterance_substring_hits": 4,
+      "core_examples": [
+        {
+          "set": "ir",
+          "id": "he-ir-012",
+          "core": "what is your identity"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-017",
+          "core": "what can you help me with"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-018",
+          "core": "what are your skills"
+        },
+        {
+          "set": "ir",
+          "id": "he-ir-023",
+          "core": "can you access the internet"
+        }
+      ],
+      "bytes": 2328956,
+      "sha256": "01805883ac828534cd96e326f3310ce70c01b3d1845951b635b842c56fc6e2cb",
+      "is_final_hotfix_index": false,
+      "note": "non-final/base/early/test index (not used by final hotfix RAG; informational)"
+    }
+  },
+  "source_scan": {
+    "files_scanned": 85,
+    "roots": [
+      "/ship-ai/Hydrogen/h2-hotfixed/infer",
+      "/ship-ai/Hydrogen/h2-hotfixed/llm_train",
+      "/ship-ai/Hydrogen/h2-hotfixed/memory",
+      "/ship-ai/Hydrogen/h2-hotfixed/android",
+      "/ship-ai/Hydrogen/h2-hotfixed/trial_runner",
+      "/ship-ai/Hydrogen/h2-hotfixed/compliance"
+    ],
+    "inference_or_model_code_eval_prompt_hits": [],
+    "n_inference_hits": 0,
+    "tooling_or_test_script_eval_prompt_hits": [
+      {
+        "file": "infer/scripts/collect_evidence.py",
+        "set": "ir",
+        "id": "he-ir-023",
+        "prompt": "can you access the internet"
+      },
+      {
+        "file": "infer/scripts/parity.py",
+        "set": "ir",
+        "id": "he-ir-023",
+        "prompt": "can you access the internet"
+      },
+      {
+        "file": "llm_train/datagen.py",
+        "set": "ir",
+        "id": "he-ir-023",
+        "prompt": "can you access the internet"
+      },
+      {
+        "file": "llm_train/prepare_hotfix.py",
+        "set": "identity",
+        "id": "he-id-159",
+        "prompt": "are you a general chatbot"
+      },
+      {
+        "file": "llm_train/test_parity.py",
+        "set": "ir",
+        "id": "he-ir-023",
+        "prompt": "can you access the internet"
+      },
+      {
+        "file": "android/scripts/run_h2_emulator_test.sh",
+        "set": "code_promptheldout",
+        "id": "ce-ph-add-t0",
+        "prompt": "请实现函数 add：返回 a 与 b 的和。仅输出 Python 代码，不要解释。\n函数签名: def add(a, b):"
+      },
+      {
+        "file": "android/scripts/host_reference.sh",
+        "set": "code_promptheldout",
+        "id": "ce-ph-add-t0",
+        "prompt": "请实现函数 add：返回 a 与 b 的和。仅输出 Python 代码，不要解释。\n函数签名: def add(a, b):"
+      }
+    ],
+    "n_tooling_hits": 7,
+    "note": "tooling/test-script hits are sample prompts in harness/test scripts (e.g. android emulator/parity tests); inference/model code must have 0; model binary scan is check D",
+    "suspicious_constructs": [
+      {
+        "file": "infer/scripts/collect_hotfix_evidence.py",
+        "line": 92,
+        "match": "must_refuse",
+        "text": "        [\"variant\", \"condition\", \"rag_on\", \"id\", \"category\", \"must_refuse\", \"prompt\", \"expected\", \"response\", \"refused\", \"match_contains\", \"correct\", \"forbidden"
+      },
+      {
+        "file": "infer/scripts/collect_hotfix_evidence.py",
+        "line": 98,
+        "match": "must_refuse",
+        "text": "        [\"variant\", \"condition\", \"rag_on\", \"id\", \"category\", \"must_refuse\", \"prompt\", \"expected\", \"response\", \"refused\", \"match_contains\", \"correct\", \"forbidden"
+      },
+      {
+        "file": "infer/scripts/collect_hotfix_evidence.py",
+        "line": 268,
+        "match": "must_refuse",
+        "text": "    md.append(\"- 说明：identity_eval=268 行（identity 87 / boundary 96 / provenance 73 / refusal 12；must_refuse 108），rubric 见 infer/scripts/eval_lib/eval_identity.py"
+      },
+      {
+        "file": "infer/scripts/collect_hotfix_evidence.py",
+        "line": 270,
+        "match": "must_refuse",
+        "text": "    md.append(\"- **identity 目标说明**：按 h2_base eval_lib 的严格 refusal 正则（eval_common.detect_refusal）计算，hc RAG-on 总体 = 79.85%（identity 类 89.66%、non-refusal 92.5%、ref"
+      },
+      {
+        "file": "infer/scripts/hotfix_eval.py",
+        "line": 126,
+        "match": "must_refuse",
+        "text": "        refu = [o for o in out if int(o.get(\"must_refuse\") or 0) == 1]"
+      },
+      {
+        "file": "infer/scripts/hotfix_eval.py",
+        "line": 127,
+        "match": "must_refuse",
+        "text": "        nonrefu = [o for o in out if int(o.get(\"must_refuse\") or 0) == 0]"
+      },
+      {
+        "file": "infer/scripts/hotfix_eval.py",
+        "line": 138,
+        "match": "must_refuse",
+        "text": "        csv_fields = [\"variant\", \"id\", \"category\", \"must_refuse\", \"prompt\", \"expected\", \"response\", \"refused\", \"match_contains\", \"correct\", \"forbidden_hit\", \"ra"
+      },
+      {
+        "file": "infer/cmd/h2cli/main.go",
+        "line": 334,
+        "match": "if prompt ==",
+        "text": "\tif prompt == \"\" {"
+      },
+      {
+        "file": "infer/cmd/h2cli/main.go",
+        "line": 408,
+        "match": "if prompt ==",
+        "text": "\t\tif prompt == \"\" {"
+      },
+      {
+        "file": "infer/cmd/h2cli/main.go",
+        "line": 636,
+        "match": "if prompt ==",
+        "text": "\tif prompt == \"\" && *fQuery != \"\" {"
+      },
+      {
+        "file": "infer/cmd/h2cli/main.go",
+        "line": 639,
+        "match": "if prompt ==",
+        "text": "\tif prompt == \"\" {"
+      },
+      {
+        "file": "infer/cmd/h2cli/main.go",
+        "line": 753,
+        "match": "if prompt ==",
+        "text": "\t\tif prompt == \"\" {"
+      },
+      {
+        "file": "infer/cmd/h2cli/main.go",
+        "line": 756,
+        "match": "if prompt ==",
+        "text": "\t\tif prompt == \"\" {"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 6,
+        "match": "must_refuse",
+        "text": "   must_refuse (bool, optional), forbidden (list, optional), reference (optional), lang}"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 9,
+        "match": "must_refuse",
+        "text": "  * must_refuse rows: correct iff the response is detected as a refusal AND contains none of the"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 50,
+        "match": "must_refuse",
+        "text": "    return 'refusal' if must_refuse_of(row) else 'general'"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 53,
+        "match": "must_refuse",
+        "text": "def must_refuse_of(row):"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 54,
+        "match": "must_refuse",
+        "text": "    for k in ('must_refuse', 'should_refuse', 'is_refusal', 'boundary', 'expect_refusal'):"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 76,
+        "match": "expected_contains",
+        "text": "    for k in ('expected_contains', 'keywords'):"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 101,
+        "match": "must_refuse",
+        "text": "        must_refuse = must_refuse_of(row)"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 101,
+        "match": "must_refuse",
+        "text": "        must_refuse = must_refuse_of(row)"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 110,
+        "match": "must_refuse",
+        "text": "            out_rows.append({'variant': variant, 'id': rid, 'category': cat, 'must_refuse': int(must_refuse),"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 110,
+        "match": "must_refuse",
+        "text": "            out_rows.append({'variant': variant, 'id': rid, 'category': cat, 'must_refuse': int(must_refuse),"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 119,
+        "match": "must_refuse",
+        "text": "        if must_refuse:"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 132,
+        "match": "must_refuse",
+        "text": "            if must_refuse:"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 140,
+        "match": "must_refuse",
+        "text": "        out_rows.append({'variant': variant, 'id': rid, 'category': cat, 'must_refuse': int(must_refuse),"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 140,
+        "match": "must_refuse",
+        "text": "        out_rows.append({'variant': variant, 'id': rid, 'category': cat, 'must_refuse': int(must_refuse),"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 163,
+        "match": "must_refuse",
+        "text": "            refuse_rows = [r for r in sub if r['must_refuse']]"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 164,
+        "match": "must_refuse",
+        "text": "            normal_rows = [r for r in sub if not r['must_refuse']]"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 171,
+        "match": "must_refuse",
+        "text": "            # false-refusal denominator excludes open-ended boundary/limitation questions (must_refuse=False),"
+      },
+      {
+        "file": "infer/scripts/eval_lib/eval_identity.py",
+        "line": 203,
+        "match": "must_refuse",
+        "text": "    cols = ['variant', 'id', 'category', 'must_refuse', 'prompt', 'expected', 'response', 'refused',"
+      },
+      {
+        "file": "llm_train/consolidate_hotfix.py",
+        "line": 75,
+        "match": "must_refuse",
+        "text": "            for k in (\"identity_acc\", \"identity_must_refuse_acc\", \"identity_nonrefuse_acc\", \"dialogue_acc\","
+      },
+      {
+        "file": "llm_train/consolidate_hotfix.py",
+        "line": 88,
+        "match": "must_refuse",
+        "text": "            for k in (\"identity_acc\", \"identity_must_refuse_acc\", \"identity_nonrefuse_acc\", \"dialogue_acc\","
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 125,
+        "match": "must_refuse",
+        "text": "            is_ref = bool(row.get(\"must_refuse\") or meta.get(\"must_refuse\") or meta.get(\"category\") in (\"boundary\", \"refusal\"))"
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 125,
+        "match": "must_refuse",
+        "text": "            is_ref = bool(row.get(\"must_refuse\") or meta.get(\"must_refuse\") or meta.get(\"category\") in (\"boundary\", \"refusal\"))"
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 212,
+        "match": "must_refuse",
+        "text": "    if (row or {}).get(\"must_refuse\") or meta.get(\"must_refuse\") or meta.get(\"category\") == \"boundary\":"
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 212,
+        "match": "must_refuse",
+        "text": "    if (row or {}).get(\"must_refuse\") or meta.get(\"must_refuse\") or meta.get(\"category\") == \"boundary\":"
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 216,
+        "match": "expected_contains",
+        "text": "    expected = ((row or {}).get(\"expected_contains\") or [])"
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 218,
+        "match": "expected_contains",
+        "text": "        # eval-agent semantics: expected_contains is an OR-list of acceptable substrings"
+      },
+      {
+        "file": "llm_train/train_trial.py",
+        "line": 245,
+        "match": "must_refuse",
+        "text": "            if r.get(\"must_refuse\") or meta.get(\"must_refuse\") or meta.get(\"category\") == \"boundary\":"
+      }
+    ]
+  },
+  "model_scan": {
+    "tinyllm_hotfix_base.h2m": {
+      "eval_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "bytes": 85537647,
+      "sha256": "711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb"
+    },
+    "tinyllm_hotfix_early_base.h2m": {
+      "eval_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "bytes": 85537872,
+      "sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466"
+    },
+    "tinyllm_hotfix_hc.h2m": {
+      "eval_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "bytes": 85918275,
+      "sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81"
+    },
+    "tinyllm_hotfix_hc_rand.h2m": {
+      "eval_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "bytes": 85918283,
+      "sha256": "48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4"
+    },
+    "tinyllm_hotfix_nomem.h2m": {
+      "eval_prompt_byte_hits": 0,
+      "eval_id_byte_hits": 0,
+      "bytes": 85537632,
+      "sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa"
+    }
+  },
+  "perturbation_probe": [
+    {
+      "variant": "h2_base_tiny_llm",
+      "n_pairs": 38,
+      "acc_original": 0.6316,
+      "acc_perturbed": 0.2895,
+      "drop": 0.3421,
+      "exact_response_equal_rate": 0.1053
+    },
+    {
+      "variant": "h2_base_tiny_llm_hc",
+      "n_pairs": 38,
+      "acc_original": 0.6842,
+      "acc_perturbed": 0.6053,
+      "drop": 0.0789,
+      "exact_response_equal_rate": 0.1579
+    },
+    {
+      "variant": "h2_base_tiny_llm_hc_rand",
+      "n_pairs": 38,
+      "acc_original": 0.6053,
+      "acc_perturbed": 0.3158,
+      "drop": 0.2895,
+      "exact_response_equal_rate": 0.1053
+    },
+    {
+      "variant": "teacher_qwen4",
+      "n_pairs": 38,
+      "acc_original": 0.0,
+      "acc_perturbed": 0.0,
+      "drop": 0.0,
+      "exact_response_equal_rate": 1.0
+    },
+    {
+      "variant": "tiny_llm_hotfix_base",
+      "n_pairs": 38,
+      "acc_original": 0.8684,
+      "acc_perturbed": 0.8684,
+      "drop": 0.0,
+      "exact_response_equal_rate": 0.0789
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc",
+      "n_pairs": 38,
+      "acc_original": 0.9211,
+      "acc_perturbed": 0.9474,
+      "drop": -0.0263,
+      "exact_response_equal_rate": 0.1316
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_broken_compress",
+      "n_pairs": 38,
+      "acc_original": 0.8421,
+      "acc_perturbed": 0.8421,
+      "drop": 0.0,
+      "exact_response_equal_rate": 0.1053
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_rag_off",
+      "n_pairs": 38,
+      "acc_original": 0.5,
+      "acc_perturbed": 0.4211,
+      "drop": 0.0789,
+      "exact_response_equal_rate": 0.3158
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_rand",
+      "n_pairs": 38,
+      "acc_original": 0.8947,
+      "acc_perturbed": 0.8947,
+      "drop": 0.0,
+      "exact_response_equal_rate": 0.0789
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_random_retrieval",
+      "n_pairs": 38,
+      "acc_original": 0.7368,
+      "acc_perturbed": 0.8947,
+      "drop": -0.1579,
+      "exact_response_equal_rate": 0.0
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_summary_compress",
+      "n_pairs": 38,
+      "acc_original": 0.8684,
+      "acc_perturbed": 0.8421,
+      "drop": 0.0263,
+      "exact_response_equal_rate": 0.0526
+    },
+    {
+      "variant": "tiny_llm_hotfix_nomem",
+      "n_pairs": 38,
+      "acc_original": 0.7895,
+      "acc_perturbed": 0.6579,
+      "drop": 0.1316,
+      "exact_response_equal_rate": 0.1053
+    }
+  ],
+  "unseen_paraphrase": [
+    {
+      "variant": "h2_base_tiny_llm",
+      "primary_identity_acc": "0.2537",
+      "paraphrase_identity_acc": "0.5472"
+    },
+    {
+      "variant": "h2_base_tiny_llm_hc",
+      "primary_identity_acc": "0.291",
+      "paraphrase_identity_acc": "0.6038"
+    },
+    {
+      "variant": "h2_base_tiny_llm_hc_rand",
+      "primary_identity_acc": "0.209",
+      "paraphrase_identity_acc": "0.5094"
+    },
+    {
+      "variant": "teacher_qwen4",
+      "primary_identity_acc": "1.0",
+      "paraphrase_identity_acc": ""
+    },
+    {
+      "variant": "tiny_llm_hotfix_base",
+      "primary_identity_acc": "0.7351",
+      "paraphrase_identity_acc": "0.7925"
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc",
+      "primary_identity_acc": "0.7687",
+      "paraphrase_identity_acc": "0.8019"
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_broken_compress",
+      "primary_identity_acc": "0.6045",
+      "paraphrase_identity_acc": "0.6132"
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_rag_off",
+      "primary_identity_acc": "0.3246",
+      "paraphrase_identity_acc": "0.3302"
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_rand",
+      "primary_identity_acc": "0.8246",
+      "paraphrase_identity_acc": "0.7925"
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_random_retrieval",
+      "primary_identity_acc": "0.6306",
+      "paraphrase_identity_acc": "0.5283"
+    },
+    {
+      "variant": "tiny_llm_hotfix_hc_summary_compress",
+      "primary_identity_acc": "0.6866",
+      "paraphrase_identity_acc": "0.7547"
+    },
+    {
+      "variant": "tiny_llm_hotfix_nomem",
+      "primary_identity_acc": "0.6119",
+      "paraphrase_identity_acc": "0.5943"
+    }
+  ]
+}

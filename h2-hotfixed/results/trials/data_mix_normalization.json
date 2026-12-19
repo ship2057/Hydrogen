@@ -1,0 +1,465 @@
+{
+  "note": "gen0 raw launch configs carried fallback data_mix labels (hotfixed/mix) before hotfixed data existed; actual data_dir was llm_train/data_raw_early -> effective base. CSV data_mix columns use the effective label. configs/<tid>.json is byte-identical to worker_out/<tid>/config_used.json (raw worker config).",
+  "rows": [
+    {
+      "trial_id": "llm_t01_ref",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t03_randroute",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t06_n4",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t04_T2",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t02_norefiner",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t05_T6",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t12_k8_chars900",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t09_noise05",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t07_n16",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t08_topk2",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t10_sharpaux",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t11_softaux",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t15_base",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t13_k2_id4",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t18_alpha03",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t16_mix_small",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "mix",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t14_k0",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t17_id1_lr2e3",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_t03_randroute_ref",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_t17_id1_lr2e3_ref",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_t16_mix_small_ref",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_t02_norefiner_ref",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "img_t04_T0",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t09_nomem",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t06_highreg",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t01_ref",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t05_lowreg",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "baseline_h2_r2",
+      "family": "image",
+      "csv_data_mix": "",
+      "raw_config_data_mix": "",
+      "effective_data_source": "",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t08_lowaddr",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t02_T2",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t03_T6",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "img_t07_nocomp",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "image_g1_mut_0034",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "image_g1_mut_0035",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "image_g1_mut_0033",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "image_g1_mut_0036",
+      "family": "image",
+      "csv_data_mix": "h2_128_train",
+      "raw_config_data_mix": "h2_128_train",
+      "effective_data_source": "h2_128_train",
+      "data_dir": "/ship-ai/Hydrogen/h2/h1_ref/data",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2/h1_ref/data"
+    },
+    {
+      "trial_id": "llm_t08_topk2_hfs",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_t17_id1_lr2e3_hfs",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_t16_mix_small_hfs",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_t18_alpha03_hfs",
+      "family": "llm",
+      "csv_data_mix": "hotfixed",
+      "raw_config_data_mix": "hotfixed",
+      "effective_data_source": "hotfixed",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw",
+      "train_path": "",
+      "evidence": "config_used data_dir/train_path = /ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw"
+    },
+    {
+      "trial_id": "llm_g2_mut_0042",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_g2_mut_0041",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_g2_mut_0044",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_g2_mut_0043",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_g3_cro_0045",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    },
+    {
+      "trial_id": "llm_g3_cro_0046",
+      "family": "llm",
+      "csv_data_mix": "base",
+      "raw_config_data_mix": "base",
+      "effective_data_source": "base",
+      "data_dir": "/ship-ai/Hydrogen/h2-hotfixed/llm_train/data_raw_early",
+      "train_path": "",
+      "evidence": "worker config_used data_dir/train_path = llm_train/data_raw_early"
+    }
+  ]
+}

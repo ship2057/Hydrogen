@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "schema": "hydrogen_h2_hotfix_parity_v1",
+  "tolerance": 0.01,
+  "rag_on": true,
+  "rag_index": "/ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_raw.h2mi",
+  "rag_k": 3,
+  "rag_c": 600,
+  "rag_mode": "auto",
+  "n_models": 1,
+  "n_prompts": 10,
+  "max_new": 32,
+  "overall": "PASS",
+  "models": [
+    {
+      "model": "tinyllm_hotfix_hc.h2m",
+      "variant": "hypercube",
+      "file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "weights_sha256": "01836a283fce46d21874c2b4d2fdd56167f9eef39d480928a6f2ac7fd5c885e4",
+      "params": 21457921,
+      "use_refiner": true,
+      "rag_on": true,
+      "rag_index": "h2_hotfix_rag_raw.h2mi",
+      "rag_index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "rag_k": 3,
+      "rag_c": 600,
+      "n_prompts": 10,
+      "max_new": 32,
+      "tolerance": 0.01,
+      "prompt_ids_exact_pct": 100.0,
+      "gen_exact_pct": 100.0,
+      "argmax_match_pct": 100.0,
+      "max_abs_logit_diff": 6.725411987318353e-05,
+      "rag_prompt_exact_pct": "",
+      "status": "PASS",
+      "note": "RAG on (K=3 C=600 mode=auto); refiner T=4 routing=content"
+    }
+  ],
+  "tokens_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/p_hcparity_tokens.jsonl"
+}

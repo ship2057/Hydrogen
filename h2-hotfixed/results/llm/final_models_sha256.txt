@@ -1,0 +1,4 @@
+711c3139f40bb0fb2499bdb441be7e98c340bdaf9612b5dc29ded8a8766ceccb  ../models/tinyllm_hotfix_base.h2m
+f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81  ../models/tinyllm_hotfix_hc.h2m
+48673b921cafef996cd9eb82cb5fb5e7592762673c558b31d370dbf56b7c22e4  ../models/tinyllm_hotfix_hc_rand.h2m
+8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa  ../models/tinyllm_hotfix_nomem.h2m

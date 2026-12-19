@@ -1,0 +1,14 @@
+{
+  "families_with_best": [
+    "llm"
+  ],
+  "family_counts": {
+    "llm": 12
+  },
+  "n_trials": 12,
+  "status_counts": {
+    "completed": 1,
+    "failed": 11
+  },
+  "updated_utc": "2026-12-19T04:27:04Z"
+}

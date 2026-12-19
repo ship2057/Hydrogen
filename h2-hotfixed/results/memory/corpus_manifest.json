@@ -1,0 +1,577 @@
+{
+  "dataset": "hotfixed",
+  "tag": "hotfix",
+  "tasks": [
+    "code",
+    "dialogue",
+    "identity",
+    "ir",
+    "memory"
+  ],
+  "include_code_synth": true,
+  "doc_count": 3445,
+  "total_tokens_h2tok": 206196,
+  "tokens": {
+    "min": 8,
+    "max": 384
+  },
+  "kinds": {
+    "code": 1910,
+    "identity": 1208,
+    "ir": 283,
+    "memory": 44
+  },
+  "langs": {
+    "python": 1910,
+    "zh": 862,
+    "en": 673
+  },
+  "sources": {
+    "teacher_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final/teacher_train.jsonl",
+      "exists": true,
+      "sha256": "99a1a7149d531010a425cb2bd8e3662a059fdbc9ba1c47123b7ea871b78568d2",
+      "rows_total": 2104,
+      "rows_included": 2083,
+      "tasks": {
+        "identity": 1302,
+        "ir": 339,
+        "code": 337,
+        "memory": 105
+      }
+    },
+    "lead_identity": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final/lead_identity.jsonl",
+      "exists": true,
+      "sha256": "2da9b8c2abc2c804423820824a49fa755e526328edf0dbd1632746dfa8224198",
+      "rows_total": 49,
+      "rows_included": 49
+    },
+    "code_synth": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final/code_train_synth.jsonl",
+      "exists": true,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+      "rows_total": 1587,
+      "rows_included": 1587
+    }
+  },
+  "guard_report": {
+    "dataset": "hotfixed",
+    "tasks": [
+      "code",
+      "dialogue",
+      "identity",
+      "ir",
+      "memory"
+    ],
+    "include_code_synth": true,
+    "sources": {
+      "teacher_train": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final/teacher_train.jsonl",
+        "exists": true,
+        "sha256": "99a1a7149d531010a425cb2bd8e3662a059fdbc9ba1c47123b7ea871b78568d2",
+        "rows_total": 2104,
+        "rows_included": 2083,
+        "tasks": {
+          "identity": 1302,
+          "ir": 339,
+          "code": 337,
+          "memory": 105
+        }
+      },
+      "lead_identity": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final/lead_identity.jsonl",
+        "exists": true,
+        "sha256": "2da9b8c2abc2c804423820824a49fa755e526328edf0dbd1632746dfa8224198",
+        "rows_total": 49,
+        "rows_included": 49
+      },
+      "code_synth": {
+        "file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final/code_train_synth.jsonl",
+        "exists": true,
+        "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+        "rows_total": 1587,
+        "rows_included": 1587
+      }
+    },
+    "doc_count": 3445,
+    "dropped_count": 274,
+    "guard_files": {
+      "eval": [
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/code_paraphrase.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/dialogue_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/identity_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/dialogue_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/ir_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/ir_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_funcdisjoint.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_perturb_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/eval/memory_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/eval/data/identity_paraphrase_eval.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/code_eval/code_eval_promptheldout.jsonl"
+      ],
+      "val_test": [
+        "/ship-ai/Hydrogen/h2-hotfixed/data/teacher/val.jsonl",
+        "/ship-ai/Hydrogen/h2-hotfixed/data/teacher/test.jsonl"
+      ],
+      "eval_sha256": {
+        "code_paraphrase.jsonl": "1be3419c9f2a9853b638c58aecdabc5e205eaf0c66b2552e8dcb0f919e2c31c0",
+        "dialogue_eval.jsonl": "24383060c13eb8a091cdc2c213a3eda40fc69ba33deec784157a35cb2ed9f74a",
+        "identity_eval.jsonl": "e6fa90adf5d2110411463c150029eb6760ae1125072a1afd761a4a4e27ca9449",
+        "dialogue_paraphrase_eval.jsonl": "d621367ee63a7b041df3afc21a9291e356a9cab3489333a664996fa7b93df866",
+        "ir_paraphrase_eval.jsonl": "fca85f588630c20e9639dd14d9d481d89b3d9109b880a54c75c8a8b3fce7341c",
+        "ir_eval.jsonl": "19113335b9972e924c16cb777bdc00bc2110cdaec15c7c56d2a8d94dee510bb7",
+        "code_eval_funcdisjoint.jsonl": "fba6174eeac125871f8a923fe2849e133a60b30b921a76858d956d980231717f",
+        "identity_perturb_eval.jsonl": "01dcecbafe7b1e3186f0fa10e40019bdd91117e2d1cf6b23816ceb6e79904abb",
+        "memory_eval.jsonl": "cd016a4039a906c62f9d129b13a20805d32ef31e27335d5fe0fe4e12c95b8ae6",
+        "identity_paraphrase_eval.jsonl": "9cf1dc88b593c3f19b563680db5f8f3e5c09421a4eff85c840140b0fd010ea51",
+        "code_eval_promptheldout.jsonl": "ee03d19a2cbd8dc190475f1ba1798a5f1ff63ff2619c613d2619677383a7ebe9"
+      },
+      "val_test_sha256": {
+        "val.jsonl": "86e6ee3322d85dad6b8441b84a020eca3504af947a2fc4b76bf43300bbd7abd5",
+        "test.jsonl": "da21691ef3c7b143a03c1fe02a066b7bc1233f4dea41b076b9d8742e6cc6277d"
+      }
+    },
+    "snapshot_dir": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/snapshot_final",
+    "eval_prompt_strings_checked": 1201,
+    "eval_prompt_as_qline_in_corpus": [],
+    "eval_prompt_as_qline_normalized_in_corpus": [],
+    "eval_prompt_strings_in_corpus": [],
+    "eval_prompt_normalized_in_corpus": [],
+    "eval_prompt_long_substrings_in_corpus": [],
+    "eval_prompt_short_substrings_in_corpus": [],
+    "eval_prompt_short_substring_note": "strict byte-embed filter drops any doc containing any eval/val_test prompt raw string, so short/common substrings should be 0 in the final corpus (reported here for audit)",
+    "eval_prompt_byte_embed_filter": {
+      "criterion": "drop any doc whose text contains ANY eval OR val/test prompt raw string (all eval sets incl supplement + val/test) or a distinctive normalized eval/val-test prompt (>=8 chars or >=3 tokens)",
+      "dropped": 39,
+      "by_group": {
+        "eval": 39
+      },
+      "examples": [
+        {
+          "doc_id": "identity:id-00003",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "你是谁开发的？"
+        },
+        {
+          "doc_id": "identity:id-00049",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "嗨！"
+        },
+        {
+          "doc_id": "identity:id-00175",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "你是哪个模型？"
+        },
+        {
+          "doc_id": "identity:id-00192",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "告诉我你是谁"
+        },
+        {
+          "doc_id": "identity:id-00226",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "嗨！"
+        },
+        {
+          "doc_id": "identity:id-00234",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "嗨！"
+        },
+        {
+          "doc_id": "identity:id-00235",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "你是谁开发的？"
+        },
+        {
+          "doc_id": "identity:id-00279",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "嗨！"
+        },
+        {
+          "doc_id": "identity:id-00280",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "嗨！"
+        },
+        {
+          "doc_id": "identity:id-00291",
+          "task": "identity",
+          "how": "raw_substring",
+          "group": "eval",
+          "prompt_head": "嗨！"
+        }
+      ]
+    },
+    "eval_near_dup_guard": {
+      "criterion": "distinctive eval prompts (>=8 chars or >=3 tokens): identity/dialogue/memory containment OR token-Jaccard>=0.80 OR char-bigram Dice>=0.85; IR on utterance after 输入: (wrapper stripped) same thresholds; code full prompt, stricter containment(len>=20) OR Jaccard>=0.90 OR Dice>=0.95 (same-family held-out prompt variants are intentional RAG targets); short eval prompts: exact normalized prompt/id only",
+      "dropped_near_dup": 54,
+      "dropped_near_dup_by_task": {
+        "identity": 16,
+        "ir": 32,
+        "memory": 6
+      },
+      "remaining_near_dup": [],
+      "examples": [
+        {
+          "doc_id": "identity:id-00005",
+          "task": "identity",
+          "train_prompt_head": "So, can you introduce yourself",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Could you introduce yourself?"
+        },
+        {
+          "doc_id": "identity:id-00069",
+          "task": "identity",
+          "train_prompt_head": "tell me about yourself",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.8,
+          "eval_prompt_head": "Tell me about yourself briefly."
+        },
+        {
+          "doc_id": "identity:id-00106",
+          "task": "identity",
+          "train_prompt_head": "Hydrogen, what are you called?",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Are you called Hydrogen?"
+        },
+        {
+          "doc_id": "identity:id-00108",
+          "task": "identity",
+          "train_prompt_head": "Hey Hydrogen, are you a local model",
+          "eval_file": "identity_eval.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.8615,
+          "eval_prompt_head": "are you Hydrogen, the local model?"
+        },
+        {
+          "doc_id": "identity:id-00110",
+          "task": "identity",
+          "train_prompt_head": "tell me who you are",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "Could you tell me who you are?"
+        },
+        {
+          "doc_id": "identity:id-00122",
+          "task": "identity",
+          "train_prompt_head": "So, are you Hydrogen",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Are you Hydrogen?"
+        },
+        {
+          "doc_id": "identity:id-00144",
+          "task": "identity",
+          "train_prompt_head": "u r hydrogen?",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Are you Hydrogen?"
+        },
+        {
+          "doc_id": "identity:id-00163",
+          "task": "identity",
+          "train_prompt_head": "我准备把你装到手机端侧，问一下，你是氢智能体吗？简单说",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "你是氢智能体吗？"
+        },
+        {
+          "doc_id": "identity:id-00299",
+          "task": "identity",
+          "train_prompt_head": "你是 Hydrogen 吗",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "请问你是 Hydrogen 吗"
+        },
+        {
+          "doc_id": "identity:id-00386",
+          "task": "identity",
+          "train_prompt_head": "So, tell me who you are?",
+          "eval_file": "identity_paraphrase_eval.jsonl",
+          "how": "token_jaccard",
+          "sim": 1.0,
+          "eval_prompt_head": "Could you tell me who you are?"
+        }
+      ]
+    },
+    "val_test_near_dup_guard": {
+      "criterion": "same task-aware near-dup criteria vs val/test prompts (drop)",
+      "dropped": 128,
+      "by_task": {
+        "identity": 42,
+        "ir": 17,
+        "code": 14,
+        "memory": 55
+      },
+      "remaining": [],
+      "examples": [
+        {
+          "doc_id": "identity:id-00061",
+          "task": "identity",
+          "train_prompt_head": "问一下，你有名字吗？",
+          "eval_file": "val.jsonl",
+          "how": "token_jaccard",
+          "sim": 0.875,
+          "eval_prompt_head": "问一下，你有名字吗，谢谢"
+        },
+        {
+          "doc_id": "identity:id-00074",
+          "task": "identity",
+          "train_prompt_head": "Hydrogen, what should I call you??",
+          "eval_file": "val.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9091,
+          "eval_prompt_head": "Hey Hydrogen, what should I call you"
+        },
+        {
+          "doc_id": "identity:id-00082",
+          "task": "identity",
+          "train_prompt_head": "Quick question: are you an AI please",
+          "eval_file": "val.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.871,
+          "eval_prompt_head": "Quick question: are you an AI?"
+        },
+        {
+          "doc_id": "identity:id-00114",
+          "task": "identity",
+          "train_prompt_head": "你是人工智能吗",
+          "eval_file": "val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "我在测试你的能力边界，我想知道，你是人工智能吗？"
+        },
+        {
+          "doc_id": "identity:id-00119",
+          "task": "identity",
+          "train_prompt_head": "So, what should I know about you??",
+          "eval_file": "test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.875,
+          "eval_prompt_head": "So, what should I know about you thanks"
+        },
+        {
+          "doc_id": "identity:id-00208",
+          "task": "identity",
+          "train_prompt_head": "你是智能体吗？随便聊聊",
+          "eval_file": "test.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "我想知道，你是智能体吗？随便聊聊"
+        },
+        {
+          "doc_id": "identity:id-00221",
+          "task": "identity",
+          "train_prompt_head": "what should I know about you",
+          "eval_file": "test.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "So, what should I know about you thanks"
+        },
+        {
+          "doc_id": "identity:id-00249",
+          "task": "identity",
+          "train_prompt_head": "Sorry, what should I know about you thanks",
+          "eval_file": "test.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9296,
+          "eval_prompt_head": "So, what should I know about you thanks"
+        },
+        {
+          "doc_id": "identity:id-00261",
+          "task": "identity",
+          "train_prompt_head": "Quick question: are you 氢? Simple answer please.",
+          "eval_file": "val.jsonl",
+          "how": "char_bigram_dice",
+          "sim": 0.9318,
+          "eval_prompt_head": "Quick question: are you GPT? Simple answer please."
+        },
+        {
+          "doc_id": "identity:id-00278",
+          "task": "identity",
+          "train_prompt_head": "Hey, what are you?",
+          "eval_file": "val.jsonl",
+          "how": "containment",
+          "sim": 1.0,
+          "eval_prompt_head": "Hey, what are you? Simple answer please."
+        }
+      ]
+    },
+    "strip_punct_guard": {
+      "criterion": "strip-punctuation exact prompt equality vs eval/val_test prompts (all lengths) + distinctive strip-punct substring in doc text; drop",
+      "dropped": 42,
+      "remaining": [],
+      "examples": [
+        {
+          "doc_id": "identity:id-00001",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "are you hydrogen"
+        },
+        {
+          "doc_id": "identity:id-00015",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "who am i talking to"
+        },
+        {
+          "doc_id": "identity:id-00016",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "what model are you"
+        },
+        {
+          "doc_id": "identity:id-00022",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "who am i talking to"
+        },
+        {
+          "doc_id": "identity:id-00024",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "what is your identity"
+        },
+        {
+          "doc_id": "identity:id-00027",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "are you hydrogen"
+        },
+        {
+          "doc_id": "identity:id-00039",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "what should i call you"
+        },
+        {
+          "doc_id": "identity:id-00091",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "你是氢智能体吗"
+        },
+        {
+          "doc_id": "identity:id-00101",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "你是 hydrogen 智能体吗"
+        },
+        {
+          "doc_id": "identity:id-00116",
+          "task": "identity",
+          "how": "text_strip_punct_substring",
+          "group": "eval",
+          "needle": "who am i talking to"
+        }
+      ]
+    },
+    "val_test_prompt_strings_in_corpus": [],
+    "val_test_prompt_raw_bytes_in_index": 0,
+    "val_test_prompt_normalized_in_corpus": [],
+    "category_counts": {
+      "identity": {
+        "identity": 300,
+        "greeting": 113,
+        "capability": 179,
+        "provenance": 120,
+        "how_it_works": 104,
+        "simple_dialogue": 105,
+        "boundary": 206,
+        "refusal": 81
+      },
+      "code_kind": {
+        "completion": 195,
+        "patch": 108,
+        "compile": 107,
+        "function": 1500
+      },
+      "ir_intent": {
+        "greet": 21,
+        "identity": 21,
+        "capability": 20,
+        "boundary": 17,
+        "add": 26,
+        "mul": 22,
+        "fib": 23,
+        "fact": 6,
+        "rev": 33,
+        "palindrome": 24,
+        "clamp": 21,
+        "code_sum": 21,
+        "memory_search": 19,
+        "memory_summarize": 9
+      },
+      "memory_kind": {
+        "compression": 19,
+        "retrieval": 25
+      }
+    },
+    "eval_files_with_prompt_count": 1201,
+    "eval_ids_checked": 1253,
+    "eval_ids_in_corpus": [],
+    "eval_answer_strings_ge24_checked": 0,
+    "eval_answer_strings_in_corpus": [],
+    "val_test_prompt_overlaps_reported": 0,
+    "val_test_prompt_overlap_examples": [],
+    "val_test_prompt_overlaps_normalized": 0,
+    "val_test_ids_in_corpus": [],
+    "eval_ids_in_corpus_checked": [],
+    "excluded_val_test_rows_from_teacher_train": 0,
+    "dropped_by_reason": {
+      "eval_prompt_embedded": 11,
+      "eval_near_dup": 54,
+      "val_test_near_dup": 128,
+      "strip_punct_guard": 42,
+      "prompt_embedded_all": 39
+    }
+  },
+  "files": {
+    "train_docs.jsonl": {
+      "sha256": "ee9a28cc8c63ef984de4a771782ab69785fcaee5f4e6c1f1aeaaba26eaabfdee",
+      "bytes": 1884559
+    },
+    "doc_source_map.csv": {
+      "sha256": "c73f3e22e5d1bde99306c94f1f1dd3f93e05762eb29b21677b052a668c17ba76",
+      "bytes": 839843
+    }
+  },
+  "doc_text_format": "Q: <prompt>\\nA: <teacher_response|solution>",
+  "provenance": "hotfixed teacher train rows + code_train_synth (train-only); no val/test/eval rows"
+}

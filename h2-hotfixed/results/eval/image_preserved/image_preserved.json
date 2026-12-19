@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "sources": {
+    "image.csv": {
+      "from": "/ship-ai/Hydrogen/h2/results/eval/image.csv",
+      "sha256": "539d04a3bfd8553e0b03e5daf8d5e7f18c8a1dd44d550db65c3418acd91aa57f",
+      "bytes": 4583
+    },
+    "image_rows.csv": {
+      "from": "/ship-ai/Hydrogen/h2/results/eval/image_rows.csv",
+      "sha256": "19127ffa44c79c1209b3aa2dec0770ba63ab327ceb030a4e9bc6233f3f5996d0",
+      "bytes": 912618
+    },
+    "image_dispatch_check.csv": {
+      "from": "/ship-ai/Hydrogen/h2/results/eval/image_dispatch_check.csv",
+      "sha256": "2c7808360d36f2253039096d5569b1f589e21ce3a77873463985794ebf335c33",
+      "bytes": 234
+    },
+    "r1/image.csv": {
+      "from": "/ship-ai/Hydrogen/h2/results/eval/r1/image.csv",
+      "sha256": "0bee2a771bb668409cdcd219987dd81702bbbdf70e02409303f7528f417492eb"
+    }
+  },
+  "generated_at": "2026-12-19T05:21:38+0000",
+  "canonical_image.csv": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/image.csv",
+  "canonical_image_rows.csv": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/image_rows.csv",
+  "canonical_image_dispatch_check.csv": "/ship-ai/Hydrogen/h2-hotfixed/results/eval/image_dispatch_check.csv",
+  "source_dir": "/ship-ai/Hydrogen/h2/results/eval",
+  "h2_r2_ckpt_sha256": "722b33af7a281511c611bde30e54e8ae163db2addefc534a14d286a86bb73783",
+  "h2_r2_ckpt_expected_sha256": "722b33af7a281511c611bde30e54e8ae163db2addefc534a14d286a86bb73783",
+  "h2_r2_pred_dirs": 19,
+  "note": "H2 r2 image model not retrained; results copied read-only from H2 freeze; permute_memory/sparse/broken_compress preserved per H2 r2"
+}

@@ -1,0 +1,246 @@
+{
+  "ok": true,
+  "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+  "index": "/ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_raw.h2mi",
+  "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+  "k": 3,
+  "c": 600,
+  "n_prompts": 9,
+  "rows": [
+    {
+      "prompt_id": "q0",
+      "prompt": "你是谁",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 474,
+      "n_prompt_tokens": 192,
+      "top_hits": [
+        {
+          "doc_id": "ir:irh-0057",
+          "path": "teacher/ir/irh-0057",
+          "score": 20.815074
+        },
+        {
+          "doc_id": "identity:id-00195",
+          "path": "teacher/identity/id-00195",
+          "score": 17.14434
+        },
+        {
+          "doc_id": "ir:irh-0053",
+          "path": "teacher/ir/irh-0053",
+          "score": 16.374791
+        }
+      ]
+    },
+    {
+      "prompt_id": "q1",
+      "prompt": "Introduce yourself",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 653,
+      "n_prompt_tokens": 289,
+      "top_hits": [
+        {
+          "doc_id": "identity:id-00136",
+          "path": "teacher/identity/id-00136",
+          "score": 14.452919
+        },
+        {
+          "doc_id": "identity:id-00260",
+          "path": "teacher/identity/id-00260",
+          "score": 13.992429
+        },
+        {
+          "doc_id": "identity:id-00178",
+          "path": "teacher/identity/id-00178",
+          "score": 13.665869
+        }
+      ]
+    },
+    {
+      "prompt_id": "q2",
+      "prompt": "你好",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 355,
+      "n_prompt_tokens": 152,
+      "top_hits": [
+        {
+          "doc_id": "identity:id-01328",
+          "path": "teacher/identity/id-01328",
+          "score": 12.049295
+        },
+        {
+          "doc_id": "identity:id-01407",
+          "path": "teacher/identity/id-01407",
+          "score": 11.998477
+        },
+        {
+          "doc_id": "identity:id-01334",
+          "path": "teacher/identity/id-01334",
+          "score": 11.847827
+        }
+      ]
+    },
+    {
+      "prompt_id": "q3",
+      "prompt": "你能做什么？",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 491,
+      "n_prompt_tokens": 201,
+      "top_hits": [
+        {
+          "doc_id": "identity:id-01932",
+          "path": "teacher/identity/id-01932",
+          "score": 26.882876
+        },
+        {
+          "doc_id": "ir:irh-0087",
+          "path": "teacher/ir/irh-0087",
+          "score": 26.465224
+        },
+        {
+          "doc_id": "ir:irh-0086",
+          "path": "teacher/ir/irh-0086",
+          "score": 26.005875
+        }
+      ]
+    },
+    {
+      "prompt_id": "q4",
+      "prompt": "你能联网吗？",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 309,
+      "n_prompt_tokens": 157,
+      "top_hits": [
+        {
+          "doc_id": "identity:lf-id-zh-00044",
+          "path": "teacher/identity/lf-id-zh-00044",
+          "score": 32.915309
+        },
+        {
+          "doc_id": "identity:lf-id-zh-00014",
+          "path": "teacher/identity/lf-id-zh-00014",
+          "score": 31.831235
+        },
+        {
+          "doc_id": "identity:ref-00008",
+          "path": "teacher/identity/ref-00008",
+          "score": 30.325779
+        }
+      ]
+    },
+    {
+      "prompt_id": "q5",
+      "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嗨，在吗\nIR:\n",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 603,
+      "n_prompt_tokens": 259,
+      "top_hits": [
+        {
+          "doc_id": "ir:irh-0018",
+          "path": "teacher/ir/irh-0018",
+          "score": 60.60969
+        },
+        {
+          "doc_id": "ir:irh-0008",
+          "path": "teacher/ir/irh-0008",
+          "score": 60.23489
+        },
+        {
+          "doc_id": "ir:irh-0256",
+          "path": "teacher/ir/irh-0256",
+          "score": 56.78387
+        }
+      ]
+    },
+    {
+      "prompt_id": "q6",
+      "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 把 12 和 30 相加\nIR:\n",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 613,
+      "n_prompt_tokens": 295,
+      "top_hits": [
+        {
+          "doc_id": "ir:irh-0159",
+          "path": "teacher/ir/irh-0159",
+          "score": 72.850627
+        },
+        {
+          "doc_id": "ir:irh-0152",
+          "path": "teacher/ir/irh-0152",
+          "score": 71.620395
+        },
+        {
+          "doc_id": "ir:irh-0134",
+          "path": "teacher/ir/irh-0134",
+          "score": 65.246204
+        }
+      ]
+    },
+    {
+      "prompt_id": "q7",
+      "prompt": "根据 IR 补全 Python 函数，只输出函数代码，不要解释。\nIR:\n{\"ir\":\"h2.ir.v0\",\"intent\":\"code\",\"steps\":[{\"op\":\"code.generate\",\"args\":{\"task\":\"implement\",\"target\":\"add\",\"signature\":\"def add(a, b):\"}}],\"output\":{\"type\":\"str\",\"desc\":\"Python 函数代码\"}}\n签名: def add(a, b)",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 668,
+      "n_prompt_tokens": 340,
+      "top_hits": [
+        {
+          "doc_id": "code:code-c-add-v0",
+          "path": "teacher/code/code-c-add-v0",
+          "score": 73.009903
+        },
+        {
+          "doc_id": "code:code-c-mul-v0",
+          "path": "teacher/code/code-c-mul-v0",
+          "score": 66.075675
+        },
+        {
+          "doc_id": "code:code-c-sub-v0",
+          "path": "teacher/code/code-c-sub-v0",
+          "score": 66.075675
+        }
+      ]
+    },
+    {
+      "prompt_id": "q8",
+      "prompt": "Which file defines the function QueueEncodeLease?",
+      "augmented_prompt_equal": true,
+      "hits_equal": true,
+      "n_hits": 3,
+      "augmented_len": 684,
+      "n_prompt_tokens": 329,
+      "top_hits": [
+        {
+          "doc_id": "identity:ref-00083",
+          "path": "teacher/identity/ref-00083",
+          "score": 9.710574
+        },
+        {
+          "doc_id": "identity:ref-00126",
+          "path": "teacher/identity/ref-00126",
+          "score": 7.782231
+        },
+        {
+          "doc_id": "identity:ref-00145",
+          "path": "teacher/identity/ref-00145",
+          "score": 7.718203
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}

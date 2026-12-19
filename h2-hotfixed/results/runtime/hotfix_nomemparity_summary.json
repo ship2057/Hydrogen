@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "schema": "hydrogen_h2_hotfix_parity_v1",
+  "tolerance": 0.01,
+  "rag_on": false,
+  "rag_index": "",
+  "rag_k": 5,
+  "rag_c": 1200,
+  "rag_mode": "auto",
+  "n_models": 1,
+  "n_prompts": 10,
+  "max_new": 32,
+  "overall": "PASS",
+  "models": [
+    {
+      "model": "tinyllm_hotfix_nomem.h2m",
+      "variant": "baseline",
+      "file_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa",
+      "weights_sha256": "c0cb5206fa022dbe3f98060dee95993282a2853f043a71399d64d084e71ada8b",
+      "params": 21371392,
+      "use_refiner": false,
+      "rag_on": false,
+      "rag_index": "",
+      "rag_index_sha256": "",
+      "rag_k": 0,
+      "rag_c": 0,
+      "n_prompts": 10,
+      "max_new": 32,
+      "tolerance": 0.01,
+      "prompt_ids_exact_pct": 100.0,
+      "gen_exact_pct": 100.0,
+      "argmax_match_pct": 100.0,
+      "max_abs_logit_diff": 2.704471740733183e-05,
+      "rag_prompt_exact_pct": "",
+      "status": "PASS",
+      "note": "RAG off (plain prompt); status recomputed from parity_tokens.jsonl (all row ok)"
+    }
+  ],
+  "tokens_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_nomemparity_tokens.jsonl",
+  "note": "summary recomputed from raw parity_tokens.jsonl (raw per-row ok flags authoritative)"
+}

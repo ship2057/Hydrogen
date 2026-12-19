@@ -1,0 +1,29 @@
+{
+  "trials_csv_rows": 46,
+  "hashes": {
+    "trials.csv": {
+      "sha256": "f81f4ecb84796f903ffa05685ba1685b6f4abac082fa42365ebac860dfb4ab4c",
+      "bytes": 122615
+    },
+    "best_config.json": {
+      "sha256": "80ce5aa420eaffee562e7b7845aad4a45442a244d2984485b466ec004c87b513",
+      "bytes": 11009
+    },
+    "data_mix_normalization.json": {
+      "sha256": "971bc5c14d462a22ad68fdbe8a33e926a15d29a7c0d7272e6cab4fdd6de7be51",
+      "bytes": 17414
+    },
+    "trials_report.md": {
+      "sha256": "b5c21192ca3169d1542e72434a7814c763196c11c2a1a1905e5d8d3eca2b203a",
+      "bytes": 17557
+    },
+    "leaderboard_llm.csv": {
+      "sha256": "6ea9f2f642ea78da09325b3ad2178204fc68b8903e825f417df4889b8f59c333",
+      "bytes": 83640
+    },
+    "leaderboard_image.csv": {
+      "sha256": "e62a03c4337e6f2e7fe73a2009e73090dc25eb3452abd6b9cbd776e7808b01b0",
+      "bytes": 37504
+    }
+  }
+}

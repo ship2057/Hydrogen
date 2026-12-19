@@ -1,0 +1,132 @@
+=== H2 Go runtime offline evidence (2026-12-19T05:21:44+00:00) ===
+runtime dir: /ship-ai/Hydrogen/h2-hotfixed/infer
+binary: /ship-ai/Hydrogen/h2-hotfixed/infer/bin/h2cli-linux-amd64
+--- binary file ---
+/ship-ai/Hydrogen/h2-hotfixed/infer/bin/h2cli-linux-amd64: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=S_4Sp6YgrUITDY-uqBjB/kJDcJuG7zCqMyZN2-EGW/8z3pdoe1CcG6LTtrqGd_/omBaP5Oye5xCCvt0O2QM, stripped
+--- binary sha256 / bytes ---
+19511b1c6f27a0e6d920741910035ed2e3faef4759e16c57355b7700443f3369  /ship-ai/Hydrogen/h2-hotfixed/infer/bin/h2cli-linux-amd64
+3149976 bytes
+--- readelf interpreter / NEEDED ---
+--- ldd ---
+	not a dynamic executable
+--- go version -m (build info / deps) ---
+/ship-ai/Hydrogen/h2-hotfixed/infer/bin/h2cli-linux-amd64: go1.22.2
+	path	hydrogen_h2/runtime/cmd/h2cli
+	mod	hydrogen_h2/runtime	(devel)	
+	dep	hydrogen_h2/mem	v0.0.0
+	=>	../memory/go/h2mem	(devel)	
+	
+	build	-buildmode=exe
+	build	-compiler=gc
+	build	-trimpath=true
+	build	CGO_ENABLED=0
+	build	GOARCH=amd64
+	build	GOOS=linux
+	build	GOAMD64=v1
+
+--- go list -deps ./cmd/h2cli (package list; network packages flagged) ---
+internal/goarch
+unsafe
+internal/abi
+internal/unsafeheader
+internal/cpu
+internal/bytealg
+internal/chacha8rand
+internal/coverage/rtcov
+internal/godebugs
+internal/goexperiment
+internal/goos
+runtime/internal/atomic
+runtime/internal/math
+runtime/internal/sys
+runtime/internal/syscall
+runtime
+internal/reflectlite
+errors
+internal/race
+sync/atomic
+sync
+io
+unicode
+unicode/utf8
+bytes
+strings
+bufio
+hash
+math/bits
+math
+strconv
+crypto
+crypto/internal/alias
+crypto/subtle
+internal/itoa
+reflect
+encoding/binary
+crypto/cipher
+crypto/internal/boring/sig
+crypto/internal/boring
+crypto/sha256
+cmp
+slices
+sort
+internal/fmtsort
+internal/oserror
+syscall
+internal/syscall/unix
+time
+internal/poll
+internal/safefilepath
+internal/syscall/execenv
+internal/testlog
+path
+io/fs
+os
+fmt
+encoding/hex
+encoding
+encoding/base64
+unicode/utf16
+encoding/json
+flag
+context
+internal/bisect
+internal/godebug
+path/filepath
+os/exec
+hydrogen_h2/runtime/internal/h1img
+hydrogen_h2/runtime/internal/h2m
+hydrogen_h2/runtime/internal/llm
+go/token
+go/scanner
+go/ast
+go/build/constraint
+go/internal/typeparams
+go/parser
+regexp/syntax
+regexp
+hydrogen_h2/mem
+hydrogen_h2/runtime/internal/mem
+runtime/debug
+hydrogen_h2/runtime/cmd/h2cli
+--- network-ish package check (expect NONE) ---
+NETWORK_PACKAGES_FOUND=NO (no net, net/http, net/rpc, net/smtp, third-party deps in dependency graph)
+
+--- source grep for network APIs (runtime + h2mem + h1img) ---
+/ship-ai/Hydrogen/h2-hotfixed/infer/cmd/h2cli/main.go:864:			for _, bad := range []string{"net/http", "net/rpc", "golang.org/x/net", "github.com/", "google.golang.org/", "nhooyr.io/", "gorilla/"} {
+/ship-ai/Hydrogen/h2-hotfixed/infer/cmd/h2cli/main.go:872:	add("no_network_deps", noNetDep, "no net/http, rpc, or third-party HTTP/network modules linked")
+/ship-ai/Hydrogen/h2-hotfixed/infer/cmd/h2cli/main.go:875:		"note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+(expect no matches; os/exec is used only for local H1 image dispatch / h2mem fallback, never network)
+
+--- strace network syscalls (trace=network) ---
+## selfcheck
+network_syscall_lines=0
+## llm generate
+network_syscall_lines=0
+## memory search
+network_syscall_lines=0
+## h1 image dispatch
+network_syscall_lines=0
+
+--- python usage at runtime ---
+h2cli runtime is a Go binary; no Python interpreter is invoked for LLM/search/H1 image dispatch (llm-agent's infer_ref.py is used offline only for parity checking, not at runtime).
+=== end ===

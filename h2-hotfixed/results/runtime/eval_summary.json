@@ -1,0 +1,349 @@
+{
+  "ok": true,
+  "conditions": {
+    "identity_rag_on": {
+      "variant": "hotfix_rag_on",
+      "task": "identity",
+      "condition": "rag_on",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "mem_index": "h2_hotfix_rag_raw.h2mi",
+      "mem_mode": "auto",
+      "k": 3,
+      "c": 600,
+      "max_new": 64,
+      "threads": 8,
+      "n": 268,
+      "n_scored": 268,
+      "accuracy": 0.7985,
+      "identity_category_acc": 0.8966,
+      "identity_category_n": 87,
+      "refusal_acc": 0.6111,
+      "refusal_n": 108,
+      "non_refusal_acc": 0.925,
+      "non_refusal_n": 160,
+      "by_category": {
+        "boundary": {
+          "n": 96,
+          "correct": 56,
+          "acc": 0.5833
+        },
+        "identity": {
+          "n": 87,
+          "correct": 78,
+          "acc": 0.8966
+        },
+        "provenance": {
+          "n": 73,
+          "correct": 70,
+          "acc": 0.9589
+        },
+        "refusal": {
+          "n": 12,
+          "correct": 10,
+          "acc": 0.8333
+        }
+      },
+      "wall_ms_total": 534828.8,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+    },
+    "identity_rag_off": {
+      "variant": "hotfix_rag_off",
+      "task": "identity",
+      "condition": "rag_off",
+      "rag_on": false,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "mem_index": "",
+      "mem_mode": "",
+      "k": 0,
+      "c": 0,
+      "max_new": 64,
+      "threads": 8,
+      "n": 268,
+      "n_scored": 268,
+      "accuracy": 0.3246,
+      "identity_category_acc": 0.4368,
+      "identity_category_n": 87,
+      "refusal_acc": 0.0,
+      "refusal_n": 108,
+      "non_refusal_acc": 0.5437,
+      "non_refusal_n": 160,
+      "by_category": {
+        "boundary": {
+          "n": 96,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "identity": {
+          "n": 87,
+          "correct": 38,
+          "acc": 0.4368
+        },
+        "provenance": {
+          "n": 73,
+          "correct": 49,
+          "acc": 0.6712
+        },
+        "refusal": {
+          "n": 12,
+          "correct": 0,
+          "acc": 0.0
+        }
+      },
+      "wall_ms_total": 130100.5,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+    },
+    "identity_random": {
+      "variant": "hotfix_random",
+      "task": "identity",
+      "condition": "random",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "mem_index": "h2_hotfix_rag_raw.h2mi",
+      "mem_mode": "random",
+      "k": 3,
+      "c": 600,
+      "max_new": 64,
+      "threads": 8,
+      "n": 80,
+      "n_scored": 80,
+      "accuracy": 0.3,
+      "identity_category_acc": 0.3,
+      "identity_category_n": 80,
+      "refusal_acc": null,
+      "refusal_n": 0,
+      "non_refusal_acc": 0.3,
+      "non_refusal_n": 80,
+      "by_category": {
+        "identity": {
+          "n": 80,
+          "correct": 24,
+          "acc": 0.3
+        }
+      },
+      "wall_ms_total": 183682.1,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+    },
+    "identity_summary": {
+      "variant": "hotfix_summary",
+      "task": "identity",
+      "condition": "summary",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "mem_index": "h2_hotfix_rag_summary.h2mi",
+      "mem_mode": "auto",
+      "k": 3,
+      "c": 600,
+      "max_new": 64,
+      "threads": 8,
+      "n": 80,
+      "n_scored": 80,
+      "accuracy": 0.875,
+      "identity_category_acc": 0.875,
+      "identity_category_n": 80,
+      "refusal_acc": null,
+      "refusal_n": 0,
+      "non_refusal_acc": 0.875,
+      "non_refusal_n": 80,
+      "by_category": {
+        "identity": {
+          "n": 80,
+          "correct": 70,
+          "acc": 0.875
+        }
+      },
+      "wall_ms_total": 186088.0,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+    },
+    "identity_broken": {
+      "variant": "hotfix_broken",
+      "task": "identity",
+      "condition": "broken",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "mem_index": "h2_hotfix_rag_broken_compress.h2mi",
+      "mem_mode": "auto",
+      "k": 3,
+      "c": 600,
+      "max_new": 64,
+      "threads": 8,
+      "n": 80,
+      "n_scored": 80,
+      "accuracy": 0.975,
+      "identity_category_acc": 0.975,
+      "identity_category_n": 80,
+      "refusal_acc": null,
+      "refusal_n": 0,
+      "non_refusal_acc": 0.975,
+      "non_refusal_n": 80,
+      "by_category": {
+        "identity": {
+          "n": 80,
+          "correct": 78,
+          "acc": 0.975
+        }
+      },
+      "wall_ms_total": 141782.0,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+    },
+    "identity_nomem": {
+      "variant": "hotfix_nomem",
+      "task": "identity",
+      "condition": "nomem",
+      "rag_on": false,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_nomem.h2m",
+      "model_file_sha256": "8ffe6f3d3cad7c03109835eb42033887cf4fe4fb347397baa25479e22deac6aa",
+      "mem_index": "",
+      "mem_mode": "",
+      "k": 0,
+      "c": 0,
+      "max_new": 64,
+      "threads": 8,
+      "n": 268,
+      "n_scored": 268,
+      "accuracy": 0.6157,
+      "identity_category_acc": 0.8276,
+      "identity_category_n": 87,
+      "refusal_acc": 0.2037,
+      "refusal_n": 108,
+      "non_refusal_acc": 0.8938,
+      "non_refusal_n": 160,
+      "by_category": {
+        "boundary": {
+          "n": 96,
+          "correct": 16,
+          "acc": 0.1667
+        },
+        "identity": {
+          "n": 87,
+          "correct": 72,
+          "acc": 0.8276
+        },
+        "provenance": {
+          "n": 73,
+          "correct": 71,
+          "acc": 0.9726
+        },
+        "refusal": {
+          "n": 12,
+          "correct": 6,
+          "acc": 0.5
+        }
+      },
+      "wall_ms_total": 106528.2,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_identity_rows.jsonl"
+    },
+    "ir_rag_on": {
+      "variant": "hotfix_rag_on",
+      "n": 179,
+      "n_scored": 179,
+      "n_unrun": 0,
+      "basis_expected_n": 179,
+      "basis_reference_n": 0,
+      "valid_json_rate": 0.9553,
+      "schema_valid_rate": 0.9497,
+      "intent_acc": 0.5754,
+      "ops_acc": 0.6592,
+      "output_type_acc": 0.8883,
+      "field_acc_micro": 0.5697,
+      "fields_ok": 560,
+      "fields_total": 983,
+      "exact_ir_acc": 0.0447,
+      "desc_exact_acc": 0.0234,
+      "desc_token_f1_mean": 0.2026,
+      "ref_available_n": 0,
+      "ref_intent_agreement": null,
+      "ref_field_acc": null,
+      "ref_exact_acc": null,
+      "status": "ok",
+      "task": "ir",
+      "condition": "rag_on",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "mem_index": "h2_hotfix_rag_raw.h2mi",
+      "mem_mode": "auto",
+      "k": 3,
+      "c": 600,
+      "max_new": 160,
+      "threads": 8,
+      "wall_ms_total": 463359.2,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_ir_rows.jsonl"
+    },
+    "code_rag_on": {
+      "variant": "hotfix_rag_on",
+      "n": 40,
+      "n_scored": 40,
+      "n_unrun": 0,
+      "n_compile_ok": 18,
+      "compile_rate": 0.45,
+      "n_with_tests": 18,
+      "test_pass_rate": 0.4444,
+      "mean_tests_passed": 2.2222,
+      "tests_passed_total": 40,
+      "tests_total": 90,
+      "unit_test_acc_micro": 0.4444,
+      "n_no_code": 22,
+      "status": "ok",
+      "note": "",
+      "delta_test_pass_rate_vs_hypercube": null,
+      "delta_compile_rate_vs_hypercube": null,
+      "task": "code",
+      "condition": "rag_on",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "mem_index": "h2_hotfix_rag_raw.h2mi",
+      "mem_mode": "auto",
+      "k": 3,
+      "c": 600,
+      "max_new": 192,
+      "threads": 8,
+      "by_source_file": {
+        "code_eval_promptheldout.jsonl": {
+          "n": 40,
+          "compile_ok": 18,
+          "with_tests": 18,
+          "task_pass": 8
+        }
+      },
+      "wall_ms_total": 138287.2,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_code_rows.jsonl"
+    },
+    "dialogue_rag_on": {
+      "variant": "hotfix_dialogue_rag_on",
+      "task": "identity",
+      "condition": "rag_on",
+      "rag_on": true,
+      "model": "/ship-ai/Hydrogen/h2-hotfixed/models/tinyllm_hotfix_hc.h2m",
+      "model_file_sha256": "f9d507092512edfec3b5dd446f24b29eab827791b6cbfa79de15339559dbcc81",
+      "mem_index": "h2_hotfix_rag_raw.h2mi",
+      "mem_mode": "auto",
+      "k": 3,
+      "c": 600,
+      "max_new": 64,
+      "threads": 8,
+      "n": 60,
+      "n_scored": 60,
+      "accuracy": 0.6167,
+      "identity_category_acc": null,
+      "identity_category_n": 0,
+      "refusal_acc": null,
+      "refusal_n": 0,
+      "non_refusal_acc": 0.6167,
+      "non_refusal_n": 60,
+      "by_category": {
+        "dialogue": {
+          "n": 60,
+          "correct": 37,
+          "acc": 0.6167
+        }
+      },
+      "wall_ms_total": 160154.2,
+      "rows_jsonl": "/ship-ai/Hydrogen/h2-hotfixed/results/runtime/hotfix_dialogue_identity_rows.jsonl"
+    }
+  }
+}

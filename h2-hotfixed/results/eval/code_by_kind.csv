@@ -1,0 +1,14 @@
+variant,kind,n,compile_rate,test_pass_rate,n_with_tests
+tiny_llm_hotfix_hc,function,366,0.4126,0.245,151
+tiny_llm_hotfix_base,function,366,0.6257,0.1485,229
+tiny_llm_hotfix_hc_rand,function,366,0.806,0.1424,295
+tiny_llm_hotfix_hc_rag_off,function,366,0.0,,0
+tiny_llm_hotfix_hc_random_retrieval,function,366,0.2732,0.02,100
+tiny_llm_hotfix_hc_summary_compress,function,366,0.4126,0.2781,151
+tiny_llm_hotfix_hc_broken_compress,function,366,0.1284,0.1277,47
+tiny_llm_hotfix_nomem,function,366,0.5301,0.0928,194
+h2_base_tiny_llm,function,366,0.0,,0
+h2_base_tiny_llm_hc,function,366,0.0,,0
+h2_base_tiny_llm_hc_rand,function,366,0.0,,0
+teacher_qwen4,function,35,1.0,1.0,35
+reference_solution,function,366,1.0,1.0,366

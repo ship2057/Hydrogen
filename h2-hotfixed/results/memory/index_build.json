@@ -1,0 +1,137 @@
+{
+  "raw": {
+    "stats": {
+      "ok": true,
+      "index": "/ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_raw.h2mi",
+      "index_bytes": 2620491,
+      "index_sha256": "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "compressed": false,
+      "doc_count": 3445,
+      "term_count": 11250,
+      "posting_count": 177152,
+      "raw_tokens": 206196,
+      "stored_tokens": 206196,
+      "avgdl": 71.62670537010159,
+      "corpus_file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/hotfixed/train_docs.jsonl",
+      "corpus_sha256": "ee9a28cc8c63ef984de4a771782ab69785fcaee5f4e6c1f1aeaaba26eaabfdee",
+      "docs_by_kind": {
+        "code": 1910,
+        "identity": 1208,
+        "ir": 283,
+        "memory": 44
+      },
+      "docs_by_lang": {
+        "en": 673,
+        "python": 1910,
+        "zh": 862
+      },
+      "symbol_count": 0,
+      "build_ms": 148.589,
+      "read_ms": 10.877,
+      "tokenize_symbols_ms": 25.543,
+      "summary_ms": 25.258,
+      "postings_ms": 77.782,
+      "write_ms": 9.061
+    },
+    "deterministic": true,
+    "sha256_runs": [
+      "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625",
+      "9c46cb9e5c2ba1787e98cd06331dcb5f65f4b2d03164d5766ce528217ba21625"
+    ],
+    "wall_ms_runs": [
+      159.29,
+      150.61
+    ],
+    "cmd": "/ship-ai/Hydrogen/h2-hotfixed/memory/bin/h2mem-linux-amd64 -build /ship-ai/Hydrogen/h2-hotfixed/memory/corpus/hotfixed/train_docs.jsonl -index /ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_raw.h2mi -json"
+  },
+  "summary": {
+    "stats": {
+      "ok": true,
+      "index": "/ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_summary.h2mi",
+      "index_bytes": 2417592,
+      "index_sha256": "4dc16e0356bbf121f0ab18ca6bc0163c783560730c839865de0b3f3976c76028",
+      "compressed": true,
+      "doc_count": 3445,
+      "term_count": 8165,
+      "posting_count": 142054,
+      "raw_tokens": 206196,
+      "stored_tokens": 179680,
+      "avgdl": 63.92975326560232,
+      "corpus_file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/hotfixed/train_docs.jsonl",
+      "corpus_sha256": "ee9a28cc8c63ef984de4a771782ab69785fcaee5f4e6c1f1aeaaba26eaabfdee",
+      "docs_by_kind": {
+        "code": 1910,
+        "identity": 1208,
+        "ir": 283,
+        "memory": 44
+      },
+      "docs_by_lang": {
+        "en": 673,
+        "python": 1910,
+        "zh": 862
+      },
+      "symbol_count": 0,
+      "build_ms": 221.557,
+      "read_ms": 11.018,
+      "tokenize_symbols_ms": 69.237,
+      "summary_ms": 66.707,
+      "postings_ms": 68.772,
+      "write_ms": 5.765
+    },
+    "deterministic": true,
+    "sha256_runs": [
+      "4dc16e0356bbf121f0ab18ca6bc0163c783560730c839865de0b3f3976c76028",
+      "4dc16e0356bbf121f0ab18ca6bc0163c783560730c839865de0b3f3976c76028"
+    ],
+    "wall_ms_runs": [
+      226.02,
+      223.69
+    ],
+    "cmd": "/ship-ai/Hydrogen/h2-hotfixed/memory/bin/h2mem-linux-amd64 -build /ship-ai/Hydrogen/h2-hotfixed/memory/corpus/hotfixed/train_docs.jsonl -index /ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_summary.h2mi -compressed -json"
+  },
+  "broken_compress": {
+    "stats": {
+      "ok": true,
+      "index": "/ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_broken_compress.h2mi",
+      "index_bytes": 1312366,
+      "index_sha256": "e544334171db5b1e48360b63ebbd6d078e7f481d8c6c8f0b37eab9195f2807a0",
+      "compressed": true,
+      "doc_count": 3445,
+      "term_count": 2672,
+      "posting_count": 36745,
+      "raw_tokens": 206196,
+      "stored_tokens": 27874,
+      "avgdl": 19.864150943396226,
+      "corpus_file": "/ship-ai/Hydrogen/h2-hotfixed/memory/corpus/hotfixed/train_docs.jsonl",
+      "corpus_sha256": "ee9a28cc8c63ef984de4a771782ab69785fcaee5f4e6c1f1aeaaba26eaabfdee",
+      "docs_by_kind": {
+        "code": 1910,
+        "identity": 1208,
+        "ir": 283,
+        "memory": 44
+      },
+      "docs_by_lang": {
+        "en": 673,
+        "python": 1910,
+        "zh": 862
+      },
+      "symbol_count": 0,
+      "build_ms": 169.631,
+      "read_ms": 10.571,
+      "tokenize_symbols_ms": 72.317,
+      "summary_ms": 63.296,
+      "postings_ms": 20.343,
+      "write_ms": 3.049
+    },
+    "deterministic": true,
+    "sha256_runs": [
+      "e544334171db5b1e48360b63ebbd6d078e7f481d8c6c8f0b37eab9195f2807a0",
+      "e544334171db5b1e48360b63ebbd6d078e7f481d8c6c8f0b37eab9195f2807a0"
+    ],
+    "wall_ms_runs": [
+      169.34,
+      171.24
+    ],
+    "cmd": "/ship-ai/Hydrogen/h2-hotfixed/memory/bin/h2mem-linux-amd64 -build /ship-ai/Hydrogen/h2-hotfixed/memory/corpus/hotfixed/train_docs.jsonl -index /ship-ai/Hydrogen/h2-hotfixed/memory/index/h2_hotfix_rag_broken_compress.h2mi -compressed -summary-tokens 8 -json"
+  }
+}
