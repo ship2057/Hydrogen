@@ -1,0 +1,40 @@
+{
+ "args": {
+  "modes": "learned",
+  "N": 64,
+  "M": 16,
+  "K": 64,
+  "V": 64,
+  "d": 64,
+  "hidden": 128,
+  "T": 6,
+  "batch": 256,
+  "steps": 12000,
+  "lr": 0.003,
+  "log_every": 4000,
+  "eval_batches": 40,
+  "threads": 16,
+  "seed": 20261221,
+  "out": "results/match_learned_seed20261221.json",
+  "cpu": false,
+  "match": "learned"
+ },
+ "results": [
+  {
+   "mode": "learned",
+   "match": "learned",
+   "N": 64,
+   "M": 16,
+   "T": 6,
+   "d": 64,
+   "hidden": 128,
+   "params": 97286,
+   "steps": 12000,
+   "eval_acc": 0.8935546875,
+   "eval_loss": 0.21769191808998584,
+   "elapsed_s": 241.05242490768433,
+   "threads": 16,
+   "seed": 20261221
+  }
+ ]
+}

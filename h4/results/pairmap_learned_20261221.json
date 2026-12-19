@@ -1,0 +1,17 @@
+{
+ "task": "pairmap_in_context",
+ "mode": "learned",
+ "match": "learned",
+ "N": 64,
+ "M": 16,
+ "T": 6,
+ "params": 97286,
+ "steps": 12000,
+ "eval_acc": 0.99990234375,
+ "eval_loss": 0.0004878094622100093,
+ "elapsed_s": 186.20964932441711,
+ "seed": 20261221,
+ "chance": 0.015625,
+ "no_fixed_pair": true,
+ "no_KV": true
+}

@@ -1,0 +1,18 @@
+{
+ "ckpt": "results/model_match_learned_N128_M32.pt",
+ "match": "learned",
+ "params": 105863,
+ "N": 128,
+ "T": 7,
+ "d": 64,
+ "Ms": {
+  "16": 0.89208984375,
+  "32": 0.79462890625,
+  "64": 0.628515625
+ },
+ "context_off_acc": 0.01611328125,
+ "match_random_acc": 0.0154296875,
+ "match_hard_acc": 0.89228515625,
+ "kv_cache": "none: no attention/KV; state = payload N*d + context rows; recomputed T steps per query",
+ "state_bytes_est": 32768
+}

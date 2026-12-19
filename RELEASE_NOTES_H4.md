@@ -12,3 +12,12 @@
 - Relation: W1/N1 fixed_pair high scores were external signposts; N1 candidate_hit 0.81-0.84 vs top1 0.03 showed address/signpost was the bottleneck. H4 learns the signpost; CA route not used (CA cannot do site interaction per paper).
 - Data: synthetic only; no teacher data/RAG/LLM. Prior data audit: exact `无权访问设备文件` absent; `设备文件` only one identity boundary row; 12 IR file-access rows are correct `intent=boundary`; H4 unaffected.
 - Git: tag `v0.4.0-h4`. GitHub Release NOT created (no PAT); no APK.
+
+## v0.4.1-h4 — H4-v2（学习型内容寻址 + R1-style pair-map-in-context + 规模/多 seed）
+
+- Learned key matching (no hard `keys==q`): 3 seeds **89.23% ± 0.11pp** (12k); hard-match 88.49%; random-match 3.96%; context-off 1.37%; M=8/16/32 = 94.80/89.48/79.24%.
+- R1-style pair-map-in-context (map = dataset context; no fixed pair; no hidden map; no KV): 3 seeds **99.96% ± 0.06pp**; context-off 1.54%; match-random 8.69%; route-random 37.81%; route-none 1.31%; chance 1.56%.
+- Scale N=128/M=32/T=7: **78.70%** (105,863 params; 32KB state); probe M=16/32/64 = 89.21/79.46/62.85% → M=64 degrades; scaling is not free.
+- Interpretation: W1/N1 fixed_pair high was an external fixed signpost; with the pair map stored as context, a generated signpost reaches ~100% and all route/match/context ablations collapse. The pair-map is explicit context (R1-style), NOT the original hidden-pair masked R1; M=64/language/code remain open.
+- v2 artifacts: H4_V2.md, h4_match.py, h4_pairmap.py, h4_probe2.py, h4_pairmap_probe.py, verify_h4_v2.json, results/match_*, pairmap_*, probe2_*.
+- Tag: `v0.4.1-h4`; Release NOT created (no PAT).

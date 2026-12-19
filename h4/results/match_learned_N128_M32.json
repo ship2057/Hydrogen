@@ -1,0 +1,40 @@
+{
+ "args": {
+  "modes": "learned",
+  "N": 128,
+  "M": 32,
+  "K": 64,
+  "V": 64,
+  "d": 64,
+  "hidden": 128,
+  "T": 7,
+  "batch": 256,
+  "steps": 12000,
+  "lr": 0.003,
+  "log_every": 2000,
+  "eval_batches": 40,
+  "threads": 16,
+  "seed": 20261219,
+  "out": "results/match_learned_N128_M32.json",
+  "cpu": false,
+  "match": "learned"
+ },
+ "results": [
+  {
+   "mode": "learned",
+   "match": "learned",
+   "N": 128,
+   "M": 32,
+   "T": 7,
+   "d": 64,
+   "hidden": 128,
+   "params": 105863,
+   "steps": 12000,
+   "eval_acc": 0.78701171875,
+   "eval_loss": 0.43858572021126746,
+   "elapsed_s": 501.3382337093353,
+   "threads": 16,
+   "seed": 20261219
+  }
+ ]
+}

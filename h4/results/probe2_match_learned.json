@@ -1,0 +1,18 @@
+{
+ "ckpt": "results/model_match_learned_20261220.pt",
+ "match": "learned",
+ "params": 97286,
+ "N": 64,
+ "T": 6,
+ "d": 64,
+ "Ms": {
+  "8": 0.948046875,
+  "16": 0.89482421875,
+  "32": 0.7923828125
+ },
+ "context_off_acc": 0.013671875,
+ "match_random_acc": 0.01787109375,
+ "match_hard_acc": 0.8892578125,
+ "kv_cache": "none: no attention/KV; state = payload N*d + context rows; recomputed T steps per query",
+ "state_bytes_est": 16384
+}

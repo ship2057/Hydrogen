@@ -1,0 +1,19 @@
+{
+ "ckpt": "results/model_pairmap_learned_20261219.pt",
+ "params": 97286,
+ "N": 64,
+ "T": 6,
+ "Ms": {
+  "8": 0.99873046875,
+  "16": 0.99892578125,
+  "32": 0.998828125
+ },
+ "context_off_acc": 0.0154296875,
+ "match_random_acc": 0.0869140625,
+ "route_random_acc": 0.378125,
+ "route_none_acc": 0.0130859375,
+ "chance": 0.015625,
+ "no_KV": true,
+ "no_fixed_pair": true,
+ "state_bytes_est": 16384
+}

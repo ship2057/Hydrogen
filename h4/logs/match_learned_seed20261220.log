@@ -1,0 +1,5 @@
+[learned] step=4000/12000 loss=0.2558 acc=0.902 elapsed=80.9s
+[learned] step=8000/12000 loss=0.2358 acc=0.875 elapsed=160.8s
+[learned] step=12000/12000 loss=0.3344 acc=0.859 elapsed=240.8s
+RESULT {"mode": "learned", "match": "learned", "N": 64, "M": 16, "T": 6, "d": 64, "hidden": 128, "params": 97286, "steps": 12000, "eval_acc": 0.89150390625, "eval_loss": 0.24654492922127247, "elapsed_s": 241.30322432518005, "threads": 16, "seed": 20261220}
+WROTE results/match_learned_seed20261220.json

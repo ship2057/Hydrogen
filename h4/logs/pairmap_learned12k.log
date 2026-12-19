@@ -1,0 +1,7 @@
+[pairmap/learned] step=2000/12000 loss=0.0003 acc=1.000 elapsed=31.6s
+[pairmap/learned] step=4000/12000 loss=0.0000 acc=1.000 elapsed=62.4s
+[pairmap/learned] step=6000/12000 loss=0.0000 acc=1.000 elapsed=93.3s
+[pairmap/learned] step=8000/12000 loss=0.0384 acc=0.992 elapsed=124.1s
+[pairmap/learned] step=10000/12000 loss=0.0000 acc=1.000 elapsed=155.0s
+[pairmap/learned] step=12000/12000 loss=0.0302 acc=0.996 elapsed=185.8s
+RESULT {"task": "pairmap_in_context", "mode": "learned", "match": "learned", "N": 64, "M": 16, "T": 6, "params": 97286, "steps": 12000, "eval_acc": 0.998828125, "eval_loss": 0.0052310091243725765, "elapsed_s": 186.15619730949402, "seed": 20261219, "chance": 0.015625, "no_fixed_pair": true, "no_KV": true}

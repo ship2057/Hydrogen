@@ -1,0 +1,98 @@
+{
+ "schema": "h4_v2_verify_v1",
+ "match_learned": {
+  "seeds": [
+   0.89189453125,
+   0.89150390625,
+   0.8935546875
+  ],
+  "mean": 0.8923177083333332,
+  "std": 0.0010889146278436192,
+  "hard12k": 0.88486328125,
+  "random_match12k": 0.03955078125,
+  "probe": {
+   "ckpt": "results/model_learned_20261220.pt",
+   "match": "learned",
+   "params": 97286,
+   "N": 64,
+   "T": 6,
+   "d": 64,
+   "Ms": {
+    "8": 0.948046875,
+    "16": 0.89482421875,
+    "32": 0.7923828125
+   },
+   "context_off_acc": 0.013671875,
+   "match_random_acc": 0.01787109375,
+   "match_hard_acc": 0.8892578125,
+   "kv_cache": "none: no attention/KV; state = payload N*d + context rows; recomputed T steps per query",
+   "state_bytes_est": 16384
+  }
+ },
+ "pairmap": {
+  "seeds": [
+   0.998828125,
+   1.0,
+   0.99990234375
+  ],
+  "mean": 0.9995768229166666,
+  "std": 0.0006502273553202733,
+  "probe": {
+   "ckpt": "results/model_pairmap_learned_20261219.pt",
+   "params": 97286,
+   "N": 64,
+   "T": 6,
+   "Ms": {
+    "8": 0.99873046875,
+    "16": 0.99892578125,
+    "32": 0.998828125
+   },
+   "context_off_acc": 0.0154296875,
+   "match_random_acc": 0.0869140625,
+   "route_random_acc": 0.378125,
+   "route_none_acc": 0.0130859375,
+   "chance": 0.015625,
+   "no_KV": true,
+   "no_fixed_pair": true,
+   "state_bytes_est": 16384
+  }
+ },
+ "scale_N128_M32_T7": {
+  "eval_acc": 0.78701171875,
+  "params": 105863,
+  "probe": {
+   "ckpt": "results/model_learned_learned_20261219.pt",
+   "match": "learned",
+   "params": 105863,
+   "N": 128,
+   "T": 7,
+   "d": 64,
+   "Ms": {
+    "16": 0.89208984375,
+    "32": 0.79462890625,
+    "64": 0.628515625
+   },
+   "context_off_acc": 0.01611328125,
+   "match_random_acc": 0.0154296875,
+   "match_hard_acc": 0.89228515625,
+   "kv_cache": "none: no attention/KV; state = payload N*d + context rows; recomputed T steps per query",
+   "state_bytes_est": 32768
+  }
+ },
+ "gates": {
+  "match_mean_ge_85": true,
+  "match_ge_hard": true,
+  "random_match_le_20": true,
+  "match_context_off_le_5": true,
+  "pair_mean_ge_95": true,
+  "pair_context_off_le_5": true,
+  "pair_random_match_le_20": true,
+  "pair_route_random_le_50": true,
+  "scale_M32_ge_70": true,
+  "no_kv": true
+ },
+ "chance": 0.015625,
+ "params_n64": 97286,
+ "state_bytes_n64": 16384,
+ "state_bytes_n128": 32768
+}

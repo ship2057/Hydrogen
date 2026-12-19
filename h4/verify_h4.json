@@ -1,0 +1,27 @@
+{
+ "seeds": [
+  0.89111328125,
+  0.88994140625,
+  0.89208984375
+ ],
+ "mean": 0.8910481770833334,
+ "std": 0.0010756973725168397,
+ "fixed": 0.888671875,
+ "random": 0.381640625,
+ "none": 0.0310546875,
+ "context_off": 0.01552734375,
+ "Ms": {
+  "8": 0.94580078125,
+  "16": 0.88828125,
+  "32": 0.776171875
+ },
+ "params": 97286,
+ "chance": 0.015625,
+ "gates": {
+  "learned_ge_85": true,
+  "learned_ge_oracle_minus_1pp": true,
+  "random_drop_ge_20pp": true,
+  "none_drop_ge_20pp": true,
+  "context_off_le_5": true
+ }
+}

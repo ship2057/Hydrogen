@@ -52,7 +52,15 @@ cd /ship-ai/Hydrogen/h4
 /ship-ai/rongqing/shared/pyenv-vllm/bin/python h4_probe.py --ckpt results/model_learned.pt --out results/probe_m8_16_32.json
 ```
 
-## 7. 文件
-- `h4_signpost.py`：任务 + 模型 + 训练/消融；`h4_probe.py`：M scaling/context-off/KV accounting。
-- `results/main_m16_t6_v2.json`（learned 12k/fixed/random/none）、`results/main_learned16k.json`（learned 16k）、`results/probe_m8_16_32.json`、`results/model_learned.pt`、`logs/`。
-- `data_audit.md`；`README.md`（本文件）；`DESIGN_H4.md`。
+## 7. H4-v2（本次“变得完美”增量）
+
+- 详见 [H4_V2.md](H4_V2.md) 记录多 seed 学习型内容寻址、R1 式 pairing-map-in-context、规模/消融。
+- **learned match（去掉硬相等 key）**：3 seeds **89.23% ± 0.11pp**（89.19/89.15/89.36）；hard 88.49%；random match 3.96%；context-off 1.37%；M=8/16/32 **94.80/89.48/79.24%**。
+- **R1-style pair-map-in-context**：N=64/M=16/T=6，3 seeds **99.96% ± 0.06pp**；context-off 1.54%；match-random 8.69%；route-random 37.81%；route-none 1.31%（chance 1.56%）；**无 fixed pair、无 hidden map、无 KV**。
+- **规模**：N=128/M=32/T=7 → **78.70%**（params 105,863；state 32KB）；probe M=16/32/64 = 89.21/79.46/62.85% → M 越大越难，规模不是免费的。
+- 结论：生成路牌 + 数据集上下文可以让 R1 式配对表在 context 中达到 ~100%，但 **pair-map 的 map 是显式 context，不是 Tesseract hidden pair**；M=64/语言/代码仍未解决。
+
+## 8. 文件
+- v1 pilot：`h4_signpost.py`、`h4_probe.py`、`results/main_*.json`、`results/model_learned.pt`/`model_fixed.pt`。
+- v2：`h4_match.py`（learned match）、`h4_pairmap.py`（R1-style map-in-context）、`h4_probe2.py`、`h4_pairmap_probe.py`、`results/match_*.json`、`results/pairmap_*.json`、`results/probe2_*.json`、`results/probe_pairmap.json`、`verify_h4_v2.json`。
+- 文档：`H4_V2.md`、`data_audit.md`、`DESIGN_H4.md`、`README.md`。

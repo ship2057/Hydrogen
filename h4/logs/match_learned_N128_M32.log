@@ -1,0 +1,8 @@
+[learned] step=2000/12000 loss=1.2738 acc=0.742 elapsed=84.1s
+[learned] step=4000/12000 loss=0.5024 acc=0.781 elapsed=167.5s
+[learned] step=6000/12000 loss=0.6157 acc=0.750 elapsed=250.8s
+[learned] step=8000/12000 loss=0.3922 acc=0.770 elapsed=334.0s
+[learned] step=10000/12000 loss=0.4590 acc=0.820 elapsed=417.2s
+[learned] step=12000/12000 loss=0.5267 acc=0.793 elapsed=500.3s
+RESULT {"mode": "learned", "match": "learned", "N": 128, "M": 32, "T": 7, "d": 64, "hidden": 128, "params": 105863, "steps": 12000, "eval_acc": 0.78701171875, "eval_loss": 0.43858572021126746, "elapsed_s": 501.3382337093353, "threads": 16, "seed": 20261219}
+WROTE results/match_learned_N128_M32.json
