@@ -1,0 +1,118 @@
+{
+ "mode": "program",
+ "seed": 20261221,
+ "params": 718355,
+ "steps": 6000,
+ "batch": 256,
+ "lr": 0.001,
+ "elapsed_s": 382.4795687198639,
+ "final_eval": {
+  "seen": {
+   "exact_acc": 1.0,
+   "tok_acc": 1.0,
+   "n": 512
+  },
+  "test_templates": {
+   "exact_acc": 1.0,
+   "tok_acc": 1.0,
+   "n": 512
+  },
+  "test_paraphrase": {
+   "exact_acc": 1.0,
+   "tok_acc": 1.0,
+   "n": 512
+  },
+  "test_novel_phrasing": {
+   "exact_acc": 0.865234375,
+   "tok_acc": 0.9879557291666666,
+   "n": 512
+  }
+ },
+ "history": [
+  {
+   "step": 2000,
+   "train_loss": 0.002863791072741151,
+   "train_tok_acc": 0.9990985989570618,
+   "eval": {
+    "seen": {
+     "exact_acc": 0.998046875,
+     "tok_acc": 0.9998372395833334,
+     "n": 512
+    },
+    "test_templates": {
+     "exact_acc": 0.998046875,
+     "tok_acc": 0.9998372395833334,
+     "n": 512
+    },
+    "test_paraphrase": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_novel_phrasing": {
+     "exact_acc": 0.9140625,
+     "tok_acc": 0.9925130208333334,
+     "n": 512
+    }
+   },
+   "elapsed_s": 147.90270161628723
+  },
+  {
+   "step": 4000,
+   "train_loss": 0.0002827115822583437,
+   "train_tok_acc": 0.9996995329856873,
+   "eval": {
+    "seen": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_templates": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_paraphrase": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_novel_phrasing": {
+     "exact_acc": 0.869140625,
+     "tok_acc": 0.9884440104166666,
+     "n": 512
+    }
+   },
+   "elapsed_s": 264.8840284347534
+  },
+  {
+   "step": 6000,
+   "train_loss": 1.8290727894054726e-05,
+   "train_tok_acc": 1.0,
+   "eval": {
+    "seen": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_templates": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_paraphrase": {
+     "exact_acc": 1.0,
+     "tok_acc": 1.0,
+     "n": 512
+    },
+    "test_novel_phrasing": {
+     "exact_acc": 0.865234375,
+     "tok_acc": 0.9879557291666666,
+     "n": 512
+    }
+   },
+   "elapsed_s": 381.8479380607605
+  }
+ ],
+ "out": "results/h5_r_seed20261221.pt"
+}

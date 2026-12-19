@@ -1,0 +1,18 @@
+=== host 2026-12-20T00:36:05+08:00 ===
+h5_o model:
+879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0  /home/ship-2057/dsh-space/tai/H5/o/h5_o_v2.h2m
+19799190 bytes
+h5m baseline index:
+fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418  /home/ship-2057/dsh-space/tai/H5/android/inputs/h5m_baseline_h3_rag.h2mi
+7814388 bytes
+runtime libs:
+a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /home/ship-2057/dsh-space/tai/H5/android/app/jniLibs/x86_64/libh2cli.so
+f0a7a4e1d129c9c3733af8026f7afe22b7a7e056e55e43b444d274060f2a55bf  /home/ship-2057/dsh-space/tai/H5/android/app/jniLibs/arm64-v8a/libh2cli.so
+app sources:
+e868aa92e6923a42eb9bdb7b33fe708e66e09c551e5ed6bb091d6347dbc52ba2  /home/ship-2057/dsh-space/tai/H5/android/app/AndroidManifest.xml
+4581f2e99decdb8ce207adfe90c55e8a41f0153a63e485885e349f0770401f9a  /home/ship-2057/dsh-space/tai/H5/android/app/res/values/strings.xml
+44abe96050cc3df86989612f7381b76659fd1e128c1c85fe5544db3d083eff83  /home/ship-2057/dsh-space/tai/H5/android/app/src/org/hydrogen/h5/MainActivity.java
+58523bc36613a04d9e82054c183c54713b72a57c1a1b17d69e679dc52a425c1a  ./scripts/build_h5_apk.sh
+apk:
+9aaaef8c37aec90a8531baafdd5cb44a1350d846edcd9e1196ba72a374766983  /home/ship-2057/dsh-space/tai/H5/apk/hydrogen-h5-chat-preview.apk
+28128404 bytes

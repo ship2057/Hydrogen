@@ -1,0 +1,9 @@
+--------- beginning of main
+12-20 00:37:27.816 14816 14816 I HydrogenH5: onCreate nativeDir=/data/app/~~fNMUxQDNyUM0fSJq7guP8g==/org.hydrogen.h5-a2Jk6Ej7_IV3CELAvIL97g==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h5/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h5/files
+12-20 00:37:27.906 14816 14839 I HydrogenH5: 就绪 · 模型 h5_o.h2m · 索引 h5m_baseline_h3_rag.h2mi（RAG 默认开启）
+12-20 00:37:32.907 14816 14816 I HydrogenH5: 生成中…（H5-O 端侧推理，CPU 2 线程）
+12-20 00:37:34.827 14816 14839 I HydrogenH5: cmd exit=0 ms=1918 args=[-llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -mem-index, /data/user/0/org.hydrogen.h5/files/memory/h5m_baseline_h3_rag.h2mi, -context-hits, 3, -context-chars, 600, -prompt, 最近压力好大，想找人聊聊, -max-new, 160, -threads, 2, -repetition-penalty, 1.000, -no-repeat-ngram, 0, -json]
+12-20 00:37:34.864 14816 14816 I HydrogenH5: 完成 · exit=0 · wall=1918 ms · Preview · 26 tok · 1.2 s · eos · RAG hits=3
+12-20 00:37:40.704 14816 14816 I HydrogenH5: 自检中…
+12-20 00:37:41.314 14816 14839 I HydrogenH5: cmd exit=0 ms=606 args=[-selfcheck, -llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -mem-index, /data/user/0/org.hydrogen.h5/files/memory/h5m_baseline_h3_rag.h2mi, -json]
+12-20 00:37:41.341 14816 14816 I HydrogenH5: 自检 通过 20/20 · exit=0 · wall=606 ms

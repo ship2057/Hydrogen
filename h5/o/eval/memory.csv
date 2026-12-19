@@ -1,0 +1,13 @@
+variant,set,kind,kind_raw,n,n_scored,json_valid_rate,selection_exact_rate,selection_hit_rate,precision_mean,answer_all_rate,answer_coverage_mean,required_all_rate,required_coverage_mean,status
+h5_o_rag,,__all__,,110,0,,,,,,,,,UNRUN
+h5_o_rag,memory,memory,retrieval,55,0,,,,,,,,,UNRUN
+h5_o_rag,memory,memory,compression,55,0,,,,,,,,,UNRUN
+h5_o_rag_off,,__all__,,110,0,,,,,,,,,UNRUN
+h5_o_rag_off,memory,memory,retrieval,55,0,,,,,,,,,UNRUN
+h5_o_rag_off,memory,memory,compression,55,0,,,,,,,,,UNRUN
+h3_lite_primary_rerun,,__all__,,110,0,,,,,,,,,UNRUN
+h3_lite_primary_rerun,memory,memory,retrieval,55,0,,,,,,,,,UNRUN
+h3_lite_primary_rerun,memory,memory,compression,55,0,,,,,,,,,UNRUN
+teacher_qwen4,,__all__,,110,0,,,,,,,,,UNRUN
+teacher_qwen4,memory,memory,retrieval,55,0,,,,,,,,,UNRUN
+teacher_qwen4,memory,memory,compression,55,0,,,,,,,,,UNRUN

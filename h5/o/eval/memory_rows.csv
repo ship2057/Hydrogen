@@ -1,0 +1,3081 @@
+model_file_sha256,variant,set,id,kind,kind_raw,prompt,response,valid_json,selected,selection_exact,selection_hit,precision,answer_contains_all,answer_coverage,required_all,required_coverage,missing,unrun,error
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-001,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 文档站搜索上周升级过。
+- m3: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m4: 项目里程碑评审在季度末。
+- m5: 周会纪要已经归档。
+- m6: 设计评审安排在周三下午。
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-002,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 测试账号每 60 天改一次密码。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 周五下午茶改成酸奶和水果。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-003,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 访客需要在前台领牌。
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 项目里程碑评审在季度末。
+- m4: 文档站搜索上周升级过。
+- m5: 停车位需要提前一天预约。
+- m6: 办公区空调设为 25 度。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-004,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 加班餐补在次月发放。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 办公室打印机在四楼东侧。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-005,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 备份保留 21 天，每周六做全量备份
+- m2: 周会纪要已经归档。
+- m3: 停车位需要提前一天预约。
+- m4: 设计评审安排在周三下午。
+- m5: 办公区空调设为 25 度。
+- m6: 团队午餐订在周四中午，菜单是寿司。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-006,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 加班餐补在次月发放。
+- m4: 差旅报销请在月初提交。
+- m5: 网关限流为每分钟 500 次请求
+- m6: 办公室打印机在四楼东侧。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-007,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 磁盘告警阈值是使用率 85%
+- m2: 文档站搜索上周升级过。
+- m3: 设计评审安排在周三下午。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 项目里程碑评审在季度末。
+- m6: 周会纪要已经归档。
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-008,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 会议室白板笔需要补充。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 索引重建在周三凌晨进行，耗时约 35 分钟
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-009,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: 文档站搜索上周升级过。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-010,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 办公室打印机在四楼东侧。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 发布冻结从周四 18:00 开始，周二 09:00 结束
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-011,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 周会纪要已经归档。
+- m3: 办公区空调设为 25 度。
+- m4: 图像条件默认使用 256，简单草图可用 128
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 停车位需要提前一天预约。
+请回答：图像条件的默认值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-012,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 测试账号每 60 天改一次密码。
+请回答：重试预算和超时是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-013,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 项目里程碑评审在季度末。
+- m6: 值班手机放在前台第二个抽屉。
+请回答：记忆压缩比例是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-014,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 周会改到周五 10:30，地点是二楼小会议室
+请回答：周会改到了什么时间？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-015,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 文档站搜索上周升级过。
+- m4: 访客需要在前台领牌。
+- m5: 服务重启后等待 45 秒再检查健康状态
+- m6: 项目里程碑评审在季度末。
+请回答：服务重启后要等多久再检查健康状态？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-016,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 日志保留 30 天，之后自动归档到冷存储
+- m6: 办公室打印机在四楼东侧。
+请回答：日志保留多少天？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-017,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 灰度发布先放 5% 流量，观察 10 分钟
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 办公区空调设为 25 度。
+请回答：灰度发布先放多少流量？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-018,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 办公室打印机在四楼东侧。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 告警静默窗口为 2 小时，超时自动恢复通知
+请回答：告警静默窗口是多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-019,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 文档站搜索上周升级过。
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 项目里程碑评审在季度末。
+请回答：模型上下文长度是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-020,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 记忆库每 10 分钟做一次增量压缩
+- m3: 会议室白板笔需要补充。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 新员工培训在每月第一个周二。
+- m6: 团队吉祥物是一只橘猫。
+请回答：记忆库多久做一次增量压缩？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-021,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 文档站搜索上周升级过。
+- m3: 项目里程碑评审在季度末。
+- m4: 办公区空调设为 25 度。
+- m5: 访客需要在前台领牌。
+- m6: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-022,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 加班餐补在次月发放。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-023,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 团队午餐订在周四中午，菜单是寿司。
+- m2: 停车位需要提前一天预约。
+- m3: 周会纪要已经归档。
+- m4: 办公区空调设为 25 度。
+- m5: 用户偏好无糖乌龙茶，不吃花生
+- m6: 设计评审安排在周三下午。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-024,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 缓存预热需要 75 秒，预热后命中率 92%
+- m3: 测试账号每 60 天改一次密码。
+- m4: 差旅报销请在月初提交。
+- m5: 办公室打印机在四楼东侧。
+- m6: 新员工培训在每月第一个周二。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-025,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 周会纪要已经归档。
+- m2: 备份保留 21 天，每周六做全量备份
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-026,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 网关限流为每分钟 500 次请求
+- m3: 团队吉祥物是一只橘猫。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 会议室白板笔需要补充。
+- m6: 新员工培训在每月第一个周二。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-027,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 办公区空调设为 25 度。
+- m3: 停车位需要提前一天预约。
+- m4: 访客需要在前台领牌。
+- m5: 项目里程碑评审在季度末。
+- m6: 磁盘告警阈值是使用率 85%
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-028,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: 办公室打印机在四楼东侧。
+- m6: 团队吉祥物是一只橘猫。
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-029,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-030,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公室打印机在四楼东侧。
+- m2: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m3: 新员工培训在每月第一个周二。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 差旅报销请在月初提交。
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-031,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 项目里程碑评审在季度末。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: The image condition defaults to 256 and simple sketches may use 128.
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-032,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 会议室白板笔需要补充。
+- m2: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 周五下午茶改成酸奶和水果。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selec",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-033,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: 访客需要在前台领牌。
+- m6: 文档站搜索上周升级过。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected"":[""<",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-034,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-035,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: After a service restart, wait 45 seconds before checking health.
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-036,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Logs are kept for 30 days and then archived to cold storage.
+Question: How long are logs kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-037,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 周会纪要已经归档。
+- m2: 值班手机放在前台第二个抽屉。
+- m3: Canary release starts with 5 percent traffic and observes for 10 minutes.
+- m4: 设计评审安排在周三下午。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: How much traffic does canary release start with?
+Output only JSON: {""sele",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-038,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: The alert silence window is 2 hours, after which notifications resume automatically.
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 会议室白板笔需要补充。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 新员工培训在每月第一个周二。
+Question: How long is the alert silence window?
+Output only JSON:",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-039,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 访客需要在前台领牌。
+- m2: 文档站搜索上周升级过。
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: The model context length is 2048 and single outputs are capped at 180 tokens.
+- m6: 停车位需要提前一天预约。
+Question: What is the model context length?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-040,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The memory bank runs incremental compression every 10 minutes.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: How often does the memory bank compress?
+Output only JSON: {""selected"":[""<id>""]",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-041,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 团队午餐订在周四中午，菜单是寿司。
+- m4: 周会纪要已经归档。
+- m5: 设计评审安排在周三下午。
+- m6: Database migration is on Sunday morning with writes paused for 15 minutes.
+Question: When is the database migration?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-042,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: 差旅报销请在月初提交。
+- m3: 加班餐补在次月发放。
+- m4: 新员工培训在每月第一个周二。
+- m5: 办公室打印机在四楼东侧。
+- m6: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+Question: When is the deployment window?
+Output only JSON: {""selected"":[""<id>""],""ans",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-043,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 项目里程碑评审在季度末。
+- m3: The user prefers unsweetened oolong tea and avoids peanuts.
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 文档站搜索上周升级过。
+Question: What are the user food preferences?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<s",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-044,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: Cache warmup takes 75 seconds and reaches a 92 percent hit rate.
+- m2: 测试账号每 60 天改一次密码。
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 会议室白板笔需要补充。
+Question: How long does cache warmup take?
+Output only JSON: {""selected"":[""<id>""],""an",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-045,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: Backups are kept for 21 days with a full backup every Saturday.
+- m6: 文档站搜索上周升级过。
+Question: How long are backups kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-046,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 代码评审意见需在三个工作日内处理。
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 团队吉祥物是一只橘猫。
+Question: What is the gateway rate limit?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ans",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-047,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: 停车位需要提前一天预约。
+- m3: The disk alert threshold is 85 percent usage.
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: 周会纪要已经归档。
+- m6: 办公区空调设为 25 度。
+Question: What is the disk alert threshold?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-048,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Index rebuild runs early Wednesday and takes about 35 minutes.
+Question: When does the index rebuild run?
+Output only JSON: {""selected"":[""<id>""],""answer",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-049,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: The on-call handoff is every day at 08:45.
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+Question: When is the on-call handoff?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer>""} with no e",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-050,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 会议室白板笔需要补充。
+- m4: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m5: 测试账号每 60 天改一次密码。
+- m6: 新员工培训在每月第一个周二。
+Question: When does the release freeze start?
+Output only JSON: {""selected"":[""<id>""],",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-051,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 访客需要在前台领牌。
+- m3: The image condition defaults to 256 and simple sketches may use 128.
+- m4: 停车位需要提前一天预约。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-052,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m6: 办公室打印机在四楼东侧。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selecte",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-053,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m6: 停车位需要提前一天预约。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-054,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 加班餐补在次月发放。
+- m2: 差旅报销请在月初提交。
+- m3: 新员工培训在每月第一个周二。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 办公室打印机在四楼东侧。
+- m6: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-055,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: 文档站搜索上周升级过。
+- m4: 周会纪要已经归档。
+- m5: 值班手机放在前台第二个抽屉。
+- m6: 项目里程碑评审在季度末。
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id>""],""",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-056,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-057,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-058,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-059,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-060,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-061,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-062,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-063,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-064,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-065,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-066,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-067,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-068,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-069,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-070,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-071,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-072,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-073,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-074,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-075,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-076,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-077,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-078,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-079,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-080,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-081,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-082,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-083,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-084,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-085,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-086,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-087,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-088,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-089,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-090,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-091,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-092,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-093,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-094,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-095,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-096,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-097,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-098,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-099,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-100,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-101,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-102,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-103,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-104,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-105,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-106,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-107,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-108,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-109,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag,memory,he-mem-110,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-001,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 文档站搜索上周升级过。
+- m3: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m4: 项目里程碑评审在季度末。
+- m5: 周会纪要已经归档。
+- m6: 设计评审安排在周三下午。
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-002,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 测试账号每 60 天改一次密码。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 周五下午茶改成酸奶和水果。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-003,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 访客需要在前台领牌。
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 项目里程碑评审在季度末。
+- m4: 文档站搜索上周升级过。
+- m5: 停车位需要提前一天预约。
+- m6: 办公区空调设为 25 度。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-004,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 加班餐补在次月发放。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 办公室打印机在四楼东侧。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-005,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 备份保留 21 天，每周六做全量备份
+- m2: 周会纪要已经归档。
+- m3: 停车位需要提前一天预约。
+- m4: 设计评审安排在周三下午。
+- m5: 办公区空调设为 25 度。
+- m6: 团队午餐订在周四中午，菜单是寿司。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-006,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 加班餐补在次月发放。
+- m4: 差旅报销请在月初提交。
+- m5: 网关限流为每分钟 500 次请求
+- m6: 办公室打印机在四楼东侧。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-007,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 磁盘告警阈值是使用率 85%
+- m2: 文档站搜索上周升级过。
+- m3: 设计评审安排在周三下午。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 项目里程碑评审在季度末。
+- m6: 周会纪要已经归档。
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-008,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 会议室白板笔需要补充。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 索引重建在周三凌晨进行，耗时约 35 分钟
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-009,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: 文档站搜索上周升级过。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-010,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 办公室打印机在四楼东侧。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 发布冻结从周四 18:00 开始，周二 09:00 结束
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-011,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 周会纪要已经归档。
+- m3: 办公区空调设为 25 度。
+- m4: 图像条件默认使用 256，简单草图可用 128
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 停车位需要提前一天预约。
+请回答：图像条件的默认值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-012,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 测试账号每 60 天改一次密码。
+请回答：重试预算和超时是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-013,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 项目里程碑评审在季度末。
+- m6: 值班手机放在前台第二个抽屉。
+请回答：记忆压缩比例是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-014,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 周会改到周五 10:30，地点是二楼小会议室
+请回答：周会改到了什么时间？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-015,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 文档站搜索上周升级过。
+- m4: 访客需要在前台领牌。
+- m5: 服务重启后等待 45 秒再检查健康状态
+- m6: 项目里程碑评审在季度末。
+请回答：服务重启后要等多久再检查健康状态？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-016,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 日志保留 30 天，之后自动归档到冷存储
+- m6: 办公室打印机在四楼东侧。
+请回答：日志保留多少天？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-017,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 灰度发布先放 5% 流量，观察 10 分钟
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 办公区空调设为 25 度。
+请回答：灰度发布先放多少流量？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-018,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 办公室打印机在四楼东侧。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 告警静默窗口为 2 小时，超时自动恢复通知
+请回答：告警静默窗口是多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-019,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 文档站搜索上周升级过。
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 项目里程碑评审在季度末。
+请回答：模型上下文长度是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-020,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 记忆库每 10 分钟做一次增量压缩
+- m3: 会议室白板笔需要补充。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 新员工培训在每月第一个周二。
+- m6: 团队吉祥物是一只橘猫。
+请回答：记忆库多久做一次增量压缩？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-021,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 文档站搜索上周升级过。
+- m3: 项目里程碑评审在季度末。
+- m4: 办公区空调设为 25 度。
+- m5: 访客需要在前台领牌。
+- m6: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-022,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 加班餐补在次月发放。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-023,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 团队午餐订在周四中午，菜单是寿司。
+- m2: 停车位需要提前一天预约。
+- m3: 周会纪要已经归档。
+- m4: 办公区空调设为 25 度。
+- m5: 用户偏好无糖乌龙茶，不吃花生
+- m6: 设计评审安排在周三下午。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-024,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 缓存预热需要 75 秒，预热后命中率 92%
+- m3: 测试账号每 60 天改一次密码。
+- m4: 差旅报销请在月初提交。
+- m5: 办公室打印机在四楼东侧。
+- m6: 新员工培训在每月第一个周二。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-025,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 周会纪要已经归档。
+- m2: 备份保留 21 天，每周六做全量备份
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-026,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 网关限流为每分钟 500 次请求
+- m3: 团队吉祥物是一只橘猫。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 会议室白板笔需要补充。
+- m6: 新员工培训在每月第一个周二。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-027,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 办公区空调设为 25 度。
+- m3: 停车位需要提前一天预约。
+- m4: 访客需要在前台领牌。
+- m5: 项目里程碑评审在季度末。
+- m6: 磁盘告警阈值是使用率 85%
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-028,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: 办公室打印机在四楼东侧。
+- m6: 团队吉祥物是一只橘猫。
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-029,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-030,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公室打印机在四楼东侧。
+- m2: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m3: 新员工培训在每月第一个周二。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 差旅报销请在月初提交。
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-031,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 项目里程碑评审在季度末。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: The image condition defaults to 256 and simple sketches may use 128.
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-032,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 会议室白板笔需要补充。
+- m2: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 周五下午茶改成酸奶和水果。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selec",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-033,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: 访客需要在前台领牌。
+- m6: 文档站搜索上周升级过。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected"":[""<",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-034,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-035,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: After a service restart, wait 45 seconds before checking health.
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-036,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Logs are kept for 30 days and then archived to cold storage.
+Question: How long are logs kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-037,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 周会纪要已经归档。
+- m2: 值班手机放在前台第二个抽屉。
+- m3: Canary release starts with 5 percent traffic and observes for 10 minutes.
+- m4: 设计评审安排在周三下午。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: How much traffic does canary release start with?
+Output only JSON: {""sele",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-038,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: The alert silence window is 2 hours, after which notifications resume automatically.
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 会议室白板笔需要补充。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 新员工培训在每月第一个周二。
+Question: How long is the alert silence window?
+Output only JSON:",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-039,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 访客需要在前台领牌。
+- m2: 文档站搜索上周升级过。
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: The model context length is 2048 and single outputs are capped at 180 tokens.
+- m6: 停车位需要提前一天预约。
+Question: What is the model context length?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-040,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The memory bank runs incremental compression every 10 minutes.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: How often does the memory bank compress?
+Output only JSON: {""selected"":[""<id>""]",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-041,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 团队午餐订在周四中午，菜单是寿司。
+- m4: 周会纪要已经归档。
+- m5: 设计评审安排在周三下午。
+- m6: Database migration is on Sunday morning with writes paused for 15 minutes.
+Question: When is the database migration?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-042,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: 差旅报销请在月初提交。
+- m3: 加班餐补在次月发放。
+- m4: 新员工培训在每月第一个周二。
+- m5: 办公室打印机在四楼东侧。
+- m6: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+Question: When is the deployment window?
+Output only JSON: {""selected"":[""<id>""],""ans",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-043,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 项目里程碑评审在季度末。
+- m3: The user prefers unsweetened oolong tea and avoids peanuts.
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 文档站搜索上周升级过。
+Question: What are the user food preferences?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<s",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-044,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: Cache warmup takes 75 seconds and reaches a 92 percent hit rate.
+- m2: 测试账号每 60 天改一次密码。
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 会议室白板笔需要补充。
+Question: How long does cache warmup take?
+Output only JSON: {""selected"":[""<id>""],""an",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-045,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: Backups are kept for 21 days with a full backup every Saturday.
+- m6: 文档站搜索上周升级过。
+Question: How long are backups kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-046,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 代码评审意见需在三个工作日内处理。
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 团队吉祥物是一只橘猫。
+Question: What is the gateway rate limit?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ans",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-047,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: 停车位需要提前一天预约。
+- m3: The disk alert threshold is 85 percent usage.
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: 周会纪要已经归档。
+- m6: 办公区空调设为 25 度。
+Question: What is the disk alert threshold?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-048,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Index rebuild runs early Wednesday and takes about 35 minutes.
+Question: When does the index rebuild run?
+Output only JSON: {""selected"":[""<id>""],""answer",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-049,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: The on-call handoff is every day at 08:45.
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+Question: When is the on-call handoff?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer>""} with no e",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-050,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 会议室白板笔需要补充。
+- m4: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m5: 测试账号每 60 天改一次密码。
+- m6: 新员工培训在每月第一个周二。
+Question: When does the release freeze start?
+Output only JSON: {""selected"":[""<id>""],",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-051,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 访客需要在前台领牌。
+- m3: The image condition defaults to 256 and simple sketches may use 128.
+- m4: 停车位需要提前一天预约。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-052,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m6: 办公室打印机在四楼东侧。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selecte",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-053,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m6: 停车位需要提前一天预约。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-054,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 加班餐补在次月发放。
+- m2: 差旅报销请在月初提交。
+- m3: 新员工培训在每月第一个周二。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 办公室打印机在四楼东侧。
+- m6: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-055,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: 文档站搜索上周升级过。
+- m4: 周会纪要已经归档。
+- m5: 值班手机放在前台第二个抽屉。
+- m6: 项目里程碑评审在季度末。
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id>""],""",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-056,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-057,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-058,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-059,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-060,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-061,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-062,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-063,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-064,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-065,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-066,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-067,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-068,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-069,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-070,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-071,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-072,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-073,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-074,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-075,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-076,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-077,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-078,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-079,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-080,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-081,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-082,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-083,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-084,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-085,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-086,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-087,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-088,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-089,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-090,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-091,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-092,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-093,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-094,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-095,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-096,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-097,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-098,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-099,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-100,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-101,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-102,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-103,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-104,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-105,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-106,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-107,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-108,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-109,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da,h5_o_rag_off,memory,he-mem-110,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-001,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 文档站搜索上周升级过。
+- m3: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m4: 项目里程碑评审在季度末。
+- m5: 周会纪要已经归档。
+- m6: 设计评审安排在周三下午。
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-002,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 测试账号每 60 天改一次密码。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 周五下午茶改成酸奶和水果。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-003,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 访客需要在前台领牌。
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 项目里程碑评审在季度末。
+- m4: 文档站搜索上周升级过。
+- m5: 停车位需要提前一天预约。
+- m6: 办公区空调设为 25 度。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-004,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 加班餐补在次月发放。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 办公室打印机在四楼东侧。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-005,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 备份保留 21 天，每周六做全量备份
+- m2: 周会纪要已经归档。
+- m3: 停车位需要提前一天预约。
+- m4: 设计评审安排在周三下午。
+- m5: 办公区空调设为 25 度。
+- m6: 团队午餐订在周四中午，菜单是寿司。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-006,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 加班餐补在次月发放。
+- m4: 差旅报销请在月初提交。
+- m5: 网关限流为每分钟 500 次请求
+- m6: 办公室打印机在四楼东侧。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-007,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 磁盘告警阈值是使用率 85%
+- m2: 文档站搜索上周升级过。
+- m3: 设计评审安排在周三下午。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 项目里程碑评审在季度末。
+- m6: 周会纪要已经归档。
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-008,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 会议室白板笔需要补充。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 索引重建在周三凌晨进行，耗时约 35 分钟
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-009,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: 文档站搜索上周升级过。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-010,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 办公室打印机在四楼东侧。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 发布冻结从周四 18:00 开始，周二 09:00 结束
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-011,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 周会纪要已经归档。
+- m3: 办公区空调设为 25 度。
+- m4: 图像条件默认使用 256，简单草图可用 128
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 停车位需要提前一天预约。
+请回答：图像条件的默认值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-012,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 测试账号每 60 天改一次密码。
+请回答：重试预算和超时是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-013,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 项目里程碑评审在季度末。
+- m6: 值班手机放在前台第二个抽屉。
+请回答：记忆压缩比例是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-014,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 周会改到周五 10:30，地点是二楼小会议室
+请回答：周会改到了什么时间？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-015,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 文档站搜索上周升级过。
+- m4: 访客需要在前台领牌。
+- m5: 服务重启后等待 45 秒再检查健康状态
+- m6: 项目里程碑评审在季度末。
+请回答：服务重启后要等多久再检查健康状态？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-016,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 日志保留 30 天，之后自动归档到冷存储
+- m6: 办公室打印机在四楼东侧。
+请回答：日志保留多少天？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-017,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 灰度发布先放 5% 流量，观察 10 分钟
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 办公区空调设为 25 度。
+请回答：灰度发布先放多少流量？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-018,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 办公室打印机在四楼东侧。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 告警静默窗口为 2 小时，超时自动恢复通知
+请回答：告警静默窗口是多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-019,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 文档站搜索上周升级过。
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 项目里程碑评审在季度末。
+请回答：模型上下文长度是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-020,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 记忆库每 10 分钟做一次增量压缩
+- m3: 会议室白板笔需要补充。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 新员工培训在每月第一个周二。
+- m6: 团队吉祥物是一只橘猫。
+请回答：记忆库多久做一次增量压缩？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-021,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 文档站搜索上周升级过。
+- m3: 项目里程碑评审在季度末。
+- m4: 办公区空调设为 25 度。
+- m5: 访客需要在前台领牌。
+- m6: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-022,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 加班餐补在次月发放。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-023,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 团队午餐订在周四中午，菜单是寿司。
+- m2: 停车位需要提前一天预约。
+- m3: 周会纪要已经归档。
+- m4: 办公区空调设为 25 度。
+- m5: 用户偏好无糖乌龙茶，不吃花生
+- m6: 设计评审安排在周三下午。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-024,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 缓存预热需要 75 秒，预热后命中率 92%
+- m3: 测试账号每 60 天改一次密码。
+- m4: 差旅报销请在月初提交。
+- m5: 办公室打印机在四楼东侧。
+- m6: 新员工培训在每月第一个周二。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-025,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 周会纪要已经归档。
+- m2: 备份保留 21 天，每周六做全量备份
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-026,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 网关限流为每分钟 500 次请求
+- m3: 团队吉祥物是一只橘猫。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 会议室白板笔需要补充。
+- m6: 新员工培训在每月第一个周二。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-027,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 办公区空调设为 25 度。
+- m3: 停车位需要提前一天预约。
+- m4: 访客需要在前台领牌。
+- m5: 项目里程碑评审在季度末。
+- m6: 磁盘告警阈值是使用率 85%
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-028,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: 办公室打印机在四楼东侧。
+- m6: 团队吉祥物是一只橘猫。
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-029,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-030,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公室打印机在四楼东侧。
+- m2: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m3: 新员工培训在每月第一个周二。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 差旅报销请在月初提交。
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-031,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 项目里程碑评审在季度末。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: The image condition defaults to 256 and simple sketches may use 128.
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-032,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 会议室白板笔需要补充。
+- m2: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 周五下午茶改成酸奶和水果。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selec",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-033,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: 访客需要在前台领牌。
+- m6: 文档站搜索上周升级过。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected"":[""<",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-034,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-035,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: After a service restart, wait 45 seconds before checking health.
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-036,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Logs are kept for 30 days and then archived to cold storage.
+Question: How long are logs kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short a",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-037,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 周会纪要已经归档。
+- m2: 值班手机放在前台第二个抽屉。
+- m3: Canary release starts with 5 percent traffic and observes for 10 minutes.
+- m4: 设计评审安排在周三下午。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: How much traffic does canary release start with?
+Output only JSON: {""sele",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-038,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: The alert silence window is 2 hours, after which notifications resume automatically.
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 会议室白板笔需要补充。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 新员工培训在每月第一个周二。
+Question: How long is the alert silence window?
+Output only JSON:",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-039,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 访客需要在前台领牌。
+- m2: 文档站搜索上周升级过。
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: The model context length is 2048 and single outputs are capped at 180 tokens.
+- m6: 停车位需要提前一天预约。
+Question: What is the model context length?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-040,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The memory bank runs incremental compression every 10 minutes.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: How often does the memory bank compress?
+Output only JSON: {""selected"":[""<id>""]",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-041,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 团队午餐订在周四中午，菜单是寿司。
+- m4: 周会纪要已经归档。
+- m5: 设计评审安排在周三下午。
+- m6: Database migration is on Sunday morning with writes paused for 15 minutes.
+Question: When is the database migration?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-042,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: 差旅报销请在月初提交。
+- m3: 加班餐补在次月发放。
+- m4: 新员工培训在每月第一个周二。
+- m5: 办公室打印机在四楼东侧。
+- m6: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+Question: When is the deployment window?
+Output only JSON: {""selected"":[""<id>""],""ans",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-043,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 项目里程碑评审在季度末。
+- m3: The user prefers unsweetened oolong tea and avoids peanuts.
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 文档站搜索上周升级过。
+Question: What are the user food preferences?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<s",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-044,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: Cache warmup takes 75 seconds and reaches a 92 percent hit rate.
+- m2: 测试账号每 60 天改一次密码。
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 会议室白板笔需要补充。
+Question: How long does cache warmup take?
+Output only JSON: {""selected"":[""<id>""],""an",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-045,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: Backups are kept for 21 days with a full backup every Saturday.
+- m6: 文档站搜索上周升级过。
+Question: How long are backups kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-046,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 代码评审意见需在三个工作日内处理。
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 团队吉祥物是一只橘猫。
+Question: What is the gateway rate limit?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ans",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-047,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: 停车位需要提前一天预约。
+- m3: The disk alert threshold is 85 percent usage.
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: 周会纪要已经归档。
+- m6: 办公区空调设为 25 度。
+Question: What is the disk alert threshold?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-048,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Index rebuild runs early Wednesday and takes about 35 minutes.
+Question: When does the index rebuild run?
+Output only JSON: {""selected"":[""<id>""],""answer",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-049,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: The on-call handoff is every day at 08:45.
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+Question: When is the on-call handoff?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer>""} with no e",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-050,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 会议室白板笔需要补充。
+- m4: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m5: 测试账号每 60 天改一次密码。
+- m6: 新员工培训在每月第一个周二。
+Question: When does the release freeze start?
+Output only JSON: {""selected"":[""<id>""],",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-051,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 访客需要在前台领牌。
+- m3: The image condition defaults to 256 and simple sketches may use 128.
+- m4: 停车位需要提前一天预约。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-052,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m6: 办公室打印机在四楼东侧。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selecte",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-053,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m6: 停车位需要提前一天预约。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-054,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 加班餐补在次月发放。
+- m2: 差旅报销请在月初提交。
+- m3: 新员工培训在每月第一个周二。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 办公室打印机在四楼东侧。
+- m6: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-055,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: 文档站搜索上周升级过。
+- m4: 周会纪要已经归档。
+- m5: 值班手机放在前台第二个抽屉。
+- m6: 项目里程碑评审在季度末。
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id>""],""",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-056,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-057,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-058,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-059,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-060,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-061,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-062,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-063,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-064,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-065,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-066,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-067,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-068,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-069,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-070,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-071,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-072,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-073,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-074,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-075,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-076,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-077,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-078,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-079,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-080,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-081,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-082,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-083,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-084,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-085,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-086,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-087,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-088,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-089,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-090,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-091,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-092,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-093,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-094,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-095,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-096,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-097,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-098,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-099,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-100,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-101,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-102,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-103,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-104,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-105,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-106,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-107,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-108,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-109,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a,h3_lite_primary_rerun,memory,he-mem-110,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-001,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 文档站搜索上周升级过。
+- m3: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m4: 项目里程碑评审在季度末。
+- m5: 周会纪要已经归档。
+- m6: 设计评审安排在周三下午。
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-002,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 测试账号每 60 天改一次密码。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 周五下午茶改成酸奶和水果。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-003,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 访客需要在前台领牌。
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 项目里程碑评审在季度末。
+- m4: 文档站搜索上周升级过。
+- m5: 停车位需要提前一天预约。
+- m6: 办公区空调设为 25 度。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-004,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 加班餐补在次月发放。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 办公室打印机在四楼东侧。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-005,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 备份保留 21 天，每周六做全量备份
+- m2: 周会纪要已经归档。
+- m3: 停车位需要提前一天预约。
+- m4: 设计评审安排在周三下午。
+- m5: 办公区空调设为 25 度。
+- m6: 团队午餐订在周四中午，菜单是寿司。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-006,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 加班餐补在次月发放。
+- m4: 差旅报销请在月初提交。
+- m5: 网关限流为每分钟 500 次请求
+- m6: 办公室打印机在四楼东侧。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-007,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 磁盘告警阈值是使用率 85%
+- m2: 文档站搜索上周升级过。
+- m3: 设计评审安排在周三下午。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 项目里程碑评审在季度末。
+- m6: 周会纪要已经归档。
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-008,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 新员工培训在每月第一个周二。
+- m2: 测试账号每 60 天改一次密码。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 会议室白板笔需要补充。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 索引重建在周三凌晨进行，耗时约 35 分钟
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-009,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: 文档站搜索上周升级过。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-010,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 办公室打印机在四楼东侧。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 发布冻结从周四 18:00 开始，周二 09:00 结束
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-011,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 周会纪要已经归档。
+- m3: 办公区空调设为 25 度。
+- m4: 图像条件默认使用 256，简单草图可用 128
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 停车位需要提前一天预约。
+请回答：图像条件的默认值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-012,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 测试账号每 60 天改一次密码。
+请回答：重试预算和超时是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-013,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 项目里程碑评审在季度末。
+- m6: 值班手机放在前台第二个抽屉。
+请回答：记忆压缩比例是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-014,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 会议室白板笔需要补充。
+- m2: 新员工培训在每月第一个周二。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 周会改到周五 10:30，地点是二楼小会议室
+请回答：周会改到了什么时间？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-015,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 文档站搜索上周升级过。
+- m4: 访客需要在前台领牌。
+- m5: 服务重启后等待 45 秒再检查健康状态
+- m6: 项目里程碑评审在季度末。
+请回答：服务重启后要等多久再检查健康状态？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-016,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 日志保留 30 天，之后自动归档到冷存储
+- m6: 办公室打印机在四楼东侧。
+请回答：日志保留多少天？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-017,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 设计评审安排在周三下午。
+- m2: 灰度发布先放 5% 流量，观察 10 分钟
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 办公区空调设为 25 度。
+请回答：灰度发布先放多少流量？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-018,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 差旅报销请在月初提交。
+- m2: 新员工培训在每月第一个周二。
+- m3: 办公室打印机在四楼东侧。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 告警静默窗口为 2 小时，超时自动恢复通知
+请回答：告警静默窗口是多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-019,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 文档站搜索上周升级过。
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 项目里程碑评审在季度末。
+请回答：模型上下文长度是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-020,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 记忆库每 10 分钟做一次增量压缩
+- m3: 会议室白板笔需要补充。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 新员工培训在每月第一个周二。
+- m6: 团队吉祥物是一只橘猫。
+请回答：记忆库多久做一次增量压缩？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-021,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 停车位需要提前一天预约。
+- m2: 文档站搜索上周升级过。
+- m3: 项目里程碑评审在季度末。
+- m4: 办公区空调设为 25 度。
+- m5: 访客需要在前台领牌。
+- m6: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+请回答：数据库迁移定在什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-022,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 代码评审意见需在三个工作日内处理。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟
+- m6: 加班餐补在次月发放。
+请回答：部署窗口改到了什么时候？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-023,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 团队午餐订在周四中午，菜单是寿司。
+- m2: 停车位需要提前一天预约。
+- m3: 周会纪要已经归档。
+- m4: 办公区空调设为 25 度。
+- m5: 用户偏好无糖乌龙茶，不吃花生
+- m6: 设计评审安排在周三下午。
+请回答：用户的饮食偏好是什么？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-024,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 缓存预热需要 75 秒，预热后命中率 92%
+- m3: 测试账号每 60 天改一次密码。
+- m4: 差旅报销请在月初提交。
+- m5: 办公室打印机在四楼东侧。
+- m6: 新员工培训在每月第一个周二。
+请回答：缓存预热需要多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-025,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 周会纪要已经归档。
+- m2: 备份保留 21 天，每周六做全量备份
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+请回答：备份保留多久？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-026,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 测试账号每 60 天改一次密码。
+- m2: 网关限流为每分钟 500 次请求
+- m3: 团队吉祥物是一只橘猫。
+- m4: 周五下午茶改成酸奶和水果。
+- m5: 会议室白板笔需要补充。
+- m6: 新员工培训在每月第一个周二。
+请回答：网关限流是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-027,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 文档站搜索上周升级过。
+- m2: 办公区空调设为 25 度。
+- m3: 停车位需要提前一天预约。
+- m4: 访客需要在前台领牌。
+- m5: 项目里程碑评审在季度末。
+- m6: 磁盘告警阈值是使用率 85%
+请回答：磁盘告警阈值是多少？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-028,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 加班餐补在次月发放。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: 办公室打印机在四楼东侧。
+- m6: 团队吉祥物是一只橘猫。
+请回答：索引重建在什么时候进行？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-029,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 停车位需要提前一天预约。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: 值班交接时间是每天 08:45
+请回答：值班交接时间是几点？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-030,retrieval,retrieval,"下面是 Hydrogen 保存的记忆条目：
+- m1: 办公室打印机在四楼东侧。
+- m2: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m3: 新员工培训在每月第一个周二。
+- m4: 加班餐补在次月发放。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 差旅报销请在月初提交。
+请回答：发布冻结什么时候开始？
+只输出 JSON：{""selected"":[""<id>""],""answer"":""<简短回答>""}，不要解释。",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-031,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 项目里程碑评审在季度末。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: 值班手机放在前台第二个抽屉。
+- m5: 设计评审安排在周三下午。
+- m6: The image condition defaults to 256 and simple sketches may use 128.
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-032,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 会议室白板笔需要补充。
+- m2: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 测试账号每 60 天改一次密码。
+- m6: 周五下午茶改成酸奶和水果。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selec",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-033,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: 访客需要在前台领牌。
+- m6: 文档站搜索上周升级过。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected"":[""<",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-034,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m4: 团队吉祥物是一只橘猫。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-035,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 设计评审安排在周三下午。
+- m4: 周会纪要已经归档。
+- m5: 团队午餐订在周四中午，菜单是寿司。
+- m6: After a service restart, wait 45 seconds before checking health.
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-036,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Logs are kept for 30 days and then archived to cold storage.
+Question: How long are logs kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short a",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-037,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 周会纪要已经归档。
+- m2: 值班手机放在前台第二个抽屉。
+- m3: Canary release starts with 5 percent traffic and observes for 10 minutes.
+- m4: 设计评审安排在周三下午。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: How much traffic does canary release start with?
+Output only JSON: {""sele",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-038,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: The alert silence window is 2 hours, after which notifications resume automatically.
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 会议室白板笔需要补充。
+- m5: 团队吉祥物是一只橘猫。
+- m6: 新员工培训在每月第一个周二。
+Question: How long is the alert silence window?
+Output only JSON:",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-039,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 访客需要在前台领牌。
+- m2: 文档站搜索上周升级过。
+- m3: 办公区空调设为 25 度。
+- m4: 项目里程碑评审在季度末。
+- m5: The model context length is 2048 and single outputs are capped at 180 tokens.
+- m6: 停车位需要提前一天预约。
+Question: What is the model context length?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-040,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The memory bank runs incremental compression every 10 minutes.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 团队吉祥物是一只橘猫。
+- m4: 办公室打印机在四楼东侧。
+- m5: 代码评审意见需在三个工作日内处理。
+- m6: 加班餐补在次月发放。
+Question: How often does the memory bank compress?
+Output only JSON: {""selected"":[""<id>""]",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-041,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 停车位需要提前一天预约。
+- m2: 办公区空调设为 25 度。
+- m3: 团队午餐订在周四中午，菜单是寿司。
+- m4: 周会纪要已经归档。
+- m5: 设计评审安排在周三下午。
+- m6: Database migration is on Sunday morning with writes paused for 15 minutes.
+Question: When is the database migration?
+Output only JSON: {""selected"":[""<id",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-042,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 测试账号每 60 天改一次密码。
+- m2: 差旅报销请在月初提交。
+- m3: 加班餐补在次月发放。
+- m4: 新员工培训在每月第一个周二。
+- m5: 办公室打印机在四楼东侧。
+- m6: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+Question: When is the deployment window?
+Output only JSON: {""selected"":[""<id>""],""ans",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-043,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 项目里程碑评审在季度末。
+- m3: The user prefers unsweetened oolong tea and avoids peanuts.
+- m4: 设计评审安排在周三下午。
+- m5: 周会纪要已经归档。
+- m6: 文档站搜索上周升级过。
+Question: What are the user food preferences?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<s",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-044,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: Cache warmup takes 75 seconds and reaches a 92 percent hit rate.
+- m2: 测试账号每 60 天改一次密码。
+- m3: 新员工培训在每月第一个周二。
+- m4: 团队吉祥物是一只橘猫。
+- m5: 周五下午茶改成酸奶和水果。
+- m6: 会议室白板笔需要补充。
+Question: How long does cache warmup take?
+Output only JSON: {""selected"":[""<id>""],""an",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-045,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 停车位需要提前一天预约。
+- m3: 项目里程碑评审在季度末。
+- m4: 访客需要在前台领牌。
+- m5: Backups are kept for 21 days with a full backup every Saturday.
+- m6: 文档站搜索上周升级过。
+Question: How long are backups kept?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-046,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 代码评审意见需在三个工作日内处理。
+- m4: 办公室打印机在四楼东侧。
+- m5: 加班餐补在次月发放。
+- m6: 团队吉祥物是一只橘猫。
+Question: What is the gateway rate limit?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short ans",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-047,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: 停车位需要提前一天预约。
+- m3: The disk alert threshold is 85 percent usage.
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: 周会纪要已经归档。
+- m6: 办公区空调设为 25 度。
+Question: What is the disk alert threshold?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-048,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公室打印机在四楼东侧。
+- m2: 加班餐补在次月发放。
+- m3: 新员工培训在每月第一个周二。
+- m4: 差旅报销请在月初提交。
+- m5: 测试账号每 60 天改一次密码。
+- m6: Index rebuild runs early Wednesday and takes about 35 minutes.
+Question: When does the index rebuild run?
+Output only JSON: {""selected"":[""<id>""],""answer",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-049,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 值班手机放在前台第二个抽屉。
+- m2: 周会纪要已经归档。
+- m3: 文档站搜索上周升级过。
+- m4: The on-call handoff is every day at 08:45.
+- m5: 设计评审安排在周三下午。
+- m6: 项目里程碑评审在季度末。
+Question: When is the on-call handoff?
+Output only JSON: {""selected"":[""<id>""],""answer"":""<short answer>""} with no e",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-050,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 周五下午茶改成酸奶和水果。
+- m3: 会议室白板笔需要补充。
+- m4: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m5: 测试账号每 60 天改一次密码。
+- m6: 新员工培训在每月第一个周二。
+Question: When does the release freeze start?
+Output only JSON: {""selected"":[""<id>""],",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-051,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 访客需要在前台领牌。
+- m3: The image condition defaults to 256 and simple sketches may use 128.
+- m4: 停车位需要提前一天预约。
+- m5: 文档站搜索上周升级过。
+- m6: 项目里程碑评审在季度末。
+Question: What is the default image condition?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-052,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 团队吉祥物是一只橘猫。
+- m2: 加班餐补在次月发放。
+- m3: 周五下午茶改成酸奶和水果。
+- m4: 代码评审意见需在三个工作日内处理。
+- m5: The retry budget is 7 attempts with a request timeout of 2200 milliseconds.
+- m6: 办公室打印机在四楼东侧。
+Question: What are the retry budget and timeout?
+Output only JSON: {""selecte",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-053,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 办公区空调设为 25 度。
+- m2: 设计评审安排在周三下午。
+- m3: 周会纪要已经归档。
+- m4: 团队午餐订在周四中午，菜单是寿司。
+- m5: The memory compression ratio is 0.4 and summaries keep IDs and key numbers.
+- m6: 停车位需要提前一天预约。
+Question: What is the memory compression ratio?
+Output only JSON: {""selected",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-054,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 加班餐补在次月发放。
+- m2: 差旅报销请在月初提交。
+- m3: 新员工培训在每月第一个周二。
+- m4: 测试账号每 60 天改一次密码。
+- m5: 办公室打印机在四楼东侧。
+- m6: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+Question: When is the weekly meeting?
+Output only JSON: {""selected"":[""<id>""],""a",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-055,retrieval,retrieval,"Here are memory entries stored by Hydrogen:
+- m1: 设计评审安排在周三下午。
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: 文档站搜索上周升级过。
+- m4: 周会纪要已经归档。
+- m5: 值班手机放在前台第二个抽屉。
+- m6: 项目里程碑评审在季度末。
+Question: How long to wait after a service restart?
+Output only JSON: {""selected"":[""<id>""],""",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-056,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-057,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-058,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-059,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-060,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-061,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-062,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-063,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-064,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-065,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-066,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-067,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-068,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-069,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-070,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-071,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-072,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-073,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-074,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-075,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-076,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-077,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-078,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-079,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-080,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-081,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 部署窗口改为每周四 21:30，持续 40 分钟
+- m2: 用户偏好无糖乌龙茶，不吃花生
+- m3: 缓存预热需要 75 秒，预热后命中率 92%
+- m4: 备份保留 21 天，每周六做全量备份
+- m5: 网关限流为每分钟 500 次请求",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-082,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 网关限流为每分钟 500 次请求
+- m2: 磁盘告警阈值是使用率 85%
+- m3: 索引重建在周三凌晨进行，耗时约 35 分钟
+- m4: 值班交接时间是每天 08:45
+- m5: 发布冻结从周四 18:00 开始，周二 09:00 结束",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-083,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 发布冻结从周四 18:00 开始，周二 09:00 结束
+- m2: 图像条件默认使用 256，简单草图可用 128
+- m3: 重试预算为 7 次，请求超时 2200 毫秒
+- m4: 记忆压缩比例为 0.4，摘要保留编号和关键数字
+- m5: 周会改到周五 10:30，地点是二楼小会议室",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-084,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 周会改到周五 10:30，地点是二楼小会议室
+- m2: 服务重启后等待 45 秒再检查健康状态
+- m3: 日志保留 30 天，之后自动归档到冷存储
+- m4: 灰度发布先放 5% 流量，观察 10 分钟
+- m5: 告警静默窗口为 2 小时，超时自动恢复通知",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-085,compression,compression,"请把以下记忆压缩为不超过 80 字的摘要，保留编号（如 m1）、关键数字和专有名词，不要编造：
+- m1: 告警静默窗口为 2 小时，超时自动恢复通知
+- m2: 模型上下文长度是 2048，单次最多输出 180 个 token
+- m3: 记忆库每 10 分钟做一次增量压缩
+- m4: 数据库迁移定在周日凌晨，写入暂停 15 分钟
+- m5: 部署窗口改为每周四 21:30，持续 40 分钟",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-086,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-087,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-088,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-089,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-090,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-091,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-092,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-093,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-094,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-095,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-096,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-097,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-098,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-099,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-100,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-101,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-102,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-103,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-104,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-105,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-106,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The deployment window moved to Thursday 21:30 and lasts 40 minutes.
+- m2: The user prefers unsweetened oolong tea and avoids peanuts.
+- m3: Cache warmup takes 7",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-107,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The gateway rate limit is 500 requests per minute.
+- m2: The disk alert threshold is 85 percent usage.
+- m3: Index rebuild runs early Wednesday and takes about ",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-108,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The release freeze starts Thursday 18:00 and ends Tuesday 09:00.
+- m2: The image condition defaults to 256 and simple sketches may use 128.
+- m3: The retry budg",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-109,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The weekly meeting moved to Friday 10:30 in the small second-floor room.
+- m2: After a service restart, wait 45 seconds before checking health.
+- m3: Logs are k",,,,,,,,,,,,1,no prediction
+teacher_qwen4_llm-server,teacher_qwen4,memory,he-mem-110,compression,compression,"Summarize the following memories in at most 60 words. Keep every ID (such as m1), key numbers, and proper nouns. Do not invent facts:
+- m1: The alert silence window is 2 hours, after which notifications resume automatically.
+- m2: The model context length is 2048 and single outputs are capped at 180",,,,,,,,,,,,1,no prediction

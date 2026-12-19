@@ -1,0 +1,556 @@
+{
+  "created_at": "2026-12-19 16:32:03 +0000",
+  "seed": 20261220,
+  "eval_k": 50,
+  "index": {
+    "root": "/ship-ai/Hydrogen/h5/m",
+    "chunks": 89783,
+    "tokens": 16709108,
+    "chars": 83116215,
+    "corpus_sources": {
+      "code_hydrogen": {
+        "type": "code",
+        "files": 3273,
+        "dup_skipped": 1152,
+        "bad_skipped": 0,
+        "chars": 62410280,
+        "chunks": 55204
+      },
+      "code_llamafactory": {
+        "type": "code",
+        "files": 294,
+        "dup_skipped": 1,
+        "bad_skipped": 0,
+        "chars": 2540449,
+        "chunks": 2708
+      },
+      "docs_hydrogen": {
+        "type": "doc",
+        "files": 505,
+        "dup_skipped": 398,
+        "bad_skipped": 0,
+        "chars": 5182831,
+        "chunks": 5769
+      },
+      "docs_llamafactory": {
+        "type": "doc",
+        "files": 100,
+        "dup_skipped": 0,
+        "bad_skipped": 1,
+        "chars": 1306416,
+        "chunks": 1404
+      },
+      "textbook_ocr": {
+        "type": "textbook",
+        "files": 107,
+        "chars": 9679864,
+        "chunks": 16946
+      },
+      "h3_qa": {
+        "type": "qa",
+        "rows": 7708,
+        "chars": 2123022,
+        "chunks": 7752,
+        "tasks": {
+          "identity": 2661,
+          "ir": 1773,
+          "code": 1604,
+          "memory": 957,
+          "long_context": 270,
+          "dialogue": 443
+        }
+      }
+    },
+    "bm25": {
+      "N_chunks": 89783,
+      "V_terms": 665620,
+      "P_postings": 8154043,
+      "total_tokens": 16709108,
+      "avgdl": 186.10547653787467,
+      "k1": 1.5,
+      "b": 0.75,
+      "idf_formula": "ln(1 + (N - df + 0.5) / (df + 0.5))",
+      "build_seconds": 8.5
+    },
+    "index_bytes": 91207527,
+    "index_files_bytes": {
+      "bm25_meta.json": 750,
+      "doc_ids.npy": 32616300,
+      "doc_len.npy": 359260,
+      "doc_meta.jsonl": 25377223,
+      "idf.npy": 2662608,
+      "term_freqs.npy": 16308214,
+      "term_offsets.npy": 5325096,
+      "vocab.json": 8558076
+    },
+    "symbols_total": 47451,
+    "symbols_ast": 9061,
+    "symbols_by_kind": {
+      "function": 37034,
+      "method": 5742,
+      "struct": 2934,
+      "class": 1439,
+      "enum": 300,
+      "union": 2
+    },
+    "symbols_by_lang": {
+      "cpp": 21623,
+      "python": 9061,
+      "c/c++": 8082,
+      "c": 3140,
+      "typescript": 2498,
+      "cuda": 1530,
+      "javascript": 773,
+      "go": 488,
+      "shell": 139,
+      "java": 117
+    },
+    "symbols_with_chunk": 47451
+  },
+  "api_load_seconds": 0.818,
+  "suites": {
+    "symbol_def": {
+      "bm25": {
+        "n_queries": 250,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.44,
+        "recall@5": 0.8,
+        "recall@10": 0.876,
+        "recall@20": 0.94,
+        "recall@50": 0.98,
+        "mrr": 0.6038,
+        "latency_ms": {
+          "mean": 0.2996,
+          "p50": 0.2849,
+          "p95": 0.4007,
+          "min": 0.1839,
+          "max": 1.1905
+        },
+        "miss_examples": [
+          {
+            "query": "hmx_flash_attn_ext",
+            "rel": [
+              14872
+            ],
+            "top1": 32845
+          },
+          {
+            "query": "version",
+            "rel": [
+              39892
+            ],
+            "top1": 5013
+          },
+          {
+            "query": "build_prompts",
+            "rel": [
+              55148
+            ],
+            "top1": 51113
+          },
+          {
+            "query": "wuffs_base__make_status",
+            "rel": [
+              48829
+            ],
+            "top1": 50615
+          },
+          {
+            "query": "ggml_sycl_flash_attn_ext_onednn",
+            "rel": [
+              22117
+            ],
+            "top1": 22121
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 250,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.864,
+        "recall@5": 0.996,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9189,
+        "latency_ms": {
+          "mean": 0.3025,
+          "p50": 0.291,
+          "p95": 0.3984,
+          "min": 0.1929,
+          "max": 0.4648
+        },
+        "miss_examples": []
+      },
+      "symbol": {
+        "n_queries": 250,
+        "mode": "symbol",
+        "k": 50,
+        "recall@1": 0.864,
+        "recall@5": 0.996,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9183,
+        "latency_ms": {
+          "mean": 0.101,
+          "p50": 0.0929,
+          "p95": 0.1817,
+          "min": 0.0371,
+          "max": 0.2566
+        },
+        "miss_examples": []
+      }
+    },
+    "docstring": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.79,
+        "recall@5": 0.98,
+        "recall@10": 0.99,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.874,
+        "latency_ms": {
+          "mean": 0.4625,
+          "p50": 0.4526,
+          "p95": 0.6332,
+          "min": 0.2357,
+          "max": 1.0057
+        },
+        "miss_examples": []
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.775,
+        "recall@5": 0.98,
+        "recall@10": 0.99,
+        "recall@20": 0.995,
+        "recall@50": 1.0,
+        "mrr": 0.8662,
+        "latency_ms": {
+          "mean": 0.4685,
+          "p50": 0.461,
+          "p95": 0.6278,
+          "min": 0.2386,
+          "max": 0.8883
+        },
+        "miss_examples": []
+      }
+    },
+    "textbook": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.9,
+        "recall@5": 0.92,
+        "recall@10": 0.925,
+        "recall@20": 0.945,
+        "recall@50": 0.955,
+        "mrr": 0.9115,
+        "latency_ms": {
+          "mean": 0.5504,
+          "p50": 0.5,
+          "p95": 0.9924,
+          "min": 0.1079,
+          "max": 1.536
+        },
+        "miss_examples": [
+          {
+            "query": "88 第3章 数据管理\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              69765
+            ],
+            "top1": 69773
+          },
+          {
+            "query": "23\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              65766
+            ],
+            "top1": 76074
+          },
+          {
+            "query": "77\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              66116
+            ],
+            "top1": 68218
+          },
+          {
+            "query": "2\n高中物理选择性必修第二册\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              76987
+            ],
+            "top1": 77103
+          },
+          {
+            "query": "73\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              65701
+            ],
+            "top1": 68444
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.9,
+        "recall@5": 0.92,
+        "recall@10": 0.925,
+        "recall@20": 0.945,
+        "recall@50": 0.955,
+        "mrr": 0.9115,
+        "latency_ms": {
+          "mean": 0.5544,
+          "p50": 0.5089,
+          "p95": 1.0006,
+          "min": 0.1081,
+          "max": 1.3165
+        },
+        "miss_examples": [
+          {
+            "query": "88 第3章 数据管理\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              69765
+            ],
+            "top1": 69773
+          },
+          {
+            "query": "23\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              65766
+            ],
+            "top1": 76074
+          },
+          {
+            "query": "77\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              66116
+            ],
+            "top1": 68218
+          },
+          {
+            "query": "2\n高中物理选择性必修第二册\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              76987
+            ],
+            "top1": 77103
+          },
+          {
+            "query": "73\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              65701
+            ],
+            "top1": 68444
+          }
+        ]
+      }
+    },
+    "h3_qa": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.93,
+        "recall@5": 0.985,
+        "recall@10": 0.99,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9565,
+        "latency_ms": {
+          "mean": 0.5271,
+          "p50": 0.4331,
+          "p95": 1.0044,
+          "min": 0.2378,
+          "max": 1.386
+        },
+        "miss_examples": []
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.93,
+        "recall@5": 0.985,
+        "recall@10": 0.99,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9565,
+        "latency_ms": {
+          "mean": 0.5341,
+          "p50": 0.4374,
+          "p95": 1.022,
+          "min": 0.2412,
+          "max": 1.4374
+        },
+        "miss_examples": []
+      }
+    }
+  },
+  "symbol_lookup": {
+    "n_queries": 200,
+    "top1_accuracy": 0.69,
+    "top5_accuracy": 0.825,
+    "unique_name_n": 119,
+    "unique_name_top1_accuracy": 1.0,
+    "unique_name_top5_accuracy": 1.0,
+    "note": "symbol_lookup(name) is file-agnostic; duplicate function names across files (e.g. static helpers) lower raw top1/top5. unique_name_* restricts to names that occur once.",
+    "latency_ms": {
+      "mean": 0.0021,
+      "p50": 0.0012,
+      "p95": 0.0082
+    },
+    "miss_examples": [
+      {
+        "name": "set_gguf_parameters",
+        "want": [
+          "Hydrogen/llama.cpp/conversion/lfm2.py",
+          428,
+          "set_gguf_parameters"
+        ],
+        "top": [
+          [
+            "Hydrogen/llama.cpp/conversion/afmoe.py",
+            20,
+            "set_gguf_parameters"
+          ],
+          [
+            "Hydrogen/llama.cpp/conversion/aion.py",
+            15,
+            "set_gguf_parameters"
+          ],
+          [
+            "Hydrogen/llama.cpp/conversion/apertus.py",
+            65,
+            "set_gguf_parameters"
+          ]
+        ]
+      },
+      {
+        "name": "add_opt",
+        "want": [
+          "Hydrogen/llama.cpp/common/arg.cpp",
+          2349,
+          "add_opt"
+        ],
+        "top": [
+          [
+            "Hydrogen/llama.cpp/common/arg.cpp",
+            1440,
+            "add_opt"
+          ],
+          [
+            "Hydrogen/llama.cpp/common/arg.cpp",
+            1447,
+            "add_opt"
+          ],
+          [
+            "Hydrogen/llama.cpp/common/arg.cpp",
+            1455,
+            "add_opt"
+          ]
+        ]
+      },
+      {
+        "name": "extract_code",
+        "want": [
+          "Hydrogen/h2-hotfixed3/verify/scripts/data_hf3_verify.py",
+          59,
+          "extract_code"
+        ],
+        "top": [
+          [
+            "Hydrogen/llama.cpp/examples/llama-eval/llama-eval.py",
+            1291,
+            "extract_code"
+          ],
+          [
+            "Hydrogen/h2/data/scripts/gen_teacher.py",
+            63,
+            "extract_code"
+          ],
+          [
+            "Hydrogen/h2/eval/scripts/eval_code.py",
+            62,
+            "extract_code"
+          ]
+        ]
+      },
+      {
+        "name": "initialize",
+        "want": [
+          "Hydrogen/llama.cpp/ui/apps/chat/src/lib/stores/version.svelte.ts",
+          20,
+          "initialize"
+        ],
+        "top": [
+          [
+            "Hydrogen/llama.cpp/tools/mtmd/mtmd-audio.cpp",
+            527,
+            "initialize"
+          ],
+          [
+            "Hydrogen/llama.cpp/tools/mtmd/mtmd-audio.cpp",
+            617,
+            "initialize"
+          ],
+          [
+            "Hydrogen/llama.cpp/tools/mtmd/mtmd-audio.cpp",
+            751,
+            "initialize"
+          ]
+        ]
+      },
+      {
+        "name": "add_opt",
+        "want": [
+          "Hydrogen/llama.cpp/common/arg.cpp",
+          1513,
+          "add_opt"
+        ],
+        "top": [
+          [
+            "Hydrogen/llama.cpp/common/arg.cpp",
+            1440,
+            "add_opt"
+          ],
+          [
+            "Hydrogen/llama.cpp/common/arg.cpp",
+            1447,
+            "add_opt"
+          ],
+          [
+            "Hydrogen/llama.cpp/common/arg.cpp",
+            1455,
+            "add_opt"
+          ]
+        ]
+      }
+    ]
+  },
+  "cold_cli": {
+    "runs": 5,
+    "mean_ms": 956.8734,
+    "min_ms": 924.109,
+    "max_ms": 970.8225,
+    "note": "includes python start + index load; warm search latency is in suites"
+  },
+  "notes": [
+    "Queries are derived from real corpus content; no query was removed from the index.",
+    "symbol_def: BM25 vs hybrid (AST symbol boost) vs symbol-only lookup, same relevant set.",
+    "docstring / textbook / h3_qa: BM25 and hybrid; textbook queries are verbatim sentences from the target chunk (self-retrieval sanity, not semantic QA).",
+    "h3_qa relevance includes all rows sharing the exact prompt (duplicate prompts exist in h3/data).",
+    "Recall@k = fraction of queries whose relevant chunk is in top-k; MRR@k uses first relevant rank."
+  ],
+  "elapsed_s": 6.6
+}

@@ -1,0 +1,5 @@
+variant,n,n_scored,n_unrun,n_compile_ok,compile_rate,n_with_tests,test_pass_rate,mean_tests_passed,tests_passed_total,tests_total,unit_test_acc_micro,n_no_code,status,note,exec_rename_pass_rate,exec_rename_rescued_n,exec_rename_compile_rescued_n,pass_all_rate,delta_test_pass_rate_vs_hypercube,delta_compile_rate_vs_hypercube,break_hypercube_test_drop,break_hypercube_drops,break_hypercube_compile_drop
+h5_o_v2_rag,716,0,716,0,,0,,,0,0,,0,UNRUN,,,0,0,,,,,,
+h5_o_v2_rag_off,716,0,716,0,,0,,,0,0,,0,UNRUN,,,0,0,,,,,,
+teacher_qwen4,716,0,716,0,,0,,,0,0,,0,UNRUN,,,0,0,,,,,,
+reference_solution,716,716,0,716,1.0,716,1.0,4.574,3275,3275,1.0,0,ok,,1.0,0,0,1.0,,,,,

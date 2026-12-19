@@ -1,0 +1,6 @@
+variant,code_set,n,compile_rate,test_pass_rate,unit_test_acc_micro,tests_passed_total,tests_total,exec_rename_pass_rate,exec_rename_rescued_n,pass_all_rate,pass_all_rate_exec_rename,n_pass_all,n_pass_all_exec_rename,n_with_tests
+reference_solution,code_funcdisjoint,150,1.0,1.0,1.0,610,610,1.0,0,1.0,1.0,150,150,150
+reference_solution,code_funcdisjoint_renamed,150,1.0,1.0,1.0,610,610,1.0,0,1.0,1.0,150,150,150
+reference_solution,code_paraphrase,16,1.0,1.0,1.0,55,55,1.0,0,1.0,1.0,16,16,16
+reference_solution,code_promptheldout,200,1.0,1.0,1.0,1000,1000,1.0,0,1.0,1.0,200,200,200
+reference_solution,code_promptheldout_renamed,200,1.0,1.0,1.0,1000,1000,1.0,0,1.0,1.0,200,200,200

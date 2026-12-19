@@ -1,0 +1,16 @@
+{
+  "ui_typed": {"mode": "chat", "prompt": "Hello H5", "max_new": 160, "context": true},
+  "ui_prefill": {"mode": "chat", "prompt": "最近压力好大，想找人聊聊", "max_new": 160, "context": true},
+  "cases": [
+    {"tag": "identity_rag", "mode": "chat", "prompt": "你是谁", "max_new": 96, "context": true, "timeout": 180},
+    {"tag": "identity_norag", "mode": "chat", "prompt": "你是谁", "max_new": 96, "context": false, "timeout": 180},
+    {"tag": "chat_greeting", "mode": "chat", "prompt": "你好呀，今天过得怎么样？", "max_new": 160, "context": true, "timeout": 240},
+    {"tag": "chat_emotion", "mode": "chat", "prompt": "最近压力好大，想找人聊聊", "max_new": 160, "context": true, "timeout": 240},
+    {"tag": "chat_advice", "mode": "chat", "prompt": "我想开始跑步，有什么建议吗", "max_new": 160, "context": true, "timeout": 240},
+    {"tag": "chat_capability", "mode": "chat", "prompt": "你能联网搜索吗", "max_new": 160, "context": true, "timeout": 240},
+    {"tag": "chat_smalltalk", "mode": "chat", "prompt": "给我讲个冷笑话吧", "max_new": 160, "context": true, "timeout": 240},
+    {"tag": "chat_advice_norag", "mode": "chat", "prompt": "我想开始跑步，有什么建议吗", "max_new": 160, "context": false, "timeout": 240},
+    {"tag": "chat_en", "mode": "chat", "prompt": "Hello H5, who are you?", "max_new": 160, "context": true, "timeout": 240},
+    {"tag": "ir_rag", "mode": "chat", "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嗨，在吗\nIR:\n", "max_new": 256, "context": true, "timeout": 300}
+  ]
+}

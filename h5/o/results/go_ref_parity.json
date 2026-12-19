@@ -1,0 +1,62 @@
+{
+ "schema": "hydrogen_h5o_go_ref_parity_v1",
+ "model": "/ship-ai/Hydrogen/h5/o/h5_o.h2m",
+ "h2cli": "/ship-ai/Hydrogen/h3/infer/bin/h2cli-linux-amd64",
+ "prompts": [
+  {
+   "prompt": "你是谁呀",
+   "go_text": "呀呀呀呀啥呢？想想想想想想想想想想 small",
+   "ref_text": "呀呀呀呀啥呢？想想想想想想想想想想 small",
+   "text_match": true,
+   "go_n_generated": 19,
+   "ref_new_tokens": 19,
+   "go_finish": "eos",
+   "go_ms": 14.267,
+   "ref_ms": 265.2
+  },
+  {
+   "prompt": "今天好累，不想动",
+   "go_text": "，我懂那种心事重重的感觉，要不先深呼吸一下，喝点温水，让自己点个安静的小事，比如听首歌？",
+   "ref_text": "，我懂那种心事重重的感觉，要不先深呼吸一下，喝点温水，让自己点个安静的小事，比如听首歌？",
+   "text_match": true,
+   "go_n_generated": 48,
+   "ref_new_tokens": 48,
+   "go_finish": "max_new",
+   "go_ms": 32.265,
+   "ref_ms": 584.6
+  },
+  {
+   "prompt": "推荐一部好看的电影吧",
+   "go_text": "最近大家都在说《疯狂元素城》，你可以看看，挺有趣的。",
+   "ref_text": "最近大家都在说《疯狂元素城》，你可以看看，挺有趣的。",
+   "text_match": true,
+   "go_n_generated": 29,
+   "ref_new_tokens": 29,
+   "go_finish": "eos",
+   "go_ms": 25.301,
+   "ref_ms": 545.1
+  },
+  {
+   "prompt": "谢谢你",
+   "go_text": "不客气呀，有啥想聊的随时找我～",
+   "ref_text": "不客气呀，有啥想聊的随时找我～",
+   "text_match": true,
+   "go_n_generated": 15,
+   "ref_new_tokens": 15,
+   "go_finish": "eos",
+   "go_ms": 13.485,
+   "ref_ms": 347.5
+  },
+  {
+   "prompt": "请介绍一下你自己",
+   "go_text": "呀呀呀呀，有啥想聊的？",
+   "ref_text": "呀呀呀呀，有啥想聊的？",
+   "text_match": true,
+   "go_n_generated": 10,
+   "ref_new_tokens": 10,
+   "go_finish": "eos",
+   "go_ms": 10.153,
+   "ref_ms": 124.1
+  }
+ ]
+}

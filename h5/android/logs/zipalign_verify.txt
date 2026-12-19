@@ -1,0 +1,17 @@
+Verifying alignment of /home/ship-2057/dsh-space/tai/H5/android/build/apk/aligned.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1012 res/mipmap-mdpi-v4/ic_launcher.png (OK)
+    4012 res/mipmap-hdpi-v4/ic_launcher.png (OK)
+    8448 res/mipmap-xhdpi-v4/ic_launcher.png (OK)
+   14460 res/mipmap-xxhdpi-v4/ic_launcher.png (OK)
+   23168 res/mipmap-xxxhdpi-v4/ic_launcher.png (OK)
+   34704 resources.arsc (OK)
+   36132 assets/memory/h5m_baseline_h3_rag.h2mi (OK - compressed)
+ 1331272 assets/models/h5_o.h2m (OK)
+21130524 lib/ (OK - directory)
+21130593 lib/x86_64/ (OK - directory)
+21131264 lib/x86_64/libh2cli.so (OK)
+24626976 lib/arm64-v8a/ (OK - directory)
+24629248 lib/arm64-v8a/libh2cli.so (OK)
+28103046 classes.dex (OK - compressed)
+Verification succesful

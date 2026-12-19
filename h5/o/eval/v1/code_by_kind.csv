@@ -1,0 +1,2 @@
+variant,kind,n,compile_rate,test_pass_rate,n_with_tests
+reference_solution,function,716,1.0,1.0,716

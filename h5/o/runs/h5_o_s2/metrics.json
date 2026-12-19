@@ -1,0 +1,103 @@
+{
+  "tag": "h5_o_s2",
+  "variant": "baseline",
+  "seed": 20261227,
+  "config_file": "/ship-ai/Hydrogen/h5/o/train/config_h5_o_s2.json",
+  "init_from": "",
+  "task_target_frac": {
+    "identity": 0.17,
+    "dialogue": 0.3,
+    "chat": 0.18,
+    "ir": 0.35
+  },
+  "task_include": [
+    "identity",
+    "dialogue",
+    "chat",
+    "ir"
+  ],
+  "epoch_size": 12000,
+  "identity_short_only": true,
+  "params": 4937920,
+  "backbone_params": 4937920,
+  "refiner_params": 0,
+  "steps_run": 1600,
+  "steps_requested": 1600,
+  "batch_size": 16,
+  "lr": 0.001,
+  "min_lr": 0.0001,
+  "warmup": 120,
+  "weight_decay": 0.1,
+  "dropout": 0.0,
+  "identity_oversample": 1.0,
+  "refusal_oversample": 1.0,
+  "task_oversample": {},
+  "retrieval_k": 3,
+  "retrieval_chars": 600,
+  "use_refiner": false,
+  "refiner_steps": 0,
+  "refiner_nodes": 8,
+  "routing": "content",
+  "refiner_top_k": 0,
+  "noise": 0.0,
+  "train_examples": 12000,
+  "val_examples": 422,
+  "skipped_long_train": 0,
+  "skipped_long_val": 0,
+  "tokens_seen": 8772175,
+  "supervised_tokens": 1635047,
+  "elapsed_s": 33.27,
+  "tokens_per_s": 263684.0,
+  "best_val_loss": 2.7087801701141583,
+  "best_step": 1600,
+  "final_val_loss": 2.7087801701141583,
+  "early_stopped": false,
+  "history": [
+    {
+      "step": 200,
+      "val_loss": 3.867825572731412,
+      "elapsed_s": 5.32
+    },
+    {
+      "step": 400,
+      "val_loss": 3.2412194244553696,
+      "elapsed_s": 9.25
+    },
+    {
+      "step": 600,
+      "val_loss": 2.9295169162457935,
+      "elapsed_s": 13.25
+    },
+    {
+      "step": 800,
+      "val_loss": 2.776075842984887,
+      "elapsed_s": 17.26
+    },
+    {
+      "step": 1000,
+      "val_loss": 2.733474035484258,
+      "elapsed_s": 21.31
+    },
+    {
+      "step": 1200,
+      "val_loss": 2.711280041281087,
+      "elapsed_s": 25.3
+    },
+    {
+      "step": 1400,
+      "val_loss": 2.6895211016173617,
+      "elapsed_s": 29.25
+    },
+    {
+      "step": 1600,
+      "val_loss": 2.7087801701141583,
+      "elapsed_s": 33.25
+    }
+  ],
+  "device": "cuda",
+  "gpu": "AMD Radeon AI PRO R9700",
+  "dtype": "bf16",
+  "best_checkpoint": "/ship-ai/Hydrogen/h5/o/runs/h5_o_s2/best.pt",
+  "data_dir": "/ship-ai/Hydrogen/h5/o/data",
+  "tokenizer": "/ship-ai/Hydrogen/h5/o/train/tokenizer_hotfix3.json"
+}

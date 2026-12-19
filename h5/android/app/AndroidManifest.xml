@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.hydrogen.h5"
+    android:versionCode="1"
+    android:versionName="0.3-preview-h5o">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+
+    <!-- ZERO permissions: no uses-permission elements at all, in particular NO android.permission.INTERNET.
+         Hydrogen H5 Chat (Preview): offline, on-device chat shell over the bundled Go PIE runtime libh2cli.so
+         (the H3/H2 end-side runtime, unmodified; executes only the NEW H5-O language model h5_o.h2m).
+         Retrieval uses the H3 RAG/BM25 index as "H5-M baseline" (not the new H5-M implementation).
+         H5-R router and H5-S state core are host-only in this release and are NOT in this APK.
+         H3-Lite / H4 weights are NOT bundled or loaded. CPU only. No network APIs are used. -->
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:allowBackup="false"
+        android:supportsRtl="true"
+        android:extractNativeLibs="true"
+        android:debuggable="true"
+        android:hardwareAccelerated="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

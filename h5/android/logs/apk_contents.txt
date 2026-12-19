@@ -1,0 +1,20 @@
+Archive:  /home/ship-2057/dsh-space/tai/H5/apk/hydrogen-h5-chat-preview.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     2380  1980-01-01 08:00   AndroidManifest.xml
+     2935  1980-01-01 08:00   res/mipmap-mdpi-v4/ic_launcher.png
+     4369  1980-01-01 08:00   res/mipmap-hdpi-v4/ic_launcher.png
+     5945  1980-01-01 08:00   res/mipmap-xhdpi-v4/ic_launcher.png
+     8639  1980-01-01 08:00   res/mipmap-xxhdpi-v4/ic_launcher.png
+    11487  1980-01-01 08:00   res/mipmap-xxxhdpi-v4/ic_launcher.png
+     1360  1980-01-01 08:00   resources.arsc
+  7814388  1980-01-01 08:00   assets/memory/h5m_baseline_h3_rag.h2mi
+ 19799190  1980-01-01 08:00   assets/models/h5_o.h2m
+  3495640  2026-12-20 00:36   lib/x86_64/libh2cli.so
+  3473729  2026-12-20 00:36   lib/arm64-v8a/libh2cli.so
+    26212  2026-12-20 00:36   classes.dex
+     1343  2026-12-20 00:36   META-INF/H5DEBUGK.SF
+     1293  2026-12-20 00:36   META-INF/H5DEBUGK.RSA
+     1216  2026-12-20 00:36   META-INF/MANIFEST.MF
+---------                     -------
+ 34650126                     15 files

@@ -1,0 +1,2668 @@
+{
+ "config": {
+  "h5_ckpt": "/ship-ai/Hydrogen/h5/results/h5_s_seed20261219.pt",
+  "h5_params": 81936,
+  "n": 4096,
+  "data_seed": 20261220,
+  "splits": [
+   "seen",
+   "test_templates",
+   "test_paraphrase",
+   "test_novel_phrasing"
+  ],
+  "program_ckpts": [
+   "results/h5_r_seed20261219.pt",
+   "results/h5_r_seed20261220.pt",
+   "results/h5_r_seed20261221.pt"
+  ],
+  "direct_ckpts": [
+   "results/dev3_direct_seed20261219.pt"
+  ]
+ },
+ "h5_params": 81936,
+ "runs": {
+  "program": [
+   {
+    "ckpt": "results/h5_r_seed20261219.pt",
+    "seed": 20261219,
+    "params": 718355,
+    "steps": 6000,
+    "config": {
+     "mode": "program",
+     "d": 128,
+     "src_vocab": 108,
+     "enc_layers": 2,
+     "dec_layers": 2,
+     "nhead": 4,
+     "ffn": 256
+    },
+    "splits": {
+     "seen": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "t001": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t002": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t003": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t004": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t005": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t006": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t007": {
+        "exact_acc": 1.0,
+        "n": 42
+       },
+       "t008": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t009": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t010": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t011": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t012": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t013": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t014": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t015": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t016": {
+        "exact_acc": 1.0,
+        "n": 39
+       },
+       "t017": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t018": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t019": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t020": {
+        "exact_acc": 1.0,
+        "n": 28
+       },
+       "t021": {
+        "exact_acc": 1.0,
+        "n": 44
+       },
+       "t022": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t023": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t024": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t025": {
+        "exact_acc": 1.0,
+        "n": 43
+       },
+       "t026": {
+        "exact_acc": 1.0,
+        "n": 28
+       },
+       "t027": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t028": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t029": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t030": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t031": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t032": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t033": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t034": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t035": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t036": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t037": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t038": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t039": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t040": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t041": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t042": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t043": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t044": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t045": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t046": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t047": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t048": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t049": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t050": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t051": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t052": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t053": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t054": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t055": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t056": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t057": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t058": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t059": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t060": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t061": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t062": {
+        "exact_acc": 1.0,
+        "n": 43
+       },
+       "t063": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t064": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t065": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t066": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t067": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t068": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t069": {
+        "exact_acc": 1.0,
+        "n": 41
+       },
+       "t070": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t071": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t072": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t073": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t074": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t075": {
+        "exact_acc": 1.0,
+        "n": 39
+       },
+       "t076": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t077": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t078": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t079": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t080": {
+        "exact_acc": 1.0,
+        "n": 17
+       },
+       "t081": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t082": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t083": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t084": {
+        "exact_acc": 1.0,
+        "n": 20
+       },
+       "t085": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t086": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t087": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t088": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t089": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t090": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t091": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t092": {
+        "exact_acc": 1.0,
+        "n": 44
+       },
+       "t093": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t094": {
+        "exact_acc": 1.0,
+        "n": 20
+       },
+       "t095": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t096": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t097": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t098": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t099": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t100": {
+        "exact_acc": 1.0,
+        "n": 40
+       },
+       "t101": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t102": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t103": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t104": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t105": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t106": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t107": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t108": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t109": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t110": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t111": {
+        "exact_acc": 1.0,
+        "n": 23
+       },
+       "t112": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t113": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t114": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t115": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t116": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t117": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t118": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t119": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t120": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t121": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t122": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t123": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t124": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t125": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t126": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t127": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t128": {
+        "exact_acc": 1.0,
+        "n": 32
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.994384765625,
+      "e2e_h5s_reg_acc": 0.99859619140625,
+      "h5s_exec_agree_with_sim": 0.994384765625,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.994384765625,
+        "reg_acc": 0.99859619140625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.00146484375,
+        "reg_acc": 0.28521728515625
+       },
+       "route_random": {
+        "exact_final_acc": 0.00048828125,
+        "reg_acc": 0.157470703125
+       }
+      }
+     },
+     "test_templates": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "h01": {
+        "exact_acc": 1.0,
+        "n": 332
+       },
+       "h02": {
+        "exact_acc": 1.0,
+        "n": 352
+       },
+       "h03": {
+        "exact_acc": 1.0,
+        "n": 325
+       },
+       "h04": {
+        "exact_acc": 1.0,
+        "n": 356
+       },
+       "h05": {
+        "exact_acc": 1.0,
+        "n": 391
+       },
+       "h06": {
+        "exact_acc": 1.0,
+        "n": 308
+       },
+       "h07": {
+        "exact_acc": 1.0,
+        "n": 347
+       },
+       "h08": {
+        "exact_acc": 1.0,
+        "n": 354
+       },
+       "h09": {
+        "exact_acc": 1.0,
+        "n": 353
+       },
+       "h10": {
+        "exact_acc": 1.0,
+        "n": 318
+       },
+       "h11": {
+        "exact_acc": 1.0,
+        "n": 330
+       },
+       "h12": {
+        "exact_acc": 1.0,
+        "n": 330
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.99365234375,
+      "e2e_h5s_reg_acc": 0.9984130859375,
+      "h5s_exec_agree_with_sim": 0.99365234375,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.99365234375,
+        "reg_acc": 0.9984130859375
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.000732421875,
+        "reg_acc": 0.2869873046875
+       },
+       "route_random": {
+        "exact_final_acc": 0.0,
+        "reg_acc": 0.15228271484375
+       }
+      }
+     },
+     "test_paraphrase": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "p01": {
+        "exact_acc": 1.0,
+        "n": 539
+       },
+       "p02": {
+        "exact_acc": 1.0,
+        "n": 512
+       },
+       "p03": {
+        "exact_acc": 1.0,
+        "n": 490
+       },
+       "p04": {
+        "exact_acc": 1.0,
+        "n": 511
+       },
+       "p05": {
+        "exact_acc": 1.0,
+        "n": 515
+       },
+       "p06": {
+        "exact_acc": 1.0,
+        "n": 491
+       },
+       "p07": {
+        "exact_acc": 1.0,
+        "n": 518
+       },
+       "p08": {
+        "exact_acc": 1.0,
+        "n": 520
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.994384765625,
+      "e2e_h5s_reg_acc": 0.99859619140625,
+      "h5s_exec_agree_with_sim": 0.994384765625,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.994384765625,
+        "reg_acc": 0.99859619140625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.00146484375,
+        "reg_acc": 0.28521728515625
+       },
+       "route_random": {
+        "exact_final_acc": 0.00048828125,
+        "reg_acc": 0.157470703125
+       }
+      }
+     },
+     "test_novel_phrasing": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "n01": {
+        "exact_acc": 0.9961013645224172,
+        "n": 513
+       },
+       "n02": {
+        "exact_acc": 0.9979716024340771,
+        "n": 493
+       },
+       "n03": {
+        "exact_acc": 0.9960159362549801,
+        "n": 502
+       },
+       "n04": {
+        "exact_acc": 0.9961612284069098,
+        "n": 521
+       },
+       "n05": {
+        "exact_acc": 0.9842209072978304,
+        "n": 507
+       },
+       "n06": {
+        "exact_acc": 1.0,
+        "n": 517
+       },
+       "n07": {
+        "exact_acc": 1.0,
+        "n": 502
+       },
+       "n08": {
+        "exact_acc": 1.0,
+        "n": 541
+       }
+      },
+      "program_exact_acc": 0.996337890625,
+      "program_exact_std_err": 0.0009439348941668868,
+      "program_tok_acc": 0.99969482421875,
+      "op_acc": 0.99957275390625,
+      "target_acc": 1.0,
+      "arg_acc": 0.99951171875,
+      "instruction_exact_acc": 0.99908447265625,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 0.996826171875,
+      "route_sim_reg_acc": 0.99920654296875,
+      "e2e_h5s_exact_acc": 0.99169921875,
+      "e2e_h5s_reg_acc": 0.9979248046875,
+      "h5s_exec_agree_with_sim": 0.994873046875,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.99462890625,
+        "reg_acc": 0.9986572265625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.000732421875,
+        "reg_acc": 0.29083251953125
+       },
+       "route_random": {
+        "exact_final_acc": 0.0,
+        "reg_acc": 0.15570068359375
+       }
+      }
+     }
+    },
+    "eval_elapsed_s": 4.126062393188477
+   },
+   {
+    "ckpt": "results/h5_r_seed20261220.pt",
+    "seed": 20261220,
+    "params": 718355,
+    "steps": 6000,
+    "config": {
+     "mode": "program",
+     "d": 128,
+     "src_vocab": 108,
+     "enc_layers": 2,
+     "dec_layers": 2,
+     "nhead": 4,
+     "ffn": 256
+    },
+    "splits": {
+     "seen": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "t001": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t002": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t003": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t004": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t005": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t006": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t007": {
+        "exact_acc": 1.0,
+        "n": 42
+       },
+       "t008": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t009": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t010": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t011": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t012": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t013": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t014": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t015": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t016": {
+        "exact_acc": 1.0,
+        "n": 39
+       },
+       "t017": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t018": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t019": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t020": {
+        "exact_acc": 1.0,
+        "n": 28
+       },
+       "t021": {
+        "exact_acc": 1.0,
+        "n": 44
+       },
+       "t022": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t023": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t024": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t025": {
+        "exact_acc": 1.0,
+        "n": 43
+       },
+       "t026": {
+        "exact_acc": 1.0,
+        "n": 28
+       },
+       "t027": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t028": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t029": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t030": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t031": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t032": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t033": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t034": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t035": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t036": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t037": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t038": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t039": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t040": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t041": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t042": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t043": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t044": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t045": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t046": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t047": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t048": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t049": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t050": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t051": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t052": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t053": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t054": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t055": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t056": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t057": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t058": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t059": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t060": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t061": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t062": {
+        "exact_acc": 1.0,
+        "n": 43
+       },
+       "t063": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t064": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t065": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t066": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t067": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t068": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t069": {
+        "exact_acc": 1.0,
+        "n": 41
+       },
+       "t070": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t071": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t072": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t073": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t074": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t075": {
+        "exact_acc": 1.0,
+        "n": 39
+       },
+       "t076": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t077": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t078": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t079": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t080": {
+        "exact_acc": 1.0,
+        "n": 17
+       },
+       "t081": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t082": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t083": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t084": {
+        "exact_acc": 1.0,
+        "n": 20
+       },
+       "t085": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t086": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t087": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t088": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t089": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t090": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t091": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t092": {
+        "exact_acc": 1.0,
+        "n": 44
+       },
+       "t093": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t094": {
+        "exact_acc": 1.0,
+        "n": 20
+       },
+       "t095": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t096": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t097": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t098": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t099": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t100": {
+        "exact_acc": 1.0,
+        "n": 40
+       },
+       "t101": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t102": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t103": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t104": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t105": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t106": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t107": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t108": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t109": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t110": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t111": {
+        "exact_acc": 1.0,
+        "n": 23
+       },
+       "t112": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t113": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t114": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t115": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t116": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t117": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t118": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t119": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t120": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t121": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t122": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t123": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t124": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t125": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t126": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t127": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t128": {
+        "exact_acc": 1.0,
+        "n": 32
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.994384765625,
+      "e2e_h5s_reg_acc": 0.99859619140625,
+      "h5s_exec_agree_with_sim": 0.994384765625,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.994384765625,
+        "reg_acc": 0.99859619140625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.00146484375,
+        "reg_acc": 0.28521728515625
+       },
+       "route_random": {
+        "exact_final_acc": 0.00048828125,
+        "reg_acc": 0.157470703125
+       }
+      }
+     },
+     "test_templates": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "h01": {
+        "exact_acc": 1.0,
+        "n": 332
+       },
+       "h02": {
+        "exact_acc": 1.0,
+        "n": 352
+       },
+       "h03": {
+        "exact_acc": 1.0,
+        "n": 325
+       },
+       "h04": {
+        "exact_acc": 1.0,
+        "n": 356
+       },
+       "h05": {
+        "exact_acc": 1.0,
+        "n": 391
+       },
+       "h06": {
+        "exact_acc": 1.0,
+        "n": 308
+       },
+       "h07": {
+        "exact_acc": 1.0,
+        "n": 347
+       },
+       "h08": {
+        "exact_acc": 1.0,
+        "n": 354
+       },
+       "h09": {
+        "exact_acc": 1.0,
+        "n": 353
+       },
+       "h10": {
+        "exact_acc": 1.0,
+        "n": 318
+       },
+       "h11": {
+        "exact_acc": 1.0,
+        "n": 330
+       },
+       "h12": {
+        "exact_acc": 1.0,
+        "n": 330
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.99365234375,
+      "e2e_h5s_reg_acc": 0.9984130859375,
+      "h5s_exec_agree_with_sim": 0.99365234375,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.99365234375,
+        "reg_acc": 0.9984130859375
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.000732421875,
+        "reg_acc": 0.2869873046875
+       },
+       "route_random": {
+        "exact_final_acc": 0.0,
+        "reg_acc": 0.15228271484375
+       }
+      }
+     },
+     "test_paraphrase": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "p01": {
+        "exact_acc": 1.0,
+        "n": 539
+       },
+       "p02": {
+        "exact_acc": 1.0,
+        "n": 512
+       },
+       "p03": {
+        "exact_acc": 1.0,
+        "n": 490
+       },
+       "p04": {
+        "exact_acc": 1.0,
+        "n": 511
+       },
+       "p05": {
+        "exact_acc": 1.0,
+        "n": 515
+       },
+       "p06": {
+        "exact_acc": 1.0,
+        "n": 491
+       },
+       "p07": {
+        "exact_acc": 1.0,
+        "n": 518
+       },
+       "p08": {
+        "exact_acc": 1.0,
+        "n": 520
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.994384765625,
+      "e2e_h5s_reg_acc": 0.99859619140625,
+      "h5s_exec_agree_with_sim": 0.994384765625,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.994384765625,
+        "reg_acc": 0.99859619140625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.00146484375,
+        "reg_acc": 0.28521728515625
+       },
+       "route_random": {
+        "exact_final_acc": 0.00048828125,
+        "reg_acc": 0.157470703125
+       }
+      }
+     },
+     "test_novel_phrasing": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "n01": {
+        "exact_acc": 1.0,
+        "n": 513
+       },
+       "n02": {
+        "exact_acc": 0.4077079107505071,
+        "n": 493
+       },
+       "n03": {
+        "exact_acc": 1.0,
+        "n": 502
+       },
+       "n04": {
+        "exact_acc": 0.5489443378119002,
+        "n": 521
+       },
+       "n05": {
+        "exact_acc": 0.8698224852071006,
+        "n": 507
+       },
+       "n06": {
+        "exact_acc": 0.7794970986460348,
+        "n": 517
+       },
+       "n07": {
+        "exact_acc": 1.0,
+        "n": 502
+       },
+       "n08": {
+        "exact_acc": 0.7652495378927912,
+        "n": 541
+       }
+      },
+      "program_exact_acc": 0.79638671875,
+      "program_exact_std_err": 0.006292715668678284,
+      "program_tok_acc": 0.9742228388786316,
+      "op_acc": 0.97528076171875,
+      "target_acc": 0.99755859375,
+      "arg_acc": 0.9498291015625,
+      "instruction_exact_acc": 0.9296875,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 0.81640625,
+      "route_sim_reg_acc": 0.9427490234375,
+      "e2e_h5s_exact_acc": 0.812255859375,
+      "e2e_h5s_reg_acc": 0.9415283203125,
+      "h5s_exec_agree_with_sim": 0.994873046875,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.99462890625,
+        "reg_acc": 0.9986572265625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.000732421875,
+        "reg_acc": 0.29083251953125
+       },
+       "route_random": {
+        "exact_final_acc": 0.0,
+        "reg_acc": 0.15570068359375
+       }
+      }
+     }
+    },
+    "eval_elapsed_s": 3.832831382751465
+   },
+   {
+    "ckpt": "results/h5_r_seed20261221.pt",
+    "seed": 20261221,
+    "params": 718355,
+    "steps": 6000,
+    "config": {
+     "mode": "program",
+     "d": 128,
+     "src_vocab": 108,
+     "enc_layers": 2,
+     "dec_layers": 2,
+     "nhead": 4,
+     "ffn": 256
+    },
+    "splits": {
+     "seen": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "t001": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t002": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t003": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t004": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t005": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t006": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t007": {
+        "exact_acc": 1.0,
+        "n": 42
+       },
+       "t008": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t009": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t010": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t011": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t012": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t013": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t014": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t015": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t016": {
+        "exact_acc": 1.0,
+        "n": 39
+       },
+       "t017": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t018": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t019": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t020": {
+        "exact_acc": 1.0,
+        "n": 28
+       },
+       "t021": {
+        "exact_acc": 1.0,
+        "n": 44
+       },
+       "t022": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t023": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t024": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t025": {
+        "exact_acc": 1.0,
+        "n": 43
+       },
+       "t026": {
+        "exact_acc": 1.0,
+        "n": 28
+       },
+       "t027": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t028": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t029": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t030": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t031": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t032": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t033": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t034": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t035": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t036": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t037": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t038": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t039": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t040": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t041": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t042": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t043": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t044": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t045": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t046": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t047": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t048": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t049": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t050": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t051": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t052": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t053": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t054": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t055": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t056": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t057": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t058": {
+        "exact_acc": 0.967741935483871,
+        "n": 31
+       },
+       "t059": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t060": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t061": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t062": {
+        "exact_acc": 1.0,
+        "n": 43
+       },
+       "t063": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t064": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t065": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t066": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t067": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t068": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t069": {
+        "exact_acc": 1.0,
+        "n": 41
+       },
+       "t070": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t071": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t072": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t073": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t074": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t075": {
+        "exact_acc": 1.0,
+        "n": 39
+       },
+       "t076": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t077": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t078": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t079": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t080": {
+        "exact_acc": 1.0,
+        "n": 17
+       },
+       "t081": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t082": {
+        "exact_acc": 1.0,
+        "n": 26
+       },
+       "t083": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t084": {
+        "exact_acc": 1.0,
+        "n": 20
+       },
+       "t085": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t086": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t087": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t088": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t089": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t090": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t091": {
+        "exact_acc": 1.0,
+        "n": 37
+       },
+       "t092": {
+        "exact_acc": 1.0,
+        "n": 44
+       },
+       "t093": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t094": {
+        "exact_acc": 1.0,
+        "n": 20
+       },
+       "t095": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t096": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t097": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t098": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t099": {
+        "exact_acc": 1.0,
+        "n": 32
+       },
+       "t100": {
+        "exact_acc": 1.0,
+        "n": 40
+       },
+       "t101": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t102": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t103": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t104": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t105": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t106": {
+        "exact_acc": 1.0,
+        "n": 24
+       },
+       "t107": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t108": {
+        "exact_acc": 1.0,
+        "n": 38
+       },
+       "t109": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t110": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t111": {
+        "exact_acc": 1.0,
+        "n": 23
+       },
+       "t112": {
+        "exact_acc": 1.0,
+        "n": 35
+       },
+       "t113": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t114": {
+        "exact_acc": 1.0,
+        "n": 36
+       },
+       "t115": {
+        "exact_acc": 1.0,
+        "n": 30
+       },
+       "t116": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t117": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t118": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t119": {
+        "exact_acc": 1.0,
+        "n": 29
+       },
+       "t120": {
+        "exact_acc": 1.0,
+        "n": 25
+       },
+       "t121": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t122": {
+        "exact_acc": 0.9736842105263158,
+        "n": 38
+       },
+       "t123": {
+        "exact_acc": 1.0,
+        "n": 34
+       },
+       "t124": {
+        "exact_acc": 1.0,
+        "n": 31
+       },
+       "t125": {
+        "exact_acc": 1.0,
+        "n": 33
+       },
+       "t126": {
+        "exact_acc": 1.0,
+        "n": 27
+       },
+       "t127": {
+        "exact_acc": 1.0,
+        "n": 45
+       },
+       "t128": {
+        "exact_acc": 1.0,
+        "n": 32
+       }
+      },
+      "program_exact_acc": 0.99951171875,
+      "program_exact_std_err": 0.0003452248056419194,
+      "program_tok_acc": 0.99993896484375,
+      "op_acc": 0.99993896484375,
+      "target_acc": 1.0,
+      "arg_acc": 0.9998779296875,
+      "instruction_exact_acc": 0.9998779296875,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 0.99951171875,
+      "route_sim_reg_acc": 0.9998779296875,
+      "e2e_h5s_exact_acc": 0.993896484375,
+      "e2e_h5s_reg_acc": 0.99847412109375,
+      "h5s_exec_agree_with_sim": 0.994384765625,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.994384765625,
+        "reg_acc": 0.99859619140625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.00146484375,
+        "reg_acc": 0.28521728515625
+       },
+       "route_random": {
+        "exact_final_acc": 0.00048828125,
+        "reg_acc": 0.157470703125
+       }
+      }
+     },
+     "test_templates": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "h01": {
+        "exact_acc": 1.0,
+        "n": 332
+       },
+       "h02": {
+        "exact_acc": 1.0,
+        "n": 352
+       },
+       "h03": {
+        "exact_acc": 1.0,
+        "n": 325
+       },
+       "h04": {
+        "exact_acc": 1.0,
+        "n": 356
+       },
+       "h05": {
+        "exact_acc": 1.0,
+        "n": 391
+       },
+       "h06": {
+        "exact_acc": 1.0,
+        "n": 308
+       },
+       "h07": {
+        "exact_acc": 1.0,
+        "n": 347
+       },
+       "h08": {
+        "exact_acc": 1.0,
+        "n": 354
+       },
+       "h09": {
+        "exact_acc": 1.0,
+        "n": 353
+       },
+       "h10": {
+        "exact_acc": 1.0,
+        "n": 318
+       },
+       "h11": {
+        "exact_acc": 1.0,
+        "n": 330
+       },
+       "h12": {
+        "exact_acc": 1.0,
+        "n": 330
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.99365234375,
+      "e2e_h5s_reg_acc": 0.9984130859375,
+      "h5s_exec_agree_with_sim": 0.99365234375,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.99365234375,
+        "reg_acc": 0.9984130859375
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.000732421875,
+        "reg_acc": 0.2869873046875
+       },
+       "route_random": {
+        "exact_final_acc": 0.0,
+        "reg_acc": 0.15228271484375
+       }
+      }
+     },
+     "test_paraphrase": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "p01": {
+        "exact_acc": 1.0,
+        "n": 539
+       },
+       "p02": {
+        "exact_acc": 1.0,
+        "n": 512
+       },
+       "p03": {
+        "exact_acc": 1.0,
+        "n": 490
+       },
+       "p04": {
+        "exact_acc": 1.0,
+        "n": 511
+       },
+       "p05": {
+        "exact_acc": 1.0,
+        "n": 515
+       },
+       "p06": {
+        "exact_acc": 1.0,
+        "n": 491
+       },
+       "p07": {
+        "exact_acc": 1.0,
+        "n": 518
+       },
+       "p08": {
+        "exact_acc": 1.0,
+        "n": 520
+       }
+      },
+      "program_exact_acc": 1.0,
+      "program_exact_std_err": 0.0,
+      "program_tok_acc": 1.0,
+      "op_acc": 1.0,
+      "target_acc": 1.0,
+      "arg_acc": 1.0,
+      "instruction_exact_acc": 1.0,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 1.0,
+      "route_sim_reg_acc": 1.0,
+      "e2e_h5s_exact_acc": 0.994384765625,
+      "e2e_h5s_reg_acc": 0.99859619140625,
+      "h5s_exec_agree_with_sim": 0.994384765625,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.994384765625,
+        "reg_acc": 0.99859619140625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.00146484375,
+        "reg_acc": 0.28521728515625
+       },
+       "route_random": {
+        "exact_final_acc": 0.00048828125,
+        "reg_acc": 0.157470703125
+       }
+      }
+     },
+     "test_novel_phrasing": {
+      "n": 4096,
+      "parse_acc": 1.0,
+      "per_template": {
+       "n01": {
+        "exact_acc": 0.6978557504873294,
+        "n": 513
+       },
+       "n02": {
+        "exact_acc": 0.9918864097363083,
+        "n": 493
+       },
+       "n03": {
+        "exact_acc": 1.0,
+        "n": 502
+       },
+       "n04": {
+        "exact_acc": 0.7965451055662188,
+        "n": 521
+       },
+       "n05": {
+        "exact_acc": 0.5700197238658777,
+        "n": 507
+       },
+       "n06": {
+        "exact_acc": 1.0,
+        "n": 517
+       },
+       "n07": {
+        "exact_acc": 1.0,
+        "n": 502
+       },
+       "n08": {
+        "exact_acc": 0.6913123844731978,
+        "n": 541
+       }
+      },
+      "program_exact_acc": 0.84130859375,
+      "program_exact_std_err": 0.005709885619580746,
+      "program_tok_acc": 0.9858602285385132,
+      "op_acc": 0.95947265625,
+      "target_acc": 1.0,
+      "arg_acc": 0.99810791015625,
+      "instruction_exact_acc": 0.95758056640625,
+      "eos_rate": 1.0,
+      "route_sim_exact_acc": 0.867919921875,
+      "route_sim_reg_acc": 0.96575927734375,
+      "e2e_h5s_exact_acc": 0.863525390625,
+      "e2e_h5s_reg_acc": 0.964599609375,
+      "h5s_exec_agree_with_sim": 0.994873046875,
+      "controls": {
+       "oracle": {
+        "exact_final_acc": 0.99462890625,
+        "reg_acc": 0.9986572265625
+       },
+       "route_off_zero": {
+        "exact_final_acc": 0.000732421875,
+        "reg_acc": 0.29083251953125
+       },
+       "route_random": {
+        "exact_final_acc": 0.0,
+        "reg_acc": 0.15570068359375
+       }
+      }
+     }
+    },
+    "eval_elapsed_s": 3.9107143878936768
+   }
+  ],
+  "direct": [
+   {
+    "ckpt": "results/dev3_direct_seed20261219.pt",
+    "seed": 20261219,
+    "params": 718355,
+    "steps": 4000,
+    "config": {
+     "mode": "direct",
+     "d": 128,
+     "src_vocab": 108,
+     "enc_layers": 2,
+     "dec_layers": 2,
+     "nhead": 4,
+     "ffn": 256
+    },
+    "splits": {
+     "seen": {
+      "n": 4096,
+      "direct_exact_acc": 0.375244140625,
+      "direct_reg_acc": 0.8057861328125
+     },
+     "test_templates": {
+      "n": 4096,
+      "direct_exact_acc": 0.37841796875,
+      "direct_reg_acc": 0.80755615234375
+     },
+     "test_paraphrase": {
+      "n": 4096,
+      "direct_exact_acc": 0.37841796875,
+      "direct_reg_acc": 0.80633544921875
+     },
+     "test_novel_phrasing": {
+      "n": 4096,
+      "direct_exact_acc": 0.228759765625,
+      "direct_reg_acc": 0.70513916015625
+     }
+    }
+   }
+  ]
+ },
+ "h5s_controls": {
+  "seen": {
+   "oracle": {
+    "exact_final_acc": 0.994384765625,
+    "reg_acc": 0.99859619140625
+   },
+   "route_off_zero": {
+    "exact_final_acc": 0.00146484375,
+    "reg_acc": 0.28521728515625
+   },
+   "route_random": {
+    "exact_final_acc": 0.00048828125,
+    "reg_acc": 0.157470703125
+   }
+  },
+  "test_templates": {
+   "oracle": {
+    "exact_final_acc": 0.99365234375,
+    "reg_acc": 0.9984130859375
+   },
+   "route_off_zero": {
+    "exact_final_acc": 0.000732421875,
+    "reg_acc": 0.2869873046875
+   },
+   "route_random": {
+    "exact_final_acc": 0.0,
+    "reg_acc": 0.15228271484375
+   }
+  },
+  "test_paraphrase": {
+   "oracle": {
+    "exact_final_acc": 0.994384765625,
+    "reg_acc": 0.99859619140625
+   },
+   "route_off_zero": {
+    "exact_final_acc": 0.00146484375,
+    "reg_acc": 0.28521728515625
+   },
+   "route_random": {
+    "exact_final_acc": 0.00048828125,
+    "reg_acc": 0.157470703125
+   }
+  },
+  "test_novel_phrasing": {
+   "oracle": {
+    "exact_final_acc": 0.99462890625,
+    "reg_acc": 0.9986572265625
+   },
+   "route_off_zero": {
+    "exact_final_acc": 0.000732421875,
+    "reg_acc": 0.29083251953125
+   },
+   "route_random": {
+    "exact_final_acc": 0.0,
+    "reg_acc": 0.15570068359375
+   }
+  }
+ },
+ "summary": {
+  "program": {
+   "seen": {
+    "program_exact_acc": {
+     "mean": 0.9998372395833334,
+     "std": 0.00023017798866749594,
+     "n_seeds": 3
+    },
+    "e2e_h5s_exact_acc": {
+     "mean": 0.9942220052083334,
+     "std": 0.00023017798866749594,
+     "n_seeds": 3
+    },
+    "route_sim_exact_acc": {
+     "mean": 0.9998372395833334,
+     "std": 0.00023017798866749594,
+     "n_seeds": 3
+    },
+    "h5s_exec_agree_with_sim": {
+     "mean": 0.994384765625,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "program_tok_acc": {
+     "mean": 0.9999796549479166,
+     "std": 2.8772248583436992e-05,
+     "n_seeds": 3
+    },
+    "op_acc": {
+     "mean": 0.9999796549479166,
+     "std": 2.8772248583436992e-05,
+     "n_seeds": 3
+    },
+    "target_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "arg_acc": {
+     "mean": 0.9999593098958334,
+     "std": 5.7544497166873984e-05,
+     "n_seeds": 3
+    }
+   },
+   "test_templates": {
+    "program_exact_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "e2e_h5s_exact_acc": {
+     "mean": 0.99365234375,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "route_sim_exact_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "h5s_exec_agree_with_sim": {
+     "mean": 0.99365234375,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "program_tok_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "op_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "target_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "arg_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    }
+   },
+   "test_paraphrase": {
+    "program_exact_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "e2e_h5s_exact_acc": {
+     "mean": 0.994384765625,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "route_sim_exact_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "h5s_exec_agree_with_sim": {
+     "mean": 0.994384765625,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "program_tok_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "op_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "target_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "arg_acc": {
+     "mean": 1.0,
+     "std": 0.0,
+     "n_seeds": 3
+    }
+   },
+   "test_novel_phrasing": {
+    "program_exact_acc": {
+     "mean": 0.8780110677083334,
+     "std": 0.08565598433868296,
+     "n_seeds": 3
+    },
+    "e2e_h5s_exact_acc": {
+     "mean": 0.88916015625,
+     "std": 0.07546670662145377,
+     "n_seeds": 3
+    },
+    "route_sim_exact_acc": {
+     "mean": 0.8937174479166666,
+     "std": 0.07588136053405178,
+     "n_seeds": 3
+    },
+    "h5s_exec_agree_with_sim": {
+     "mean": 0.994873046875,
+     "std": 0.0,
+     "n_seeds": 3
+    },
+    "program_tok_acc": {
+     "mean": 0.9865926305452982,
+     "std": 0.010411782390364577,
+     "n_seeds": 3
+    },
+    "op_acc": {
+     "mean": 0.9781087239583334,
+     "std": 0.016492472744287084,
+     "n_seeds": 3
+    },
+    "target_acc": {
+     "mean": 0.9991861979166666,
+     "std": 0.0011508899433374797,
+     "n_seeds": 3
+    },
+    "arg_acc": {
+     "mean": 0.98248291015625,
+     "std": 0.023096840785410713,
+     "n_seeds": 3
+    }
+   }
+  },
+  "direct": {
+   "seen": {
+    "direct_exact_acc": {
+     "mean": 0.375244140625,
+     "std": 0.0,
+     "n_seeds": 1
+    },
+    "direct_reg_acc": {
+     "mean": 0.8057861328125,
+     "std": 0.0,
+     "n_seeds": 1
+    }
+   },
+   "test_templates": {
+    "direct_exact_acc": {
+     "mean": 0.37841796875,
+     "std": 0.0,
+     "n_seeds": 1
+    },
+    "direct_reg_acc": {
+     "mean": 0.80755615234375,
+     "std": 0.0,
+     "n_seeds": 1
+    }
+   },
+   "test_paraphrase": {
+    "direct_exact_acc": {
+     "mean": 0.37841796875,
+     "std": 0.0,
+     "n_seeds": 1
+    },
+    "direct_reg_acc": {
+     "mean": 0.80633544921875,
+     "std": 0.0,
+     "n_seeds": 1
+    }
+   },
+   "test_novel_phrasing": {
+    "direct_exact_acc": {
+     "mean": 0.228759765625,
+     "std": 0.0,
+     "n_seeds": 1
+    },
+    "direct_reg_acc": {
+     "mean": 0.70513916015625,
+     "std": 0.0,
+     "n_seeds": 1
+    }
+   }
+  }
+ }
+}

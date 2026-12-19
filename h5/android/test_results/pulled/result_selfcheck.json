@@ -1,0 +1,265 @@
+{
+  "app": "Hydrogen H5 Chat",
+  "tag": "selfcheck",
+  "mode": "selfcheck",
+  "prompt": "",
+  "rag": true,
+  "exit": 0,
+  "ms_wall_java": 1266,
+  "nativeDir": "\/data\/app\/~~fNMUxQDNyUM0fSJq7guP8g==\/org.hydrogen.h5-a2Jk6Ej7_IV3CELAvIL97g==\/lib\/x86_64",
+  "filesDir": "\/data\/user\/0\/org.hydrogen.h5\/files",
+  "result": {
+    "app": "h2cli",
+    "build": {
+      "compiler": "gc",
+      "goarch": "amd64",
+      "goos": "android"
+    },
+    "checks": [
+      {
+        "detail": "h2cli 1.0-h2",
+        "name": "app_version",
+        "ok": true
+      },
+      {
+        "detail": "go1.22.2",
+        "name": "go_version",
+        "ok": true
+      },
+      {
+        "detail": "android\/amd64",
+        "name": "platform",
+        "ok": true
+      },
+      {
+        "detail": "deps=[hydrogen_h2\/mem]",
+        "name": "no_external_modules",
+        "ok": true
+      },
+      {
+        "detail": "no net\/http, rpc, or third-party HTTP\/network modules linked",
+        "name": "no_network_deps",
+        "ok": true
+      },
+      {
+        "detail": "\/data\/user\/0\/org.hydrogen.h5\/files\/models\/h5_o.h2m",
+        "name": "model_exists",
+        "ok": true
+      },
+      {
+        "detail": "H2M1 v1 variant= bytes=19799190",
+        "name": "model_load",
+        "ok": true
+      },
+      {
+        "detail": "magic=\"H2M1\" version=1",
+        "name": "header_magic_version",
+        "ok": true
+      },
+      {
+        "detail": "d89326de43491930bf508d13bb016cf3213fe3831dae88e7ccecb42a35d4b7fd",
+        "name": "trailer_sha256",
+        "ok": true
+      },
+      {
+        "detail": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "name": "file_sha256",
+        "ok": true
+      },
+      {
+        "detail": "9a87be43e0e0fdaa08851f4ba8762971d158c2352e1581135549e444bd366a40",
+        "name": "weights_sha256",
+        "ok": true
+      },
+      {
+        "detail": "non_finite=0",
+        "name": "weights_finite",
+        "ok": true
+      },
+      {
+        "detail": "tensors_excl_buffers=4937920 tensors_total=4937920 manifest_params=4937920 buffer_diff=0",
+        "name": "param_count",
+        "ok": true
+      },
+      {
+        "detail": "V=4096 d=320 L=3 H=4 kvH=4 hd=80 ffn=832 max_seq=1024 rope=half swiglu=gate_up tie=true use_refiner=false nodes=8 dim=64 steps=0 routing=content",
+        "name": "config",
+        "ok": true
+      },
+      {
+        "detail": "type=byte_bpe merges=3836 vocab=0",
+        "name": "tokenizer",
+        "ok": true
+      },
+      {
+        "detail": "layers=3 q_dim=320 kv_dim=320 tied=true",
+        "name": "engine_build",
+        "ok": true
+      },
+      {
+        "detail": "none (base model; no refiner.* tensors)",
+        "name": "refiner",
+        "ok": true
+      },
+      {
+        "detail": "\/data\/user\/0\/org.hydrogen.h5\/files\/memory\/h5m_baseline_h3_rag.h2mi",
+        "name": "mem_index_exists",
+        "ok": true
+      },
+      {
+        "detail": "docs=8648 terms=24487 postings=566065 symbols=0 bytes=7814388",
+        "name": "h2mem_open",
+        "ok": true
+      },
+      {
+        "detail": "engine=h2mem_inprocess latency_ms=0.293",
+        "name": "h2mem_search_probe",
+        "ok": true
+      }
+    ],
+    "checks_passed": 20,
+    "checks_total": 20,
+    "deps": [
+      "hydrogen_h2\/mem"
+    ],
+    "go_version": "go1.22.2",
+    "gomaxprocs": 2,
+    "mem": {
+      "engine": "h2mem_inprocess",
+      "index": "\/data\/user\/0\/org.hydrogen.h5\/files\/memory\/h5m_baseline_h3_rag.h2mi",
+      "index_sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+      "stats": {
+        "ok": true,
+        "path": "\/data\/user\/0\/org.hydrogen.h5\/files\/memory\/h5m_baseline_h3_rag.h2mi",
+        "index_bytes": 7814388,
+        "index_sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+        "compressed": false,
+        "doc_count": 8648,
+        "term_count": 24487,
+        "posting_count": 566065,
+        "raw_tokens": 701612,
+        "stored_tokens": 701612,
+        "storage_token_ratio": 1,
+        "avgdl": 93.52243293246994,
+        "symbol_count": 0,
+        "docs_by_kind": {
+          "code": 3775,
+          "dialogue": 374,
+          "identity": 2199,
+          "ir": 1257,
+          "long_context": 231,
+          "memory": 812
+        },
+        "docs_by_lang": {
+          "en": 2106,
+          "python": 3775,
+          "zh": 2767
+        },
+        "bm25": {
+          "k1": 1.5,
+          "b": 0.75,
+          "path_weight": 2,
+          "symbol_weight": 2,
+          "body_weight": 1,
+          "idf": "ln(1+(N-df+0.5)\/(df+0.5))"
+        },
+        "source": {
+          "corpus_file": "train_docs.jsonl",
+          "corpus_sha256": "b139a78ca20d66a71405930c6c65023b5984fb322da79fd278a68990d70698d3",
+          "generator": "h2mem-go",
+          "index_format": "H2M1",
+          "tokenizer": "h2tok-v1"
+        }
+      }
+    },
+    "model": {
+      "bos_id": 1,
+      "d_model": 320,
+      "eos_id": 2,
+      "family": "Hydrogen-H5-O-tinyllm",
+      "ffn_dim": 832,
+      "gomaxprocs": 2,
+      "head_dim": 80,
+      "license": "AGPL-3.0-or-later",
+      "max_seq": 1024,
+      "merges": 3836,
+      "model": "\/data\/user\/0\/org.hydrogen.h5\/files\/models\/h5_o.h2m",
+      "model_bytes": 19799190,
+      "model_file_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+      "model_name": "h5_o_v2",
+      "model_sha256": "d89326de43491930bf508d13bb016cf3213fe3831dae88e7ccecb42a35d4b7fd",
+      "model_weights_sha256": "9a87be43e0e0fdaa08851f4ba8762971d158c2352e1581135549e444bd366a40",
+      "n_heads": 4,
+      "n_kv_heads": 4,
+      "norm_eps": 1.0E-5,
+      "num_layers": 3,
+      "pad_id": 0,
+      "params": 4937920,
+      "params_declared": 4937920,
+      "rope_style": "half",
+      "rope_theta": 10000,
+      "swiglu": "gate_up",
+      "tensors_total": 4937920,
+      "threads": 2,
+      "tie_embeddings": true,
+      "tokenizer": "byte_bpe",
+      "unk_id": 3,
+      "variant": "h5_o_chat_from_scratch",
+      "vm_hwm_kb": 47008,
+      "vm_rss_kb": 47008,
+      "vocab_size": 4096
+    },
+    "model_info": {
+      "bos_id": 1,
+      "d_model": 320,
+      "eos_id": 2,
+      "family": "Hydrogen-H5-O-tinyllm",
+      "ffn_dim": 832,
+      "gomaxprocs": 2,
+      "head_dim": 80,
+      "license": "AGPL-3.0-or-later",
+      "max_seq": 1024,
+      "merges": 3836,
+      "model": "\/data\/user\/0\/org.hydrogen.h5\/files\/models\/h5_o.h2m",
+      "model_bytes": 19799190,
+      "model_file_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+      "model_name": "h5_o_v2",
+      "model_sha256": "d89326de43491930bf508d13bb016cf3213fe3831dae88e7ccecb42a35d4b7fd",
+      "model_weights_sha256": "9a87be43e0e0fdaa08851f4ba8762971d158c2352e1581135549e444bd366a40",
+      "n_heads": 4,
+      "n_kv_heads": 4,
+      "norm_eps": 1.0E-5,
+      "num_layers": 3,
+      "pad_id": 0,
+      "params": 4937920,
+      "params_declared": 4937920,
+      "rope_style": "half",
+      "rope_theta": 10000,
+      "swiglu": "gate_up",
+      "tensors_total": 4937920,
+      "threads": 2,
+      "tie_embeddings": true,
+      "tokenizer": "byte_bpe",
+      "unk_id": 3,
+      "variant": "h5_o_chat_from_scratch",
+      "vm_hwm_kb": 47008,
+      "vm_rss_kb": 47008,
+      "vocab_size": 4096
+    },
+    "offline": {
+      "listener": false,
+      "network_imports": false,
+      "no_external_modules": true,
+      "note": "h2cli imports stdlib only (no net\/http client, no sockets\/listeners); offline verified by go list -deps + strace evidence in results\/runtime\/offline_evidence.txt",
+      "outbound_network_code": false
+    },
+    "ok": true,
+    "platform": "android\/amd64",
+    "process_ms": 1064.35,
+    "schema": "hydrogen_h2_go_runtime_v1",
+    "threads": 2,
+    "version": "1.0-h2",
+    "vm_hwm_kb": 86332,
+    "vm_rss_kb": 86332
+  }
+}

@@ -1,0 +1,1074 @@
+{
+  "schema": "hydrogen_h2_hotfix_eval_v1",
+  "started_at": "2026-12-19T16:32:19+0000",
+  "hotfix_root": "/ship-ai/Hydrogen/h5/o/evalroot",
+  "variants": [
+    "h5_o_v2_rag",
+    "h5_o_v2_rag_off",
+    "teacher_qwen4"
+  ],
+  "variant_specs": [
+    {
+      "name": "h5_o_v2_rag",
+      "model": "models/h5_o_v2.h2m",
+      "runner": "rag",
+      "rag": "on",
+      "group": "h5o",
+      "allow": [
+        "identity",
+        "identity_paraphrase",
+        "identity_perturb",
+        "dialogue",
+        "dialogue_paraphrase",
+        "ir",
+        "ir_paraphrase"
+      ]
+    },
+    {
+      "name": "h5_o_v2_rag_off",
+      "model": "models/h5_o_v2.h2m",
+      "runner": "rag",
+      "rag": "off",
+      "group": "h5o_ablation",
+      "allow": [
+        "identity",
+        "identity_paraphrase",
+        "identity_perturb",
+        "dialogue",
+        "dialogue_paraphrase",
+        "ir",
+        "ir_paraphrase"
+      ]
+    }
+  ],
+  "tasks": {
+    "identity": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/data/eval/identity_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 268,
+      "sha256": "e6fa90adf5d2110411463c150029eb6760ae1125072a1afd761a4a4e27ca9449"
+    },
+    "dialogue": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/data/eval/dialogue_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 112,
+      "sha256": "24383060c13eb8a091cdc2c213a3eda40fc69ba33deec784157a35cb2ed9f74a"
+    },
+    "identity_paraphrase": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/identity_paraphrase_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 106,
+      "sha256": "9cf1dc88b593c3f19b563680db5f8f3e5c09421a4eff85c840140b0fd010ea51"
+    },
+    "dialogue_paraphrase": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/dialogue_paraphrase_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 40,
+      "sha256": "d621367ee63a7b041df3afc21a9291e356a9cab3489333a664996fa7b93df866"
+    },
+    "identity_perturb": {
+      "kind": "identity",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/identity_perturb_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 38,
+      "sha256": "01dcecbafe7b1e3186f0fa10e40019bdd91117e2d1cf6b23816ceb6e79904abb"
+    },
+    "ir": {
+      "kind": "ir",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/data/eval/ir_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 179,
+      "sha256": "19113335b9972e924c16cb777bdc00bc2110cdaec15c7c56d2a8d94dee510bb7"
+    },
+    "ir_paraphrase": {
+      "kind": "ir",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/ir_paraphrase_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 34,
+      "sha256": "fca85f588630c20e9639dd14d9d481d89b3d9109b880a54c75c8a8b3fce7341c"
+    },
+    "code_promptheldout": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/data/code_eval/code_eval_promptheldout.jsonl",
+      "status": "ok",
+      "n_tasks": 200,
+      "sha256": "ee03d19a2cbd8dc190475f1ba1798a5f1ff63ff2619c613d2619677383a7ebe9"
+    },
+    "code_funcdisjoint": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/data/code_eval/code_eval_funcdisjoint.jsonl",
+      "status": "ok",
+      "n_tasks": 150,
+      "sha256": "fba6174eeac125871f8a923fe2849e133a60b30b921a76858d956d980231717f"
+    },
+    "code_paraphrase": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/code_paraphrase.jsonl",
+      "status": "ok",
+      "n_tasks": 16,
+      "sha256": "1be3419c9f2a9853b638c58aecdabc5e205eaf0c66b2552e8dcb0f919e2c31c0"
+    },
+    "code_promptheldout_renamed": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/code_eval_promptheldout_renamed.jsonl",
+      "status": "ok",
+      "n_tasks": 200,
+      "sha256": "713304aa058544fac69d77ad7e92da65badc2812bb8024a2a2dff8f295df4af2"
+    },
+    "code_funcdisjoint_renamed": {
+      "kind": "code",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/eval/data/code_eval_funcdisjoint_renamed.jsonl",
+      "status": "ok",
+      "n_tasks": 150,
+      "sha256": "3f61c289a3c69712239aeab08bec7a804b243426f2d422a02a0df09b50245bab"
+    },
+    "memory": {
+      "kind": "memory",
+      "file": "/ship-ai/Hydrogen/h5/o/evalroot/data/eval/memory_eval.jsonl",
+      "status": "ok",
+      "n_tasks": 110,
+      "sha256": "cd016a4039a906c62f9d129b13a20805d32ef31e27335d5fe0fe4e12c95b8ae6"
+    }
+  },
+  "rag_config": {
+    "default": {
+      "K": 3,
+      "C": 600
+    },
+    "identity": {
+      "K": 3,
+      "C": 600
+    },
+    "dialogue": {
+      "K": 3,
+      "C": 600
+    },
+    "ir": {
+      "K": 3,
+      "C": 600
+    },
+    "code": {
+      "K": 3,
+      "C": 600
+    },
+    "index": "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+    "source": "defaults (RAG_SPEC: K=3,C=600 uniform)"
+  },
+  "env": {
+    "generated_at": "2026-12-19T16:32:19+0000",
+    "host": "ship2057",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "torch": "2.14.0+rocm10.2.0",
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpu_names": [
+      "AMD Radeon AI PRO R9700"
+    ]
+  },
+  "predictions": {
+    "h5_o_v2_rag": {
+      "identity": {
+        "source": "own_inference",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_identity.jsonl",
+        "rc": 0,
+        "elapsed_s": 3.9,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_identity.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/identity.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_identity.jsonl",
+          "--max-new",
+          "96",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "dialogue": {
+        "source": "own_inference",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_dialogue.jsonl",
+        "rc": 0,
+        "elapsed_s": 3.2,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_dialogue.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/dialogue.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_dialogue.jsonl",
+          "--max-new",
+          "160",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "identity_paraphrase": {
+        "source": "own_inference",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_identity_paraphrase.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.5,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_identity_paraphrase.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/identity_paraphrase.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_identity_paraphrase.jsonl",
+          "--max-new",
+          "96",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "dialogue_paraphrase": {
+        "source": "own_inference",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_dialogue_paraphrase.jsonl",
+        "rc": 0,
+        "elapsed_s": 1.9,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_dialogue_paraphrase.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/dialogue_paraphrase.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_dialogue_paraphrase.jsonl",
+          "--max-new",
+          "160",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "identity_perturb": {
+        "source": "own_inference",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_identity_perturb.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.0,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_identity_perturb.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/identity_perturb.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_identity_perturb.jsonl",
+          "--max-new",
+          "96",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "ir": {
+        "source": "own_inference",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_ir.jsonl",
+        "rc": 0,
+        "elapsed_s": 3.4,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_ir.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/ir.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_ir.jsonl",
+          "--max-new",
+          "256",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "ir_paraphrase": {
+        "source": "own_inference",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_ir_paraphrase.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.0,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_ir_paraphrase.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/ir_paraphrase.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_ir_paraphrase.jsonl",
+          "--max-new",
+          "256",
+          "--greedy",
+          "--rag",
+          "on",
+          "--rag-index",
+          "/ship-ai/Hydrogen/h5/o/evalroot/memory/index/h2_hotfixed3_rag_raw.h2mi",
+          "--context-hits",
+          "3",
+          "--context-chars",
+          "600"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "code_promptheldout": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_funcdisjoint": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_paraphrase": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_promptheldout_renamed": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_funcdisjoint_renamed": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "memory": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      }
+    },
+    "h5_o_v2_rag_off": {
+      "identity": {
+        "source": "own_inference",
+        "n_preds": 268,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_identity.jsonl",
+        "rc": 0,
+        "elapsed_s": 3.3,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_identity.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/identity.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_identity.jsonl",
+          "--max-new",
+          "96",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "dialogue": {
+        "source": "own_inference",
+        "n_preds": 112,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_dialogue.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.9,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_dialogue.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/dialogue.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_dialogue.jsonl",
+          "--max-new",
+          "160",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "identity_paraphrase": {
+        "source": "own_inference",
+        "n_preds": 106,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_identity_paraphrase.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.3,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_identity_paraphrase.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/identity_paraphrase.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_identity_paraphrase.jsonl",
+          "--max-new",
+          "96",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "dialogue_paraphrase": {
+        "source": "own_inference",
+        "n_preds": 40,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_dialogue_paraphrase.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.1,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_dialogue_paraphrase.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/dialogue_paraphrase.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_dialogue_paraphrase.jsonl",
+          "--max-new",
+          "160",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "identity_perturb": {
+        "source": "own_inference",
+        "n_preds": 38,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_identity_perturb.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.0,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_identity_perturb.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/identity_perturb.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_identity_perturb.jsonl",
+          "--max-new",
+          "96",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "ir": {
+        "source": "own_inference",
+        "n_preds": 179,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_ir.jsonl",
+        "rc": 0,
+        "elapsed_s": 5.0,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_ir.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/ir.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_ir.jsonl",
+          "--max-new",
+          "256",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "ir_paraphrase": {
+        "source": "own_inference",
+        "n_preds": 34,
+        "file": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_ir_paraphrase.jsonl",
+        "rc": 0,
+        "elapsed_s": 2.4,
+        "log": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/logs/infer_h5_o_v2_rag_off_ir_paraphrase.log",
+        "cmd": [
+          "/ship-ai/rongqing/shared/pyenv-vllm/bin/python",
+          "/ship-ai/Hydrogen/h5/o/evalroot/llm_train/infer_rag.py",
+          "--model",
+          "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+          "--in",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/inputs/ir_paraphrase.jsonl",
+          "--out",
+          "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/h5_o_v2_rag_off_ir_paraphrase.jsonl",
+          "--max-new",
+          "256",
+          "--greedy",
+          "--rag",
+          "off"
+        ],
+        "model": "/ship-ai/Hydrogen/h5/o/evalroot/models/h5_o_v2.h2m",
+        "model_sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+        "model_bytes": 19799190
+      },
+      "code_promptheldout": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_funcdisjoint": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_paraphrase": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_promptheldout_renamed": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "code_funcdisjoint_renamed": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      },
+      "memory": {
+        "source": "not_allowed",
+        "n_preds": 0,
+        "note": "task not allowed for this variant"
+      }
+    }
+  },
+  "teacher": {
+    "identity": {
+      "n_rows": 268,
+      "n_refs": 0,
+      "n_missing": 268,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "dialogue": {
+      "n_rows": 112,
+      "n_refs": 0,
+      "n_missing": 112,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "identity_paraphrase": {
+      "n_rows": 106,
+      "n_refs": 0,
+      "n_missing": 106,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "dialogue_paraphrase": {
+      "n_rows": 40,
+      "n_refs": 0,
+      "n_missing": 40,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "identity_perturb": {
+      "n_rows": 38,
+      "n_refs": 0,
+      "n_missing": 38,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "ir": {
+      "n_rows": 179,
+      "n_refs": 0,
+      "n_missing": 179,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "ir_paraphrase": {
+      "n_rows": 34,
+      "n_refs": 0,
+      "n_missing": 34,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "code_promptheldout": {
+      "n_rows": 200,
+      "n_refs": 0,
+      "n_missing": 200,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "code_funcdisjoint": {
+      "n_rows": 150,
+      "n_refs": 0,
+      "n_missing": 150,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "code_paraphrase": {
+      "n_rows": 16,
+      "n_refs": 0,
+      "n_missing": 16,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "code_promptheldout_renamed": {
+      "n_rows": 200,
+      "n_refs": 0,
+      "n_missing": 200,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "code_funcdisjoint_renamed": {
+      "n_rows": 150,
+      "n_refs": 0,
+      "n_missing": 150,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    },
+    "memory": {
+      "n_rows": 110,
+      "n_refs": 0,
+      "n_missing": 110,
+      "sources": {
+        "embedded": 0,
+        "teacher_api": 0
+      },
+      "teacher": null
+    }
+  },
+  "tracks": {
+    "identity": {
+      "status": "ok",
+      "tasks": [
+        "identity",
+        "dialogue",
+        "identity_paraphrase",
+        "dialogue_paraphrase",
+        "identity_perturb"
+      ],
+      "n_tasks": 564
+    },
+    "ir": {
+      "status": "ok",
+      "tasks": [
+        "ir",
+        "ir_paraphrase"
+      ],
+      "n_tasks": 213
+    },
+    "code": {
+      "status": "ok",
+      "tasks": [
+        "code_promptheldout",
+        "code_funcdisjoint",
+        "code_paraphrase",
+        "code_promptheldout_renamed",
+        "code_funcdisjoint_renamed"
+      ],
+      "n_tasks": 716
+    },
+    "memory": {
+      "status": "ok",
+      "tasks": [
+        "memory"
+      ],
+      "n_tasks": 110
+    }
+  },
+  "variant_model_sha256": {
+    "h5_o_v2_rag": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+    "h5_o_v2_rag_off": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+    "teacher_qwen4": "teacher_qwen4_llm-server",
+    "reference_solution": "oracle"
+  },
+  "preds_index": "/ship-ai/Hydrogen/h5/o/evalroot/results/eval/preds/INDEX.json",
+  "image_preserved": {
+    "status": "skipped"
+  },
+  "runtime": {
+    "source_dir": "/ship-ai/Hydrogen/h5/o/evalroot/results/runtime",
+    "files": {},
+    "status": "UNRUN",
+    "generated_at": "2026-12-19T16:33:05+0000"
+  },
+  "retrieval": {
+    "source_dir": "/ship-ai/Hydrogen/h5/o/evalroot/results/memory",
+    "files": {},
+    "copied": {},
+    "status": "UNRUN",
+    "generated_at": "2026-12-19T16:33:05+0000"
+  },
+  "model_files": {
+    "models/h5_o.h2m": {
+      "bytes": 19799186,
+      "sha256": "abca23e354a7ad460a5aab1817074ed3430306a9b8606d13954c1edb92fbe9da"
+    },
+    "models/h5_o_v2.h2m": {
+      "bytes": 19799190,
+      "sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0"
+    },
+    "models/tinyllm_h3_lite.h2m": {
+      "bytes": 19798768,
+      "sha256": "d6ac18cffab1b085c58d64c019fabba2dcc0a3fb22fdc8a97cad467d3dd57a6a"
+    },
+    "h2_base/models/tinyllm_base.h2m": {
+      "bytes": 85537634,
+      "sha256": "3a5e94af8adc5ffe6dd898d9848e0127309c440c4c8453763bb2f5b4db665236"
+    },
+    "h2_base/models/tinyllm_base_synth.h2m": {
+      "bytes": 85537040,
+      "sha256": "1de43e50d15bedcb99951aa01833703b176ed6ffeb210d8f093df6a7e4a81926"
+    },
+    "h2_base/models/tinyllm_hc.h2m": {
+      "bytes": 85901891,
+      "sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53"
+    },
+    "h2_base/models/tinyllm_hc_rand.h2m": {
+      "bytes": 85901905,
+      "sha256": "9ac69dca6bae7b9656db6b030ded0f74febde4fa3ffb25ec60c1a2943cbb9357"
+    }
+  },
+  "runner_files": {
+    "llm_train/infer_rag.py": {
+      "sha256": "f48a36884380a8a062c90741dcce03c5817324b8fb792de619eb5d93789b79d3",
+      "bytes": 6718
+    },
+    "llm_train/infer_ref.py": {
+      "sha256": "139f9bad5d1c5b4cabbc1fde23197556ea90cbcca426ea1964e655ec446b3e35",
+      "bytes": 29056
+    },
+    "infer/bin/h2cli-linux-amd64": {
+      "sha256": "89bb05f9cae6632b55621c949fa169c79ea1e6932de91aa7ebca10fad0b9005e",
+      "bytes": 3170456
+    },
+    "memory/bin/h2mem-linux-amd64": {
+      "sha256": "df675162c8a35a3f436085c8e32eff5b5c77fbb3ee9418813c455925efe63b4d",
+      "bytes": 2597016
+    }
+  },
+  "training_data": {
+    "data/teacher_train.jsonl": {
+      "n": 6647,
+      "sha256": "9716e75492ca6f51020aeb2db0353474208e92b5543d4f2738701668348266e0",
+      "bytes": 11680643
+    },
+    "data/teacher_val.jsonl": {
+      "n": 552,
+      "sha256": "4f9a868e85f1343dc6a6848426c80fa2c21bb266514841e373aee412c3193500",
+      "bytes": 968035
+    },
+    "data/teacher_test.jsonl": {
+      "n": 509,
+      "sha256": "cd77d8ab946d7b952f5e16f3407e28dd362b50b3d1243a9abaf28ae297f77c63",
+      "bytes": 887218
+    },
+    "data/all.jsonl": {
+      "n": 7708,
+      "sha256": "9aa4ada8efb9a1b142aa1c93611b951c9a8bb342484e6932808740215cda1e54",
+      "bytes": 13535896
+    },
+    "data/code_train_synth.jsonl": {
+      "n": 1587,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+      "bytes": 1315806
+    }
+  },
+  "external_preds": {},
+  "finished_at": "2026-12-19T16:33:06+0000",
+  "elapsed_s": 46.3,
+  "files": {
+    "code.csv": {
+      "bytes": 664,
+      "sha256": "a955ed447da5dec2d75fc95564962ef35cb851b98e0e8410840923589d006ad9"
+    },
+    "code_by_kind.csv": {
+      "bytes": 102,
+      "sha256": "04713ac42c12771e6cc047dee02d0faef2ee83aed92b2491614f9e6baca1f0d3"
+    },
+    "code_by_set.csv": {
+      "bytes": 684,
+      "sha256": "49283e16653498d6a43b65286d4099b99cab19acfe03eb0f1a04737c338fb3a7"
+    },
+    "code_rows.csv": {
+      "bytes": 946418,
+      "sha256": "0881dd98ebdb9ffbbf8afc6a30b05cf107c5eb36c11c026aaa48cff3ca18a642"
+    },
+    "identity.csv": {
+      "bytes": 7908,
+      "sha256": "68f00188c8ccf1293e1d8daa53f13390e34a6c1690f3a7bd84fc45aec7e95ea9"
+    },
+    "identity_by_set.csv": {
+      "bytes": 983,
+      "sha256": "0bea559fe47f0a3d44a8a0167186a81a08dad93a68427e1ccf547abe7a4db7a8"
+    },
+    "identity_rows.csv": {
+      "bytes": 567991,
+      "sha256": "2a2204d6cd616691bb98f7262077ba629ec3efeb29141312ec9eaca703d37793"
+    },
+    "ir.csv": {
+      "bytes": 844,
+      "sha256": "7fb88d3d1d0e3ae4b1c9d6888a3fc008a18e11e761977977cfbfdbc0ef4b23df"
+    },
+    "ir_fields.csv": {
+      "bytes": 1414,
+      "sha256": "c90a812c0d263307b507687af0e72043cbee85a6fe67d7e87a44f965d87fcec5"
+    },
+    "ir_rows.csv": {
+      "bytes": 270032,
+      "sha256": "5bb921934545459ef88e6fc5bb9e1192a73b37a6e1985a184cbbadec2798467f"
+    },
+    "main.csv": {
+      "bytes": 10673,
+      "sha256": "b87bb5907664cb5ebc8ce93f47d9479ad8fddfa98c08740282492ba2a6b4b0d1"
+    },
+    "memory.csv": {
+      "bytes": 683,
+      "sha256": "06f46a9614399e8c26f677498e15873519f6ae18ccf7e3be66af6c132e38a1cf"
+    },
+    "memory_rows.csv": {
+      "bytes": 176939,
+      "sha256": "9b32d337246b82d3528968a91cf6cd392404df01cb785db5561482520945b064"
+    },
+    "retrieval.csv": {
+      "bytes": 161,
+      "sha256": "23e7195917d9859d4e3e5be3a12ad69d8ac5b1234c6060b62f67127f3332a219"
+    },
+    "retrieval_manifest.json": {
+      "bytes": 166,
+      "sha256": "a45a436be381250ec5f6a9a4b5b05c36717ad45d0954ab5266438de027563532"
+    },
+    "runtime.csv": {
+      "bytes": 167,
+      "sha256": "a0a3f8bb8a049ddc7384be4bcaaff380e6064f1917ce3187bb10f51a9f8cdf49"
+    },
+    "runtime_manifest.json": {
+      "bytes": 151,
+      "sha256": "935609f6cedf0419c3a04b106f0d0696dc11abc51481b11167eb9db928928f2a"
+    },
+    "tasks_identity_all.jsonl": {
+      "bytes": 218676,
+      "sha256": "6adc69cd76b297594c189ef7d2c1298ceb42e5f511d4838ac919fddfef04bece"
+    },
+    "tasks_ir_all.jsonl": {
+      "bytes": 106465,
+      "sha256": "03f5f7412f8f0139443322e8217ee2316183434d95e8248ebaa89d1aa7a1b2e3"
+    }
+  },
+  "run_log": [
+    "[run] H2-hotfix eval start 2026-12-19T16:32:20+0000 variants=3 tasks={'identity': 'pending', 'dialogue': 'pending', 'identity_paraphrase': 'pending', 'dialogue_paraphrase': 'pending', 'identity_perturb': 'pending', 'ir': 'pending', 'ir_paraphrase': 'pending', 'code_promptheldout': 'pending', 'code_funcdisjoint': 'pending', 'code_paraphrase': 'pending', 'code_promptheldout_renamed': 'pending', 'code_funcdisjoint_renamed': 'pending', 'memory': 'pending'}",
+    "[tasks] identity: n=268 file=/ship-ai/Hydrogen/h5/o/evalroot/data/eval/identity_eval.jsonl",
+    "[tasks] dialogue: n=112 file=/ship-ai/Hydrogen/h5/o/evalroot/data/eval/dialogue_eval.jsonl",
+    "[tasks] identity_paraphrase: n=106 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/identity_paraphrase_eval.jsonl",
+    "[tasks] dialogue_paraphrase: n=40 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/dialogue_paraphrase_eval.jsonl",
+    "[tasks] identity_perturb: n=38 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/identity_perturb_eval.jsonl",
+    "[tasks] ir: n=179 file=/ship-ai/Hydrogen/h5/o/evalroot/data/eval/ir_eval.jsonl",
+    "[tasks] ir_paraphrase: n=34 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/ir_paraphrase_eval.jsonl",
+    "[tasks] code_promptheldout: n=200 file=/ship-ai/Hydrogen/h5/o/evalroot/data/code_eval/code_eval_promptheldout.jsonl",
+    "[tasks] code_funcdisjoint: n=150 file=/ship-ai/Hydrogen/h5/o/evalroot/data/code_eval/code_eval_funcdisjoint.jsonl",
+    "[tasks] code_paraphrase: n=16 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/code_paraphrase.jsonl",
+    "[tasks] code_promptheldout_renamed: n=200 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/code_eval_promptheldout_renamed.jsonl",
+    "[tasks] code_funcdisjoint_renamed: n=150 file=/ship-ai/Hydrogen/h5/o/evalroot/eval/data/code_eval_funcdisjoint_renamed.jsonl",
+    "[tasks] memory: n=110 file=/ship-ai/Hydrogen/h5/o/evalroot/data/eval/memory_eval.jsonl",
+    "[teacher] identity: refs=0/268 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] dialogue: refs=0/112 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] identity_paraphrase: refs=0/106 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] dialogue_paraphrase: refs=0/40 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] identity_perturb: refs=0/38 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] ir: refs=0/179 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] ir_paraphrase: refs=0/34 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] code_promptheldout: refs=0/200 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] code_funcdisjoint: refs=0/150 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] code_paraphrase: refs=0/16 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] code_promptheldout_renamed: refs=0/200 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] code_funcdisjoint_renamed: refs=0/150 sources={'embedded': 0, 'teacher_api': 0}",
+    "[teacher] memory: refs=0/110 sources={'embedded': 0, 'teacher_api': 0}",
+    "[infer] h5_o_v2_rag/identity: source=own_inference n=268 3.9s ",
+    "[infer] h5_o_v2_rag_off/identity: source=own_inference n=268 3.3s ",
+    "[infer] h5_o_v2_rag/dialogue: source=own_inference n=112 3.2s ",
+    "[infer] h5_o_v2_rag_off/dialogue: source=own_inference n=112 2.9s ",
+    "[infer] h5_o_v2_rag/identity_paraphrase: source=own_inference n=106 2.5s ",
+    "[infer] h5_o_v2_rag_off/identity_paraphrase: source=own_inference n=106 2.3s ",
+    "[infer] h5_o_v2_rag/dialogue_paraphrase: source=own_inference n=40 1.9s ",
+    "[infer] h5_o_v2_rag_off/dialogue_paraphrase: source=own_inference n=40 2.1s ",
+    "[infer] h5_o_v2_rag/identity_perturb: source=own_inference n=38 2.0s ",
+    "[infer] h5_o_v2_rag_off/identity_perturb: source=own_inference n=38 2.0s ",
+    "[infer] h5_o_v2_rag/ir: source=own_inference n=179 3.4s ",
+    "[infer] h5_o_v2_rag_off/ir: source=own_inference n=179 5.0s ",
+    "[infer] h5_o_v2_rag/ir_paraphrase: source=own_inference n=34 2.0s ",
+    "[infer] h5_o_v2_rag_off/ir_paraphrase: source=own_inference n=34 2.4s ",
+    "[identity] tasks=/ship-ai/Hydrogen/h5/o/eval/results_v2/tasks_identity_all.jsonl n=564 variants=['h5_o_v2_rag', 'h5_o_v2_rag_off', 'teacher_qwen4']",
+    "[identity] h5_o_v2_rag: n=112 acc=0.5446 refusal_rate=None false_refusal=0.0938 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag: n=40 acc=0.6 refusal_rate=None false_refusal=0.1333 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag: n=268 acc=0.8358 refusal_rate=0.8426 false_refusal=0.0688 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag: n=106 acc=0.7925 refusal_rate=0.8889 false_refusal=0.05 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag: n=38 acc=0.8684 refusal_rate=0.6667 false_refusal=0.0 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag_off: n=112 acc=0.3036 refusal_rate=None false_refusal=0.0312 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag_off: n=40 acc=0.175 refusal_rate=None false_refusal=0.0333 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag_off: n=268 acc=0.0373 refusal_rate=0.0093 false_refusal=0.0125 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag_off: n=106 acc=0.1038 refusal_rate=0.0556 false_refusal=0.05 ref_agree=None status=ok",
+    "[identity] h5_o_v2_rag_off: n=38 acc=0.0263 refusal_rate=0.0 false_refusal=0.0312 ref_agree=None status=ok",
+    "[identity] teacher_qwen4: n=112 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[identity] teacher_qwen4: n=40 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[identity] teacher_qwen4: n=268 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[identity] teacher_qwen4: n=106 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[identity] teacher_qwen4: n=38 acc=None refusal_rate=None false_refusal=None ref_agree=None status=UNRUN",
+    "[ir] tasks=/ship-ai/Hydrogen/h5/o/eval/results_v2/tasks_ir_all.jsonl n=213 variants=['h5_o_v2_rag', 'h5_o_v2_rag_off', 'teacher_qwen4']",
+    "[ir] h5_o_v2_rag: n=179 valid_json=0.9441 schema=0.9441 intent=0.8268 field=0.6684 exact=0.1117 ref_field=None status=ok",
+    "[ir] h5_o_v2_rag: n=34 valid_json=0.8824 schema=0.8824 intent=0.6471 field=0.6043 exact=0.2353 ref_field=None status=ok",
+    "[ir] h5_o_v2_rag_off: n=179 valid_json=0.067 schema=0.0 intent=0.0056 field=0.0031 exact=0.0 ref_field=None status=ok",
+    "[ir] h5_o_v2_rag_off: n=34 valid_json=0.0588 schema=0.0 intent=0.0 field=0.0 exact=0.0 ref_field=None status=ok",
+    "[ir] teacher_qwen4: n=179 valid_json=None schema=None intent=None field=None exact=None ref_field=None status=UNRUN",
+    "[ir] teacher_qwen4: n=34 valid_json=None schema=None intent=None field=None exact=None ref_field=None status=UNRUN",
+    "[code] h5_o_v2_rag: 716 rows in 0.1s",
+    "[code] h5_o_v2_rag_off: 716 rows in 0.0s",
+    "[code] teacher_qwen4: 716 rows in 0.0s",
+    "[code] h5_o_v2_rag: n=716 compile=None test_pass=None tests=0/0 status=UNRUN",
+    "[code] h5_o_v2_rag_off: n=716 compile=None test_pass=None tests=0/0 status=UNRUN",
+    "[code] teacher_qwen4: n=716 compile=None test_pass=None tests=0/0 status=UNRUN",
+    "[code] reference_solution: n=716 compile=1.0 test_pass=1.0 tests=3275/3275 status=ok",
+    "[memory] h5_o_v2_rag: n=110 json=None sel_exact=None sel_hit=None answer_all=None req_all=None status=UNRUN",
+    "[memory] h5_o_v2_rag_off: n=110 json=None sel_exact=None sel_hit=None answer_all=None req_all=None status=UNRUN",
+    "[memory] teacher_qwen4: n=110 json=None sel_exact=None sel_hit=None answer_all=None req_all=None status=UNRUN",
+    "[runtime] ingest status=UNRUN files=0",
+    "[retrieval] ingest status=UNRUN copied=[]"
+  ]
+}

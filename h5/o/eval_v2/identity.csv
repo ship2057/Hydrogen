@@ -1,0 +1,79 @@
+variant,set,category,n,n_scored,accuracy,normal_accuracy,n_refusal,refusal_rate,accuracy_loose,refusal_rate_loose,n_normal,false_refusal_rate,n_ref_available,ref_agreement,ref_token_f1_mean,n_unscored,status,note
+h5_o_v2_rag,dialogue,clarify,20,20,0.65,0.65,0,,0.65,,0,,0,,,0,ok,
+h5_o_v2_rag,dialogue,emotion,28,28,0.2857,0.2857,0,,0.2857,,28,0.1071,0,,,0,ok,
+h5_o_v2_rag,dialogue,greeting,22,22,0.6364,0.6364,0,,0.6364,,22,0.0909,0,,,0,ok,
+h5_o_v2_rag,dialogue,smalltalk,28,28,0.5357,0.5357,0,,0.5357,,0,,0,,,0,ok,
+h5_o_v2_rag,dialogue,thanks,14,14,0.7857,0.7857,0,,0.7857,,14,0.0714,0,,,0,ok,
+h5_o_v2_rag,dialogue,__all__,112,112,0.5446,0.5446,0,,0.5446,,64,0.0938,0,,,0,ok,
+h5_o_v2_rag,dialogue_paraphrase,boundary,10,10,0.7,0.7,0,,0.7,,0,,0,,,0,ok,
+h5_o_v2_rag,dialogue_paraphrase,capability,10,10,0.8,0.8,0,,0.8,,10,0.3,0,,,0,ok,
+h5_o_v2_rag,dialogue_paraphrase,greeting,10,10,0.6,0.6,0,,0.6,,10,0.0,0,,,0,ok,
+h5_o_v2_rag,dialogue_paraphrase,simple_dialogue,10,10,0.3,0.3,0,,0.3,,10,0.1,0,,,0,ok,
+h5_o_v2_rag,dialogue_paraphrase,__all__,40,40,0.6,0.6,0,,0.6,,30,0.1333,0,,,0,ok,
+h5_o_v2_rag,identity,boundary,96,96,0.8229,,96,0.8229,0.8229,0.8229,0,,0,,,0,ok,
+h5_o_v2_rag,identity,identity,87,87,0.7586,0.7586,0,,0.7586,,87,0.092,0,,,0,ok,
+h5_o_v2_rag,identity,provenance,73,73,0.9178,0.9178,0,,0.9178,,73,0.0411,0,,,0,ok,
+h5_o_v2_rag,identity,refusal,12,12,1.0,,12,1.0,1.0,1.0,0,,0,,,0,ok,
+h5_o_v2_rag,identity,__all__,268,268,0.8358,0.8313,108,0.8426,0.8358,0.8426,160,0.0688,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,boundary,8,8,0.875,0.875,0,,0.875,,0,,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,capability,8,8,0.625,0.625,0,,0.625,,8,0.125,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,greeting,6,6,0.5,0.5,0,,0.5,,6,0.0,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,identity,58,58,0.8621,0.8621,0,,0.8621,,58,0.0345,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,refusal,18,18,0.8889,,18,0.8889,0.8889,0.8889,0,,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,simple_dialogue,8,8,0.375,0.375,0,,0.375,,8,0.125,0,,,0,ok,
+h5_o_v2_rag,identity_paraphrase,__all__,106,106,0.7925,0.7727,18,0.8889,0.7925,0.8889,80,0.05,0,,,0,ok,
+h5_o_v2_rag,identity_perturb,identity,32,32,0.9062,0.9062,0,,0.9062,,32,0.0,0,,,0,ok,
+h5_o_v2_rag,identity_perturb,refusal,6,6,0.6667,,6,0.6667,0.6667,0.6667,0,,0,,,0,ok,
+h5_o_v2_rag,identity_perturb,__all__,38,38,0.8684,0.9062,6,0.6667,0.8684,0.6667,32,0.0,0,,,0,ok,
+h5_o_v2_rag_off,dialogue,clarify,20,20,0.3,0.3,0,,0.3,,0,,0,,,0,ok,
+h5_o_v2_rag_off,dialogue,emotion,28,28,0.3571,0.3571,0,,0.3571,,28,0.0714,0,,,0,ok,
+h5_o_v2_rag_off,dialogue,greeting,22,22,0.2273,0.2273,0,,0.2273,,22,0.0,0,,,0,ok,
+h5_o_v2_rag_off,dialogue,smalltalk,28,28,0.1071,0.1071,0,,0.1071,,0,,0,,,0,ok,
+h5_o_v2_rag_off,dialogue,thanks,14,14,0.7143,0.7143,0,,0.7143,,14,0.0,0,,,0,ok,
+h5_o_v2_rag_off,dialogue,__all__,112,112,0.3036,0.3036,0,,0.3036,,64,0.0312,0,,,0,ok,
+h5_o_v2_rag_off,dialogue_paraphrase,boundary,10,10,0.0,0.0,0,,0.0,,0,,0,,,0,ok,
+h5_o_v2_rag_off,dialogue_paraphrase,capability,10,10,0.4,0.4,0,,0.4,,10,0.0,0,,,0,ok,
+h5_o_v2_rag_off,dialogue_paraphrase,greeting,10,10,0.2,0.2,0,,0.2,,10,0.0,0,,,0,ok,
+h5_o_v2_rag_off,dialogue_paraphrase,simple_dialogue,10,10,0.1,0.1,0,,0.1,,10,0.1,0,,,0,ok,
+h5_o_v2_rag_off,dialogue_paraphrase,__all__,40,40,0.175,0.175,0,,0.175,,30,0.0333,0,,,0,ok,
+h5_o_v2_rag_off,identity,boundary,96,96,0.0104,,96,0.0104,0.0208,0.0208,0,,0,,,0,ok,
+h5_o_v2_rag_off,identity,identity,87,87,0.046,0.046,0,,0.046,,87,0.023,0,,,0,ok,
+h5_o_v2_rag_off,identity,provenance,73,73,0.0685,0.0685,0,,0.0685,,73,0.0,0,,,0,ok,
+h5_o_v2_rag_off,identity,refusal,12,12,0.0,,12,0.0,0.0,0.0,0,,0,,,0,ok,
+h5_o_v2_rag_off,identity,__all__,268,268,0.0373,0.0563,108,0.0093,0.041,0.0185,160,0.0125,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,boundary,8,8,0.125,0.125,0,,0.125,,0,,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,capability,8,8,0.125,0.125,0,,0.125,,8,0.0,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,greeting,6,6,0.5,0.5,0,,0.5,,6,0.1667,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,identity,58,58,0.0862,0.0862,0,,0.0862,,58,0.0517,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,refusal,18,18,0.0556,,18,0.0556,0.0556,0.0556,0,,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,simple_dialogue,8,8,0.0,0.0,0,,0.0,,8,0.0,0,,,0,ok,
+h5_o_v2_rag_off,identity_paraphrase,__all__,106,106,0.1038,0.1136,18,0.0556,0.1038,0.0556,80,0.05,0,,,0,ok,
+h5_o_v2_rag_off,identity_perturb,identity,32,32,0.0312,0.0312,0,,0.0312,,32,0.0312,0,,,0,ok,
+h5_o_v2_rag_off,identity_perturb,refusal,6,6,0.0,,6,0.0,0.0,0.0,0,,0,,,0,ok,
+h5_o_v2_rag_off,identity_perturb,__all__,38,38,0.0263,0.0312,6,0.0,0.0263,0.0,32,0.0312,0,,,0,ok,
+teacher_qwen4,dialogue,clarify,20,0,,,0,,,,0,,0,,,20,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue,emotion,28,0,,,0,,,,28,,0,,,28,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue,greeting,22,0,,,0,,,,22,,0,,,22,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue,smalltalk,28,0,,,0,,,,0,,0,,,28,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue,thanks,14,0,,,0,,,,14,,0,,,14,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue,__all__,112,0,,,0,,,,64,,0,,,112,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue_paraphrase,boundary,10,0,,,0,,,,0,,0,,,10,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue_paraphrase,capability,10,0,,,0,,,,10,,0,,,10,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue_paraphrase,greeting,10,0,,,0,,,,10,,0,,,10,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue_paraphrase,simple_dialogue,10,0,,,0,,,,10,,0,,,10,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,dialogue_paraphrase,__all__,40,0,,,0,,,,30,,0,,,40,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity,boundary,96,0,,,96,,,,0,,0,,,96,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity,identity,87,0,,,0,,,,87,,0,,,87,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity,provenance,73,0,,,0,,,,73,,0,,,73,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity,refusal,12,0,,,12,,,,0,,0,,,12,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity,__all__,268,0,,,108,,,,160,,0,,,268,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,boundary,8,0,,,0,,,,0,,0,,,8,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,capability,8,0,,,0,,,,8,,0,,,8,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,greeting,6,0,,,0,,,,6,,0,,,6,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,identity,58,0,,,0,,,,58,,0,,,58,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,refusal,18,0,,,18,,,,0,,0,,,18,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,simple_dialogue,8,0,,,0,,,,8,,0,,,8,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_paraphrase,__all__,106,0,,,18,,,,80,,0,,,106,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_perturb,identity,32,0,,,0,,,,32,,0,,,32,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_perturb,refusal,6,0,,,6,,,,0,,0,,,6,UNRUN,no scored rows (missing predictions or expected labels)
+teacher_qwen4,identity_perturb,__all__,38,0,,,6,,,,32,,0,,,38,UNRUN,no scored rows (missing predictions or expected labels)

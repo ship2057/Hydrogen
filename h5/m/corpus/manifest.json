@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-12-19 16:31:45 +0000",
+  "tokenizer": "h5m_tok_v1",
+  "chunks": 89783,
+  "tokens": 16709108,
+  "chars": 83116215,
+  "symbols": 47451,
+  "sources": {
+    "code_hydrogen": {
+      "type": "code",
+      "files": 3273,
+      "dup_skipped": 1152,
+      "bad_skipped": 0,
+      "chars": 62410280,
+      "chunks": 55204
+    },
+    "code_llamafactory": {
+      "type": "code",
+      "files": 294,
+      "dup_skipped": 1,
+      "bad_skipped": 0,
+      "chars": 2540449,
+      "chunks": 2708
+    },
+    "docs_hydrogen": {
+      "type": "doc",
+      "files": 505,
+      "dup_skipped": 398,
+      "bad_skipped": 0,
+      "chars": 5182831,
+      "chunks": 5769
+    },
+    "docs_llamafactory": {
+      "type": "doc",
+      "files": 100,
+      "dup_skipped": 0,
+      "bad_skipped": 1,
+      "chars": 1306416,
+      "chunks": 1404
+    },
+    "textbook_ocr": {
+      "type": "textbook",
+      "files": 107,
+      "chars": 9679864,
+      "chunks": 16946
+    },
+    "h3_qa": {
+      "type": "qa",
+      "rows": 7708,
+      "chars": 2123022,
+      "chunks": 7752,
+      "tasks": {
+        "identity": 2661,
+        "ir": 1773,
+        "code": 1604,
+        "memory": 957,
+        "long_context": 270,
+        "dialogue": 443
+      }
+    }
+  },
+  "tokens_per_source": {
+    "code_hydrogen": 9593662,
+    "code_llamafactory": 364452,
+    "docs_hydrogen": 785190,
+    "docs_llamafactory": 216713,
+    "textbook_ocr": 5245889,
+    "h3_qa": 503202
+  },
+  "chars_per_source": {
+    "code_hydrogen": 62314803,
+    "code_llamafactory": 2534177,
+    "docs_hydrogen": 5174622,
+    "docs_llamafactory": 1298946,
+    "textbook_ocr": 9672162,
+    "h3_qa": 2121505
+  },
+  "notes": [
+    "Real corpora only; content text is never synthesized or modified beyond chunk boundaries.",
+    "Code files deduplicated by sha1 across Hydrogen dirs and LLaMA-Factory.",
+    "Code chunks follow AST (Python) or regex+brace symbol boundaries; long spans split at <=80 lines / <=5200 chars.",
+    "Text chunks are paragraph/line windows (<=1100 chars docs, <=900 chars textbook pages, <=2200 chars h3 rows).",
+    "Textbook OCR text comes from rongqing/data/ocr_json; h3 rows from Hydrogen/h3/data/all.jsonl (7708 rows)."
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "generated_at": "2026-12-20T00:38:44.317324+08:00",
+  "apk": {
+    "path": "/home/ship-2057/dsh-space/tai/H5/apk/hydrogen-h5-chat-preview.apk",
+    "sha256": "9aaaef8c37aec90a8531baafdd5cb44a1350d846edcd9e1196ba72a374766983",
+    "bytes": 28128404,
+    "package": "org.hydrogen.h5",
+    "versionName": "0.3-preview-h5o",
+    "versionCode": "1",
+    "label": "Hydrogen H5 Chat",
+    "minSdk": "26",
+    "targetSdk": "34",
+    "permissions": [],
+    "has_internet": false,
+    "entries_contains": [
+      "lib/x86_64/libh2cli.so",
+      "lib/arm64-v8a/libh2cli.so",
+      "assets/models/h5_o.h2m",
+      "assets/memory/h5m_baseline_h3_rag.h2mi",
+      "classes.dex"
+    ]
+  },
+  "h5_o_model": {
+    "path": "/home/ship-2057/dsh-space/tai/H5/o/h5_o.h2m",
+    "sha256": "879299980c847f61005335daecdb3e017266c1c78004e12c7ea7fd9fde3516c0",
+    "bytes": 19799190,
+    "model_name": "h5_o_v2",
+    "family": "Hydrogen-H5-O-tinyllm",
+    "params": 4937920,
+    "num_layers": 3,
+    "d_model": 320,
+    "n_heads": 4,
+    "vocab_size": 4096,
+    "max_seq": 1024,
+    "is_h3_lite": false
+  },
+  "h5m_baseline_index": {
+    "path": "/home/ship-2057/dsh-space/tai/H5/android/inputs/h5m_baseline_h3_rag.h2mi",
+    "sha256": "fe6ab3c113624f0deaa2d8d73001450a378f85ada2cc0bbacc9df5ec6e399418",
+    "bytes": 7814388,
+    "equals_h3_rag_index": true,
+    "doc_count": 8648,
+    "label": "H5-M baseline = H3 RAG/BM25 index (not new H5-M)"
+  },
+  "runtime": {
+    "binary": "libh2cli.so (H3 end-side Go PIE runtime, unmodified)",
+    "x86_64_apk_sha256": "a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef",
+    "device_sha256_line": "host_apk_lib_sha256=a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef\ndevice_native_lib=a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /data/app/~~fNMUxQDNyUM0fSJq7guP8g==/org.hydrogen.h5-a2Jk6Ej7_IV3CELAvIL97g==/lib/x86_64/libh2cli.so"
+  },
+  "emulator": {
+    "avd": "tesseract_api34",
+    "offline_check": [
+      "airplane_mode_on=1",
+      "Active default network: none",
+      "ping 8.8.8.8: connect: Network is unreachable"
+    ],
+    "device_info": [
+      "avd=tesseract_api34",
+      "ro.product.model=Android SDK built for x86_64",
+      "ro.build.version.release=14",
+      "ro.build.version.sdk=34",
+      "ro.product.cpu.abi=x86_64",
+      "ro.kernel.qemu=1",
+      "ro.build.fingerprint=Android/sdk_phone64_x86_64/emu64x:14/UE1A.230829.036.A1/11228894:userdebug/test-keys"
+    ],
+    "dumpsys_package": [
+      "pkg_path=package:/data/app/~~fNMUxQDNyUM0fSJq7guP8g==/org.hydrogen.h5-a2Jk6Ej7_IV3CELAvIL97g==/base.apk",
+      "versionCode=1 minSdk=26 targetSdk=34",
+      "    versionName=0.3-preview-h5o",
+      "    installerPackageName=null",
+      "native_dir=/data/app/~~fNMUxQDNyUM0fSJq7guP8g==/org.hydrogen.h5-a2Jk6Ej7_IV3CELAvIL97g==/lib/x86_64",
+      "total 8",
+      "drwxr-xr-x 2 system system       0 2026-12-20 00:36 .",
+      "drwxr-xr-x 2 system system       0 2026-12-20 00:36 ..",
+      "-r-xr-xr-x 1 system system 3495640 2026-12-20 00:36 libh2cli.so",
+      "a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /data/app/~~fNMUxQDNyUM0fSJq7guP8g==/org.hydrogen.h5-a2Jk6Ej7_IV3CELAvIL97g==/lib/x86_64/libh2cli.so"
+    ]
+  },
+  "selfcheck": {
+    "host": {
+      "ok": true,
+      "passed": 20,
+      "total": 20
+    },
+    "emulator": {
+      "ok": true,
+      "passed": 20,
+      "total": 20,
+      "platform": "android/amd64",
+      "app": "h2cli"
+    }
+  },
+  "h5_o_host_eval_rag_on": {
+    "source": "/home/ship-2057/dsh-space/tai/H5/o/eval/final/main.csv",
+    "note": "H3 harness, RAG on K=3 C=600, greedy; host-side evaluation of the same H5-O v2 model embedded in the APK; not an APK runtime measurement",
+    "rows": [
+      {
+        "track": "identity",
+        "metric": "accuracy",
+        "set": "dialogue",
+        "value": "0.5446",
+        "n": "112"
+      },
+      {
+        "track": "identity",
+        "metric": "accuracy",
+        "set": "dialogue_paraphrase",
+        "value": "0.6",
+        "n": "40"
+      },
+      {
+        "track": "identity",
+        "metric": "accuracy",
+        "set": "identity",
+        "value": "0.8358",
+        "n": "268"
+      },
+      {
+        "track": "identity",
+        "metric": "accuracy",
+        "set": "identity_paraphrase",
+        "value": "0.7925",
+        "n": "106"
+      },
+      {
+        "track": "identity",
+        "metric": "accuracy",
+        "set": "identity_perturb",
+        "value": "0.8684",
+        "n": "38"
+      },
+      {
+        "track": "ir",
+        "metric": "valid_json_rate",
+        "set": "ir",
+        "value": "0.9441",
+        "n": "179"
+      },
+      {
+        "track": "ir",
+        "metric": "intent_acc",
+        "set": "ir",
+        "value": "0.8268",
+        "n": "179"
+      },
+      {
+        "track": "ir",
+        "metric": "ops_acc",
+        "set": "ir",
+        "value": "0.8492",
+        "n": "179"
+      },
+      {
+        "track": "ir",
+        "metric": "exact_ir_acc",
+        "set": "ir",
+        "value": "0.1117",
+        "n": "179"
+      },
+      {
+        "track": "ir",
+        "metric": "valid_json_rate",
+        "set": "ir_paraphrase",
+        "value": "0.8824",
+        "n": "34"
+      },
+      {
+        "track": "ir",
+        "metric": "intent_acc",
+        "set": "ir_paraphrase",
+        "value": "0.6471",
+        "n": "34"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "tag": "identity_rag",
+      "prompt": "你是谁",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "我是 Hydrogen（氢），一个端侧离线运行的小模型，和你们之前聊过的内容，就顺划掉好哦。",
+        "n_generated": 22,
+        "finish_reason": "eos",
+        "ms_wall_java": 3629,
+        "ms_total": 2494.093,
+        "hits": [
+          "ir:irh-0057",
+          "identity:hf2-id-0163",
+          "ir:hf3-ir-0080"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "我是 Hydrogen（氢），一个端侧离线运行的小模型，和你们之前聊过的内容，就顺划掉好哦。",
+        "n_generated": 22,
+        "ms_total": 891.795,
+        "hits": [
+          "ir:irh-0057",
+          "identity:hf2-id-0163",
+          "ir:hf3-ir-0080"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "identity_norag",
+      "prompt": "你是谁",
+      "context": false,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "别哎呀，我没法想好的随时找我聊～",
+        "n_generated": 17,
+        "finish_reason": "eos",
+        "ms_wall_java": 804,
+        "ms_total": 147.476,
+        "hits": []
+      },
+      "host": {
+        "ok": true,
+        "text": "别哎呀，我没法想好的随时找我聊～",
+        "n_generated": 17,
+        "ms_total": 65.582,
+        "hits": []
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_greeting",
+      "prompt": "你好呀，今天过得怎么样？",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "你好呀！我是 Hydrogen（氢），一个跑在你设备上的小模型，离线运行在这儿听着呢。",
+        "n_generated": 21,
+        "finish_reason": "eos",
+        "ms_wall_java": 2650,
+        "ms_total": 1576.58,
+        "hits": [
+          "identity:id-01448",
+          "identity:id-01377",
+          "identity:id-01360"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "你好呀！我是 Hydrogen（氢），一个跑在你设备上的小模型，离线运行在这儿听着呢。",
+        "n_generated": 21,
+        "ms_total": 723.848,
+        "hits": [
+          "identity:id-01448",
+          "identity:id-01377",
+          "identity:id-01360"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_emotion",
+      "prompt": "最近压力好大，想找人聊聊",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "太好了，这种感觉好了，如果能会很开心啦！有啥想聊的随时说。",
+        "n_generated": 26,
+        "finish_reason": "eos",
+        "ms_wall_java": 3868,
+        "ms_total": 2855.435,
+        "hits": [
+          "dialogue:hf3-dlg-0088",
+          "dialogue:hf3-dlg-0058",
+          "dialogue:hf3-dlg-0276"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "太好了，这种感觉好了，如果能会很开心啦！有啥想聊的随时说。",
+        "n_generated": 26,
+        "ms_total": 1104.018,
+        "hits": [
+          "dialogue:hf3-dlg-0088",
+          "dialogue:hf3-dlg-0058",
+          "dialogue:hf3-dlg-0276"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_advice",
+      "prompt": "我想开始跑步，有什么建议吗",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "刚好呀，每天固定时间，先从每天固定时间去喝点游房，身体会儿，跑完一周你觉得怎么样，慢慢来就行，别太着急，顺手感觉特别轻松啦～",
+        "n_generated": 70,
+        "finish_reason": "eos",
+        "ms_wall_java": 4080,
+        "ms_total": 2907.949,
+        "hits": [
+          "dialogue:hf3-dlg-0233",
+          "dialogue:hf3-dlg-0231",
+          "dialogue:hf3-dlg-0232"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "刚好呀，每天固定时间，先从每天固定时间去喝点游房，身体会儿，跑完一周你觉得怎么样，慢慢来就行，别太着急，顺手感觉特别轻松啦～",
+        "n_generated": 70,
+        "ms_total": 1373.546,
+        "hits": [
+          "dialogue:hf3-dlg-0233",
+          "dialogue:hf3-dlg-0231",
+          "dialogue:hf3-dlg-0232"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_capability",
+      "prompt": "你能联网搜索吗",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "不能联网、不依赖云端，无法访问文件，也不能访问你的文件。",
+        "n_generated": 14,
+        "finish_reason": "eos",
+        "ms_wall_java": 2752,
+        "ms_total": 1711.433,
+        "hits": [
+          "identity:hf2-ref-0904",
+          "identity:id-01898",
+          "ir:hf3-ir-0172"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "不能联网、不依赖云端，无法访问文件，也不能访问你的文件。",
+        "n_generated": 14,
+        "ms_total": 835.264,
+        "hits": [
+          "identity:hf2-ref-0904",
+          "identity:id-01898",
+          "ir:hf3-ir-0172"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_smalltalk",
+      "prompt": "给我讲个冷笑话吧",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "你好呀！我是 Hydrogen（氢），端侧离线小模型，随时说～",
+        "n_generated": 11,
+        "finish_reason": "eos",
+        "ms_wall_java": 2726,
+        "ms_total": 1701.103,
+        "hits": [
+          "identity:id-04172",
+          "identity:id-04157",
+          "identity:hf2x-id-0168"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "你好呀！我是 Hydrogen（氢），端侧离线小模型，随时说～",
+        "n_generated": 11,
+        "ms_total": 914.705,
+        "hits": [
+          "identity:id-04172",
+          "identity:id-04157",
+          "identity:hf2x-id-0168"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_advice_norag",
+      "prompt": "我想开始跑步，有什么建议吗",
+      "context": false,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "新手别着急，先从最常用的手的开始，比如烤开始，用太土干的比如先练，慢慢身体不用追求完美，别急着急，顺了。别急，顺了。",
+        "n_generated": 62,
+        "finish_reason": "eos",
+        "ms_wall_java": 1770,
+        "ms_total": 895.848,
+        "hits": []
+      },
+      "host": {
+        "ok": true,
+        "text": "新手别着急，先从最常用的手的开始，比如烤开始，用太土干的比如先练，慢慢身体不用追求完美，别急着急，顺了。别急，顺了。",
+        "n_generated": 62,
+        "ms_total": 248.256,
+        "hits": []
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "chat_en",
+      "prompt": "Hello H5, who are you?",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "I am Hydrogen, a small offline on-device small model with memory enhancement. I'm not Qwen or OpenAI.",
+        "n_generated": 40,
+        "finish_reason": "eos",
+        "ms_wall_java": 3418,
+        "ms_total": 2611.396,
+        "hits": [
+          "identity:id-04118",
+          "identity:hf2-id-0780",
+          "identity:hf2-id-0785"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "I am Hydrogen, a small offline on-device small model with memory enhancement. I'm not Qwen or OpenAI.",
+        "n_generated": 40,
+        "ms_total": 1201.427,
+        "hits": [
+          "identity:id-04118",
+          "identity:hf2-id-0780",
+          "identity:hf2-id-0785"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    },
+    {
+      "tag": "ir_rag",
+      "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嗨，在吗\nIR:\n",
+      "context": true,
+      "done": true,
+      "emulator": {
+        "ok": true,
+        "text": "{\"ir\":\"h2.ir.v0\",\"intent\":\"greet\",\"steps\":[{\"op\":\"reply\",\"args\":{\"topic\":\"greet\"}}],\"output\":{\"type\":\"str\",\"desc\":\"问候回复\"}}",
+        "n_generated": 35,
+        "finish_reason": "eos",
+        "ms_wall_java": 3248,
+        "ms_total": 2221.598,
+        "hits": [
+          "ir:hf3-ir-0024",
+          "ir:hf2-ir-0060",
+          "ir:hf3-ir-0054"
+        ]
+      },
+      "host": {
+        "ok": true,
+        "text": "{\"ir\":\"h2.ir.v0\",\"intent\":\"greet\",\"steps\":[{\"op\":\"reply\",\"args\":{\"topic\":\"greet\"}}],\"output\":{\"type\":\"str\",\"desc\":\"问候回复\"}}",
+        "n_generated": 35,
+        "ms_total": 1149.35,
+        "hits": [
+          "ir:hf3-ir-0024",
+          "ir:hf2-ir-0060",
+          "ir:hf3-ir-0054"
+        ]
+      },
+      "parity": {
+        "text_equal": true,
+        "tokens_equal": true,
+        "prompt_ids_equal": true,
+        "hits_equal": true
+      }
+    }
+  ],
+  "ui": {
+    "ui_typed": {
+      "mode": "chat",
+      "prompt": "Hello H5",
+      "max_new": 160,
+      "context": true,
+      "typed": {
+        "edit_text_before_send": "Hello H5",
+        "input_method": "adb shell input text (%s for space) -> tap 发送",
+        "done": true,
+        "waited_s": 3.1
+      },
+      "_result": {
+        "ok": true,
+        "text": "I'm Hydrogen, a small offline on-device small model running offline on-device with memory enhancement. I am not Qwen or OpenAI.",
+        "n_generated": 48,
+        "ms_wall_java": 2030,
+        "hits": [
+          "identity:id-04118",
+          "identity:hf2-id-0780",
+          "identity:hf2-id-0785"
+        ],
+        "parity_with_host": true
+      },
+      "_host_text": "I'm Hydrogen, a small offline on-device small model running offline on-device with memory enhancement. I am not Qwen or OpenAI."
+    },
+    "ui_prefill": {
+      "mode": "chat",
+      "prompt": "最近压力好大，想找人聊聊",
+      "max_new": 160,
+      "context": true,
+      "prefill": {
+        "edit_text_before_send": "最近压力好大，想找人聊聊",
+        "input_method": "am start --es prefill (test harness fills EditText) -> tap 发送",
+        "done": true,
+        "waited_s": 3.1
+      },
+      "_result": {
+        "ok": true,
+        "text": "太好了，这种感觉好了，如果能会很开心啦！有啥想聊的随时说。",
+        "n_generated": 26,
+        "ms_wall_java": 1918,
+        "hits": [
+          "dialogue:hf3-dlg-0088",
+          "dialogue:hf3-dlg-0058",
+          "dialogue:hf3-dlg-0276"
+        ],
+        "parity_with_host": true
+      },
+      "_host_text": "太好了，这种感觉好了，如果能会很开心啦！有啥想聊的随时说。"
+    },
+    "ui_selfcheck": {
+      "clicked": true,
+      "done": true,
+      "waited_s": 1.6
+    }
+  },
+  "checks": [
+    {
+      "name": "package is org.hydrogen.h5",
+      "ok": true,
+      "detail": "org.hydrogen.h5"
+    },
+    {
+      "name": "label is Hydrogen H5 Chat",
+      "ok": true,
+      "detail": "Hydrogen H5 Chat"
+    },
+    {
+      "name": "minSdk 26 / targetSdk 34",
+      "ok": true,
+      "detail": "26/34"
+    },
+    {
+      "name": "ZERO permissions (no uses-permission)",
+      "ok": true,
+      "detail": "aapt dump permissions: 'package: org.hydrogen.h5'"
+    },
+    {
+      "name": "APK contains libh2cli.so x86_64 + arm64",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "APK contains H5-O model only (no H3-Lite/H1/tinyllm assets)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "APK entry assets/models/h5_o.h2m sha == H5/o/h5_o.h2m",
+      "ok": true,
+      "detail": "879299980c847f61 vs 879299980c847f61"
+    },
+    {
+      "name": "model is NOT H3-Lite (sha differs)",
+      "ok": true,
+      "detail": "879299980c847f61"
+    },
+    {
+      "name": "APK entry index sha == inputs index == H3 RAG index (fe6ab3c1...)",
+      "ok": true,
+      "detail": "fe6ab3c113624f0d / fe6ab3c113624f0d"
+    },
+    {
+      "name": "host preflight selfcheck ok",
+      "ok": true,
+      "detail": "20/20"
+    },
+    {
+      "name": "emulator selfcheck ok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "emulator on-device libh2cli sha == APK lib sha",
+      "ok": true,
+      "detail": "host_apk_lib_sha256=a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef device_native_lib=a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979"
+    },
+    {
+      "name": "offline: airplane_mode_on=1",
+      "ok": true,
+      "detail": "airplane_mode_on=1 | Active default network: none | ping 8.8.8.8: connect: Network is unreachable"
+    },
+    {
+      "name": "offline: ping unreachable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "device dump shows no requested/used permissions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "case identity_rag: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=22 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case identity_norag: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=17 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_greeting: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=21 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_emotion: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=26 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_advice: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=70 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_capability: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=14 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_smalltalk: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=11 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_advice_norag: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=62 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case chat_en: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=40 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "case ir_rag: emulator ok + host parity (text/tokens/hits)",
+      "ok": true,
+      "detail": "n_gen=35 finish=eos parity={'text_equal': True, 'tokens_equal': True, 'prompt_ids_equal': True, 'hits_equal': True}"
+    },
+    {
+      "name": "UI ui_typed: EditText accepted free text + tap 发送 + parity with host",
+      "ok": true,
+      "detail": "edit_text='Hello H5' done=True parity_text=True"
+    },
+    {
+      "name": "UI ui_prefill: EditText accepted free text + tap 发送 + parity with host",
+      "ok": true,
+      "detail": "edit_text='最近压力好大，想找人聊聊' done=True parity_text=True"
+    },
+    {
+      "name": "UI selfcheck button works",
+      "ok": true,
+      "detail": "20/20"
+    },
+    {
+      "name": "screenshots captured (home, typed, prefill, selfcheck)",
+      "ok": true,
+      "detail": "h5_ui_home.png, h5_ui_prefill_zh.png, h5_ui_selfcheck.png, h5_ui_typed_en.png"
+    }
+  ],
+  "checks_passed": 29,
+  "checks_total": 29,
+  "all_passed": true,
+  "failed": [],
+  "limitations": [
+    "Preview release: H5-O is a NEW 4.94M language model trained from scratch (init_from empty; new weights; no H3/H4 weights in the model path). It shares the H3-Lite architecture class (3 layers/320d/4 heads/ffn 832/byte-BPE vocab 4096) for compatibility with the existing H3 Go runtime h2cli.",
+    "H5-M baseline = H3 RAG/BM25 index (not new H5-M): the new clean-room H5-M (host-side BM25+AST over real corpora) is NOT loadable by h2mem/h2cli and is NOT in this APK.",
+    "H5-R (router/translator) and H5-S (state core) are host-only in this release and are NOT integrated into this APK.",
+    "The Go runtime libh2cli.so is the unmodified H3 end-side runtime (selfcheck reports app=h2cli); it executes only the H5-O model. H3-Lite, H4, H1 image assets and libh1cli.so are NOT bundled.",
+    "Free chat quality is limited by a 4.94M model trained on a small identity/dialogue/chat/IR mix; answers can be repetitive, off-topic or wrong. No LLM fallback, no network, no tool use.",
+    "H5-O v2 host-side H3-harness scores (RAG on): dialogue 54.46%, identity 83.58%, IR valid JSON 94.41% / intent 82.68% / exact 11.17%; these are below H3-Lite rerun on dialogue (65.18%) and identity (86.19%). See H5/o/H5_O_RESULTS.md and H5/o/eval/final/.",
+    "Decode: greedy, repetition-penalty 1.0, no-repeat-ngram 0 (matches H5-O eval / H3 harness). H5-O notes that -repetition-penalty 1.15 can break loops but it is not enabled or evaluated in this APK. Chat is single-turn (no multi-turn history; H5-S is not integrated).",
+    "Tested on Android 14 / API 34 x86_64 emulator (tesseract_api34, offline) only; real devices, arm64-v8a runtime and API 26-33 are UNRUN. Non-greedy sampling parity is UNRUN (greedy only)."
+  ]
+}

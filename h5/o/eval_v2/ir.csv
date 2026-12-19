@@ -1,0 +1,7 @@
+variant,set,n,n_scored,n_unrun,basis_expected_n,basis_reference_n,valid_json_rate,schema_valid_rate,intent_acc,ops_acc,output_type_acc,field_acc_micro,fields_ok,fields_total,exact_ir_acc,desc_exact_acc,desc_token_f1_mean,ref_available_n,ref_intent_agreement,ref_field_acc,ref_exact_acc,status
+h5_o_v2_rag,ir,179,179,0,179,0,0.9441,0.9441,0.8268,0.8492,0.9106,0.6684,657,983,0.1117,0.071,0.2713,0,,,,ok
+h5_o_v2_rag,ir_paraphrase,34,34,0,34,0,0.8824,0.8824,0.6471,0.7059,0.8235,0.6043,113,187,0.2353,0.0667,0.2238,0,,,,ok
+h5_o_v2_rag_off,ir,179,179,0,179,0,0.067,0.0,0.0056,0.0056,0.0056,0.0031,3,983,0.0,0.0,0.0238,0,,,,ok
+h5_o_v2_rag_off,ir_paraphrase,34,34,0,34,0,0.0588,0.0,0.0,0.0,0.0,0.0,0,187,0.0,0.0,0.0,0,,,,ok
+teacher_qwen4,ir,179,0,179,0,0,,,,,,,0,0,,,,0,,,,UNRUN
+teacher_qwen4,ir_paraphrase,34,0,34,0,0,,,,,,,0,0,,,,0,,,,UNRUN
