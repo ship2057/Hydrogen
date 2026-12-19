@@ -1,0 +1,2 @@
+comparison,subset,n,h1_psnr_mean,h2_psnr_mean,delta_psnr_mean,delta_psnr_median,h2_psnr_wins,h2_psnr_losses,h1_ssim_mean,h2_ssim_mean,delta_ssim_mean,note
+H2_full_vs_H1_128_baseline,150_even_zh,150,18.14404,18.28625,0.14221,0.27362,114,36,0.68105,0.68827,0.00721,H1 baseline = H1-128 full preds on same 150 zh even scenes (evaluated with this script metrics).

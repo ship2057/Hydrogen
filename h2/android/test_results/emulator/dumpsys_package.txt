@@ -1,0 +1,11 @@
+pkg_path=package:/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/base.apk
+    versionCode=1 minSdk=26 targetSdk=34
+    versionName=1.0-h2
+native_dir=/data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64
+total 16
+drwxr-xr-x 2 system system       0 2026-12-19 11:33 .
+drwxr-xr-x 2 system system       0 2026-12-19 11:33 ..
+-r-xr-xr-x 1 system system 2435384 2026-12-19 11:33 libh1cli.so
+-r-xr-xr-x 1 system system 3469816 2026-12-19 11:33 libh2cli.so
+91b318ad7acf63d528544afc2b2ae1058e94ef9511d9417f68b058ab2b9cf6a3  /data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh1cli.so
+bc791f14f064bce93ca62d7765d523f9ad0fdda83aa333b387d2ca86ec306026  /data/app/~~bO5So7Z_ElGeQzPuzqoWwA==/org.hydrogen.h2-rNslNTs5RNUGkuRPwYWKhg==/lib/x86_64/libh2cli.so

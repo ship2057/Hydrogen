@@ -1,0 +1,103 @@
+=== date ===
+Sat Dec 19 02:41:28 AM UTC 2026
+Sat Dec 19 02:41:28 AM UTC 2026
+=== host ===
+ship2057
+192.168.2.198 100.101.148.103 fd68:1324:6896:f900:fe9d:5ff:fe34:16e8 fd7a:115c:a1e0::8737:9468 
+Linux ship2057 7.0.0-42-generic #42~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Oct 19 14:43:01 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+=== user/perm ===
+uid=1000(ship) gid=1000(ship) groups=1000(ship),4(adm),24(cdrom),27(sudo),30(dip),44(video),46(plugdev),101(lxd),993(render)
+WRITABLE
+drwxrwxr-x  5 ship ship 4096 Dec 19 02:39 /ship-ai/Hydrogen
+drwxrwxr-x 13 ship ship 4096 Dec 19 02:40 /ship-ai/Hydrogen/h2
+drwxrwxr-x  9 ship ship 4096 Dec 12 04:46 /ship-ai/rongqing/shared
+=== cpu/mem/swap ===
+32
+Model name:                              AMD Ryzen 9 9950X 16-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      16
+Socket(s):                               1
+               total        used        free      shared  buff/cache   available
+Mem:            45Gi       2.6Gi       3.5Gi       2.1Mi        40Gi        43Gi
+Swap:          8.0Gi       3.1Mi       8.0Gi
+=== disk ===
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  936G  415G  482G  47% /
+/dev/mapper/ubuntu--vg-ubuntu--lv  936G  415G  482G  47% /
+/dev/mapper/ubuntu--vg-ubuntu--lv  936G  415G  482G  47% /
+=== gpu ===
+
+
+============================ ROCm System Management Interface ============================
+====================================== Product Info ======================================
+GPU[0]		: Card Series: 		AMD Radeon AI PRO R9700
+GPU[0]		: Card Model: 		0x7551
+GPU[0]		: Card Vendor: 		Advanced Micro Devices, Inc. [AMD/ATI]
+GPU[0]		: Card SKU: 		EXT127429
+GPU[0]		: Subsystem ID: 	0x0058
+GPU[0]		: Device Rev: 		0xc0
+GPU[0]		: Node ID: 		1
+GPU[0]		: GUID: 		12518
+GPU[0]		: GFX Version: 		gfx1201
+GPU[1]		: Card Series: 		AMD Radeon Graphics
+GPU[1]		: Card Model: 		0x13c0
+GPU[1]		: Card Vendor: 		Advanced Micro Devices, Inc. [AMD/ATI]
+GPU[1]		: Card SKU: 		RAPHAEL
+GPU[1]		: Subsystem ID: 	0x7e83
+GPU[0]		: VRAM Total Memory (B): 34208743424
+GPU[0]		: VRAM Total Used Memory (B): 15262875648
+AMDSMI Tool: 27.2.0+2a0e6e67 | AMDSMI Library version: 27.2.0 | ROCm version: 10.2.0 | amdgpu version: N/A | ionic version: N/A
+=== no nvidia ===
+bash: line 1: nvidia-smi: command not found
+=== tools ===
+go version go1.22.2 linux/amd64
+bash: line 1: rustc: command not found
+cmake version 3.28.3
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+=== llama ===
+e922afc6e
+e922afc6e 2026-12-18 23:46:02 +0100 mtmd : write the video buffer to ffmpeg in chunks (#34199)
+-rwxrwxr-x 1 ship ship   17888 Dec 19 02:32 /ship-ai/Hydrogen/llama.cpp/build-rocm/bin/llama-bench
+-rwxrwxr-x 1 ship ship 1383480 Dec 19 02:32 /ship-ai/Hydrogen/llama.cpp/build-rocm/bin/llama-cli
+-rwxrwxr-x 1 ship ship   30872 Dec 19 02:38 /ship-ai/Hydrogen/llama.cpp/build-rocm/bin/llama-server
+=== model ===
+total 25989268
+-rw-rw-r-- 1 ship ship 15092736096 Dec 19 02:04 Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf
+-rw-rw-r-- 1 ship ship 11520258240 Dec 19 02:07 Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf
+8d1e8959bfc6d8311ddb67caf71b3334fccff0d74550abccf89b92babd1327cd  /ship-ai/Hydro
+419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4  /ship-ai/Hydro
+---
+license: apache-2.0
+pipeline_tag: image-text-to-text
+base_model:
+- Qwen/Qwen4-35B-A3B
+tags:
+- unsloth
+- qwen
+- qwen4_moe
+---
+# Read our How to [Run Qwen4-35B-A3B Guide!](https://unsloth.ai/docs/models/qwen4)
+<div>
+=== server ===
+56382
+{"status":"ok"}
+0.19.962.356 I slot print_timing: id  0 | task 0 |        eval time =     623.30 ms /    47 tokens (   13.55 ms per token,    73.80 tokens per second)
+0.19.962.357 I slot print_timing: id  0 | task 0 |       total time =    1106.09 ms /    96 tokens
+0.19.962.360 I slot print_timing: id  0 | task 0 |    graphs reused =         46
+0.19.962.360 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.19.962.386 I slot      release: id  0 | task 0 | stop processing: n_tokens = 95, truncated = 0
+=== py envs ===
+/ship-ai/venv python=Python 3.12.3
+/ship-ai/rongqing/shared/pyenv python=Python 3.12.3
+/ship-ai/rongqing/shared/pyenv-torch python=Python 3.12.3
+/ship-ai/rongqing/shared/pyenv-vllm python=Python 3.12.3
+/ship-ai/rongqing/shared/pyenv-vllm314 python=Python 3.14.10
+=== net ===
+HTTP/2 301 
+HTTP/2 200 
+=== rocm ===
+/opt/rocm-7.2.1

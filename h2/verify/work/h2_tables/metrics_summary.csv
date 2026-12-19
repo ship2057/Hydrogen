@@ -1,0 +1,16 @@
+tag,kind,subset,n,psnr_mean,psnr_std,ssim_mean,ssim_std,delta_psnr_vs_full,delta_ssim_vs_full
+full,main,150_even_zh,150,18.28625,4.61643,0.68827,0.12791,,
+no_exec,inference_intervention,150_even_zh,150,14.47535,3.05225,0.55059,0.13514,-3.8109,-0.13767
+no_pair,inference_intervention,150_even_zh,150,17.18091,4.34147,0.67512,0.12609,-1.10534,-0.01314
+shuffled_pair,inference_intervention,150_even_zh,150,17.42463,4.20993,0.68296,0.12683,-0.86162,-0.00531
+fixed_pair,inference_intervention,150_even_zh,150,17.93374,4.2991,0.68444,0.12638,-0.35251,-0.00382
+random_retrieval,inference_intervention,150_even_zh,150,11.87218,2.97396,0.53715,0.13696,-6.41406,-0.15112
+permute_memory,inference_intervention,150_even_zh,150,14.82477,3.26369,0.58697,0.13373,-3.46148,-0.10129
+sparse,inference_intervention,150_even_zh,150,18.05365,4.49625,0.68552,0.12395,-0.2326,-0.00274
+random_routing,inference_intervention,150_even_zh,150,16.83935,3.99728,0.65717,0.11505,-1.4469,-0.03109
+fixed_routing,inference_intervention,150_even_zh,150,14.66051,3.53065,0.61689,0.11185,-3.62574,-0.07138
+shuffled_routing,inference_intervention,150_even_zh,150,18.1742,4.56525,0.68467,0.12785,-0.11204,-0.00359
+no_memory,inference_intervention,150_even_zh,150,12.84098,2.78672,0.65033,0.10931,-5.44527,-0.03793
+broken_compress,inference_intervention,150_even_zh,150,13.05002,1.98878,0.57069,0.11309,-5.23623,-0.11757
+full,main,300_zh,300,18.24164,4.97293,0.69198,0.1304,,
+full,main,600_all,600,18.80578,4.53102,0.70402,0.12388,,

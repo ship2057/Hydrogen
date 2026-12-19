@@ -1,0 +1,14 @@
+tag,n,n_byte_identical,mean_abs_u8_diff,pixels_changed_frac,psnr_vs_full
+full,150,150,0.0,0.0,inf
+no_exec,150,0,25.4362,0.999968,18.02362
+no_pair,150,62,7.5274,0.542366,inf
+shuffled_pair,150,55,6.5946,0.569582,inf
+fixed_pair,150,77,4.6708,0.470947,inf
+random_retrieval,150,0,43.456,0.997312,13.75851
+permute_memory,150,0,20.0578,0.97797,18.42221
+sparse,150,42,2.0106,0.47074,inf
+random_routing,150,0,7.4002,0.889658,24.29422
+fixed_routing,150,0,17.675,0.991997,18.92002
+shuffled_routing,150,0,0.9929,0.279872,51.4554
+no_memory,150,0,37.5362,0.999992,14.68868
+broken_compress,150,0,41.2611,0.999998,15.32539

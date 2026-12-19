@@ -1,0 +1,3 @@
+tag,n,ent_q_mean,ent_q_std,maxp_q_mean,maxp_q_std,cell_nonmajority_q_mean,cell_nonmajority_q_std,top1_dims_q_mean,top1_dims_q_std,ent_r_mean,ent_r_std,maxp_r_mean,maxp_r_std,cell_nonmajority_r_mean,cell_nonmajority_r_std,top1_dims_r_mean,top1_dims_r_std,ent_e_mean,ent_e_std,maxp_e_mean,maxp_e_std,cell_nonmajority_e_mean,cell_nonmajority_e_std,top1_dims_e_mean,top1_dims_e_std,prompt_eff_l1,top1_prompt_std,top1_dims_used_e,subset
+full,22,0.51137,0.1392,0.80834,0.04443,0.0,0.0,1.0,0.0,0.9797,0.00255,0.57514,0.00745,0.0,0.0,1.0,0.0,0.55933,0.2904,0.78249,0.12546,0.00164,0.00604,1.04545,0.2083,0.03263,0.07198,2,150_even_zh
+full,12,0.46802,0.01514,0.8218,0.01018,0.0,0.0,1.0,0.0,nan,nan,nan,nan,nan,nan,nan,nan,0.46802,0.01514,0.8218,0.01018,0.0,0.0,1.0,0.0,0.0015,0.0,1,300_zh
