@@ -1,0 +1,8 @@
+model h5 params 81936 dev cuda
+step 1000/6000 loss 0.3926 allreg_acc 0.457 elapsed 71.0s
+step 2000/6000 loss 0.0160 allreg_acc 0.984 elapsed 141.5s
+step 3000/6000 loss 0.0093 allreg_acc 0.988 elapsed 212.1s
+step 4000/6000 loss 0.0137 allreg_acc 0.980 elapsed 282.7s
+step 5000/6000 loss 0.0057 allreg_acc 0.992 elapsed 353.3s
+step 6000/6000 loss 0.0036 allreg_acc 0.992 elapsed 423.9s
+RESULT {"model": "h5", "mode": "full", "params": 81936, "K_train": 4, "steps": 6000, "seed": 20261219, "batch": 256, "acc_K4": 0.9921875, "loss_K4": 0.0065207182429730896, "acc_K8": 0.8611328125, "loss_K8": 0.1436763398349285, "acc_K16": 0.13671875, "loss_K16": 3.4265286803245543, "elapsed_s": 434.67326760292053}

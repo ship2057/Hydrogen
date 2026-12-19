@@ -1,0 +1,5 @@
+model tf params 75024 dev cuda
+step 2000/6000 loss 0.2551 allreg_acc 0.660 elapsed 161.5s
+step 4000/6000 loss 0.2379 allreg_acc 0.695 elapsed 322.6s
+step 6000/6000 loss 0.1839 allreg_acc 0.742 elapsed 483.6s
+RESULT {"model": "tf", "mode": "full", "params": 75024, "K_train": 4, "steps": 6000, "seed": 20261219, "batch": 256, "acc_K4": 0.7435546875, "loss_K4": 0.18707302808761597, "acc_K8": 0.015625, "loss_K8": 3.9482144117355347, "acc_K16": 0.00078125, "loss_K16": 6.88088173866272, "elapsed_s": 495.0212023258209}
