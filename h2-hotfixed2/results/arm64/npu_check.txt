@@ -1,0 +1,42 @@
+== user/groups
+uid=1000(HwHiAiUser) gid=1000(HwHiAiUser) groups=1000(HwHiAiUser),1101(HwDmUser),1102(HwBaseUser)
+== sudo -n true
+sudo: a password is required
+sudo_rc=1
+== sudo -n -l
+sudo: a password is required
+== CANN
+total 16
+drwxr-xr-x  4 root       root       4096 Sep 25  2025 .
+drwxr-xr-x 13 root       root       4096 Sep 25  2025 ..
+drwxr-xr-x  3 root       root       4096 Sep 25  2025 driver
+dr-xr-x---  2 HwHiAiUser HwHiAiUser 4096 Sep 25  2025 include
+ls: cannot access '/usr/local/Ascend/ascend-toolkit': No such file or directory
+ModuleNotFoundError: No module named 'te'
+ModuleNotFoundError: No module named 'torch'
+== network (5s)
+curl_http=200
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 66.057/66.057/66.057/0.000 ms
+== npu-smi
++--------------------------------------------------------------------------------------------------------+
+| npu-smi 25.2.0                                   Version: 25.2.0                                       |
++-------------------------------+-----------------+------------------------------------------------------+
+| NPU     Name                  | Health          | Power(W)     Temp(C)           Hugepages-Usage(page) |
+| Chip    Device                | Bus-Id          | AICore(%)    Memory-Usage(MB)                        |
++===============================+=================+======================================================+
+| 0       310B4                 | Alarm           | 0.0          74                15    / 15            |
+| 0       0                     | NA              | 0            1501 / 15609                            |
++===============================+=================+======================================================+
+== driver
+drv_hsm_efuse          20480  0
+drv_power_off          16384  0
+drv_mem_ctrl           16384  0
+ascend_vdp_v4l2      2899968  1 imx219_v4l2
+videobuf2_dma_sg       20480  1 ascend_vdp_v4l2
+/dev/davinci0
+/dev/davinci_manager
+/dev/davinci_manager_docker
+PRETTY_NAME="Ubuntu 22.04 LTS"
+NAME="Ubuntu"
+Sat Dec 19 05:46:28 UTC 2026

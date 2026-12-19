@@ -1,0 +1,36 @@
+{
+  "files": {
+    "identity_eval.jsonl": {
+      "n": 268,
+      "k": 3,
+      "chars": 600,
+      "base": "identity_eval"
+    },
+    "dialogue_eval.jsonl": {
+      "n": 112,
+      "k": 3,
+      "chars": 600,
+      "base": "dialogue_eval"
+    },
+    "ir_eval.jsonl": {
+      "n": 179,
+      "k": 3,
+      "chars": 600,
+      "base": "ir_eval"
+    },
+    "code_eval_promptheldout.jsonl": {
+      "n": 200,
+      "k": 3,
+      "chars": 600,
+      "base": "code_eval_promptheldout"
+    },
+    "code_eval_funcdisjoint.jsonl": {
+      "n": 150,
+      "k": 3,
+      "chars": 600,
+      "base": "code_eval_funcdisjoint"
+    }
+  },
+  "seed": 20261219,
+  "template": "Context:\n{context}\n\nQuestion: {prompt}\nAnswer:"
+}

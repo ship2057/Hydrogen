@@ -1,0 +1,40 @@
+{
+  "time_utc": "2026-12-19T06:58:46Z",
+  "uname": "Linux orangepiaipro 5.10.0+ #3 SMP Tue Sep 23 14:22:47 CST 2025 aarch64 aarch64 aarch64 GNU/Linux",
+  "arch": "aarch64",
+  "nproc": "3",
+  "cpuinfo_model": "",
+  "meminfo": "total        used        free      shared  buff/cache   available\nMem:           15609         429       13864          15        1315       14946\nSwap:              0           0           0",
+  "memtotal_kb": "MemTotal:       15983844 kB",
+  "os_release": "PRETTY_NAME=\"Ubuntu 22.04 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04 (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy",
+  "kernel": "5.10.0+",
+  "npu_smi": "+--------------------------------------------------------------------------------------------------------+\n| npu-smi 25.2.0                                   Version: 25.2.0                                       |\n+-------------------------------+-----------------+------------------------------------------------------+\n| NPU     Name                  | Health          | Power(W)     Temp(C)           Hugepages-Usage(page) |\n| Chip    Device                | Bus-Id          | AICore(%)    Memory-Usage(MB)                        |\n+===============================+=================+======================================================+\n| 0       310B4                 | Alarm           | 0.0          75                15    / 15            |\n| 0       0                     | NA              | 0            1749 / 15609                            |\n+===============================+=================+======================================================+",
+  "thermal": "",
+  "governor": "",
+  "cpu_max": "",
+  "cann": "driver\ninclude",
+  "python_torch": "ModuleNotFoundError: No module named 'torch'",
+  "go": "",
+  "bin": {
+    "h2cli-linux-arm64": {
+      "sha256": "8cbcaae017fee03778c98ea7c1ec26e690560f4557980302fd18613ce61d7d46",
+      "bytes": 3145880
+    },
+    "h1cli-linux-arm64": {
+      "sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+      "bytes": 2228376
+    },
+    "tinyllm_hotfix2_hc_rand.h2m": {
+      "sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "bytes": 85918324
+    },
+    "h2_hotfixed2_rag_raw.h2mi": {
+      "sha256": "75949175c020e6fc514b60a015a63a85b4ef1d86683018ad809fec4e2fde5989",
+      "bytes": 5118420
+    },
+    "h1_128.h1m": {
+      "sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "bytes": 7706355
+    }
+  }
+}

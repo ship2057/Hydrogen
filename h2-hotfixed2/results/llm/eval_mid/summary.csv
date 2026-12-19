@@ -1,0 +1,6 @@
+tag,model,variant,params,rag,k,chars,n_preds,identity_acc,identity_must_refuse_acc,identity_nonrefuse_acc,identity_overall_acc,dialogue_acc,ir_valid_rate,ir_schema_rate,ir_intent_acc,ir_semantic_rate,code_eval_promptheldout_compile,code_eval_promptheldout_test_pass,code_eval_promptheldout_tested,code_eval_funcdisjoint_compile,code_eval_funcdisjoint_test_pass,code_eval_funcdisjoint_tested
+mid_base_on,tinyllm_hotfix_early_base.h2m,baseline,21371392,on,per-task,per-task,380,0.8208955223880597,0.7592592592592593,0.8625,0.8208955223880597,0.75,,,,,,,,,,
+mid_base_off,tinyllm_hotfix_early_base.h2m,baseline,21371392,off,per-task,per-task,380,0.19402985074626866,0.3425925925925926,0.09375,0.19402985074626866,0.5357142857142857,,,,,,,,,,
+mid_base_random,tinyllm_hotfix_early_base.h2m,baseline,21371392,random,per-task,per-task,380,0.5895522388059702,0.42592592592592593,0.7,0.5895522388059702,0.6517857142857143,,,,,,,,,,
+mid_base_off_ircode,tinyllm_hotfix_early_base.h2m,baseline,21371392,off,per-task,per-task,529,,,,,,0.0111731843575419,0.0,0.0,0.0,0.28,0.046511627906976744,43,0.08,0.0,8
+mid_base_on_ircode,tinyllm_hotfix_early_base.h2m,baseline,21371392,on,per-task,per-task,529,,,,,,0.5586592178770949,0.5586592178770949,0.16201117318435754,0.0223463687150838,0.76,0.6434782608695652,115,0.7933333333333333,,0

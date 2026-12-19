@@ -1,0 +1,470 @@
+{
+  "app": "h2cli",
+  "build": {
+    "compiler": "gc",
+    "goarch": "arm64",
+    "goos": "linux"
+  },
+  "checks": [
+    {
+      "detail": "h2cli 1.0-h2",
+      "name": "app_version",
+      "ok": true
+    },
+    {
+      "detail": "go1.22.2",
+      "name": "go_version",
+      "ok": true
+    },
+    {
+      "detail": "linux/arm64",
+      "name": "platform",
+      "ok": true
+    },
+    {
+      "detail": "deps=[hydrogen_h2/mem]",
+      "name": "no_external_modules",
+      "ok": true
+    },
+    {
+      "detail": "no net/http, rpc, or third-party HTTP/network modules linked",
+      "name": "no_network_deps",
+      "ok": true
+    },
+    {
+      "detail": "tinyllm_hotfix2_hc_rand.h2m",
+      "name": "model_exists",
+      "ok": true
+    },
+    {
+      "detail": "H2M1 v1 variant= bytes=85918324",
+      "name": "model_load",
+      "ok": true
+    },
+    {
+      "detail": "magic=\"H2M1\" version=1",
+      "name": "header_magic_version",
+      "ok": true
+    },
+    {
+      "detail": "a07ae1ca849ea15857f0aa707cbc09c6900fe8afa30c1cdf942b87326f1e22e6",
+      "name": "trailer_sha256",
+      "ok": true
+    },
+    {
+      "detail": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "name": "file_sha256",
+      "ok": true
+    },
+    {
+      "detail": "6aba9154a52368ca5eed3548ac63f85150e03074973c26d7ac655bf8152b8006",
+      "name": "weights_sha256",
+      "ok": true
+    },
+    {
+      "detail": "non_finite=0",
+      "name": "weights_finite",
+      "ok": true
+    },
+    {
+      "detail": "tensors_excl_buffers=21457921 tensors_total=21466113 manifest_params=21457921 buffer_diff=8192",
+      "name": "param_count",
+      "ok": true
+    },
+    {
+      "detail": "V=4096 d=512 L=6 H=8 kvH=8 hd=64 ffn=1408 max_seq=1024 rope=half swiglu=gate_up tie=true use_refiner=true nodes=8 dim=64 steps=4 routing=random",
+      "name": "config",
+      "ok": true
+    },
+    {
+      "detail": "type=byte_bpe merges=3836 vocab=0",
+      "name": "tokenizer",
+      "ok": true
+    },
+    {
+      "detail": "layers=6 q_dim=512 kv_dim=512 tied=true",
+      "name": "engine_build",
+      "ok": true
+    },
+    {
+      "detail": "applied: nodes=8 dim=64 steps=4 routing=random tau=1 alpha=0.07953",
+      "name": "refiner",
+      "ok": true
+    },
+    {
+      "detail": "h2_hotfixed2_rag_raw.h2mi",
+      "name": "mem_index_exists",
+      "ok": true
+    },
+    {
+      "detail": "docs=6316 terms=14434 postings=359687 symbols=0 bytes=5118420",
+      "name": "h2mem_open",
+      "ok": true
+    },
+    {
+      "detail": "engine=h2mem_inprocess latency_ms=0.143",
+      "name": "h2mem_search_probe",
+      "ok": true
+    },
+    {
+      "detail": "./h1cli-linux-arm64",
+      "name": "h1cli_binary_found",
+      "ok": true
+    },
+    {
+      "detail": "h1_128.h1m",
+      "name": "h1_model_exists",
+      "ok": true
+    },
+    {
+      "detail": "\"H1M1\"",
+      "name": "h1_model_magic_h1m1",
+      "ok": true
+    },
+    {
+      "detail": "ok=true",
+      "name": "h1_selfcheck",
+      "ok": true
+    },
+    {
+      "detail": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "name": "h1_model_file_sha_matches_selfcheck",
+      "ok": true
+    }
+  ],
+  "checks_passed": 25,
+  "checks_total": 25,
+  "deps": [
+    "hydrogen_h2/mem"
+  ],
+  "go_version": "go1.22.2",
+  "gomaxprocs": 3,
+  "image": {
+    "checks": [
+      {
+        "detail": "./h1cli-linux-arm64",
+        "name": "h1cli_binary_found",
+        "ok": true
+      },
+      {
+        "detail": "h1_128.h1m",
+        "name": "h1_model_exists",
+        "ok": true
+      },
+      {
+        "detail": "\"H1M1\"",
+        "name": "h1_model_magic_h1m1",
+        "ok": true
+      },
+      {
+        "detail": "ok=true",
+        "name": "h1_selfcheck",
+        "ok": true
+      },
+      {
+        "detail": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "name": "h1_model_file_sha_matches_selfcheck",
+        "ok": true
+      }
+    ],
+    "checks_total": 5,
+    "engine": "h1cli_subprocess",
+    "h1_selfcheck": {
+      "checks": [
+        {
+          "detail": "h1_128.h1m",
+          "name": "model_exists",
+          "ok": true
+        },
+        {
+          "detail": "H1M1 v1 variant=full",
+          "name": "model_load",
+          "ok": true
+        },
+        {
+          "detail": "manifest=8484 vocab=9031 weights=7688744 total=7706355",
+          "name": "header_parse",
+          "ok": true
+        },
+        {
+          "detail": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+          "name": "trailer_sha256",
+          "ok": true
+        },
+        {
+          "detail": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+          "name": "file_sha256",
+          "ok": true
+        },
+        {
+          "detail": "H1M1",
+          "name": "manifest_format",
+          "ok": true
+        },
+        {
+          "detail": "101 tensors, 1922186 params, weights_sha256=fa37a0ee08282ed70bedb55929a30d0bfc073e43fa3900d730cd6e5d10d464f2",
+          "name": "tensor_layout",
+          "ok": true
+        },
+        {
+          "detail": "all payload tensors scanned",
+          "name": "weights_finite",
+          "ok": true
+        },
+        {
+          "detail": "1922186",
+          "name": "param_count",
+          "ok": true
+        },
+        {
+          "detail": "res=128 cells=16 patch=8 D=8 T=4 d_model=128 d_h=48 z_dim=256 raw_dim=4096",
+          "name": "config",
+          "ok": true
+        },
+        {
+          "detail": "145 tokens, sha256=bf1a977b8938a1c5da20aa21642dd56459396143d51feb8e3418d49c08935de1",
+          "name": "vocab",
+          "ok": true
+        },
+        {
+          "detail": "MemAvailable=15071692 kB",
+          "name": "memory",
+          "ok": true
+        },
+        {
+          "detail": "threads=5 gomaxprocs=3 vm_rss_kb=18300 vm_hwm_kb=18300",
+          "name": "environment",
+          "ok": true
+        },
+        {
+          "detail": "no net/* imports in build (go list -deps checked); no outbound network code; no listener",
+          "name": "offline",
+          "ok": true
+        }
+      ],
+      "go_version": "go1.22.2",
+      "gomaxprocs": 3,
+      "memory": {
+        "mem_available_kb": 15071692,
+        "vm_hwm_kb": 18300,
+        "vm_rss_kb": 18300
+      },
+      "model": {
+        "bytes": 7706355,
+        "config": {
+          "D": 8,
+          "T": 4,
+          "cells": 16,
+          "d_h": 48,
+          "d_key": 64,
+          "d_model": 128,
+          "dec_hidden": 96,
+          "ffn": 256,
+          "init_hidden": 96,
+          "max_tokens": 16,
+          "mlp_hidden": 96,
+          "model": "H1-MemHyper",
+          "n_heads": 4,
+          "n_layers": 4,
+          "n_queries": 8,
+          "n_slots": 48,
+          "patch": 8,
+          "raw_dim": 4096,
+          "res": 128,
+          "ret_tau": 0.1,
+          "route_tau": 1,
+          "topk": 2,
+          "use_compress": true,
+          "use_hypercube": true,
+          "use_memory": true,
+          "variant": "full",
+          "z_dim": 256
+        },
+        "content_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+        "file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "model_bytes": 7706355,
+        "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+        "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+        "params": 1922186,
+        "path": "h1_128.h1m",
+        "res": 128,
+        "tensors": 101,
+        "variant": "full",
+        "vocab_sha256": "bf1a977b8938a1c5da20aa21642dd56459396143d51feb8e3418d49c08935de1",
+        "weights_sha256": "fa37a0ee08282ed70bedb55929a30d0bfc073e43fa3900d730cd6e5d10d464f2"
+      },
+      "offline": {
+        "detail": "h1cli imports no net/net/http; no socket/listener code",
+        "listener": false,
+        "network_imports": false,
+        "outbound_network_code": false
+      },
+      "ok": true,
+      "platform": "linux/arm64",
+      "process_ms": 71.524,
+      "threads": 5
+    },
+    "h1cli": "./h1cli-linux-arm64",
+    "h1cli_sha256": "c9096a19cba2fb1acdf58674d329fce9b60bcfa240a2fc23411c0042315cc497",
+    "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+    "model_sha256": "b65ba57dabbaf7148424af50dd7fea9fdb88c787abaea1106e9d485185ec8bb8",
+    "ok": true,
+    "params": 1922186
+  },
+  "mem": {
+    "engine": "h2mem_inprocess",
+    "index": "h2_hotfixed2_rag_raw.h2mi",
+    "index_sha256": "75949175c020e6fc514b60a015a63a85b4ef1d86683018ad809fec4e2fde5989",
+    "stats": {
+      "ok": true,
+      "path": "h2_hotfixed2_rag_raw.h2mi",
+      "index_bytes": 5118420,
+      "index_sha256": "75949175c020e6fc514b60a015a63a85b4ef1d86683018ad809fec4e2fde5989",
+      "compressed": false,
+      "doc_count": 6316,
+      "term_count": 14434,
+      "posting_count": 359687,
+      "raw_tokens": 432734,
+      "stored_tokens": 432734,
+      "storage_token_ratio": 1,
+      "avgdl": 80.72672577580747,
+      "symbol_count": 0,
+      "docs_by_kind": {
+        "code": 2925,
+        "identity": 2199,
+        "ir": 760,
+        "long_context": 103,
+        "memory": 329
+      },
+      "docs_by_lang": {
+        "en": 1384,
+        "python": 2925,
+        "zh": 2007
+      },
+      "bm25": {
+        "k1": 1.5,
+        "b": 0.75,
+        "path_weight": 2,
+        "symbol_weight": 2,
+        "body_weight": 1,
+        "idf": "ln(1+(N-df+0.5)/(df+0.5))"
+      },
+      "source": {
+        "corpus_file": "train_docs.jsonl",
+        "corpus_sha256": "0eba6a2b93c56f2890414b99872a13a369efe475e97452c0a8492fb952b46dd0",
+        "generator": "h2mem-go",
+        "index_format": "H2M1",
+        "tokenizer": "h2tok-v1"
+      }
+    }
+  },
+  "model": {
+    "bos_id": 1,
+    "d_model": 512,
+    "eos_id": 2,
+    "family": "Hydrogen-H2-tinyllm",
+    "ffn_dim": 1408,
+    "gomaxprocs": 3,
+    "head_dim": 64,
+    "license": "AGPL-3.0-or-later",
+    "max_seq": 1024,
+    "merges": 3836,
+    "model": "/home/HwHiAiUser/h2hotfix2_verify/tinyllm_hotfix2_hc_rand.h2m",
+    "model_bytes": 85918324,
+    "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+    "model_name": "tinyllm_hotfix2_hc_rand",
+    "model_sha256": "a07ae1ca849ea15857f0aa707cbc09c6900fe8afa30c1cdf942b87326f1e22e6",
+    "model_weights_sha256": "6aba9154a52368ca5eed3548ac63f85150e03074973c26d7ac655bf8152b8006",
+    "n_heads": 8,
+    "n_kv_heads": 8,
+    "norm_eps": 1e-05,
+    "num_layers": 6,
+    "pad_id": 0,
+    "params": 21457921,
+    "params_declared": 21457921,
+    "refiner": {
+      "alpha": 0.079529144,
+      "dim": 64,
+      "nodes": 8,
+      "routing": "random",
+      "steps": 4,
+      "tau": 1,
+      "tensors": 10
+    },
+    "refiner_applied": true,
+    "rope_style": "half",
+    "rope_theta": 10000,
+    "swiglu": "gate_up",
+    "tensors_total": 21466113,
+    "threads": 3,
+    "tie_embeddings": true,
+    "tokenizer": "byte_bpe",
+    "unk_id": 3,
+    "variant": "random_routing",
+    "vm_hwm_kb": 172848,
+    "vm_rss_kb": 172848,
+    "vocab_size": 4096
+  },
+  "model_info": {
+    "bos_id": 1,
+    "d_model": 512,
+    "eos_id": 2,
+    "family": "Hydrogen-H2-tinyllm",
+    "ffn_dim": 1408,
+    "gomaxprocs": 3,
+    "head_dim": 64,
+    "license": "AGPL-3.0-or-later",
+    "max_seq": 1024,
+    "merges": 3836,
+    "model": "/home/HwHiAiUser/h2hotfix2_verify/tinyllm_hotfix2_hc_rand.h2m",
+    "model_bytes": 85918324,
+    "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+    "model_name": "tinyllm_hotfix2_hc_rand",
+    "model_sha256": "a07ae1ca849ea15857f0aa707cbc09c6900fe8afa30c1cdf942b87326f1e22e6",
+    "model_weights_sha256": "6aba9154a52368ca5eed3548ac63f85150e03074973c26d7ac655bf8152b8006",
+    "n_heads": 8,
+    "n_kv_heads": 8,
+    "norm_eps": 1e-05,
+    "num_layers": 6,
+    "pad_id": 0,
+    "params": 21457921,
+    "params_declared": 21457921,
+    "refiner": {
+      "alpha": 0.079529144,
+      "dim": 64,
+      "nodes": 8,
+      "routing": "random",
+      "steps": 4,
+      "tau": 1,
+      "tensors": 10
+    },
+    "refiner_applied": true,
+    "rope_style": "half",
+    "rope_theta": 10000,
+    "swiglu": "gate_up",
+    "tensors_total": 21466113,
+    "threads": 3,
+    "tie_embeddings": true,
+    "tokenizer": "byte_bpe",
+    "unk_id": 3,
+    "variant": "random_routing",
+    "vm_hwm_kb": 172848,
+    "vm_rss_kb": 172848,
+    "vocab_size": 4096
+  },
+  "offline": {
+    "listener": false,
+    "network_imports": false,
+    "no_external_modules": true,
+    "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+    "outbound_network_code": false
+  },
+  "ok": true,
+  "platform": "linux/arm64",
+  "process_ms": 816.134,
+  "schema": "hydrogen_h2_go_runtime_v1",
+  "threads": 3,
+  "version": "1.0-h2",
+  "vm_hwm_kb": 216568,
+  "vm_rss_kb": 216568
+}

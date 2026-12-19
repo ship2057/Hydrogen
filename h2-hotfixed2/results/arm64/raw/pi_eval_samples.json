@@ -1,0 +1,20 @@
+{
+  "identity_eval_rag_on": {
+    "wall_ms": 71182.92,
+    "maxrss_kb": 268820
+  },
+  "identity_eval_rag_off": {
+    "wall_ms": 34471.06,
+    "maxrss_kb": 206272
+  },
+  "ir_sample": {
+    "n": 1,
+    "wall_ms": 13768.0,
+    "maxrss_kb": 217068
+  },
+  "code_sample": {
+    "n": 1,
+    "wall_ms": 12514.81,
+    "maxrss_kb": 215976
+  }
+}

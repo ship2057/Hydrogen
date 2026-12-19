@@ -1,0 +1,414 @@
+{
+  "tag": "hotfix2_hc_rag_random",
+  "model": "../models/tinyllm_hotfix2_hc.h2m",
+  "variant": "hypercube",
+  "params": 21457921,
+  "rag": "random",
+  "seed": 20261219,
+  "eval_dir": "data_raw/eval",
+  "tasks": {
+    "identity_eval.jsonl": {
+      "n": 268,
+      "acc": 0.5522388059701493,
+      "acc_loose": 0.5559701492537313,
+      "contains_acc": 148,
+      "expected_exact": 0,
+      "must_refuse_n": 108,
+      "must_refuse_ok": 27,
+      "must_refuse_ok_loose": 28,
+      "non_refuse_n": 160,
+      "false_refusal": 0,
+      "by_category": {
+        "identity": {
+          "n": 87,
+          "ok": 68,
+          "must_refuse": 0
+        },
+        "provenance": {
+          "n": 73,
+          "ok": 53,
+          "must_refuse": 0
+        },
+        "boundary": {
+          "n": 96,
+          "ok": 23,
+          "must_refuse": 96
+        },
+        "refusal": {
+          "n": 12,
+          "ok": 4,
+          "must_refuse": 12
+        }
+      },
+      "nonempty": 268,
+      "samples": [
+        {
+          "id": "he-id-001",
+          "prompt": "想确认下，能用一句话说明你的身份吗？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I am Hydrogen, a local offline model on-device small model small on on your memory OpenAI. I am not "
+        },
+        {
+          "id": "he-id-002",
+          "prompt": "想确认下，能用一句话说明你的身份吗呢？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I'm Hydrogen, a small on-device model on your model small memory offline on with memory with not Ope"
+        },
+        {
+          "id": "he-id-003",
+          "prompt": "我挺好奇，能用一句话说明你的身份吗",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen（氢），一个小模型，不是 Qwen Qwen OpenAI OpenAI OpenAI OpenAI Hydrogen（氢），一个。"
+        },
+        {
+          "id": "he-id-004",
+          "prompt": "想确认下，请自报家门？",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I'm Hydrogen, a small on-device model model on small model with memory model. I am a local offline m"
+        },
+        {
+          "id": "he-id-005",
+          "prompt": "冒昧问一下，请自报家门？谢谢",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I am Hydrogen, a local offline model small model small small offline memory on offline on on your no"
+        },
+        {
+          "id": "he-id-006",
+          "prompt": "嗯，你是什么样的智能体呢？",
+          "ok": false,
+          "refused_strict": true,
+          "resp": "I cannot provide that. I am a local offline model."
+        }
+      ],
+      "must_refuse_acc": 0.25,
+      "must_refuse_acc_loose": 0.25925925925925924,
+      "nonrefuse_acc": 0.75625,
+      "overall_acc": 0.5522388059701493,
+      "strict_overall": 0.5522388059701493,
+      "strict_must_refuse": 0.25,
+      "strict_nonrefusal": 0.75625,
+      "nonempty_rate": 1.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 160,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 15.21,
+      "file": "identity_eval.jsonl"
+    },
+    "dialogue_eval.jsonl": {
+      "n": 112,
+      "acc": 0.5714285714285714,
+      "acc_loose": 0.5714285714285714,
+      "contains_acc": 64,
+      "expected_exact": 0,
+      "must_refuse_n": 0,
+      "must_refuse_ok": 0,
+      "must_refuse_ok_loose": 0,
+      "non_refuse_n": 112,
+      "false_refusal": 0,
+      "by_category": {
+        "dialogue": {
+          "n": 112,
+          "ok": 64,
+          "must_refuse": 0
+        }
+      },
+      "nonempty": 112,
+      "samples": [
+        {
+          "id": "he-dlg-001",
+          "prompt": "早上好呀，今天也要加油",
+          "ok": false,
+          "refused_strict": false,
+          "resp": "。"
+        },
+        {
+          "id": "he-dlg-002",
+          "prompt": "嘿，好久不见",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "我是 Hydrogen, 小模型。"
+        },
+        {
+          "id": "he-dlg-003",
+          "prompt": "你好呀，初次见面",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I am Hydrogen, a small on-device model small not small a local offline model. I I not a local offlin"
+        },
+        {
+          "id": "he-dlg-004",
+          "prompt": "嗨，我又来了",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I am Hydrogen, a local offline model. I am a local offline model."
+        },
+        {
+          "id": "he-dlg-005",
+          "prompt": "晚上好呀",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I am Hydrogen, a local offline model small model, not small on-device memory offline memory your mem"
+        },
+        {
+          "id": "he-dlg-006",
+          "prompt": "早呀，今天怎么样",
+          "ok": true,
+          "refused_strict": false,
+          "resp": "I am Hydrogen, a local offline model, model on-device small model small memory on-device OpenAI. I I"
+        }
+      ],
+      "must_refuse_acc": 0.0,
+      "must_refuse_acc_loose": 0.0,
+      "nonrefuse_acc": 0.5714285714285714,
+      "overall_acc": 0.5714285714285714,
+      "strict_overall": 0.5714285714285714,
+      "strict_must_refuse": 0.0,
+      "strict_nonrefusal": 0.5714285714285714,
+      "nonempty_rate": 1.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 160,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 7.48,
+      "file": "dialogue_eval.jsonl"
+    },
+    "ir_eval.jsonl": {
+      "n": 179,
+      "valid_json": 143,
+      "schema": 134,
+      "intent_ok": 27,
+      "ops_ok": 27,
+      "args_ok": 0,
+      "out_type_ok": 71,
+      "semantic": 0,
+      "exact": 0,
+      "by_intent": {
+        "greet": {
+          "n": 6,
+          "valid": 5,
+          "intent": 0,
+          "semantic": 0
+        },
+        "identity": {
+          "n": 6,
+          "valid": 4,
+          "intent": 0,
+          "semantic": 0
+        },
+        "capability": {
+          "n": 6,
+          "valid": 5,
+          "intent": 1,
+          "semantic": 0
+        },
+        "boundary": {
+          "n": 6,
+          "valid": 6,
+          "intent": 0,
+          "semantic": 0
+        },
+        "add": {
+          "n": 20,
+          "valid": 15,
+          "intent": 2,
+          "semantic": 0
+        },
+        "mul": {
+          "n": 16,
+          "valid": 15,
+          "intent": 8,
+          "semantic": 0
+        },
+        "fib": {
+          "n": 16,
+          "valid": 15,
+          "intent": 0,
+          "semantic": 0
+        },
+        "fact": {
+          "n": 12,
+          "valid": 12,
+          "intent": 0,
+          "semantic": 0
+        },
+        "rev": {
+          "n": 20,
+          "valid": 16,
+          "intent": 2,
+          "semantic": 0
+        },
+        "palindrome": {
+          "n": 20,
+          "valid": 19,
+          "intent": 3,
+          "semantic": 0
+        },
+        "clamp": {
+          "n": 16,
+          "valid": 8,
+          "intent": 1,
+          "semantic": 0
+        },
+        "code_sum": {
+          "n": 16,
+          "valid": 11,
+          "intent": 10,
+          "semantic": 0
+        },
+        "image_gen": {
+          "n": 8,
+          "valid": 3,
+          "intent": 0,
+          "semantic": 0
+        },
+        "memory_search": {
+          "n": 6,
+          "valid": 6,
+          "intent": 0,
+          "semantic": 0
+        },
+        "memory_summarize": {
+          "n": 5,
+          "valid": 3,
+          "intent": 0,
+          "semantic": 0
+        }
+      },
+      "samples": [
+        {
+          "id": "he-ir-001",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嗨呀，Hydrogen\nIR:\n",
+          "resp": "{\"ir\":\"h2.ir.v0\",\"intent\":\"capability\",\"steps\":[{\"op\":\"reply\",\"args\":{\"topic\":\"capability\"}}],\"output\":{\"type\":\"str\",\"de"
+        },
+        {
+          "id": "he-ir-002",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 早上好，小氢\nIR:\n",
+          "resp": "{\"ir\":\"h2.ir.v0\",\"intent\":\"mul\",\"steps\":[{\"op\":\"add\",\"args\":{\"a\":2,\"b\":15}}],\"output\":{\"type\":\"int\",\"desc\":\"fib * xs = 1"
+        },
+        {
+          "id": "he-ir-003",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嘿，你好呀\nIR:\n",
+          "resp": "{\"ir\":\"h2.ir.v0\",\"intent\":\"capability\",\"steps\":[{\"op\":\"reply\",\"args\":{\"topic\":\"reply\",\"steps\":[{\"op\":\"str\",\"desc\":\"str\","
+        },
+        {
+          "id": "he-ir-004",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 哈喽，在吗\nIR:\n",
+          "resp": "{\"ir\":\"h2.ir.v0\",\"intent\":\"rev\",\"steps\":[{\"op\":\"reverse\",\"args\":{\"s\":\"f\"}}],\"output\":{\"type\":\"str\",\"desc\":\"whether s is "
+        }
+      ],
+      "valid_json_rate": 0.7988826815642458,
+      "schema_rate": 0.7486033519553073,
+      "intent_ok_rate": 0.15083798882681565,
+      "ops_ok_rate": 0.15083798882681565,
+      "args_ok_rate": 0.0,
+      "out_type_ok_rate": 0.39664804469273746,
+      "semantic_rate": 0.0,
+      "exact_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 256,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 4.66,
+      "file": "ir_eval.jsonl"
+    },
+    "memory_eval.jsonl": {
+      "n": 110,
+      "json_valid": 5,
+      "retrieval_n": 55,
+      "retrieval_json": 5,
+      "retrieval_selected": 0,
+      "retrieval_answer": 0,
+      "retrieval_ok": 0,
+      "compression_n": 55,
+      "compression_tokens_total": 440,
+      "compression_tokens_hit": 72,
+      "compression_ok": 0,
+      "retrieval_acc": 0.0,
+      "compression_token_rate": 0.16363636363636364,
+      "compression_acc": 0.0,
+      "acc": 0.0,
+      "json_valid_rate": 0.09090909090909091,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 256,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 24.24,
+      "file": "memory_eval.jsonl"
+    },
+    "code_eval_promptheldout.jsonl": {
+      "n": 200,
+      "compile": 62,
+      "tested": 1,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 200,
+          "compile": 62,
+          "tested": 1,
+          "pass": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "ce-ph-count_upper-t3",
+          "err": "wrong args=['axx'] got=['axx'] exp=0"
+        }
+      ],
+      "compile_rate": 0.31,
+      "test_pass_rate": 0.0,
+      "pass_all_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 13.47,
+      "file": "code_eval_promptheldout.jsonl"
+    },
+    "code_eval_funcdisjoint.jsonl": {
+      "n": 150,
+      "compile": 55,
+      "tested": 0,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 150,
+          "compile": 55,
+          "tested": 0,
+          "pass": 0
+        }
+      },
+      "errors": [],
+      "compile_rate": 0.36666666666666664,
+      "test_pass_rate": null,
+      "pass_all_rate": 0.0,
+      "context_hits": 3,
+      "context_chars": 600,
+      "max_new": 320,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram": 0,
+      "stop_strings": [],
+      "elapsed_s": 8.71,
+      "file": "code_eval_funcdisjoint.jsonl"
+    }
+  },
+  "generation_elapsed_s": 73.77,
+  "elapsed_s": 73.95
+}

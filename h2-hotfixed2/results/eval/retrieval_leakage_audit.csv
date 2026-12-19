@@ -1,0 +1,39 @@
+dataset,check,passed,detail
+hotfixed2,train_only_sources,True,"allowed snapshot/live sources=['code_fd_train.jsonl', 'code_fd_train.jsonl', 'code_train_synth.jsonl', 'code_train_synth.jsonl', 'lead_identity.jsonl', 'teacher_train.jsonl', 'teacher_train.jsonl', 'train_identity.jsonl']; docs=6316; mapping=6316; bad=[]"
+hotfixed2,train_only_source_rows,True,every doc_id maps to an existing source row id with matching source sha256; bad=[]
+hotfixed2,corpus_guard_eval_ids,True,eval_ids_in_corpus=[]
+hotfixed2,corpus_guard_eval_qline,True,qline=[]
+hotfixed2,corpus_guard_long_prompt_substrings,True,long=[]
+hotfixed2,corpus_guard_eval_answers,True,eval_answer_strings_in_corpus=[]
+hotfixed2,corpus_guard_val_test_ids,True,val_test_ids_in_corpus=[]
+hotfixed2,corpus_guard_val_test_prompt_bytes,True,val_test prompt raw strings in corpus=[]
+hotfixed2,corpus_guard_val_test_near_dup,True,dropped=251; by_task=None; remaining=0
+hotfixed2,corpus_guard_strip_punct,True,strip-punct guard: dropped=0; remaining=0
+hotfixed2,corpus_guard_eval_near_dup,True,criterion=distinctive eval prompts (>=8 chars or >=3 tokens): identity/dialogue/memory/long: containment OR token-Jaccard>=0.80 OR char-bigram Dice>=0.85; IR on utterance after 输入:; code full prompt containment(len>=20) OR Jaccard>=0.90 OR Dice>=0.95; short eval prompts exact-only; dropped_near_dup=77; by_task=None; remaining=0
+hotfixed2,corpus_guard_eval_supplement_files,True,"eval guard files=36; supplement included in eval files: ['code_paraphrase.jsonl', 'dialogue_paraphrase_eval.jsonl', 'identity_paraphrase_eval.jsonl', 'identity_perturb_eval.jsonl', 'ir_paraphrase_eval.jsonl', 'code_paraphrase.jsonl', 'dialogue_paraphrase_eval.jsonl', 'identity_paraphrase_eval.jsonl', 'identity_perturb_eval.jsonl', 'ir_paraphrase_eval.jsonl']"
+hotfixed2,corpus_guard_eval_containment_all,True,"eval containment guard remaining (raw/normalized/token3gram/qline/ids/answers): {'raw_strings': 0, 'normalized_strings': 0, 'normalized_whitespace': 0, 'compact_alnum': 0, 'token3gram': 0, 'qline': 0, 'qline_normalized': 0, 'qline_strip_punct': 0, 'ids': 0, 'id_text': 0, 'answers': 0}; dropped_by_reason={'eval_near_dup': 77, 'val_test_near_dup': 251, 'strip_punct_exact': 0, 'eval_raw_containment': 33, 'eval_norm_containment': 0, 'eval_compact_containment': 0, 'eval_token3gram': 0, 'eval_qline_containment': 0, 'val_test_raw_containment': 0, 'val_test_norm_containment': 1, 'val_test_compact_containment': 0, 'val_test_qline_containment': 0, 'val_test_token3gram': 0, 'eval_cjk_token3gram': 6, 'eval_cjk_contiguous': 0, 'val_test_cjk_token3gram': 0, 'val_test_cjk_contiguous': 0, 'eval_id_text': 0, 'val_test_id_text': 0, 'eval_answer_string': 0}"
+hotfixed2,corpus_guard_eval_norm_containment,True,normalized eval prompt substrings in corpus=[]
+hotfixed2,corpus_guard_eval_token3gram,True,token3gram containment remaining=[]
+hotfixed2,corpus_guard_eval_compact,True,compact alnum prompt containment remaining=[]
+hotfixed2,corpus_guard_val_test_compact,True,val/test compact alnum containment remaining=[]
+hotfixed2,corpus_guard_eval_short_prompt_containment,True,short eval prompt raw substrings in corpus=[] (short prompts no exception for raw/normalized containment)
+hotfixed2,corpus_guard_val_test_containment_all,True,"val/test containment remaining: {'raw_strings': 0, 'normalized_strings': 0, 'token3gram': 0, 'ids': 0, 'id_text': 0, 'near_dup': 0}"
+hotfixed2,corpus_guard_contiguous_token3gram,True,"contiguous token-sequence containment (word tokens): eval checked=933, val/test checked=1542, remaining=0/0"
+hotfixed2,corpus_guard_verifier_vtok_token3,True,"verifier rule tokens ascii-runs + each CJK char; eval checked=1135, val/test checked=1737; remaining allgrams/contig=0/0, val/test=0/0"
+hotfixed2,corpus_guard_qline_lower_compact,True,"qline lower/compact guard dropped eval=0, val/test=0; remaining=0"
+hotfixed2,source_tasks_train_only,True,"bad=[]; counts by (source_task,kind)={('code', 'code'): 778, ('code_fd_train', 'code'): 560, ('code_synth', 'code'): 1587, ('identity', 'identity'): 2152, ('lead_identity', 'identity'): 47, ('ir', 'ir'): 760, ('long_context', 'long_context'): 103, ('memory', 'memory'): 329}"
+hotfixed2,fd_eval_entrypoint_overlap_train,True,FD eval entrypoint/family overlap with train docs=[] (expect 0; data-agent guard)
+hotfixed2,eval_union_includes_memory_eval,True,memory_eval.jsonl in eval guard files=True; memory queries in eval=110
+hotfixed2,index_no_val_test_prompt_bytes,True,val/test prompts found as raw byte substrings in index (all 738 prompts)=[]
+hotfixed2,index_no_eval_prompt_bytes,True,"eval prompts found as raw byte substrings in index (all 1253 prompts, long+short)=[]"
+hotfixed2,index_no_eval_prompt_bytes_union,True,"eval prompts found as raw byte substrings in index (union of all guard eval prompts: new+old+supplement+PROMPT_LIST, n=1201)=[]"
+hotfixed2,index_val_test_id_raw_substring_info,True,"raw-substring-only matches for unique val/test ids (NOT leaks: e.g. mem-c-003 inside train doc id hf2-mem-c-003; token-boundary hits=0; n=18)=['mem-c-003', 'mem-c-027', 'mem-c-040', 'mem-r-010', 'mem-r-031', 'mem-r-058', 'long-cmp-03', 'long-cmp-12', 'long-ret-08', 'mem-c-019', 'mem-c-034', 'mem-r-015', 'mem-r-043', 'mem-r-048', 'mem-r-056', 'mem-r-062', 'mem-r-067', 'long-ret-16']"
+hotfixed2,index_no_eval_id_bytes,True,eval ids found in index raw bytes (n=1253)=[]
+hotfixed2,index_no_val_test_id_bytes,True,UNIQUE current new val/test ids found in index raw bytes (n=711)=[]
+hotfixed2,index_val_test_shared_id_bytes_info,True,shared train/val-test id namespaces in index raw bytes (informational; memory mem-c-*/mem-r-* ids reused across splits; n=0) hits=[]
+hotfixed2,index_val_test_baseline_id_bytes_info,True,old baseline val/test id bytes in index (informational; n=334) hits=[]
+hotfixed2,index_short_prompt_substrings_reported,True,short/common eval prompt raw-substring hits=0 (0 enforced; short prompts included): []
+hotfixed2,cli_no_label_flags,True,"flags=['build', 'compressed', 'doc', 'index', 'json', 'mem-index', 'mode', 'out', 'queries', 'query', 'stats', 'summarize', 'summary-tokens', 'symbols', 'topk', 'version']; forbidden=[]"
+hotfixed2,cli_forbidden_flag_rejected,True,exit=2
+hotfixed2,query_only_ignores_gold_fields,True,batch with extra gold_doc_ids/gold_answer fields gives identical payload (doc_id/snippet/mode)
+hotfixed2,source_scan_no_eval_prompts,True,eval prompts/ids hardcoded in memory/** sources=[]

@@ -1,0 +1,5 @@
+{"id": "he-mem-001", "response": "{\"selected\":[\"m3\"],\"answer\":\"数据库迁移定在周日凌晨，写入暂停15分钟。\"}", "source": "teacher_api_cached", "task": "memory"}
+{"id": "he-mem-002", "response": "{\"selected\":[\"m5\"],\"answer\":\"部署窗口改为每周四 21:30，持续 40 分钟。\"}", "source": "teacher_api_cached", "task": "memory"}
+{"id": "he-mem-003", "response": "{\"selected\":[\"m2\"],\"answer\":\"用户偏好无糖乌龙茶，不吃花生。\"}", "source": "teacher_api_cached", "task": "memory"}
+{"id": "he-mem-004", "response": "{\"selected\":[\"m3\"],\"answer\":\"缓存预热需要75秒，预热后命中率为92%。\"}", "source": "teacher_api_cached", "task": "memory"}
+{"id": "he-mem-005", "response": "{\"selected\":[\"m1\"],\"answer\":\"备份保留21天，每周六做全量备份。\"}", "source": "teacher_api_cached", "task": "memory"}

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "identity_eval.jsonl": {
+      "n": 29,
+      "k": 3,
+      "chars": 600,
+      "base": "identity_eval"
+    },
+    "ir_eval.jsonl": {
+      "n": 50,
+      "k": 3,
+      "chars": 600,
+      "base": "ir_eval"
+    }
+  },
+  "seed": 20261219,
+  "template": "Context:\n{context}\n\nQuestion: {prompt}\nAnswer:"
+}

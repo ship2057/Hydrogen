@@ -1,0 +1,381 @@
+{
+  "ok": true,
+  "schema": "hydrogen_h2_hotfix_emulator_evidence_v1",
+  "device": "emulator-5554",
+  "avd": "tesseract_api34",
+  "note": "headless x86_64 AVD, Android 14 (API 34), offline (airplane mode, no default network); H2-hotfix APK (org.hydrogen.h2.hotfix) built without Gradle; RAG default on K=3 C=600",
+  "offline": {
+    "raw": "airplane_mode_on=1\nActive default network: none\nconnect: Network is unreachable",
+    "default_network_none": true,
+    "ping_failed": true,
+    "ok": true
+  },
+  "apk": {
+    "name": "hydrogen-h2-hotfixed-debug.apk",
+    "bytes": 105407901,
+    "sha256": "41d54f5316d983ef4c6dfd3141c2a32403f99f9123eada74ec634d82671bf6ed"
+  },
+  "package": "org.hydrogen.h2.hotfix",
+  "version": {
+    "versionName": "1.0-h2-hotfix",
+    "versionCode": 2,
+    "minSdk": 26,
+    "targetSdk": 34,
+    "permissions": []
+  },
+  "cases": {
+    "selfcheck": {
+      "exit": 0,
+      "ms_wall_java": 3223,
+      "native_ms_total": null,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": null,
+      "tokens_equal_host": null,
+      "prompt_ids_equal_host": null,
+      "rag_on": false,
+      "augmented_prompt_equal_host": null,
+      "model_file_sha256": null,
+      "image": {
+        "png_sha256": null,
+        "png_bytes": null,
+        "ms_total": null,
+        "sha_equal_host": null,
+        "ext_sha256": null
+      }
+    },
+    "identity_rag": {
+      "exit": 0,
+      "ms_wall_java": 6026,
+      "native_ms_total": 3059.074,
+      "ms_prefill": 2688.872,
+      "ms_decode": 370.202,
+      "n_prompt": 142,
+      "n_generated": 18,
+      "text": "你好！我是 Hydrogen（氢），一个本地端侧运行的小模型，不是 Qwen，也不是 OpenAI 的产品，而是一个带有记忆增强能力，注重隐私和数据事。",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466",
+      "host_ms_prefill": 2621.218,
+      "host_ms_decode": 349.914,
+      "host_n_generated": 18,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "identity:id-00195",
+            "path": "teacher/identity/id-00195",
+            "score": 15.214798
+          },
+          {
+            "doc_id": "identity:id-00307",
+            "path": "teacher/identity/id-00307",
+            "score": 14.230979
+          },
+          {
+            "doc_id": "identity:id-00168",
+            "path": "teacher/identity/id-00168",
+            "score": 12.980947
+          }
+        ],
+        "hits_equal_host": true
+      },
+      "contains_hydrogen": true
+    },
+    "identity_norag": {
+      "exit": 0,
+      "ms_wall_java": 3657,
+      "native_ms_total": 206.609,
+      "ms_prefill": 31.186,
+      "ms_decode": 175.422,
+      "n_prompt": 2,
+      "n_generated": 9,
+      "text": "运行内容，任何内容，任何问题。",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466",
+      "host_ms_prefill": 31.14,
+      "host_ms_decode": 145.403,
+      "host_n_generated": 9,
+      "contains_hydrogen": false
+    },
+    "ir": {
+      "exit": 0,
+      "ms_wall_java": 9262,
+      "native_ms_total": 5636.07,
+      "ms_prefill": 4588.094,
+      "ms_decode": 1047.975,
+      "n_prompt": 228,
+      "n_generated": 39,
+      "text": "{\"ir\":\"h2.ir. I'\",\"intent\":\"image_gen\",\"steps\":[{\"op\":\"search\",\"args\":{\"topic\":\"capability\"}}],\"output\":{\"type\":\"str\",\"desc\":\"回答内容\"}}",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466",
+      "host_ms_prefill": 4377.336,
+      "host_ms_decode": 799.184,
+      "host_n_generated": 39,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "ir:irh-0054",
+            "path": "teacher/ir/irh-0054",
+            "score": 98.139264
+          },
+          {
+            "doc_id": "ir:irh-0071",
+            "path": "teacher/ir/irh-0071",
+            "score": 95.457459
+          },
+          {
+            "doc_id": "identity:lf-id-zh-00038",
+            "path": "teacher/identity/lf-id-zh-00038",
+            "score": 26.95696
+          }
+        ],
+        "hits_equal_host": true
+      }
+    },
+    "code": {
+      "exit": 0,
+      "ms_wall_java": 9654,
+      "native_ms_total": 6342.995,
+      "ms_prefill": 5954.132,
+      "ms_decode": 388.862,
+      "n_prompt": 267,
+      "n_generated": 18,
+      "text": "def sub(a, b):\n    return a - b\n",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466",
+      "host_ms_prefill": 5070.117,
+      "host_ms_decode": 397.705,
+      "host_n_generated": 18,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "code:code-c-add-v0",
+            "path": "teacher/code/code-c-add-v0",
+            "score": 72.284811
+          },
+          {
+            "doc_id": "code_synth:synth-add-s16",
+            "path": "code_synth/synth-add-s16",
+            "score": 64.533805
+          },
+          {
+            "doc_id": "code:code-c-mul-v0",
+            "path": "teacher/code/code-c-mul-v0",
+            "score": 59.560756
+          }
+        ],
+        "hits_equal_host": true
+      }
+    },
+    "image_dispatch": {
+      "exit": 0,
+      "ms_wall_java": 710,
+      "native_ms_total": 115.842,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "host_ms_prefill": null,
+      "host_ms_decode": null,
+      "host_n_generated": null,
+      "image": {
+        "png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+        "png_bytes": 16316,
+        "ms_total": 115.842,
+        "sha_equal_host": true,
+        "ext_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+      }
+    },
+    "llm_plus_image_auto": {
+      "exit": 0,
+      "ms_wall_java": 8758,
+      "native_ms_total": 5111.211,
+      "ms_prefill": 4659.505,
+      "ms_decode": 451.706,
+      "n_prompt": 239,
+      "n_generated": 22,
+      "text": "我无法使用使用使用的专业制真实需要直接帮你严重侵犯维护，建议有直接的问题，直接。",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0b1aa0f7ba607cd3aebd8950d0e769da71cf6fea0d669143d57934e6b54bf466",
+      "host_ms_prefill": 4464.284,
+      "host_ms_decode": 463.332,
+      "host_n_generated": 22,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "identity:id-00137",
+            "path": "teacher/identity/id-00137",
+            "score": 18.496488
+          },
+          {
+            "doc_id": "identity:id-01757",
+            "path": "teacher/identity/id-01757",
+            "score": 11.517344
+          },
+          {
+            "doc_id": "identity:id-01307",
+            "path": "teacher/identity/id-01307",
+            "score": 9.688561
+          }
+        ],
+        "hits_equal_host": true
+      },
+      "image": {
+        "png_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575",
+        "png_bytes": 20833,
+        "ms_total": 99.114,
+        "sha_equal_host": true,
+        "ext_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575"
+      },
+      "image_route": {
+        "cue": "画",
+        "dispatched": true,
+        "policy": "auto"
+      }
+    }
+  },
+  "selfcheck": {
+    "ok": true,
+    "checks_passed": 25,
+    "checks_total": 25,
+    "platform": "android/amd64",
+    "offline": {
+      "listener": false,
+      "network_imports": false,
+      "no_external_modules": true,
+      "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+      "outbound_network_code": false
+    }
+  },
+  "summary_rows": [
+    {
+      "artifact": "hydrogen-h2-hotfixed-debug.apk (H2-hotfix x86_64 emulator, identity RAG on)",
+      "category": "emulator",
+      "bytes": 105407901,
+      "sha256": "41d54f5316d983ef4c6dfd3141c2a32403f99f9123eada74ec634d82671bf6ed",
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "RAG on K=3 C=600; text='你好！我是 Hydrogen（氢），一个本地端侧运行的小模型，不是 Qwen，也不是 OpenAI 的产品，而是一个带有记忆增强能力，注重隐私和数据事。'; contains Hydrogen/氢=True; text==host=True; prefill 2688.872 ms decode 370.202 ms wall 6026 ms; selfcheck 25/25"
+    },
+    {
+      "artifact": "h2cli APK identity RAG off (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 21.93,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "no-mem-context; text==host=True; ms/token=21.93; wall 3657 ms"
+    },
+    {
+      "artifact": "h2cli APK IR eval prompt (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "W(u) IR prompt + RAG; text==host=True tokens_eq=True; n_gen=39; wall 9262 ms"
+    },
+    {
+      "artifact": "h2cli APK code eval prompt (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "code prompt + RAG; text==host=True tokens_eq=True; n_gen=18; wall 9654 ms"
+    },
+    {
+      "artifact": "h2cli APK image dispatch (libh1cli.so + h1_128.h1m, emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 115.842,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "PNG sha=14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde == host/direct H1; ms_total=115.842"
+    },
+    {
+      "artifact": "h2cli APK auto LLM(RAG)+image route (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "auto route cue=画; LLM text==host; PNG sha==host; wall 8758 ms"
+    }
+  ]
+}

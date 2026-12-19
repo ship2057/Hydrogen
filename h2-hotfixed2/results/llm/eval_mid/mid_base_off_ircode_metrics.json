@@ -1,0 +1,391 @@
+{
+  "tag": "mid_base_off_ircode",
+  "model": "../models/tinyllm_hotfix_early_base.h2m",
+  "variant": "baseline",
+  "params": 21371392,
+  "rag": "off",
+  "seed": 20261219,
+  "eval_dir": "data_raw_mid/eval",
+  "tasks": {
+    "ir_eval.jsonl": {
+      "n": 179,
+      "valid_json": 2,
+      "schema": 0,
+      "intent_ok": 0,
+      "ops_ok": 0,
+      "args_ok": 0,
+      "out_type_ok": 1,
+      "semantic": 0,
+      "exact": 0,
+      "by_intent": {
+        "greet": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "identity": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "capability": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "boundary": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "add": {
+          "n": 20,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "mul": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "fib": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "fact": {
+          "n": 12,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "rev": {
+          "n": 20,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "palindrome": {
+          "n": 20,
+          "valid": 2,
+          "intent": 0,
+          "semantic": 0
+        },
+        "clamp": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "code_sum": {
+          "n": 16,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "image_gen": {
+          "n": 8,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "memory_search": {
+          "n": 6,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        },
+        "memory_summarize": {
+          "n": 5,
+          "valid": 0,
+          "intent": 0,
+          "semantic": 0
+        }
+      },
+      "samples": [
+        {
+          "id": "he-ir-001",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嗨呀，Hydrogen\nIR:\n",
+          "resp": "- Hydrogen（氢）]2.ir\":\"hReturn"
+        },
+        {
+          "id": "he-ir-002",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 早上好，小氢\nIR:\n",
+          "resp": "- Hydrogen（氢）0\",\"desc\":\"生成的图像列表\"}}不是Hydrogen（氢）(x Hydrogen（氢）(2\":\"hReturn"
+        },
+        {
+          "id": "he-ir-003",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 嘿，你好呀\nIR:\n",
+          "resp": ""
+        },
+        {
+          "id": "he-ir-004",
+          "prompt": "任务: 将意图转换为 Hypercube IR JSON\n输入: 哈喽，在吗\nIR:\n",
+          "resp": "- Hydrogen（氢）就是我lower()- OpenAI Hydrogen（氢）就是我不能帮你离线端侧离线运行(a 或 ** Hydrogen，由问答、。"
+        }
+      ],
+      "valid_json_rate": 0.0111731843575419,
+      "schema_rate": 0.0,
+      "intent_ok_rate": 0.0,
+      "ops_ok_rate": 0.0,
+      "args_ok_rate": 0.0,
+      "out_type_ok_rate": 0.00558659217877095,
+      "semantic_rate": 0.0,
+      "exact_rate": 0.0,
+      "context_hits": 2,
+      "context_chars": 500,
+      "max_new": 256,
+      "elapsed_s": 10.54,
+      "file": "ir_eval.jsonl"
+    },
+    "code_eval_promptheldout.jsonl": {
+      "n": 200,
+      "compile": 56,
+      "tested": 43,
+      "test_pass": 2,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 200,
+          "compile": 56,
+          "tested": 43,
+          "pass": 2
+        }
+      },
+      "errors": [
+        {
+          "id": "ce-ph-add-t0",
+          "err": "wrong args=[15, 11] got=4 exp=26"
+        },
+        {
+          "id": "ce-ph-add-t1",
+          "err": "wrong args=[15, 11] got=165 exp=26"
+        },
+        {
+          "id": "ce-ph-sum_list-t0",
+          "err": "wrong args=[[9, 7, 6, 6]] got=None exp=28"
+        },
+        {
+          "id": "ce-ph-fact-t0",
+          "err": "wrong args=[7] got=None exp=5040"
+        },
+        {
+          "id": "ce-ph-count_positive-t0",
+          "err": "wrong args=[[]] got=None exp=0"
+        },
+        {
+          "id": "ce-ph-count_even-t0",
+          "err": "wrong args=[[15, 12, -3, 3]] got=None exp=1"
+        },
+        {
+          "id": "ce-ph-count_odd-t0",
+          "err": "wrong args=[[-1]] got=None exp=1"
+        },
+        {
+          "id": "ce-ph-count_odd-t1",
+          "err": "wrong args=[[-1]] got=None exp=1"
+        },
+        {
+          "id": "ce-ph-count_zeros-t0",
+          "err": "wrong args=[[12, -7, -1, 14, 18, 7]] got=None exp=0"
+        },
+        {
+          "id": "ce-ph-count_zeros-t1",
+          "err": "wrong args=[[12, -7, -1, 14, 18, 7]] got=None exp=0"
+        },
+        {
+          "id": "ce-ph-count_negative-t0",
+          "err": "wrong args=[[17, 14]] got=None exp=0"
+        },
+        {
+          "id": "ce-ph-max_list-t0",
+          "err": "wrong args=[[-13]] got=None exp=-13"
+        },
+        {
+          "id": "ce-ph-max_list-t1",
+          "err": "call [[-13]]: NameError: name 'x' is not defined"
+        },
+        {
+          "id": "ce-ph-min_list-t0",
+          "err": "wrong args=[[-8, -8]] got=None exp=-8"
+        },
+        {
+          "id": "ce-ph-abs_sum-t0",
+          "err": "wrong args=[[12, 7, 3]] got=None exp=22"
+        },
+        {
+          "id": "ce-ph-sum_squares-t0",
+          "err": "wrong args=[[-4, 6, -10, -2]] got=22 exp=156"
+        },
+        {
+          "id": "ce-ph-sum_squares-t1",
+          "err": "wrong args=[[-4, 6, -10, -2]] got=None exp=156"
+        },
+        {
+          "id": "ce-ph-product_list-t0",
+          "err": "wrong args=[[6, 6, 12, 15]] got=None exp=6480"
+        },
+        {
+          "id": "ce-ph-square-t0",
+          "err": "wrong args=[337] got=337 exp=113569"
+        },
+        {
+          "id": "ce-ph-last_char-t0",
+          "err": "wrong args=['xa'] got=None exp='a'"
+        },
+        {
+          "id": "ce-ph-sum_even-t0",
+          "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=None exp=20"
+        },
+        {
+          "id": "ce-ph-sum_even-t1",
+          "err": "wrong args=[[18, 2, 15, -1, 7, -1]] got=None exp=20"
+        },
+        {
+          "id": "ce-ph-sum_odd-t0",
+          "err": "wrong args=[[-2, 11]] got=None exp=11"
+        },
+        {
+          "id": "ce-ph-sum_odd-t1",
+          "err": "wrong args=[[-2, 11]] got=None exp=11"
+        },
+        {
+          "id": "ce-ph-count_words-t1",
+          "err": "wrong args=['caxa'] got=4 exp=1"
+        },
+        {
+          "id": "ce-ph-min_of_three-t0",
+          "err": "call [-3, 4, 5]: UnboundLocalError: cannot access local variable 'best' where it is not associated with a value"
+        },
+        {
+          "id": "ce-ph-gcd-t0",
+          "err": "wrong args=[3, 7] got=-4 exp=1"
+        },
+        {
+          "id": "ce-ph-is_prime-t0",
+          "err": "wrong args=[167] got=None exp=True"
+        },
+        {
+          "id": "ce-ph-is_prime-t1",
+          "err": "call [167]: NameError: name 'a' is not defined"
+        },
+        {
+          "id": "ce-ph-remove_dups-t0",
+          "err": "wrong args=[[18, 6, -6, 6, 3, -2]] got=None exp=[18, 6, -6, 3, -2]"
+        },
+        {
+          "id": "ce-ph-second_largest-t0",
+          "err": "wrong args=[[13, -16, 4, -2, 16]] got=None exp=13"
+        },
+        {
+          "id": "ce-ph-second_largest-t1",
+          "err": "wrong args=[[13, -16, 4, -2, 16]] got=None exp=13"
+        },
+        {
+          "id": "ce-ph-last_word-t0",
+          "err": "wrong args=['bxa'] got=1 exp='bxa'"
+        },
+        {
+          "id": "ce-ph-last_word-t1",
+          "err": "wrong args=['bxa'] got=None exp='bxa'"
+        },
+        {
+          "id": "ce-ph-repeat_str-t1",
+          "err": "call ['bzxycQ', 701]: TypeError: can't multiply sequence by non-int of type 'str'"
+        },
+        {
+          "id": "ce-ph-is_sorted-t0",
+          "err": "wrong args=[[8, 13, 0, -5]] got=None exp=False"
+        },
+        {
+          "id": "ce-ph-sum_positive-t0",
+          "err": "wrong args=[[12, -8, -10, 4, -10]] got=None exp=16"
+        },
+        {
+          "id": "ce-ph-sum_positive-t1",
+          "err": "wrong args=[[12, -8, -10, 4, -10]] got=None exp=16"
+        },
+        {
+          "id": "ce-ph-count_upper-t0",
+          "err": "wrong args=['axx'] got=None exp=0"
+        },
+        {
+          "id": "ce-ph-first_word-t0",
+          "err": "wrong args=['baax yx'] got=None exp='baax'"
+        }
+      ],
+      "compile_rate": 0.28,
+      "test_pass_rate": 0.046511627906976744,
+      "context_hits": 2,
+      "context_chars": 500,
+      "max_new": 320,
+      "elapsed_s": 8.62,
+      "file": "code_eval_promptheldout.jsonl"
+    },
+    "code_eval_funcdisjoint.jsonl": {
+      "n": 150,
+      "compile": 12,
+      "tested": 8,
+      "test_pass": 0,
+      "no_test": 0,
+      "by_kind": {
+        "function": {
+          "n": 150,
+          "compile": 12,
+          "tested": 8,
+          "pass": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "ce-fd-sum_odd_digits-t1",
+          "err": "wrong args=[123] got=123 exp=4"
+        },
+        {
+          "id": "ce-fd-words_longer_than-t0",
+          "err": "wrong args=['the quick brown fox', 3] got='the quick brown fox' exp=2"
+        },
+        {
+          "id": "ce-fd-words_longer_than-t1",
+          "err": "wrong args=['the quick brown fox', 3] got='the quick brown fox' exp=2"
+        },
+        {
+          "id": "ce-fd-clamp01-t1",
+          "err": "wrong args=[-1] got=-2 exp=0"
+        },
+        {
+          "id": "ce-fd-both_true-t1",
+          "err": "wrong args=[True, True] got=2 exp=True"
+        },
+        {
+          "id": "ce-fd-any_true-t1",
+          "err": "wrong args=[False, True] got=-1 exp=True"
+        },
+        {
+          "id": "ce-fd-sum_even_index-t1",
+          "err": "wrong args=[[]] got=None exp=0"
+        },
+        {
+          "id": "ce-fd-min_or_zero-t0",
+          "err": "call [5]: NameError: name 'a' is not defined"
+        }
+      ],
+      "compile_rate": 0.08,
+      "test_pass_rate": 0.0,
+      "context_hits": 2,
+      "context_chars": 500,
+      "max_new": 320,
+      "elapsed_s": 6.8,
+      "file": "code_eval_funcdisjoint.jsonl"
+    }
+  },
+  "generation_elapsed_s": 25.97,
+  "elapsed_s": 26.0
+}

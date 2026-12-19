@@ -1,0 +1,95 @@
+{
+  "cold": [
+    {
+      "query": "你是谁",
+      "wall_ms": 134.2,
+      "maxrss_kb": 28440,
+      "search_latency_ms": 3.8381,
+      "top1": "ir:irh-0057",
+      "top1_path": "teacher/ir/irh-0057",
+      "n_hits": 5,
+      "ok": true
+    },
+    {
+      "query": "Introduce yourself",
+      "wall_ms": 132.02,
+      "maxrss_kb": 28148,
+      "search_latency_ms": 0.5534,
+      "top1": "identity:hf2-id-0252",
+      "top1_path": "teacher/identity/hf2-id-0252",
+      "n_hits": 5,
+      "ok": true
+    },
+    {
+      "query": "In package queue, where is QueueEncodeLease defined?",
+      "wall_ms": 130.17,
+      "maxrss_kb": 28288,
+      "search_latency_ms": 0.9547,
+      "top1": "identity:ref-00063",
+      "top1_path": "teacher/identity/ref-00063",
+      "n_hits": 5,
+      "ok": true
+    },
+    {
+      "query": "如何实现快速排序？",
+      "wall_ms": 137.34,
+      "maxrss_kb": 28088,
+      "search_latency_ms": 2.7122,
+      "top1": "identity:hf2-id-0493",
+      "top1_path": "teacher/identity/hf2-id-0493",
+      "n_hits": 5,
+      "ok": true
+    },
+    {
+      "query": "Which file defines the function resolver_bravo_validate?",
+      "wall_ms": 132.81,
+      "maxrss_kb": 28440,
+      "search_latency_ms": 1.9565,
+      "top1": "identity:hf2x-ref-0310",
+      "top1_path": "teacher/identity/hf2x-ref-0310",
+      "n_hits": 5,
+      "ok": true
+    }
+  ],
+  "warm": {
+    "batch_wall_ms": 59119.01,
+    "maxrss_kb": 266080,
+    "rows": [
+      {
+        "id": "m0",
+        "retrieval_latency_ms": 3.7012,
+        "ms_prefill": 8147.272,
+        "ms_decode": 0.058,
+        "n_prompt": 192
+      },
+      {
+        "id": "m1",
+        "retrieval_latency_ms": 0.3289,
+        "ms_prefill": 11642.877,
+        "ms_decode": 0.063,
+        "n_prompt": 264
+      },
+      {
+        "id": "m2",
+        "retrieval_latency_ms": 0.6478,
+        "ms_prefill": 14630.482,
+        "ms_decode": 0.058,
+        "n_prompt": 322
+      },
+      {
+        "id": "m3",
+        "retrieval_latency_ms": 2.6085,
+        "ms_prefill": 9192.817,
+        "ms_decode": 0.049,
+        "n_prompt": 214
+      },
+      {
+        "id": "m4",
+        "retrieval_latency_ms": 1.7671,
+        "ms_prefill": 14744.974,
+        "ms_decode": 0.051,
+        "n_prompt": 323
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+pkg_path=package:/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/base.apk
+    versionCode=3 minSdk=26 targetSdk=34
+    versionName=1.0-h2-hotfix2
+native_dir=/data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64
+total 16
+drwxr-xr-x 2 system system       0 2026-12-19 14:58 .
+drwxr-xr-x 2 system system       0 2026-12-19 14:58 ..
+-r-xr-xr-x 1 system system 2435384 2026-12-19 14:58 libh1cli.so
+-r-xr-xr-x 1 system system 3484728 2026-12-19 14:58 libh2cli.so
+91b318ad7acf63d528544afc2b2ae1058e94ef9511d9417f68b058ab2b9cf6a3  /data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh1cli.so
+2fc81af056fbdd6ec98b08ea40fc7d9c886a040a3f3b317d42a898b7e5303d9c  /data/app/~~mq7-t0spR4HX7nM7o5rc1A==/org.hydrogen.h2.hotfix2-AEbP93-46QWIj4O_ljJaMw==/lib/x86_64/libh2cli.so

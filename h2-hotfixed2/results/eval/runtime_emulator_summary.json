@@ -1,0 +1,381 @@
+{
+  "ok": true,
+  "schema": "hydrogen_h2_hotfix_emulator_evidence_v1",
+  "device": "emulator-5554",
+  "avd": "tesseract_api34",
+  "note": "headless x86_64 AVD, Android 14 (API 34), offline (airplane mode, no default network); H2-hotfix2 APK (org.hydrogen.h2.hotfix2) built without Gradle; RAG default on K=3 C=600",
+  "offline": {
+    "raw": "airplane_mode_on=1\nActive default network: none\nconnect: Network is unreachable",
+    "default_network_none": true,
+    "ping_failed": true,
+    "ok": true
+  },
+  "apk": {
+    "name": "hydrogen-h2-hotfix2-debug.apk",
+    "bytes": 106440105,
+    "sha256": "fd6d7ffa0b0930c4556dfdab03ebc67c72de7d26ca217a9ffc99b37ea62e2975"
+  },
+  "package": "org.hydrogen.h2.hotfix2",
+  "version": {
+    "versionName": "1.0-h2-hotfix2",
+    "versionCode": 3,
+    "minSdk": 26,
+    "targetSdk": 34,
+    "permissions": []
+  },
+  "cases": {
+    "selfcheck": {
+      "exit": 0,
+      "ms_wall_java": 2813,
+      "native_ms_total": null,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": null,
+      "tokens_equal_host": null,
+      "prompt_ids_equal_host": null,
+      "rag_on": false,
+      "augmented_prompt_equal_host": null,
+      "model_file_sha256": null,
+      "image": {
+        "png_sha256": null,
+        "png_bytes": null,
+        "ms_total": null,
+        "sha_equal_host": null,
+        "ext_sha256": null
+      }
+    },
+    "identity_rag": {
+      "exit": 0,
+      "ms_wall_java": 6731,
+      "native_ms_total": 4018.074,
+      "ms_prefill": 3429.272,
+      "ms_decode": 588.8,
+      "n_prompt": 192,
+      "n_generated": 29,
+      "text": "我是 Hydrogen（氢），一个端侧离线小模型，离线离线离线离线离线离线离线的离线的离线的离线的离线的离线的离线的离线的问题。",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "host_ms_prefill": 2866.915,
+      "host_ms_decode": 481.304,
+      "host_n_generated": 29,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "ir:irh-0057",
+            "path": "teacher/ir/irh-0057",
+            "score": 21.45581
+          },
+          {
+            "doc_id": "identity:hf2-id-0163",
+            "path": "teacher/identity/hf2-id-0163",
+            "score": 18.499786
+          },
+          {
+            "doc_id": "identity:hf2-id-0082",
+            "path": "teacher/identity/hf2-id-0082",
+            "score": 17.655045
+          }
+        ],
+        "hits_equal_host": true
+      },
+      "contains_hydrogen": true
+    },
+    "identity_norag": {
+      "exit": 0,
+      "ms_wall_java": 3615,
+      "native_ms_total": 1437.667,
+      "ms_prefill": 34.629,
+      "ms_decode": 1403.037,
+      "n_prompt": 3,
+      "n_generated": 96,
+      "text": "irHydrogen（氢），一个，descdescdescdescdescdescdescdescdescdescdescdescdescdescdescdescdescdescHydrogen（氢），一个descdescdescdescdescdescdescdescdescHydrogen（氢），一个，descdescdescdescdescdescdescdescdescdescHydrogen（氢），一个，descHydrogen，descHydrogen，descHydrogen（氢），，descHydrogen（氢），一个，descdescHydrogen（氢），一个，descHydrogen（氢），，descHydrogen，descHydrogen（氢），descHydrogen（氢），descHydrogen（氢），一个，descdescdescHydrogen（氢），一个，descHydrogen（氢），一个，desc",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "host_ms_prefill": 40.373,
+      "host_ms_decode": 1184.665,
+      "host_n_generated": 96,
+      "contains_hydrogen": true
+    },
+    "ir": {
+      "exit": 0,
+      "ms_wall_java": 6824,
+      "native_ms_total": 4598.873,
+      "ms_prefill": 3850.655,
+      "ms_decode": 748.217,
+      "n_prompt": 252,
+      "n_generated": 43,
+      "text": "{\"ir\":\"h2.ir.v0\",\"intent\":\"capability\",\"steps\":[{\"op\":\"reply\",\"args\":{\"topic\":\"capability\"}}],\"output\":{\"type\":\"str\",\"desc\":\"greet\"}}],\"output\":{\"type\":\"greet\"}}",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "host_ms_prefill": 3374.875,
+      "host_ms_decode": 651.009,
+      "host_n_generated": 43,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "ir:hf2-ir-0060",
+            "path": "teacher/ir/hf2-ir-0060",
+            "score": 55.997761
+          },
+          {
+            "doc_id": "ir:irh-0018",
+            "path": "teacher/ir/irh-0018",
+            "score": 55.00841
+          },
+          {
+            "doc_id": "ir:irh-0008",
+            "path": "teacher/ir/irh-0008",
+            "score": 54.694544
+          }
+        ],
+        "hits_equal_host": true
+      }
+    },
+    "code": {
+      "exit": 0,
+      "ms_wall_java": 13878,
+      "native_ms_total": 11539.177,
+      "ms_prefill": 4671.475,
+      "ms_decode": 6867.7,
+      "n_prompt": 282,
+      "n_generated": 320,
+      "text": "def count_negative(s):\n    return x % 0\n    for x in 0:\n            return x < 0:\n            return += 0\n    return 1\n    return 1\n    return 1\n    return 1\n    return 1\n    return 0:\n        if x in 0:\n        return x == 1\n    return x == 1\n    for 1\n    return 1\n    return 0:\n        if False\n    return 0:\n        return x\n    return 0:\n        return x in 0:\n        return x\n    return 0:\n            return += 0:\n        return 0:\n        return 0:\n        return \"\"\n    return 0:\n        return x in 0:\n        return x\n    return 0:\n        return x in 0:\n            for x in 0:\n        if x: in 0: += 0:\n        return x\n    return 0:\n        return 0:\n        return 0: += 0:\n        return x:\n            return 0: in x in 0:\n        return x in 0:::::::: += x == 0::: += 0: in x:::::def 0: += x int in x += 0:\n        return ",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "host_ms_prefill": 4337.249,
+      "host_ms_decode": 8695.983,
+      "host_n_generated": 320,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "code_synth:synth-repeat_str-s16",
+            "path": "code_synth/synth-repeat_str-s16",
+            "score": 86.553801
+          },
+          {
+            "doc_id": "code:hf2-fd-repeat_char-t00",
+            "path": "teacher/code/hf2-fd-repeat_char-t00",
+            "score": 75.354407
+          },
+          {
+            "doc_id": "code_fd:fd-train-repeat_char-t00",
+            "path": "code_fd/fd-train-repeat_char-t00",
+            "score": 74.660066
+          }
+        ],
+        "hits_equal_host": true
+      }
+    },
+    "image_dispatch": {
+      "exit": 0,
+      "ms_wall_java": 522,
+      "native_ms_total": 83.682,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "host_ms_prefill": null,
+      "host_ms_decode": null,
+      "host_n_generated": null,
+      "image": {
+        "png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+        "png_bytes": 16316,
+        "ms_total": 83.682,
+        "sha_equal_host": true,
+        "ext_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+      }
+    },
+    "llm_plus_image_auto": {
+      "exit": 0,
+      "ms_wall_java": 7135,
+      "native_ms_total": 4382.47,
+      "ms_prefill": 3763.265,
+      "ms_decode": 619.204,
+      "n_prompt": 254,
+      "n_generated": 38,
+      "text": "我是 Hydrogen（氢），一个离线离线离线的问题 OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI OpenAI。",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": true,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "0cfd5fe1db794f2b13ddeecabe27e40c0f8daf32ee278fdee86ac077d13bed7e",
+      "host_ms_prefill": 4460.271,
+      "host_ms_decode": 641.616,
+      "host_n_generated": 38,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "identity:id-04128",
+            "path": "teacher/identity/id-04128",
+            "score": 25.551331
+          },
+          {
+            "doc_id": "identity:id-00137",
+            "path": "teacher/identity/id-00137",
+            "score": 24.146092
+          },
+          {
+            "doc_id": "identity:id-04072",
+            "path": "teacher/identity/id-04072",
+            "score": 17.752254
+          }
+        ],
+        "hits_equal_host": true
+      },
+      "image": {
+        "png_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575",
+        "png_bytes": 20833,
+        "ms_total": 127.871,
+        "sha_equal_host": true,
+        "ext_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575"
+      },
+      "image_route": {
+        "cue": "画",
+        "dispatched": true,
+        "policy": "auto"
+      }
+    }
+  },
+  "selfcheck": {
+    "ok": true,
+    "checks_passed": 25,
+    "checks_total": 25,
+    "platform": "android/amd64",
+    "offline": {
+      "listener": false,
+      "network_imports": false,
+      "no_external_modules": true,
+      "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+      "outbound_network_code": false
+    }
+  },
+  "summary_rows": [
+    {
+      "artifact": "hydrogen-h2-hotfix2-debug.apk (H2-hotfix2 x86_64 emulator, identity RAG on)",
+      "category": "emulator",
+      "bytes": 106440105,
+      "sha256": "fd6d7ffa0b0930c4556dfdab03ebc67c72de7d26ca217a9ffc99b37ea62e2975",
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "RAG on K=3 C=600; text='我是 Hydrogen（氢），一个端侧离线小模型，离线离线离线离线离线离线离线的离线的离线的离线的离线的离线的离线的离线的问题。'; contains Hydrogen/氢=True; text==host=True; prefill 3429.272 ms decode 588.8 ms wall 6731 ms; selfcheck 25/25"
+    },
+    {
+      "artifact": "h2cli APK identity RAG off (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 14.77,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "no-mem-context; text==host=True; ms/token=14.77; wall 3615 ms"
+    },
+    {
+      "artifact": "h2cli APK IR smoke prompt (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "W(u) IR prompt + RAG; text==host=True tokens_eq=True; n_gen=43; wall 6824 ms"
+    },
+    {
+      "artifact": "h2cli APK code smoke prompt concat (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "code prompt + RAG; text==host=True tokens_eq=True; n_gen=320; wall 13878 ms"
+    },
+    {
+      "artifact": "h2cli APK image dispatch (libh1cli.so + h1_128.h1m, emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 83.682,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "PNG sha=14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde == host/direct H1; ms_total=83.682"
+    },
+    {
+      "artifact": "h2cli APK auto LLM(RAG)+image route (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "auto route cue=画; LLM text==host; PNG sha==host; wall 7135 ms"
+    }
+  ]
+}

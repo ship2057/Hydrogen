@@ -1,0 +1,7 @@
+dataset,query_type,condition,n,hit@1,hit@3,hit@5,hit@10,mrr@10
+hotfixed2,ALL,full,987,0.721378,0.841945,0.87538,0.911854,0.788419
+hotfixed2,code,full,210,0.961905,0.961905,0.961905,0.966667,0.962585
+hotfixed2,dialogue,full,152,0.585526,0.743421,0.802632,0.848684,0.673251
+hotfixed2,identity,full,412,0.65534,0.830097,0.866505,0.919903,0.751638
+hotfixed2,ir,full,213,0.70892,0.816901,0.859155,0.887324,0.770037
+hotfixed2,memory,full,0,,,,,

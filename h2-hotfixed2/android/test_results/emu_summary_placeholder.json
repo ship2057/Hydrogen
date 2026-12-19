@@ -1,0 +1,381 @@
+{
+  "ok": false,
+  "schema": "hydrogen_h2_hotfix_emulator_evidence_v1",
+  "device": "emulator-5554",
+  "avd": "tesseract_api34",
+  "note": "headless x86_64 AVD, Android 14 (API 34), offline (airplane mode, no default network); H2-hotfix APK (org.hydrogen.h2.hotfix) built without Gradle; RAG default on K=3 C=600",
+  "offline": {
+    "raw": "airplane_mode_on=1\nActive default network: none\nconnect: Network is unreachable",
+    "default_network_none": true,
+    "ping_failed": true,
+    "ok": true
+  },
+  "apk": {
+    "name": "hydrogen-h2-hotfixed-debug.apk",
+    "bytes": 106276249,
+    "sha256": "44742393595d64134cf013fbb8bad6a33e3744e754661cf67978d63c8d46e168"
+  },
+  "package": "org.hydrogen.h2.hotfix",
+  "version": {
+    "versionName": "1.0-h2-hotfix",
+    "versionCode": 2,
+    "minSdk": 26,
+    "targetSdk": 34,
+    "permissions": []
+  },
+  "cases": {
+    "selfcheck": {
+      "exit": 0,
+      "ms_wall_java": 2925,
+      "native_ms_total": null,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": null,
+      "tokens_equal_host": null,
+      "prompt_ids_equal_host": null,
+      "rag_on": false,
+      "augmented_prompt_equal_host": null,
+      "model_file_sha256": null,
+      "image": {
+        "png_sha256": null,
+        "png_bytes": null,
+        "ms_total": null,
+        "sha_equal_host": null,
+        "ext_sha256": null
+      }
+    },
+    "identity_rag": {
+      "exit": 0,
+      "ms_wall_java": 11364,
+      "native_ms_total": 8415.41,
+      "ms_prefill": 6913.147,
+      "ms_decode": 1502.261,
+      "n_prompt": 369,
+      "n_generated": 64,
+      "text": "00 的�\n    result result �\n    return return count an count of count 的 1 — 256 count can'll count can:00 count 1 1 count help 50\n    count count(1",
+      "text_equal_host": false,
+      "tokens_equal_host": false,
+      "prompt_ids_equal_host": false,
+      "rag_on": true,
+      "augmented_prompt_equal_host": false,
+      "model_file_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53",
+      "host_ms_prefill": 2791.998,
+      "host_ms_decode": 77.336,
+      "host_n_generated": 5,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "long_zh_007",
+            "path": "synth/text_long/zh/long_007.md",
+            "score": 1.471813
+          },
+          {
+            "doc_id": "long_zh_047",
+            "path": "synth/text_long/zh/long_047.md",
+            "score": 1.436109
+          },
+          {
+            "doc_id": "long_zh_027",
+            "path": "synth/text_long/zh/long_027.md",
+            "score": 1.42832
+          }
+        ],
+        "hits_equal_host": false
+      },
+      "contains_hydrogen": false
+    },
+    "identity_norag": {
+      "exit": 0,
+      "ms_wall_java": 5913,
+      "native_ms_total": 326.817,
+      "ms_prefill": 78.617,
+      "ms_decode": 248.198,
+      "n_prompt": 2,
+      "n_generated": 6,
+      "text": "我是 Hydrogen（氢），很高兴见到你。",
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53",
+      "host_ms_prefill": 27.587,
+      "host_ms_decode": 77.429,
+      "host_n_generated": 6,
+      "contains_hydrogen": true
+    },
+    "ir": {
+      "exit": 0,
+      "ms_wall_java": 20367,
+      "native_ms_total": 14446.605,
+      "ms_prefill": 11501.894,
+      "ms_decode": 2944.709,
+      "n_prompt": 384,
+      "n_generated": 98,
+      "text": "00:\n        Du str] the containing is g cont�\n    result = s.split图像列表\"}}，不\n        result =ery'1 =ery 128's recom() recom() = —\n    return (s.split())1\n    result =ery' = 的\n    return for the the the the the the real-th s.",
+      "text_equal_host": false,
+      "tokens_equal_host": false,
+      "prompt_ids_equal_host": false,
+      "rag_on": true,
+      "augmented_prompt_equal_host": false,
+      "model_file_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53",
+      "host_ms_prefill": 2744.213,
+      "host_ms_decode": 535.283,
+      "host_n_generated": 43,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "text_zh_214",
+            "path": "synth/text/zh/note_214.md",
+            "score": 16.081062
+          },
+          {
+            "doc_id": "text_zh_124",
+            "path": "synth/text/zh/note_124.md",
+            "score": 15.957476
+          },
+          {
+            "doc_id": "text_zh_044",
+            "path": "synth/text/zh/note_044.md",
+            "score": 15.621697
+          }
+        ],
+        "hits_equal_host": false
+      }
+    },
+    "code": {
+      "exit": 0,
+      "ms_wall_java": 16873,
+      "native_ms_total": 11792.726,
+      "ms_prefill": 6961.903,
+      "ms_decode": 4830.821,
+      "n_prompt": 241,
+      "n_generated": 160,
+      "text": " is a range(0:\n        scEach the an a of contending of n a come the be be a single conversation AI no on on on cloud-based AI agent designed to on cloud-based AI agent with the an an a local to cloud-based 于\n    return to be the ability to real-i the real-i or access or the the the the the real-time data or the internet connection to cloud-based AI to ",
+      "text_equal_host": false,
+      "tokens_equal_host": false,
+      "prompt_ids_equal_host": false,
+      "rag_on": true,
+      "augmented_prompt_equal_host": false,
+      "model_file_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53",
+      "host_ms_prefill": 3880.829,
+      "host_ms_decode": 2492.48,
+      "host_n_generated": 160,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "text_zh_004",
+            "path": "synth/text/zh/note_004.md",
+            "score": 35.448164
+          },
+          {
+            "doc_id": "text_zh_184",
+            "path": "synth/text/zh/note_184.md",
+            "score": 34.548523
+          },
+          {
+            "doc_id": "text_zh_094",
+            "path": "synth/text/zh/note_094.md",
+            "score": 34.475095
+          }
+        ],
+        "hits_equal_host": false
+      }
+    },
+    "image_dispatch": {
+      "exit": 0,
+      "ms_wall_java": 607,
+      "native_ms_total": 98.019,
+      "ms_prefill": null,
+      "ms_decode": null,
+      "n_prompt": null,
+      "n_generated": null,
+      "text": null,
+      "text_equal_host": true,
+      "tokens_equal_host": true,
+      "prompt_ids_equal_host": true,
+      "rag_on": false,
+      "augmented_prompt_equal_host": true,
+      "model_file_sha256": "fb015840405b33088bb174477654e8e968b2413348ffed0a01cad2e277f4f6f3",
+      "host_ms_prefill": null,
+      "host_ms_decode": null,
+      "host_n_generated": null,
+      "image": {
+        "png_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde",
+        "png_bytes": 16316,
+        "ms_total": 98.019,
+        "sha_equal_host": true,
+        "ext_sha256": "14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde"
+      }
+    },
+    "llm_plus_image_auto": {
+      "exit": 0,
+      "ms_wall_java": 9072,
+      "native_ms_total": 5613.422,
+      "ms_prefill": 5429.106,
+      "ms_decode": 184.315,
+      "n_prompt": 306,
+      "n_generated": 9,
+      "text": "00:00 =sc�工作。",
+      "text_equal_host": false,
+      "tokens_equal_host": false,
+      "prompt_ids_equal_host": false,
+      "rag_on": true,
+      "augmented_prompt_equal_host": false,
+      "model_file_sha256": "fae2793c31a6fd8aa2460efcc91d0ba2e45f7167de4df99a1c77f5128047cf53",
+      "host_ms_prefill": 3431.583,
+      "host_ms_decode": 631.162,
+      "host_n_generated": 47,
+      "retrieval": {
+        "n_hits": 3,
+        "top3": [
+          {
+            "doc_id": "text_zh_189",
+            "path": "synth/text/zh/note_189.md",
+            "score": 37.657382
+          },
+          {
+            "doc_id": "text_zh_194",
+            "path": "synth/text/zh/note_194.md",
+            "score": 36.295845
+          },
+          {
+            "doc_id": "text_zh_239",
+            "path": "synth/text/zh/note_239.md",
+            "score": 35.820085
+          }
+        ],
+        "hits_equal_host": false
+      },
+      "image": {
+        "png_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575",
+        "png_bytes": 20833,
+        "ms_total": 62.773,
+        "sha_equal_host": true,
+        "ext_sha256": "10473f59de52ec9a8de0d07ed7964347e60389323a4d010257979332025f5575"
+      },
+      "image_route": {
+        "cue": "画",
+        "dispatched": true,
+        "policy": "auto"
+      }
+    }
+  },
+  "selfcheck": {
+    "ok": true,
+    "checks_passed": 25,
+    "checks_total": 25,
+    "platform": "android/amd64",
+    "offline": {
+      "listener": false,
+      "network_imports": false,
+      "no_external_modules": true,
+      "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt",
+      "outbound_network_code": false
+    }
+  },
+  "summary_rows": [
+    {
+      "artifact": "hydrogen-h2-hotfixed-debug.apk (H2-hotfix x86_64 emulator, identity RAG on)",
+      "category": "emulator",
+      "bytes": 106276249,
+      "sha256": "44742393595d64134cf013fbb8bad6a33e3744e754661cf67978d63c8d46e168",
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "FAIL",
+      "note": "RAG on K=3 C=600; text='00 的�\\n    result result �\\n    return return count an count of count 的 1 — 256 co'; contains Hydrogen/氢=False; text==host=False; prefill 6913.147 ms decode 1502.261 ms wall 11364 ms; selfcheck 25/25"
+    },
+    {
+      "artifact": "h2cli APK identity RAG off (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 49.64,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "no-mem-context; text==host=True; ms/token=49.64; wall 5913 ms"
+    },
+    {
+      "artifact": "h2cli APK IR eval prompt (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "FAIL",
+      "note": "W(u) IR prompt + RAG; text==host=False tokens_eq=False; n_gen=98; wall 20367 ms"
+    },
+    {
+      "artifact": "h2cli APK code eval prompt (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "FAIL",
+      "note": "code prompt + RAG; text==host=False tokens_eq=False; n_gen=160; wall 16873 ms"
+    },
+    {
+      "artifact": "h2cli APK image dispatch (libh1cli.so + h1_128.h1m, emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": 98.019,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "PASS",
+      "note": "PNG sha=14ecbf8d1488f3a5e9efe541aedfccced573cf8176de64004865fe7bf9965dde == host/direct H1; ms_total=98.019"
+    },
+    {
+      "artifact": "h2cli APK auto LLM(RAG)+image route (emulator)",
+      "category": "emulator",
+      "bytes": null,
+      "sha256": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "latency_ms_mean": null,
+      "rss_kb": null,
+      "n_reps": 1,
+      "selfcheck_pass": 25,
+      "selfcheck_total": 25,
+      "offline_ok": true,
+      "status": "FAIL",
+      "note": "auto route cue=画; LLM text==host; PNG sha==host; wall 9072 ms"
+    }
+  ]
+}

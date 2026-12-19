@@ -1,0 +1,3 @@
+metric,value,n,variant,status,note
+png_sha_equal_to_h1_baseline,150,150,h1_128_via_h2cli,ok,android-agent Go h2cli H1-image dispatch (h1_ref/h1_128.h1m) vs local H1 results/preds/full even-zh
+png_missing,0,150,h1_128_via_h2cli,ok,

@@ -1,0 +1,64 @@
+{
+  "dataset": "hotfixed2",
+  "tag": "hotfixed2",
+  "snapshot_dir": "/ship-ai/Hydrogen/h2-hotfixed2/memory/corpus/snapshot_hotfixed2",
+  "generated_by": "memory/build_rag_corpus.py (H2-hotfixed2)",
+  "docs_file": "train_docs.jsonl",
+  "doc_count": 6316,
+  "kinds": {
+    "identity": 2199,
+    "ir": 760,
+    "code": 2925,
+    "memory": 329,
+    "long_context": 103
+  },
+  "total_tokens_h2tok": 432734,
+  "sources": {
+    "teacher_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed2/memory/corpus/snapshot_hotfixed2/teacher_train.jsonl",
+      "exists": true,
+      "sha256": "9e7ee46489eb1a5bd64405bb18af308fecddddc08104cc036a52fd35923686ab",
+      "rows_total": 4488,
+      "rows_included": 4488,
+      "tasks": {
+        "identity": 2300,
+        "ir": 946,
+        "code": 794,
+        "memory": 345,
+        "long_context": 103
+      }
+    },
+    "lead_identity": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed2/memory/corpus/snapshot_hotfixed2/lead_identity.jsonl",
+      "exists": true,
+      "sha256": "5924546ecbfae1be301817c2d3979d5a374be42b00d4d42971a039db14f4257e",
+      "rows_total": 47,
+      "rows_included": 47
+    },
+    "code_synth": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed2/memory/corpus/snapshot_hotfixed2/code_train_synth.jsonl",
+      "exists": true,
+      "sha256": "3b7061cabcf66eebb05a905a108b42059a360db98a1998fb2b2ef60be9e78c11",
+      "rows_total": 1587,
+      "rows_included": 1587
+    },
+    "code_fd_train": {
+      "file": "/ship-ai/Hydrogen/h2-hotfixed2/memory/corpus/snapshot_hotfixed2/code_fd_train.jsonl",
+      "exists": true,
+      "sha256": "55805d836855e77b805676c578cfbb828aabef86d67e0a33f4f3bcfc71c96c58",
+      "rows_total": 562,
+      "rows_included": 562
+    }
+  },
+  "guard_report": "guard_report.json",
+  "doc_source_map": "doc_source_map.csv",
+  "train_only": true,
+  "tasks_included": [
+    "code",
+    "identity",
+    "ir",
+    "long_context",
+    "memory"
+  ],
+  "provenance": "h2-hotfixed2 train-only: teacher_train + lead_identity + code_train_synth + code_fd_train; no val/test/eval rows; no baseline data"
+}

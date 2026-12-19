@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.hydrogen.h2.hotfix2"
+    android:versionCode="3"
+    android:versionName="1.0-h2-hotfix2">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+
+    <!-- ZERO permissions: no uses-permission elements at all, in particular NO android.permission.INTERNET.
+         Hydrogen H2 Hotfix2: offline on-device tiny-LLM + RAG retrieval (h2mem hotfix2 index) + H1 image dispatch.
+         Inference runs in bundled Go native PIE programs libh2cli.so (h2cli: LLM + search + dispatch) and
+         libh1cli.so (H1 image engine), executed from nativeLibraryDir on CPU. Models/index are embedded
+         assets copied to filesDir on first run. NPU/GPU not implemented. -->
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:allowBackup="false"
+        android:supportsRtl="true"
+        android:extractNativeLibs="true"
+        android:debuggable="true"
+        android:hardwareAccelerated="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
