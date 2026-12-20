@@ -36,3 +36,9 @@
 - H6-R 若需小 LLM，Go 侧推理需 CGO/独立进程；不能让它变成答案主链。
 - H6-S 目前只训练 count/register/IR 微基准；离代码修复任务还有距离。
 - Go 原型是架构/并发验证，不是“H6 新范式已完成”。
+
+## H6-S Go parity 已通过（第一步）
+- Export: `H6/s/export_h6s_go.py` → `H6/go/h6s/model_reg.json`（9.0MB，来自 `h6s_snake_none_seed20261219.pt`，config: Q7, snake33, counter_pos none）。
+- Go纯推理：`H6/go/h6s/reg.go` 的 `RegModel`，无 torch/Python；`H6/go/h6s/reg_test.go` 对比 PyTorch logits。
+- 4 cases（len 15/15/14/2）：Go vs PyTorch max abs logit diff = 4.0e-6 / 5.0e-6 / 6.0e-6 / 4.5e-6；argmax 全部一致；`go test ./h6s -run TestRegParity -v` PASS。
+- 结论：H6-S reg 路径已完成纯 Go 数值 parity；下一步是真实 H6-S actor 状态导出/传输。
