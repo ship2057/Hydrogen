@@ -1,0 +1,11 @@
+{
+  "ir_version": "h6-ir/0.1",
+  "program_id": "example.recv_value",
+  "module_id": "consumer",
+  "inputs": [],
+  "metadata": {"description": "receive one value and halt"},
+  "code": [
+    {"op": "recv", "channel": "data", "dst": "y"},
+    {"op": "halt", "reg": "y"}
+  ]
+}

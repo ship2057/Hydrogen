@@ -1,0 +1,11 @@
+{
+  "ir_version": "h6-ir/0.1",
+  "program_id": "example.send_value",
+  "module_id": "producer",
+  "inputs": ["x"],
+  "metadata": {"description": "send x to consumer and halt"},
+  "code": [
+    {"op": "send", "channel": "data", "src": "x", "dst": "consumer"},
+    {"op": "halt", "reg": "x"}
+  ]
+}

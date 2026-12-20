@@ -1,0 +1,11 @@
+{
+  "ir_version": "h6-ir/0.1",
+  "program_id": "example.add_two",
+  "module_id": "main",
+  "inputs": ["x", "y"],
+  "metadata": {"description": "return x + y"},
+  "code": [
+    {"op": "add", "dst": "z", "a": "x", "b": "y"},
+    {"op": "halt", "reg": "z"}
+  ]
+}
