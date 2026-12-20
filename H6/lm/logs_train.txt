@@ -1,0 +1,33 @@
+params 395392 state_bytes 65536 device cuda
+ep 0 step 200/780 loss 2.8799 elapsed 154.8s
+val ep 0: {'loss': 2.0907407907339244, 'bits_per_byte': 3.016301370576103, 'top1': 0.4649725274725275, 'tokens': 157248}
+ep 1 step 400/780 loss 2.1116 elapsed 330.1s
+ep 1 step 600/780 loss 2.0118 elapsed 487.6s
+val ep 1: {'loss': 1.857660016952417, 'bits_per_byte': 2.6800368941149597, 'top1': 0.5175773300773301, 'tokens': 157248}
+METRICS {
+  "params": 395392,
+  "state_bytes_fp32": 65536,
+  "state_bytes_fp16": 32768,
+  "n_cells": 128,
+  "d": 128,
+  "hid": 256,
+  "steps_per_token": 2,
+  "vocab": 256,
+  "train_bytes": 800000,
+  "val_bytes": 160000,
+  "epochs": 2,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261220,
+  "val": {
+    "loss": 1.857660016952417,
+    "bits_per_byte": 2.6800368941149597,
+    "top1": 0.5175773300773301,
+    "tokens": 157248
+  },
+  "bigram_bits_per_byte": 4.035270170206074,
+  "elapsed_s": 665.1268639564514,
+  "no_attention": true,
+  "no_kv": true
+}
+GENERATION_DONE
