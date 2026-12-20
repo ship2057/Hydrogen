@@ -32,3 +32,6 @@ Expected: `producer=halted consumer=halted output=41 emitted=[41] pending=0`.
 
 ## Tiny code source -> H6-IR -> H6-S -> H6-O
 `router.CompileTinyCode` accepts `rN = INT`, `rN += rM`, one `for rI in 0..rN:`, `return rN`; `e2e/tinycode_test.go` runs n=5 sum loop and returns 10. H6-R compiles only; H6-S executes via static loop specialization; H6-O decodes JSON. No LLM/attention/KV.
+
+## H6-S stack (Go, pure inference)
+`H6/go/h6s/stack.go` implements the H6-S native stack task in pure Go (`push/pop/add/sub/xor/dup/swap`, 4 cells, Q7 local messages). PyTorch parity: max logit diff 6.25e-6, state diff 3.90e-6. It is not yet wired into H6-IR register semantics; H6-S stack native profile is ready.

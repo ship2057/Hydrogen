@@ -86,3 +86,9 @@
 - `CompileTinyCode` 支持 `def name(): ... end`、`call name`（无参、无返回值、宏内联；不允许递归/嵌套定义）；`if rA op rB: stmt` 单行条件（op: == != < <= > >=；H6-R 生成 H6-IR eq/ne/lt/... + jz；H6-S 静态特化控制，仍要求条件可静态求值）。
 - 示例：`def bump(): r2 += r1; end` + `for r1 in 0..r0: call bump` + `if r0 == 5: r2 += r4`；n=4 → 6，n=5 → 11，H6-S 与 H6-IR 参考一致。
 - 限制：函数无参数/无返回值/内联到调用点；条件必须是 H6-S 可静态求值的（输入/循环变量/常量），动态分支仍不支持；H6-S 仍只执行 reg 数据子集。
+
+## H6-S stack 任务 Go 纯推理 parity 已通过
+- `H6/go/h6s/stack.go`：纯 Go `StackModel`，复现 H6-S `forward_ir`；4 个 IR stack cells（104,105,107,111），Q7 7 邻居均值，无 attention/KV；支持 push/pop/add/sub/xor/dup/swap。
+- `H6/s/export_h6s_stack.py` → `H6/go/h6s/stack_model.json`（8.7MB，来自 h6s_snake_none_seed20261219.pt）。
+- 4 个 PyTorch parity cases：logits 最大绝对差 6.247e-6，state 最大差 3.895e-6，argmax 全一致；覆盖全部 7 种 IR op；`go test ./h6s -run TestStack -v` PASS。
+- 限制：这只是 H6-S Go 的 stack 任务执行；尚未和 H6-IR v0.1 的寄存器语义/状态总线/H6-O 端到端整合；H6-IR 仍以 reg 子集桥接执行。
