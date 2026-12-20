@@ -1,0 +1,23 @@
+PASS count_strawberry_zh | 'strawberry 里有 3 个字母 r。' | on_domain= True | h5o_ran= True | gate= count_char: valid route (whole-word text + letter target + count cue) | wall= 2.67
+PASS count_strawberry_en | 'strawberry 里有 3 个字母 r。' | on_domain= True | h5o_ran= True | gate= count_char: valid route (whole-word text + letter target + count cue) | wall= 3.09
+PASS count_mississippi_zh | 'mississippi 里有 4 个字母 s。' | on_domain= True | h5o_ran= True | gate= count_char: valid route (whole-word text + letter target + count cue) | wall= 2.71
+PASS arith_r0_zh | '执行后最终结果 r0 = 7。' | on_domain= True | h5o_ran= True | gate= register: arithmetic/mod-16 prompt | wall= 2.52
+PASS arith_en | '执行后最终结果 r0 = 12。' | on_domain= True | h5o_ran= True | gate= register: arithmetic/mod-16 prompt | wall= 2.11
+PASS arith_zh_k2 | '执行后最终结果 r0 = 12。' | on_domain= True | h5o_ran= True | gate= register: arithmetic/mod-16 prompt | wall= 1.91
+PASS register_en | '执行后最终结果 r0 = 11。' | on_domain= True | h5o_ran= True | gate= register: arithmetic/mod-16 prompt | wall= 3.73
+PASS trap_stob | ' 里有 7 个字母 r。' | on_domain= True | h5o_ran= True | gate= count_char: valid route (whole-word text + letter target + count cue) | wall= 2.6
+PASS trap_str_m | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (route_text_not_whole_word_in_prompt) | wall= 1.16
+PASS trap_digit_count | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (digit_count_unsupported) | wall= 0.69
+PASS trap_capability | '不知道' | on_domain= False | h5o_ran= False | gate= register: rejected (not an arithmetic/mod-16 prompt) | wall= 0.77
+PASS trap_code | '不知道' | on_domain= False | h5o_ran= False | gate= register: rejected (not an arithmetic/mod-16 prompt) | wall= 0.77
+PASS ood_hello | '不知道' | on_domain= False | h5o_ran= False | gate= register: rejected (not an arithmetic/mod-16 prompt) | wall= 0.8
+PASS ood_tired | '不知道' | on_domain= False | h5o_ran= False | gate= register: rejected (not an arithmetic/mod-16 prompt) | wall= 0.76
+PASS ood_sad | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (digit_count_unsupported) | wall= 0.94
+PASS ood_identity | '不知道' | on_domain= False | h5o_ran= False | gate= register: rejected (not an arithmetic/mod-16 prompt) | wall= 1.01
+PASS ood_joke | '不知道' | on_domain= False | h5o_ran= False | gate= register: rejected (not an arithmetic/mod-16 prompt) | wall= 0.73
+PASS ood_en | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (invalid_text_length) | wall= 0.63
+PASS ood_empty | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (invalid_text_length) | wall= 0.6
+PASS ood_whitespace | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (invalid_text_length) | wall= 0.58
+PASS ood_long_capability | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (route_text_not_whole_word_in_prompt) | wall= 0.72
+PASS ood_math_chat | '不知道' | on_domain= False | h5o_ran= False | gate= count_char: rejected (digit_count_unsupported) | wall= 0.57
+SUMMARY mode=wine passed=22/22 -> logs/cases_wine.json

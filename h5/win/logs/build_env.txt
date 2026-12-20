@@ -1,0 +1,22 @@
+== date ==
+2026-12-20T13:05:23+08:00
+== host ==
+Linux ship-2057-Ubuntu 7.0.0-34-generic #34~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep  4 15:38:29 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+8
+               total        used        free      shared  buff/cache   available
+内存：          15Gi       9.6Gi       1.6Gi       907Mi       5.3Gi       5.7Gi
+== wine ==
+wine-11.0
+== Linux java 8 ==
+openjdk version "1.8.0_514"
+OpenJDK Runtime Environment (build 1.8.0_514-8u514-b01~us1-0ubuntu1~24.04.1-b01)
+OpenJDK 64-Bit Server VM (build 25.514-b01, mixed mode)
+== javac ==
+javac 17.0.2
+== go ==
+go version go1.20.14 linux/amd64
+== python ==
+Python 3.12.3
+== tool hashes ==
+ff445e48af27f93f66bd949ae060d97991c83e11289009d311f25426258f9c44  dl/go1.20.14.linux-amd64.tar.gz
+a45a7c614cc5ad8f173c8f0a373c070385161ebc99708fc550d94bdd5583d48b  dl/bellsoft-jre8u502+9-windows-amd64.zip

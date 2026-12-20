@@ -1,0 +1,8 @@
+diff -ru src/upstream/h2mem/go.mod src/build/memory/go/h2mem/go.mod
+--- src/upstream/h2mem/go.mod	2026-12-19 10:46:43.684695082 +0800
++++ src/build/memory/go/h2mem/go.mod	2026-12-20 13:06:55.194965388 +0800
+@@ -1,3 +1,3 @@
+ module hydrogen_h2/mem
+ 
+-go 1.22
++go 1.20

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "count_strawberry_zh",
+    "prompt": "单词 strawberry 里面有几个字母 r?",
+    "kind": "answer",
+    "expect_contains": "3"
+  },
+  {
+    "id": "count_strawberry_en",
+    "prompt": "How many times does the letter r appear in the word strawberry?",
+    "kind": "answer",
+    "expect_contains": "3"
+  },
+  {
+    "id": "count_mississippi_zh",
+    "prompt": "在单词 mississippi 中，字母 s 出现了几次？",
+    "kind": "answer",
+    "expect_contains": "4"
+  },
+  {
+    "id": "arith_r0_zh",
+    "prompt": "初始时 R0=3，其他寄存器都是 0。依次执行：加上 4。求 R0 的值（模 16）。",
+    "kind": "answer",
+    "expect_contains": "7"
+  },
+  {
+    "id": "arith_en",
+    "prompt": "Compute the result modulo 16: start with 7, then add 5.",
+    "kind": "answer",
+    "expect_contains": "12"
+  },
+  {
+    "id": "arith_zh_k2",
+    "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+    "kind": "answer",
+    "expect_contains": "12"
+  },
+  {
+    "id": "register_en",
+    "prompt": "R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.",
+    "kind": "answer",
+    "expect_contains": "11"
+  },
+  {
+    "id": "trap_stob",
+    "prompt": "stobrrrrrrr有几个r",
+    "kind": "answer",
+    "expect_contains": "7",
+    "note": "Android host_reference treats this as a valid count (text=stobrrrrrrr, answer=7); H5-O may omit the subject but the count is correct."
+  },
+  {
+    "id": "trap_str_m",
+    "prompt": "strrrrrrrrrrrrr有几个m",
+    "kind": "reject"
+  },
+  {
+    "id": "trap_digit_count",
+    "prompt": "1+13有几个数字",
+    "kind": "reject"
+  },
+  {
+    "id": "trap_capability",
+    "prompt": "展示你的能力",
+    "kind": "reject"
+  },
+  {
+    "id": "trap_code",
+    "prompt": "编写GO语言微服务",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_hello",
+    "prompt": "你好",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_tired",
+    "prompt": "今天好累啊",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_sad",
+    "prompt": "我有点难过",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_identity",
+    "prompt": "介绍一下你自己",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_joke",
+    "prompt": "讲个笑话吧",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_en",
+    "prompt": "How are you?",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_empty",
+    "prompt": "",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_whitespace",
+    "prompt": "   ",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_long_capability",
+    "prompt": "请帮我写一个 Python 快速排序，并解释时间复杂度。",
+    "kind": "reject"
+  },
+  {
+    "id": "ood_math_chat",
+    "prompt": "1+1等于几？",
+    "kind": "reject"
+  }
+]

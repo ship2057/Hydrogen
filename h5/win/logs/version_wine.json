@@ -1,0 +1,1 @@
+{"app":"H5Win-narrow","version":"1.0.0-win7","schema":"hydrogen_h5_win_narrow_v1","policy":"narrow: count_char + mod16 register/arith only; rejection => local 不知道; H5-O only formats verified [STATE]"}

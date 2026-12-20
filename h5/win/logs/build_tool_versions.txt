@@ -1,0 +1,4 @@
+go version go1.20.14 linux/amd64
+javac 17.0.2
+ff445e48af27f93f66bd949ae060d97991c83e11289009d311f25426258f9c44  dl/go1.20.14.linux-amd64.tar.gz
+a45a7c614cc5ad8f173c8f0a373c070385161ebc99708fc550d94bdd5583d48b  dl/bellsoft-jre8u502+9-windows-amd64.zip

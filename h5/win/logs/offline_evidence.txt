@@ -1,0 +1,51 @@
+== go version -m h2cli.exe ==
+dist/H5Win/runtime/h2cli.exe: go1.20.14
+	path	hydrogen_h2/runtime/cmd/h2cli
+	mod	hydrogen_h2/runtime	(devel)	
+	dep	hydrogen_h2/mem	v0.0.0
+	=>	../memory/go/h2mem	(devel)	
+	
+	build	-buildmode=exe
+	build	-compiler=gc
+	build	-trimpath=true
+	build	CGO_ENABLED=0
+	build	GOARCH=amd64
+	build	GOOS=windows
+	build	GOAMD64=v1
+== go version -m H5Win.exe ==
+dist/H5Win/H5Win.exe: go1.20.14
+	path	hydrogen_h5/h5win_launcher
+	mod	hydrogen_h5/h5win_launcher	(devel)	
+	build	-buildmode=exe
+	build	-compiler=gc
+	build	-trimpath=true
+	build	CGO_ENABLED=0
+	build	GOARCH=amd64
+	build	GOOS=windows
+	build	GOAMD64=v1
+== PE imports H5Win.exe ==
+	DLL Name: kernel32.dll
+== PE imports h2cli.exe ==
+	DLL Name: kernel32.dll
+== go list -deps ./cmd/h2cli (Go 1.20.14) ==
+77
+-- network-related packages in deps --
+os/exec
+-- external modules (non-stdlib) --
+hydrogen_h2/runtime/internal/h1img
+hydrogen_h2/runtime/internal/h2m
+hydrogen_h2/runtime/internal/llm
+hydrogen_h2/mem
+hydrogen_h2/runtime/internal/mem
+hydrogen_h2/runtime/cmd/h2cli
+== java imports (no java.net) ==
+(none)
+== h2cli selfcheck offline block (Linux h2cli) ==
+{"listener": false, "network_imports": false, "no_external_modules": true, "note": "h2cli imports stdlib only (no net/http client, no sockets/listeners); offline verified by go list -deps + strace evidence in results/runtime/offline_evidence.txt", "outbound_network_code": false}
+deps= ['hydrogen_h2/mem']
+== JRE bundled UCRT/VC runtime DLLs ==
+msvcp140.dll
+ucrtbase.dll
+vcruntime140_1.dll
+vcruntime140.dll
+api-ms-win-core count=27 api-ms-win-crt count=15

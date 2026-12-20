@@ -1,0 +1,6 @@
+{
+  "mode": "linux JRE8 + Linux h2cli vs wine H5Win.exe + Liberica JRE8 + h2cli.exe",
+  "cases": 22,
+  "identical": true,
+  "diff_ids": []
+}
