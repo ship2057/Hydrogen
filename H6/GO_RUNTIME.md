@@ -42,3 +42,10 @@
 - Go纯推理：`H6/go/h6s/reg.go` 的 `RegModel`，无 torch/Python；`H6/go/h6s/reg_test.go` 对比 PyTorch logits。
 - 4 cases（len 15/15/14/2）：Go vs PyTorch max abs logit diff = 4.0e-6 / 5.0e-6 / 6.0e-6 / 4.5e-6；argmax 全部一致；`go test ./h6s -run TestRegParity -v` PASS。
 - 结论：H6-S reg 路径已完成纯 Go 数值 parity；下一步是真实 H6-S actor 状态导出/传输。
+
+## H6-S 真实状态传输（第二步）已通过
+- `ForwardRegState` 返回 H6-S reg 的 8×128 cell 状态；Go vs PyTorch 状态最大差 **2.232e-6**。
+- `h6s-state/0.1` StateFrame：`kind=h6s.state, n=8, dim=128, region=register, program_id, cells`；checksum 校验；bus channel 传输。
+- 两个 Go actor（producer/consumer goroutine）经 StateBus 传输 8×128 状态；consumer 导入后逐元素一致；队列清空。checksum `2f47ae2f6bab78df0631d80097b2a845ce36c83cfd5fe382d6a72527a433d039`。
+- 这不是传一个整数：传的是 H6-S 的真实内部 cell 状态；仍无 attention/KV/LLM。
+- 限制：只覆盖 reg 任务活跃区（8 cell）；不是 128 全 cell；H6-S 仍未用 IR 执行；下一步做 H6-S IR 执行/多模块连续状态。

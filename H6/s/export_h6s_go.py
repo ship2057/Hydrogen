@@ -20,7 +20,8 @@ for i in range(4):
     with torch.no_grad():
         out = model.forward_reg(torch.tensor([init]), torch.tensor([prog]), torch.tensor([K]), mode='full')
     logits = out['reg_logits'][0].tolist()
-    cases.append({'case': i, 'init': init, 'program': prog, 'length': K, 'logits': logits, 'argmax': [max(range(16), key=lambda j: row[j]) for row in logits]})
+    state = out['state'][0].tolist()
+    cases.append({'case': i, 'init': init, 'program': prog, 'length': K, 'logits': logits, 'argmax': [max(range(16), key=lambda j: row[j]) for row in logits], 'state': state})
 payload['cases'] = cases
 out = '/home/ship-2057/项目-未知/Hydrogen/H6/go/h6s/model_reg.json'
 with open(out, 'w') as f: json.dump(payload, f, separators=(',', ':'))

@@ -62,6 +62,7 @@ type RegCase struct {
 	Length  int         `json:"length"`
 	Logits  [][]float64 `json:"logits"`
 	Argmax  []int       `json:"argmax"`
+	State   [][]float64 `json:"state"`
 }
 
 func decodeWeight(raw json.RawMessage, dst any, name string) error {
@@ -220,16 +221,21 @@ func argmax(v []float64) int {
 
 // ForwardReg returns logits [8][16] and argmax per register for one program.
 func (m *RegModel) ForwardReg(init []int, prog [][3]int) ([][]float64, []int, error) {
+	logits, arg, _, err := m.ForwardRegState(init, prog)
+	return logits, arg, err
+}
+
+func (m *RegModel) ForwardRegState(init []int, prog [][3]int) ([][]float64, []int, [][]float64, error) {
 	if len(m.RNbr) != 8 {
-		return nil, nil, fmt.Errorf("r_nbr shape")
+		return nil, nil, nil, fmt.Errorf("r_nbr shape")
 	}
 	if len(init) != 8 {
-		return nil, nil, fmt.Errorf("init must be 8 values")
+		return nil, nil, nil, fmt.Errorf("init must be 8 values")
 	}
 	h := make([][]float64, 8)
 	for i := 0; i < 8; i++ {
 		if init[i] < 0 || init[i] >= len(m.RegVal) {
-			return nil, nil, fmt.Errorf("init[%d] out of range", i)
+			return nil, nil, nil, fmt.Errorf("init[%d] out of range", i)
 		}
 		h[i] = append([]float64(nil), m.RegVal[init[i]]...)
 	}
@@ -237,7 +243,7 @@ func (m *RegModel) ForwardReg(init []int, prog [][3]int) ([][]float64, []int, er
 	for t, ins := range prog {
 		op, target, arg := ins[0], ins[1], ins[2]
 		if op < 0 || op >= len(m.Rop) || target < 0 || target >= 8 || arg < 0 || arg >= len(m.Arg) {
-			return nil, nil, fmt.Errorf("bad instruction %d", t)
+			return nil, nil, nil, fmt.Errorf("bad instruction %d", t)
 		}
 		emb := make([]float64, 0, 384)
 		emb = append(emb, m.Rop[op]...)
@@ -262,7 +268,7 @@ func (m *RegModel) ForwardReg(init []int, prog [][3]int) ([][]float64, []int, er
 	for i := range logits {
 		arg[i] = argmax(logits[i])
 	}
-	return logits, arg, nil
+	return logits, arg, h, nil
 }
 
 func (m *RegModel) step(h [][]float64, u, e []float64, flags [][]float64) [][]float64 {
