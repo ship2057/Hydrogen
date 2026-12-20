@@ -1,0 +1,20 @@
+{
+  "arch": "tiny_gru",
+  "params": 396912,
+  "train_bytes": 6000184,
+  "val_bytes": 837613,
+  "epochs": 1,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261222,
+  "val": {
+    "loss": 1.4100353330665945,
+    "bits_per_byte": 2.034250982493394,
+    "top1": 0.6138234807812014,
+    "tokens": 822528
+  },
+  "elapsed_s": 44.743979930877686,
+  "max_len": 128,
+  "uses_attention": false,
+  "uses_kv_cache": false
+}

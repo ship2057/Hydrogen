@@ -1,0 +1,26 @@
+{
+  "params": 395392,
+  "state_bytes_fp32": 65536,
+  "state_bytes_fp16": 32768,
+  "n_cells": 128,
+  "d": 128,
+  "hid": 256,
+  "steps_per_token": 2,
+  "vocab": 256,
+  "train_bytes": 6000184,
+  "val_bytes": 837613,
+  "epochs": 1,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261220,
+  "val": {
+    "loss": 1.4681896491377961,
+    "bits_per_byte": 2.118149925895606,
+    "top1": 0.5986373716153128,
+    "tokens": 822528
+  },
+  "bigram_bits_per_byte": 3.9687778562046603,
+  "elapsed_s": 1301.5416877269745,
+  "no_attention": true,
+  "no_kv": true
+}

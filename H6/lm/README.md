@@ -57,3 +57,12 @@ Stage 1：395,392 params；state 64KB fp32；6.0MB train/0.84MB val；2 epochs�
 - 同 800KB train / 160KB val、2 epochs、batch 32/seq 64、同随机种子集合；H6-LM 训练时无其他 GPU 任务（Stage0 独占），Transformer 随后训练；
 - H6-LM bits/byte 优 0.673，top1 高 13.05pp，但训练墙钟约 **115×**；这修正了 Stage2A 并发时的 220×。
 - 仍是 tiny/未调优 Transformer baseline；GRU/SSM 对照在 Stage1 后补跑；不能据此声称通用优势。
+
+## Stage 1 结果（全量/缩放，负结果为主）
+- 全量 6MB train / 0.84MB val，1 epoch，H6 395k：**2.1181 bits/byte**，top1 59.86%，训练 **1301.5s**；
+- 同数据 tiny Transformer 380k：**2.3027 bits/byte**，top1 56.63%，训练 **43.0s**（H6 好 0.185 bits，但慢 30×）；
+- 同数据 **GRU 396,912**（fixed state、无 attention/KV）：**2.0330 ± 0.0097 bits/byte**，top1 61.50%，训练 **44.1s**；
+  → **GRU 比 H6 好 0.085 bits，且训练快约 30×**。
+- 缩放 D=256/1.413M、800KB、1 epoch：H6 **2.889** vs tiny TF D256 1.219M **3.533**；但 GRU 396k 在 800KB（2 epochs）已 **2.606**；H6 大模型仍落后。
+- 结论：H6-LM 能学、能随数据改善，但当前架构没有超过同预算 GRU；对 tiny Transformer 的优势不能当成架构优势。Stage 1 质量/效率门槛未通过。
+- 下一步不应继续堆 H6 当前 recurrent-summary 架构；要么改架构（空间 token cache/输出路由/训练目标），要么停止端侧 LM 路线；先把结论落盘。
