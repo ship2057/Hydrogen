@@ -49,3 +49,10 @@
 - 两个 Go actor（producer/consumer goroutine）经 StateBus 传输 8×128 状态；consumer 导入后逐元素一致；队列清空。checksum `2f47ae2f6bab78df0631d80097b2a845ce36c83cfd5fe382d6a72527a433d039`。
 - 这不是传一个整数：传的是 H6-S 的真实内部 cell 状态；仍无 attention/KV/LLM。
 - 限制：只覆盖 reg 任务活跃区（8 cell）；不是 128 全 cell；H6-S 仍未用 IR 执行；下一步做 H6-S IR 执行/多模块连续状态。
+
+## H6-S 执行最小 H6-IR 子集（第三步）已通过
+- 新增 `H6/go/h6s/ir_bridge.go`：`ExecuteRegIR(program, inputs)` 把受约束的 H6-IR reg 子集 lower 到 H6-S native reg task（set/add/xor/sub + immediate），由 Go H6-S 前向执行。
+- 支持：`const`、常量 `copy`、`dst=dst op const` 的 `add/sub/xor`、`halt`；寄存器 r0..r7，值 0..15；输入必须 r0..r7。
+- 语义保护：只接受中间值均在 0..15 的 H6-IR 程序，H6-S 的 mod-16 native 语义才与 H6-IR 一致；溢出/非子集 op（如 load）直接拒绝，不猜。
+- 实测最小程序：`const r1=3; add r0 r0 r1; xor r2 r2 r1; sub r3 r3 r1; copy r4 r1; halt r0`，init r0=2,r2=1,r3=5；H6-S 预测 5，参考 5，match；regs [5,3,2,2,3,0,0,0]；native_ops=5。
+- 限制：不是完整 H6-IR；无分支/栈/堆/load/store/send/recv/循环；H6-S 仍是训练得到的 reg 执行器，不是通用解释器。
