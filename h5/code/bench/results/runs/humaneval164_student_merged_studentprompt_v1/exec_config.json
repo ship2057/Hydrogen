@@ -1,0 +1,31 @@
+{
+  "bench": "humaneval",
+  "timeout_s_per_check": 10.0,
+  "exec_workers": 8,
+  "isolation": "fresh Python subprocess per check (python -I, temp cwd, new session, RLIMIT_CPU/AS/FSIZE, wall-clock timeout + SIGKILL process group)",
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "0fe66f46d6eda0f79eebd96bdfacee0489700b983c1f86772e11b1a962b8fa29",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "f4824a3113cd1981f8543121e30e2e9d0473316670a6856a17d530f7a5d0684a",
+    "harness/lcb_exec_one.py": "c2caff95161d7459560c969ec0add7ca88abf5a099e0faa68fe206684a8aed04",
+    "harness/lcb_prepare.py": "6bd159baeff6b1ec2296e01004aee09ac47da99771d7301fda95f969518d28f6",
+    "harness/prompts.py": "c4e57cf270ee63c08570b86a529a34e558fddbb6321f9c9bc1f85bf421d0f432",
+    "harness/run_eval.py": "b7a50a0631e7d6f2ccc7a1e1cf5c9e3085c4e24d062a2cbaec742220f336108a",
+    "harness/run_h5code_unknown.py": "1e3fe9e2f5f1f382b43cbbbfbf54f484739ad676a87767e32bbc43611f7d2485",
+    "harness/run_lcb.py": "95c76c34c0e72c107033f81899daa5ea7288a066483b127817a58b953c08004a",
+    "harness/run_supplement.py": "11e2af03f2eb50c79b307db13eb8426668c0b66d486db7fc0f9462971664f841",
+    "harness/student_system_prompt.txt": "365c796ab58fd68eaa5d5c83bce28ac0b9655836aeffd23aa960cd8d8e49f891",
+    "harness/supplement_unanswerable.jsonl": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64"
+  },
+  "env": {
+    "hostname": "ship2057",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 32,
+    "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+    "timestamp_utc": "2026-12-20T05:34:27Z"
+  },
+  "started_utc": "2026-12-20T05:34:27Z"
+}
