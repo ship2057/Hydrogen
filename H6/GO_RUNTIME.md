@@ -63,3 +63,10 @@
 - H6-S 继续状态：`ForwardRegStateFrom` 从 producer 传来的 8×128 状态继续执行；4 cases 续跑 logits 差 ≤4.25e-6、state 差 ≤4.23e-6，argmax 全一致（PyTorch 对照）。
 - e2e：`H6/go/e2e/e2e_test.go`；`go test ./e2e -run TestMinimalEndToEnd -v` → `{answer:5,status:ok,verified:true,registers:[5,3,2,2,3,0,0,0]}`。
 - 这是最小 IR 子集的闭环，不是通用代码修复；H6-R 还是符号/结构化基线，不是 LLM；H6-S 还只执行受限 reg 子集。
+
+## H6-IR 循环 + H6-S 执行（静态特化）已通过
+- `H6/go/h6s/ir_loop_bridge.go`：`ExecuteRegIRLoop(program, inputs)` 由 H6-R 做常量控制流特化/展开（H6-IR jmp/jz/lt/eq 等），H6-S 执行数据 op；H6-IR 控制布尔量不进入 H6-S 数据寄存器。
+- 循环程序：sum 0..n-1（`const r1=0,r2=0,r3=1; lt r4 r1 r0; jz; add r2 r2 r1; add r1 r1 r3; jmp; halt r2`）。
+- H6-S 结果 vs H6-IR 参考：n=0/1/3/5 → 0/0/3/10，全部 match；n=5 时 regs=[5,5,10,1,...]，native_ops=13。
+- 语义保护：H6-IR 中间/最终数据值超出 0..15 时拒绝（如 n=7 的 sum=21），不让 mod-16 H6-S 冒充 H6-IR 结果。
+- 限制：控制流必须是 H6-R 可静态求值的；动态条件分支尚未训练/执行；H6-S 仍是 reg 数据执行器，不是通用解释器。
