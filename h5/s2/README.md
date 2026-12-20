@@ -39,6 +39,8 @@ Readouts: `count_head` on 33 counter cells -> 33 logits; `reg_head` on 8 registe
 
 Invalid/unsupported tasks -> `{"task":"abstain","reason":"invalid_args|unsupported_task|out_of_range","verified":false}`.
 
+Downstream H5-O v3.2 (h5o-v3, independent) formats these state JSONs exactly: count_char 44/44, register 60/60, arith 40/40, IR 48/48, abstain 46/46 (answer-focused: emits answer/registers[0]/stack top, not full state lists). H5-S never lets the formatter compute answers.
+
 ### Exact example (required gate)
 
 Input: `{"task":"count_char","text":"strawberry","target":"r"}`
@@ -75,9 +77,17 @@ Arithmetic example: `{"task":"register","init":[0,0,0,0,0,0,0,0],"program":[["se
 | register K=4 exact all-8 | **100.00%** | 99.41% |
 | register K=8 exact all-8 | **100.00%** | 97.17% |
 | register K=16 exact all-8 | **99.90%** (K14 99.9%, K16 99.9%) | 80.57% |
-| IR top K=8 / K=16 | **93.9% / 86.3%** | 94.4% / 79.4% (TF 4.096M traj) |
+| IR top K=8 / K=16 | **93.9% / 86.3%** | 89.6% / 73.0% |
 
-Transformer baselines: one-shot encoder, attention (no KV cache), 3 layers d=128 heads=4 ffn=384, 507k-530k params; char/reg 4.096M trajectories, IR seed1 4.096M (seeds 2/3 2.048M, see H5S_V2_RESULTS.md). H5-S beats TF clearly on length generalisation and long-K register execution; TF is better on IR K=8 at seed1 and has lower batch=1 latency (H5-S b1: char len10 ~17 ms, reg K4 ~8 ms, IR K7 ~12 ms under shared GPU load; no latency claim).
+Transformer baselines: one-shot encoder, attention (no KV cache), 3 layers d=128 heads=4 ffn=384, 507k-530k params; char/reg 4.096M trajectories, IR 2.048M trajectories (same as H5-S). H5-S beats TF clearly on length generalisation (100% vs 38.7% at len 21-32), long-K register execution (K16 99.9% vs 80.6%) and IR K16 (86.3% vs 73.0%), while TF is faster at batch=1 (H5-S b1: char len10 ~17 ms, reg K4 ~8 ms, IR K7 ~12 ms under shared GPU load; no latency claim).
+
+**Three-seed aggregate (seeds 20261219/20261220/20261221, same 10.24M schedule, n=2048 each; full tables in `H5S_V2_RESULTS.md`):**
+- count_char: in-dist **100.00 ± 0.00%**; len 21-32 **99.90 ± 0.17%** (per-length 99.6-100%); `strawberry`/`r` = 3 verified on all 3 seeds.
+- register exact all-8: K=4 **100.00 ± 0.00%**, K=8 **99.90 ± 0.10%**, K=16 **99.77 ± 0.15%** (per-K 99.77-100%).
+- IR top-of-stack: K=8 **91.37 ± 2.23%**, K=16 **82.23 ± 3.56%**.
+- Ablations (3-seed mean): count_char full 100.00 vs state_zero 17.38, init_zero 9.49, answer_zero 17.38, input_zero 15.32, no_neighbor 17.89, tape_zero 100.00; register K=16 full 99.82 vs state_zero/answer_zero/input_zero/mask_off_route 0.00, no_neighbor 99.93, route_noise 53.71; IR K=16 full 82.19 vs state_zero/answer_zero 17.53, input_zero 9.75, no_neighbor 69.73, route_noise 82.05.
+- Transformer 3 seeds: count_char in-dist 99.98 ± 0.03% / len 21-32 37.65 ± 1.95%; register K=16 83.46 ± 3.89%; IR K=8 89.19 ± 0.34% / K=16 72.85 ± 1.71%.
+- **Best seed for consumers/APK: 20261219** (char 100/100, reg K16 99.90%, IR K16 86.33%; seed 20261221 is close on char/reg with 100/100, 99.80%, IR 79.98%; seed 20261220 has len-gen 99.71%, reg 99.61%, IR 80.37%). The exported `h5s_v2_weights.*`/`ref_dump.json` come from seed 20261219.
 
 **Ablations (seed 20261219, n=2048):**
 
@@ -96,8 +106,8 @@ Transformer baselines: one-shot encoder, attention (no KV cache), 3 layers d=128
 Notes: count_char `state_zero`/`answer_zero`/`init_zero`/`input_zero`/`no_neighbor` collapse to the bias-only prior (~8-17%; 33-class chance 3%); register state/init/answer/input/route-flag ablations collapse to 0%. `tape_zero` does not drop count accuracy because chars are consumed from the broadcast frame and stored in tape cells only as explicit state for H5-O/consumers (tape_head decodes them). `no_neighbor` does not hurt register (broadcast + self state suffice) but is essential for count_char (>82 pp drop) and IR (-9 pp at K16). Register `route_noise` shows target-flag drop robustness (54-74%).
 
 **Rare failures (honest):**
-- register K=16 exact all-8 99.90% at n=2048: 0.1% of K=16 programs mis-update one non-answer register (e.g. `[set 0 2] + 15x[add 0 3]` gave `registers=[15,0,0,0,0,0,0,3]`, answer reg0=15 correct, verified=false). Answer-level accuracy is higher than all-8.
-- IR answer (top) accuracy is 86.3% at K=16 and 93.9% at K=8; full 4-cell stack state exactness is 49.6-77.7% because unused/deeper cells are not always exactly zero even with all-cell aux supervision. H5-O should verbalise the answer only (as it does).
+- register K=16 exact all-8 is 99.77 ± 0.15% over 3 seeds (n=1024 per seed per K): rare ~0.2-0.4% failures occur on repetitive K=16 programs (e.g. `[set 0 2] + 15x[add 0 3]`: seed 20261219 gave `registers=[15,0,0,0,0,0,0,3]` with answer reg0=15 correct; seed 20261220 gave `registers=[9,0,...]` with answer 9; both correctly `verified=false`). K<=15 all-8 is 99.77-100% per K.
+- IR answer (top) accuracy is 82.23 ± 3.56% at K=16 and 91.37 ± 2.23% at K=8 over 3 seeds; full 4-cell stack state exactness is ~49-78% (seed 20261219) because unused/deeper cells are not always exactly zero even with all-cell aux supervision. H5-O verbalises the answer only (as it does); treat IR as the optional third task.
 - count_char target=space/punctuation is covered at 10% full-ASCII rate; final seed1 curated list is 100% correct (27 examples incl. spaces, 24/32-char strings, absent target).
 
 **Downstream H5-R -> H5-S v2 end-to-end (h5r-v2, independent, seed1 final ckpt):** oracle task-dict answers exact 99.88-100% across 9 splits (count long-text 100%, register K16 100%, arith_expr 99.88%); full H5-R (aug4096) routed e2e: seen 99.90%, templates 98.49%, paraphrase 87.96%, novel 83.81%, distractor 81.32%, unseen-words 99.73%, long-text 98.78%, arith_expr 34.91% (router bottleneck, not H5-S), register K16 96.29%; route-off 0%, random ~chance. Source: `/ship-ai/Hydrogen/h5/r2/results/h5r_v2_e2e_final.json`.

@@ -49,7 +49,6 @@ def main():
     L.append('| split | H5-S v2 |')
     L.append('|---|---|')
     L.append(f'| in-dist len 4-20 | {pm(ag["char_in_dist"])}% |')
-    L.append(f'| len 21-24 (unseen lengths) | {pm(ag["char_len_gen_21_32"]) if False else ""} |')
     L.append('')
     L.append('Per-length held-out (lengths 21-32, never used in training):')
     L.append('')

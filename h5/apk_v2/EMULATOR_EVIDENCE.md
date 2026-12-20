@@ -61,14 +61,14 @@
 - 17/17 用例：模拟器的 `src_ids`、`route_tokens`、`route`、`state_json`、`h5o_question`、H5-O `text`/`n_generated` 与主机逐位一致（含 3 个消融与 chat 用例）。
 - Java vs PyTorch：
   - **H5-R final（primary，augmented 4096-step）**：官方 `h5r_v2_refs.json` 8/8 的 src_ids、route token ids、路由与 Python `H5RSeq2Seq.generate` 完全一致（含 copy head，含两条 in-dist 算术 demo）；此前 seed1 ckpt 18/18、2048-step 11/11 亦全等。
-  - **H5-S seed1 FULL 10.24M**：官方 full `ref_dump.json` 12/12（strawberry/r=3、strawberry/s=1、z=0、长串 24、K=2→12、K=3→14、K=16→15、IR K5→14、IR K16→12，全部 verified=true）；Java 与 torch 的 state/logits 误差在 2e-6 / 5e-5 量级，argmax 一致；主机自测 14/14。
+  - **H5-S seed 20261219 FULL 10.24M（3-seed 最佳）**：官方 full `ref_dump.json` 12/12（strawberry/r=3、strawberry/s=1、z=0、长串 24、K=2→12、K=3→14、K=16→15、IR K5→14、IR K16→12，全部 verified=true）；Java 与 torch 的 state/logits 误差在 2e-6 / 5e-5 量级，argmax 一致；主机自测 14/14。
   - `torch_parity.json`：17/17 OK（端侧 route/H5-S 结果 vs Python 参考，Python 侧为 primary H5-R + H5-S seed1 full；域外用例只校验路由一致）。
 
 ## 5. 诚实结论与限制
 
 - 本 APK 是**端侧 H5-R → H5-S → H5-O 的真实三段回路**：H5-R/H5-S 为纯 Java 新权重端口，H5-O 为端侧 Go 运行时加载的新权重 [STATE] 格式化器；没有 H3 RAG/索引、没有 H3-Lite/H4 权重、没有 LLM 回退、没有联网。
 - H5-O 只格式化状态：state-drop 消融中不带 [STATE] 的输出不是 3（v3.2 评测 absent-state 非 chat base-match 0.00%），且 H5-S off 时 H5-O 会照着错误状态说 0，证明答案来自 H5-S 状态而非 H5-O 自身知识。
-- **H5-S 为 seed1 FULL 10.24M**（20,000 步 × B512，4 轮课程；char 100% in-dist/len21–32 100%、register K16 all-8 99.90%、IR top K8 93.95%/K16 86.33%）；**seeds 2/3 仍在训练，未在 APK**。极少数 K16 全 8 错误（~0.1%，reg0 仍对、verified=false 如实报告）。H5-S 在 APK 中支持 count/register（IR 未接 UI 路由）。
+- **H5-S 为 3 seeds 中最佳 seed 20261219 FULL 10.24M**（20,000 步 × B512，4 轮课程；char 100% in-dist/len21–32 100%、register K16 all-8 99.90%、IR top K8 93.95%/K16 86.33%）。3 seeds 均已完成（各 10.24M）；3-seed mean±std：char 100.00±0.00%、len21–32 99.90±0.17%、reg K16 99.77±0.15%、IR K8 91.37±2.23 / K16 82.23±3.56；seed2/3 的 reg K16 为 99.61/99.80、IR K16 80.37/79.98，均不及 seed 20261219，故无需重建 APK。极少数 K16 全 8 错误（~0.1%，reg0 仍对、verified=false 如实报告）。H5-S 在 APK 中支持 count/register（IR 未接 UI 路由）。
 - **H5-R 为 primary final（augmented data 4096-step）**：seen 100%、templates 96.35%、paraphrase 70.83%、novel 68.75%、distractor 53.12%、unseen words 98.44%、long text 91.15%、arith_expr 58.85%。中文「初始时 R0=7…加上 5…」与英文 7+5、中文 R0、英文寄存器 K=4、strawberry/mississippi 均实测正确。**注意**：口语化短句「从 7 开始，加上 5，所有操作按模 16 计算。」不在训练分布内，final 路由到 init=[0,7,0…]（r0 仍为 12，但 init 非规范），未作为证据用例。已知限制：未加引号的计数文本若恰为模板词表词（如 banana、letter）可能被错误拷贝（加引号 `"banana"` 可强制字符级拷贝）；register 改写/生词句式（~47%）与 distractor 仍偏弱；复杂算术表达式直译（58.85%）不用于演示。
 - **H5-O v3.2 chat** 仅 16 条 held-out 的短句模板风格，14/16 非空，可能答非所问/很简短；不是通用助手，不提供知识问答。2 个已知空回复：`谢谢你听我说这些。`、`晚安啦，明天见。`。v3.2 的 register/arith 输出为答案导向，不再逐字输出 8 寄存器列表（APK 在状态行展示）。
 - 单轮、CPU 2 线程、greedy；真机、arm64-v8a 运行时、API 26–33、非 greedy、能耗/温控/NPU 均 UNRUN。

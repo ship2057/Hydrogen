@@ -1,0 +1,30 @@
+{
+ "K4": {
+  "top": 1.0
+ },
+ "K6": {
+  "top": 0.9453125
+ },
+ "K8": {
+  "top": 0.888671875
+ },
+ "K10": {
+  "top": 0.8525390625
+ },
+ "K12": {
+  "top": 0.802734375
+ },
+ "K14": {
+  "top": 0.771484375
+ },
+ "K16": {
+  "top": 0.7109375
+ },
+ "task": "ir",
+ "seed": 20261220,
+ "params": 503696,
+ "steps": 4000,
+ "traj": 2048000,
+ "elapsed_s": 151.12321496009827,
+ "arch": "TransformerEncoder layers=3 d=128 heads=4 ffn=384 one-shot attention (no KV cache)"
+}
