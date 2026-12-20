@@ -1,0 +1,23 @@
+{
+  "arch": "h6_addr",
+  "params": 407872,
+  "state_bytes": 65536,
+  "train_bytes": 800000,
+  "val_bytes": 160000,
+  "epochs": 2,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261222,
+  "topk": 8,
+  "steps": 2,
+  "val": {
+    "loss": 2.165595293045044,
+    "bits_per_byte": 3.1242935898485666,
+    "top1": 0.4459579772079772,
+    "tokens": 157248
+  },
+  "elapsed_s": 384.6981155872345,
+  "no_attention": true,
+  "no_kv": true,
+  "hierarchical_read": true
+}
