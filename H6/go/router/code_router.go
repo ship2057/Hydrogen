@@ -11,6 +11,11 @@ import (
 )
 
 func CompileTinyCode(src string) (*h6ir.Program, error) {
+	var err error
+	src, err = expandTinyFunctions(src)
+	if err != nil {
+		return nil, err
+	}
 	lines := strings.Split(src, "\n")
 	insNames := []string{"r0", "r1", "r2", "r3", "r4", "r5", "r6", "r7"}
 	code := []any{}
@@ -38,6 +43,10 @@ func CompileTinyCode(src string) (*h6ir.Program, error) {
 		if line == "" {
 			continue
 		}
+		// A non-indented statement closes an open loop body (loops use indentation).
+		if activeLoop != "" && raw != "" && raw[0] != ' ' && raw[0] != '\t' {
+			closeLoop()
+		}
 		if strings.HasPrefix(line, "return ") {
 			if seenReturn {
 				return nil, fmt.Errorf("line %d: multiple return", ln+1)
@@ -49,6 +58,86 @@ func CompileTinyCode(src string) (*h6ir.Program, error) {
 			}
 			code = append(code, map[string]any{"op": "halt", "reg": reg})
 			seenReturn = true
+			continue
+		}
+		if strings.HasPrefix(line, "if ") {
+			if seenReturn {
+				return nil, fmt.Errorf("line %d: if after return", ln+1)
+			}
+			ci := strings.Index(line, ":")
+			if ci < 0 {
+				return nil, fmt.Errorf("line %d: one-line if syntax: if rA op rB: stmt", ln+1)
+			}
+			cond := strings.Fields(strings.TrimSpace(line[3:ci]))
+			rest := strings.TrimSpace(line[ci+1:])
+			if len(cond) != 3 || rest == "" {
+				return nil, fmt.Errorf("line %d: one-line if needs rA op rB: stmt", ln+1)
+			}
+			opMap := map[string]string{"==": "eq", "!=": "ne", "<": "lt", "<=": "le", ">": "gt", ">=": "ge"}
+			hop, ok := opMap[cond[1]]
+			if !ok {
+				return nil, fmt.Errorf("line %d: bad if op", ln+1)
+			}
+			operand := func(x string, temp string) (string, error) {
+				if _, ok := regIndex(x); ok {
+					return x, nil
+				}
+				v, err := strconv.Atoi(x)
+				if err != nil || v < 0 || v > 15 {
+					return "", fmt.Errorf("line %d: bad if operand", ln+1)
+				}
+				code = append(code, map[string]any{"op": "const", "dst": temp, "value": int64(v)})
+				return temp, nil
+			}
+			a, err := operand(cond[0], "r5")
+			if err != nil {
+				return nil, err
+			}
+			b, err := operand(cond[2], "r3")
+			if err != nil {
+				return nil, err
+			}
+			code = append(code, map[string]any{"op": hop, "dst": "r6", "a": a, "b": b})
+			jz := len(code)
+			code = append(code, map[string]any{"op": "jz", "cond": "r6", "target": int64(-1)})
+			if op := firstAssignOp(rest); op != "" {
+				parts := strings.SplitN(rest, op, 2)
+				lhs := strings.TrimSpace(parts[0])
+				rhs := strings.TrimSpace(parts[1])
+				if _, ok := regIndex(lhs); !ok {
+					return nil, fmt.Errorf("line %d: bad if body lhs", ln+1)
+				}
+				if _, ok := regIndex(rhs); !ok {
+					return nil, fmt.Errorf("line %d: bad if body rhs", ln+1)
+				}
+				opName := "add"
+				if op == "-=" {
+					opName = "sub"
+				} else if op == "^=" {
+					opName = "xor"
+				}
+				code = append(code, map[string]any{"op": opName, "dst": lhs, "a": lhs, "b": rhs})
+			} else {
+				parts := strings.SplitN(rest, "=", 2)
+				if len(parts) != 2 {
+					return nil, fmt.Errorf("line %d: bad if body", ln+1)
+				}
+				lhs := strings.TrimSpace(parts[0])
+				rhs := strings.TrimSpace(parts[1])
+				if _, ok := regIndex(lhs); !ok {
+					return nil, fmt.Errorf("line %d: bad if body lhs", ln+1)
+				}
+				if _, ok := regIndex(rhs); ok {
+					code = append(code, map[string]any{"op": "copy", "dst": lhs, "src": rhs})
+				} else {
+					v, err := strconv.Atoi(rhs)
+					if err != nil || v < 0 || v > 15 {
+						return nil, fmt.Errorf("line %d: bad if body rhs", ln+1)
+					}
+					code = append(code, map[string]any{"op": "const", "dst": lhs, "value": int64(v)})
+				}
+			}
+			code[jz].(map[string]any)["target"] = int64(len(code))
 			continue
 		}
 		if strings.HasPrefix(line, "for ") {
@@ -169,6 +258,84 @@ func firstAssignOp(line string) string {
 		}
 	}
 	return ""
+}
+
+func expandTinyFunctions(src string) (string, error) {
+	lines := strings.Split(src, "\n")
+	defs := map[string][]string{}
+	body := []string{}
+	i := 0
+	for i < len(lines) {
+		t := strings.TrimSpace(strings.SplitN(lines[i], "#", 2)[0])
+		if strings.HasPrefix(t, "def ") {
+			if !strings.HasSuffix(t, ":") {
+				return "", fmt.Errorf("def syntax: def name():")
+			}
+			name := strings.TrimSpace(strings.TrimSuffix(strings.TrimPrefix(t, "def "), ":"))
+			name = strings.TrimSuffix(name, "()")
+			if name == "" || strings.ContainsAny(name, " ()") {
+				return "", fmt.Errorf("bad function name %q", name)
+			}
+			i++
+			b := []string{}
+			closed := false
+			for i < len(lines) {
+				if strings.TrimSpace(strings.SplitN(lines[i], "#", 2)[0]) == "end" {
+					closed = true
+					i++
+					break
+				}
+				if strings.HasPrefix(strings.TrimSpace(lines[i]), "def ") {
+					return "", fmt.Errorf("nested def unsupported")
+				}
+				b = append(b, lines[i])
+				i++
+			}
+			if !closed {
+				return "", fmt.Errorf("def %s missing end", name)
+			}
+			if _, exists := defs[name]; exists {
+				return "", fmt.Errorf("duplicate def %s", name)
+			}
+			defs[name] = b
+			continue
+		}
+		if t == "end" {
+			return "", fmt.Errorf("unexpected end")
+		}
+		body = append(body, lines[i])
+		i++
+	}
+	var expand func(in []string, depth int) ([]string, error)
+	expand = func(in []string, depth int) ([]string, error) {
+		if depth > 8 {
+			return nil, fmt.Errorf("function recursion too deep")
+		}
+		out := []string{}
+		for _, raw := range in {
+			t := strings.TrimSpace(strings.SplitN(raw, "#", 2)[0])
+			if strings.HasPrefix(t, "call ") {
+				name := strings.TrimSpace(strings.TrimPrefix(t, "call "))
+				b, ok := defs[name]
+				if !ok {
+					return nil, fmt.Errorf("unknown function %q", name)
+				}
+				e, err := expand(b, depth+1)
+				if err != nil {
+					return nil, err
+				}
+				out = append(out, e...)
+				continue
+			}
+			out = append(out, raw)
+		}
+		return out, nil
+	}
+	expanded, err := expand(body, 0)
+	if err != nil {
+		return "", err
+	}
+	return strings.Join(expanded, "\n"), nil
 }
 
 func regIndex(name string) (int, bool) {

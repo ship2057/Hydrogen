@@ -81,3 +81,8 @@
 - `CompileTinyCode` 现在支持顺序多个 `for rI in 0..rN:`、`+=/-= /^=`，每个循环独立退出目标；仍只路由/编译，不算答案。
 - TestTinyCodeTwoLoops：`r2+=r1` 与 `r3+=r4` 两个 n=5 循环 → H6-S 输出 r2=10、r3=10，H6-IR 参考一致；native_ops=26。
 - 仍不支持动态分支、嵌套循环、free-form；H6-S 仍执行 0..15 reg 数据；H6-R 仍为确定性小语言编译器，不是通用 Python/LLM。
+
+## H6-R 函数宏与单行条件
+- `CompileTinyCode` 支持 `def name(): ... end`、`call name`（无参、无返回值、宏内联；不允许递归/嵌套定义）；`if rA op rB: stmt` 单行条件（op: == != < <= > >=；H6-R 生成 H6-IR eq/ne/lt/... + jz；H6-S 静态特化控制，仍要求条件可静态求值）。
+- 示例：`def bump(): r2 += r1; end` + `for r1 in 0..r0: call bump` + `if r0 == 5: r2 += r4`；n=4 → 6，n=5 → 11，H6-S 与 H6-IR 参考一致。
+- 限制：函数无参数/无返回值/内联到调用点；条件必须是 H6-S 可静态求值的（输入/循环变量/常量），动态分支仍不支持；H6-S 仍只执行 reg 数据子集。
