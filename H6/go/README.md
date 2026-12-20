@@ -29,3 +29,6 @@ Expected: `producer=halted consumer=halted output=41 emitted=[41] pending=0`.
 
 ## Minimal end-to-end (added)
 `H6-R (symbolic reg router) -> H6-IR -> H6-S learned reg execution -> H6-O deterministic decoder` works in `e2e_test.go`; no LLM, no attention/KV. H6-R currently accepts structured JSON, not free-form prompts. H6-S still supports a restricted reg subset only.
+
+## Tiny code source -> H6-IR -> H6-S -> H6-O
+`router.CompileTinyCode` accepts `rN = INT`, `rN += rM`, one `for rI in 0..rN:`, `return rN`; `e2e/tinycode_test.go` runs n=5 sum loop and returns 10. H6-R compiles only; H6-S executes via static loop specialization; H6-O decodes JSON. No LLM/attention/KV.

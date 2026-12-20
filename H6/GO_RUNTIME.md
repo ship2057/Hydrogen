@@ -70,3 +70,9 @@
 - H6-S 结果 vs H6-IR 参考：n=0/1/3/5 → 0/0/3/10，全部 match；n=5 时 regs=[5,5,10,1,...]，native_ops=13。
 - 语义保护：H6-IR 中间/最终数据值超出 0..15 时拒绝（如 n=7 的 sum=21），不让 mod-16 H6-S 冒充 H6-IR 结果。
 - 限制：控制流必须是 H6-R 可静态求值的；动态条件分支尚未训练/执行；H6-S 仍是 reg 数据执行器，不是通用解释器。
+
+## 小代码源语言 → H6-IR → H6-S → H6-O 已打通
+- `H6/go/router/code_router.go`：H6-R 符号编译器，支持极小寄存器语言：`rN = INT`、`rN += rM`、一个 `for rI in 0..rN:`、`return rN`；输出通过校验的 H6-IR。**只编译/路由，不算答案**。
+- 示例：`r2=0; for r1 in 0..r0: r2 += r1; return r2`，输入 r0=5 → H6-IR → H6-S 静态特化循环 → H6-O：`{answer:10, registers:[5,5,10,0,0,0,0,1], status:ok, verified:true}`。
+- 不支持：动态分支、多个循环、赋值 inside loop、`while`、自由 Python；这些不是靠猜，直接报错。
+- H6-R 仍是确定性小语言编译器，不是自然语言/通用 Python 编译器，也不是 LLM；H6-S 只执行 reg 数据子集（0..15）。
