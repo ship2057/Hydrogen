@@ -1,0 +1,25 @@
+{
+  "arch": "h6_slot_controller",
+  "params": 382850,
+  "state_bytes": 50304,
+  "train_bytes": 800000,
+  "val_bytes": 160000,
+  "epochs": 2,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261222,
+  "topk": 4,
+  "steps": 2,
+  "val": {
+    "loss": 2.104975925042079,
+    "bits_per_byte": 3.036838328248866,
+    "top1": 0.46013939763939765,
+    "tokens": 157248
+  },
+  "elapsed_s": 65.35188364982605,
+  "no_attention": true,
+  "no_kv": true,
+  "isolated_slots": true,
+  "controller": "gru",
+  "read_feedback": true
+}
