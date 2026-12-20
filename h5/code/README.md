@@ -155,3 +155,10 @@ venv/bin/python scripts/summarize_eval.py results/eval_student.jsonl --out resul
 - 标准 benchmark（HumanEval-164 等）由 **h5-bench** 独立跑出：`bench/results/runs/humaneval164_{base..., student_merged_v1, teacher...}/report.json`；本 README 只引用其 pass@1 与 per_task 统计。
 - 数据生成、训练、自建 eval、审计与同步由 **h5-code** 完成；teacher 进程在训练期间按 lead 要求停/不重启，训练结束后已重启（`/ship-ai/Hydrogen/h5/teacher/start_teacher_np4.sh`，`-np 4 -c 16384`）供 h5-bench 续跑；host 保持 ON。
 - 审计/日志关键数字可复核：`data/audit_report.json`、`models/student-lora-v1/train_info.json`、`DATA_MANIFEST.json`。
+
+## 8. 追加实验：v2 提示对齐（仍然负）
+
+- 诊断：v1 学生用自带 `STUDENT_SYSTEM_PROMPT` 测 HumanEval 仅 **88/164 = 53.66%**（7 条 UNKNOWN），标准 `he_mbpp_chat_v1` prompt 为 68.29%；prompt/格式影响很大，但救不回能力。
+- v2 数据：仅 216 条代码（10 dev），去 UNKNOWN 与 reasoning，system 用官方 HumanEval 相同的 `SYSTEM_HUMANEVAL`，user 为函数签名+docstring，assistant 只给代码块；LoRA 3 epochs、60.1s、train_loss 0.0941（明显过拟合模板）、峰值 5.31GB。
+- v2 官方 HumanEval：**98/164 = 59.76%**（95% CI [0.521, 0.670]），UNKNOWN 0；**比 base 低 12.80pp，比 v1 低 8.53pp**。
+- 结论：只改 prompt/格式、用 216 条模板不够；两次 SFT 都伤害 base 的 HumanEval。下一步必须扩到真实/多样代码数据（2k-5k+）、避免模板过拟合，并考虑 3B/7B 或 full FT；不要再拿同一小批模板反复调。
