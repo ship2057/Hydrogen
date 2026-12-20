@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import json, os, statistics, sys
-BASE="/ship-ai/Hydrogen/h6/lm"
+BASE=os.environ.get("H6LM_DIR", "/home/ship-2057/项目-未知/Hydrogen/H6/lm")
 def load(p):
     with open(p) as f: return json.load(f)
 def meanstd(xs):
