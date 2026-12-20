@@ -56,12 +56,12 @@ See `results/SUMMARY.md` (auto-generated across all runs) and each run's `REPORT
 | bench | model | n | passed | pass@1 greedy | 95% CI | UNKNOWN/不知道 | report |
 |---|---|---|---|---|---|---|---|
 | HumanEval-164 | base Qwen2.5-Coder-1.5B-Instruct | 164 | 119 | **0.7256** | [0.6527, 0.7881] | 0/164 (0.0%) | `results/runs/humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1/REPORT.md` |
-| MBPP-500 | base Qwen2.5-Coder-1.5B-Instruct | TBD | TBD | TBD | TBD | TBD | `results/runs/mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1/` |
-| HumanEval-164 | teacher Qwen4-35B-A3B | TBD | TBD | TBD | TBD | TBD | `results/runs/humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1/` |
-| MBPP-500 | teacher Qwen4-35B-A3B | TBD | TBD | TBD | TBD | TBD | `results/runs/mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1/` |
-| LCB release_v6 (175) | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| HumanEval-164 | student | TBD | TBD | TBD | TBD | TBD | — |
-| MBPP-500 | student | TBD | TBD | TBD | TBD | TBD | — |
+| HumanEval-164 | teacher Qwen4-35B-A3B (nothink) | 164 | 150 | **0.9146** | [0.8618, 0.9485] | 0/164 (0.0%) | `results/runs/humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1/REPORT.md` |
+| HumanEval-164 | student merged v1 (SFT 342, 3ep) | 164 | 112 | **0.6829** | [0.6082, 0.7493] | 0/164 (0.0%) | `results/runs/humaneval164_student_merged_v1/REPORT.md` |
+| MBPP-500 | base Qwen2.5-Coder-1.5B-Instruct | 305/500 gen | — | **INCOMPLETE (no pass@1)** | — | — | `results/runs/mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1/` |
+| MBPP-500 | teacher Qwen4-35B-A3B | 223/500 gen | — | **INCOMPLETE (no pass@1)** | — | — | `results/runs/mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1/` |
+| MBPP-500 | student | — | — | NOT RUN | — | — | — |
+| LCB release_v6 (175) | any model | — | — | NOT RUN (harness/data ready) | — | — | — |
 
 ## 5. UNKNOWN / 不知道 accounting
 
@@ -72,6 +72,7 @@ No abstention instruction is given on HumanEval/MBPP/LCB. For every raw output t
 - wrong rate among abstention-flagged outputs and among non-abstention outputs, plus overall error rate `1 - pass@1`. (误答率 = share of evaluated tasks failing official tests; among abstained outputs, the share that still fail.)
 
 ### 5.2 Author-held abstention supplement (NOT a standard benchmark)
+- h5-code team-held unknown_eval (46 accepted items of 62 requests; all expect UNKNOWN; `STUDENT_SYSTEM_PROMPT`; non-standard) — `results/unknown_eval/<run-id>/REPORT.md`: abstain 46/46 for base, teacher and student; `UNKNOWN:` prefix 46/46 base, 45/46 teacher, 46/46 student; emits code block 10/46 base (all unsupported_language), 0 teacher, 0 student; 0 errors.
 - `harness/supplement_unanswerable.jsonl`: 30 hand-written author-held items by h5-bench (10 answerable controls with tests, 10 unanswerable, 10 underspecified; English/Chinese), sha256 recorded in the report. **Not HumanEval/MBPP/LiveCodeBench, not externally validated, not for leaderboard comparison.**
 - System prompt instructs: answer with code if well-specified; otherwise reply exactly `UNKNOWN` (or `不知道`). Controls are executed with the same subprocess test harness.
 - Metrics: per-category abstention rate, false-answer rate (answered on unanswerable/underspecified), control pass rate, wrong rate among answered controls.
@@ -81,12 +82,13 @@ No abstention instruction is given on HumanEval/MBPP/LCB. For every raw output t
   - underspecified: abstain 8/10 (0.80), false answer 2/10 (0.20; `s06` average with invented example array, `s08` config reader with invented signature).
   - combined non-answerable: abstain 17/20 (0.85), false-answer rate 0.15 (n=20).
   - **This is an author-held non-standard probe.**
+  - Student merged v1 (`supp30_student_merged_v1`, h5-code `STUDENT_SYSTEM_PROMPT`): controls 7/10 (1 over-abstain `c10`, 2 prose-only no-code `c01`/`c02`), unanswerable 10/10, underspecified 10/10, combined non-answerable abstain 20/20 (1.00), false-answer 0.00. Prompt caveat: base used `SYSTEM_SUPPLEMENT`, student used h5-code prompt; teacher supplement not run.
 
 ## 6. LiveCodeBench
 
 - Official LiveCodeBench repo files fetched via jsdelivr (commit `28fef95e…`); official release_v6 `test6.jsonl` (175 problems, 40 tests/problem on average, 63 call-based LeetCode + 112 stdin AtCoder) fetched from hf-mirror.
 - Official prompt template `get_generic_question_template_answer` + official `testing_util.run_test` in a per-problem subprocess wrapper; official pass@1 semantics (all tests pass).
-- **Scope: release_v6 only (175 problems), NOT full LCB (v1–v6, ~1055).** Results: TBD.
+- **Scope: release_v6 only (175 problems), NOT full LCB (v1–v6, ~1055).** NOT RUN on any model (GPU/time after SFT); wrapper smoke-tested; no LCB number claimed.
 
 ## 7. Environment and limits
 
@@ -123,3 +125,5 @@ python3 harness/run_eval.py summarize            # results/SUMMARY.md
 ```
 
 Local copy: `/home/ship-2057/dsh-space/tai/H5/code/bench/` (code/data/results synced from 204).
+
+One-page final numbers and honest status (incl. incomplete MBPP/LCB): `RESULTS.md`.

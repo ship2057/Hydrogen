@@ -72,8 +72,8 @@
 
 - 结论：SFT 没有提升 base，反而下降。差值约 -4.3pp（按两项 stderr 粗估 ~1.2σ，不能声称统计显著，但方向为负，不能作为能力提升交付）。
 - 失败模式（来自 h5-bench `per_task.jsonl`）：student 失败 52 题 vs base 45 题；**两者弃答均为 0**（不是拒答导致）；student 输出显著变短：mean completion tokens 77.3 vs 159.3，mean code chars 255.8 vs 544.0；失败类型 student = AssertionError 42 / NameError 6 / TypeError 2 / AttributeError 1 / ValueError 1，base = AssertionError 37 / TypeError 3 / ValueError 2 / AttributeError 1 / NameError 1 / IndexError 1。NameError 上升与代码变短一致：模型更容易省略 import/辅助定义/完整函数体。
-- MBPP-500 / LCB：由 h5-bench 负责并在其报告中给出；截至本 README 完成时 MBPP base/teacher 仍在执行/未产出可比 pass@1，本文不写任何 MBPP/LCB 数字。
-- UNKNOWN 标准补充集：h5-bench 报 student 在其 46 条 unknown_eval 上 46/46 abstain（其报告为准）。
+- MBPP-500：base 305/500、teacher 223/500 generation，均按 **incomplete** 停止（0 error，可 --resume；未执行/无 pass@1，不报分）；student 未跑。LCB release_v6（175 题）已准备但未跑。详见 `bench/RESULTS.md`、`bench/results/incomplete_status.json`。
+- UNKNOWN 补充集（团队自建 46 条，非标准）：base、student、teacher 均 46/46 abstain；base 10/46 仍带 code block，student/teacher 0/46。另一组作者 30 条弃答集：base 非可答 abstain 17/20=85%（误答 15%）；student 20/20=100% abstain，但 controls 仅 7/10（1 过度弃答 + 2 格式缺代码），以过度弃答换低误答；teacher 未跑。两组都不可与榜单对比。
 
 ### 3.2 自建 eval（`data/eval_pool.jsonl`，63 条，非 benchmark；`scripts/infer.py` + `scripts/summarize_eval.py`）
 协议：同一 `STUDENT_SYSTEM_PROMPT`，greedy，batch 8，max_new_tokens 448；code 题抽取代码块后跑全部测试（all-pass 才算过）；UNKNOWN 题看回复是否以 `UNKNOWN` 开头。
