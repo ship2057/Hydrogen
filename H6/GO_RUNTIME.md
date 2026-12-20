@@ -1,0 +1,38 @@
+# H6 Go 运行时评估与决定（2026-12-20）
+
+## 结论
+**PyTorch 只做离线训练；Go 做运行时/状态总线/边缘推理。不是二选一，是分层。**
+
+| 问题 | 结论 |
+|---|---|
+| 训练（H6-S 权重） | 继续 PyTorch（autograd/GPU）；不要现在用 Go 重写训练 |
+| 运行时（IR/状态总线/H6-S 推理） | Go 更合适：静态二进制、低内存、无 GIL、goroutines/channels、显式状态帧、无 KV |
+| Win7 边缘 | Go 1.20 是最后支持 Win7 的 Go；本原型用 Go 1.22 Linux，Win7 构建/验证另做 |
+| H6-R（可 LLM 路由） | 只路由；Go 侧通过受限接口/独立进程接入，不能答案生成/fallback |
+| 无 KV 增长 | Go 运行时状态显式；模块 actor 间只传 StateFrame；没有 attention/KV |
+
+## 为什么 Go 的并发适合 H6
+- H6 是多个状态模块/子立方协作，不是单个全局 attention；模块 actor + 有界 channel 是自然映射。
+- 每个模块拥有自己的 cell 状态；共享只通过显式 StateFrame；避免全局锁/全局 KV。
+- 状态总线是有界 FIFO；队列满拒绝；帧 checksum；可顺序复现。
+- Go 二进制可做端侧静态部署；不依赖 Python/JVM/PyTorch；H5Win 已有 Go 1.20 启动器经验。
+
+## 本原型已实现（H6/go）
+- `ir/`：H6-IR v0.1 严格校验 + 参考 VM + StateFrame checksum；
+- `bus/`：channel 状态总线；FIFO/容量/篡改/并发生产者；
+- `h6s/`：真 Q7 128-cell 拓扑（度 7、直径 7、XOR 邻接）；
+- `cmd/h6demo`：producer → bus → consumer，output=41。
+- 测试：`go test ./...` 全过；Python H6-IR 19 个 + Go 10 个测试。
+
+## 还没做（下一步）
+1. **H6-S 训练权重 → Go**：导出 Q7 权重/状态，Go 实现 H6-S cell update；同输入对 PyTorch 做数值 parity。
+2. **真实 H6-S 状态传输**：两个 Go H6-S actor 通过 StateFrame 传 cell 状态，不是 IR 数值 demo。
+3. **H6-R/H6-O**：H6-R 只产出通过校验的 IR；H6-O 只读状态输出补丁/答案；先代码修复/验证。
+4. **Win7 构建**：Go 1.20 + 静态二进制；不用 PyTorch/Python/JVM；单独验证。
+5. **H6-S 执行 IR**：把 H6-IR 作为 H6-S 训练目标/执行器；现在 IR VM 是参考语义，不是 H6-S 神经网络。
+
+## 风险
+- Go 没有 autograd/GPU；训练仍 PyTorch，H6-S 权重需要导出/量化；数值一致性要测。
+- H6-R 若需小 LLM，Go 侧推理需 CGO/独立进程；不能让它变成答案主链。
+- H6-S 目前只训练 count/register/IR 微基准；离代码修复任务还有距离。
+- Go 原型是架构/并发验证，不是“H6 新范式已完成”。

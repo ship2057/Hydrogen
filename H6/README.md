@@ -6,3 +6,4 @@
 - H6-S 可复用：H5-S 的任务生成/verifier/trainer/eval/export；H5-S 拓扑是 ring，**不复用其 ring 邻接**。
 - H6-M 可复用 H5-M（BM25/AST）；H6-R 可复用 H5-R 仅作路由基线；H5-O LLM 不进 H6。
 - H6-IR / State Bus v0.1：[SPEC_H6_IR.md](SPEC_H6_IR.md)、[ir/README.md](ir/README.md)；19/19 tests；H6-S 真超立方结果见 `s/` 与 204。
+- Go runtime prototype: `H6/go/` (IR VM + channel state bus + Q7 topology; go test ./...). See `GO_RUNTIME.md`.

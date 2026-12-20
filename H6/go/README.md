@@ -1,0 +1,28 @@
+# H6 Go runtime prototype (IR + state bus + Q7 topology)
+
+No PyTorch, no Python, no transformer/attention/KV at runtime. Pure Go 1.22 prototype for H6 modules.
+
+## Why Go (and what not to rewrite)
+- **Training**: keep PyTorch offline (autograd/GPU). Do **not** rewrite training in Go now.
+- **Runtime**: Go is a better fit than PyTorch for H6: static binary, low memory, goroutines/channels, no GIL, explicit state frames, edge/Win7-friendly (Go 1.20 for Win7 builds; this prototype uses 1.22 on Linux).
+- **Concurrency**: H6 modules are actors; each owns its cell state; state moves only via bounded channels/StateFrame. No shared KV.
+- **Not**: no attention, no transformer decoder, no LLM answer generation. H6-R may be a separate small compiler/router later.
+
+## Files
+- `ir/`: strict IR v0.1 schema, reference VM, frame checksum, state transfer.
+- `bus/`: channel-based FIFO state bus; capacity; tamper rejection; concurrent producers.
+- `h6s/`: true Q7 topology (128 cells, degree 7, diameter 7, XOR neighbors).
+- `cmd/h6demo/`: producer -> bus -> consumer demo.
+
+## Run
+```bash
+cd /home/ship-2057/项目-未知/Hydrogen/H6/go
+go test ./...
+go run ./cmd/h6demo
+```
+Expected: `producer=halted consumer=halted output=41 emitted=[41] pending=0`.
+
+## Current limits
+- H6-S *learned cell update* is still trained in PyTorch; this Go prototype has Q7 topology + IR/state bus, not yet the trained H6-S weights.
+- Next: export H6-S weights/state to a Go H6-S actor; wire H6SStateAdapter; H6-R IR compiler; H6-O deterministic decoder.
+- Go canonical JSON/checksum is implemented for Go; Python<->Go frame parity for float cells is a later versioned concern.
