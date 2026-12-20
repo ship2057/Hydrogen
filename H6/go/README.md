@@ -26,3 +26,6 @@ Expected: `producer=halted consumer=halted output=41 emitted=[41] pending=0`.
 - H6-S *learned cell update* is still trained in PyTorch; this Go prototype has Q7 topology + IR/state bus, not yet the trained H6-S weights.
 - Next: export H6-S weights/state to a Go H6-S actor; wire H6SStateAdapter; H6-R IR compiler; H6-O deterministic decoder.
 - Go canonical JSON/checksum is implemented for Go; Python<->Go frame parity for float cells is a later versioned concern.
+
+## Minimal end-to-end (added)
+`H6-R (symbolic reg router) -> H6-IR -> H6-S learned reg execution -> H6-O deterministic decoder` works in `e2e_test.go`; no LLM, no attention/KV. H6-R currently accepts structured JSON, not free-form prompts. H6-S still supports a restricted reg subset only.

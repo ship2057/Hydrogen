@@ -56,3 +56,10 @@
 - 语义保护：只接受中间值均在 0..15 的 H6-IR 程序，H6-S 的 mod-16 native 语义才与 H6-IR 一致；溢出/非子集 op（如 load）直接拒绝，不猜。
 - 实测最小程序：`const r1=3; add r0 r0 r1; xor r2 r2 r1; sub r3 r3 r1; copy r4 r1; halt r0`，init r0=2,r2=1,r3=5；H6-S 预测 5，参考 5，match；regs [5,3,2,2,3,0,0,0]；native_ops=5。
 - 限制：不是完整 H6-IR；无分支/栈/堆/load/store/send/recv/循环；H6-S 仍是训练得到的 reg 执行器，不是通用解释器。
+
+## 最小端到端闭环（H6-R → H6-IR → H6-S → H6-O）
+- H6-R 符号路由基线：`H6/go/router/reg_router.go`；只把结构化请求 `{kind:reg_exec, inputs, instructions}` 编译成通过校验的 H6-IR；不输出答案。
+- H6-O 确定性解码：`H6/go/output/reg_decoder.go`；只从 H6-S 结果解码 JSON；verifier mismatch → abstain；不自由生成。
+- H6-S 继续状态：`ForwardRegStateFrom` 从 producer 传来的 8×128 状态继续执行；4 cases 续跑 logits 差 ≤4.25e-6、state 差 ≤4.23e-6，argmax 全一致（PyTorch 对照）。
+- e2e：`H6/go/e2e/e2e_test.go`；`go test ./e2e -run TestMinimalEndToEnd -v` → `{answer:5,status:ok,verified:true,registers:[5,3,2,2,3,0,0,0]}`。
+- 这是最小 IR 子集的闭环，不是通用代码修复；H6-R 还是符号/结构化基线，不是 LLM；H6-S 还只执行受限 reg 子集。

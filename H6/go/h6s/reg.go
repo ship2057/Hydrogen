@@ -56,10 +56,18 @@ type regModelJSON struct {
 }
 
 type RegCase struct {
-	Case    int         `json:"case"`
-	Init    []int       `json:"init"`
+	Case         int              `json:"case"`
+	Init         []int            `json:"init"`
+	Program      [][3]int         `json:"program"`
+	Length       int              `json:"length"`
+	Logits       [][]float64      `json:"logits"`
+	Argmax       []int            `json:"argmax"`
+	State        [][]float64      `json:"state"`
+	Continuation *RegContinuation `json:"continuation"`
+}
+
+type RegContinuation struct {
 	Program [][3]int    `json:"program"`
-	Length  int         `json:"length"`
 	Logits  [][]float64 `json:"logits"`
 	Argmax  []int       `json:"argmax"`
 	State   [][]float64 `json:"state"`
@@ -239,6 +247,24 @@ func (m *RegModel) ForwardRegState(init []int, prog [][3]int) ([][]float64, []in
 		}
 		h[i] = append([]float64(nil), m.RegVal[init[i]]...)
 	}
+	return m.forwardRegH(h, prog)
+}
+
+func (m *RegModel) ForwardRegStateFrom(state [][]float64, prog [][3]int) ([][]float64, []int, [][]float64, error) {
+	if len(state) != 8 {
+		return nil, nil, nil, fmt.Errorf("state must be 8x128")
+	}
+	h := make([][]float64, 8)
+	for i := range state {
+		if len(state[i]) != 128 {
+			return nil, nil, nil, fmt.Errorf("state[%d] must be 128", i)
+		}
+		h[i] = append([]float64(nil), state[i]...)
+	}
+	return m.forwardRegH(h, prog)
+}
+
+func (m *RegModel) forwardRegH(h [][]float64, prog [][3]int) ([][]float64, []int, [][]float64, error) {
 	e := append([]float64(nil), m.CellType[2]...)
 	for t, ins := range prog {
 		op, target, arg := ins[0], ins[1], ins[2]
