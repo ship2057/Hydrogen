@@ -1,0 +1,20 @@
+{
+  "arch": "tiny_transformer",
+  "params": 380288,
+  "train_bytes": 800000,
+  "val_bytes": 160000,
+  "epochs": 2,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261222,
+  "val": {
+    "loss": 2.356744680649195,
+    "bits_per_byte": 3.400063863414038,
+    "top1": 0.37992852055352055,
+    "tokens": 157248
+  },
+  "elapsed_s": 3.01776123046875,
+  "max_len": 128,
+  "uses_attention": true,
+  "uses_kv_cache": false
+}

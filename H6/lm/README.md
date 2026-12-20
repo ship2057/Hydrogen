@@ -48,3 +48,12 @@ Stage 1：395,392 params；state 64KB fp32；6.0MB train/0.84MB val；2 epochs�
 - 端侧实测（本机 8 核，单进程；不是手机/NPU）：load 238ms；生成 64 bytes 3312ms；**51.75 ms/byte（约 19 byte/s）**；最大 RSS **39.6MB**；模型 JSON 8.7MB；state 64KB 固定；无 attention/KV。
 - 生成样例仍严重重复（“refiner refiner…”）：低参数/800KB/2 epochs 的 stage-1 模型，不能当可用 LM。
 - 结论：Go 运行时已可独立跑、内存很小、无 KV；但当前每字节 52ms，端侧交互仍慢，且生成质量差；尚未和 Transformer 做 Go/CPU 公平延迟对照。
+
+## Stage 0 严格 3-seed 基线（空载 GPU、同数据/步数）
+| 模型 | 参数 | bits/byte（3 seeds） | top1 | loss | 训练时间 |
+|---|---:|---|---:|---:|---:|
+| H6-LM | 395,392 | **2.6913 ± 0.0212** | 51.72% | 1.8655 | **347.6s** |
+| tiny Transformer | 380,288 | 3.3645 ± 0.0252 | 38.67% | 2.3321 | **3.03s** |
+- 同 800KB train / 160KB val、2 epochs、batch 32/seq 64、同随机种子集合；H6-LM 训练时无其他 GPU 任务（Stage0 独占），Transformer 随后训练；
+- H6-LM bits/byte 优 0.673，top1 高 13.05pp，但训练墙钟约 **115×**；这修正了 Stage2A 并发时的 220×。
+- 仍是 tiny/未调优 Transformer baseline；GRU/SSM 对照在 Stage1 后补跑；不能据此声称通用优势。
