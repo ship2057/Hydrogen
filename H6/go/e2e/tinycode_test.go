@@ -31,6 +31,27 @@ func TestTinyCodeLoopToH6S(t *testing.T) {
 	}
 }
 
+func TestTinyCodeTwoLoops(t *testing.T) {
+	m, _, err := h6s.LoadRegModel("../h6s/model_reg.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	src := "r2 = 0\nr3 = 0\nfor r1 in 0..r0:\n    r2 += r1\nfor r4 in 0..r0:\n    r3 += r4\nreturn r2\n"
+	p, err := h6r.CompileTinyCode(src)
+	if err != nil {
+		t.Fatal(err)
+	}
+	in := map[string]int{"r0": 5, "r1": 0, "r2": 0, "r3": 0, "r4": 0, "r5": 0, "r6": 0, "r7": 0}
+	res, err := m.ExecuteRegIRLoop(p, in)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !res.Match || res.Predicted != 10 || res.Registers[3] != 10 {
+		t.Fatalf("two loops: %+v", res)
+	}
+	t.Logf("two loops n=5: H6-S=%d ref=%d regs=%v native_ops=%d", res.Predicted, res.Reference, res.Registers, res.NativeOps)
+}
+
 func TestTinyCodeUnsupported(t *testing.T) {
 	bad := []string{"while r1 < r0:\n    r2 += r1\nreturn r2", "r2 = 0\nreturn r2"}
 	for _, s := range bad {

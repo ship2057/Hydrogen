@@ -76,3 +76,8 @@
 - 示例：`r2=0; for r1 in 0..r0: r2 += r1; return r2`，输入 r0=5 → H6-IR → H6-S 静态特化循环 → H6-O：`{answer:10, registers:[5,5,10,0,0,0,0,1], status:ok, verified:true}`。
 - 不支持：动态分支、多个循环、赋值 inside loop、`while`、自由 Python；这些不是靠猜，直接报错。
 - H6-R 仍是确定性小语言编译器，不是自然语言/通用 Python 编译器，也不是 LLM；H6-S 只执行 reg 数据子集（0..15）。
+
+## H6-R 小语言扩展到多循环/复合赋值
+- `CompileTinyCode` 现在支持顺序多个 `for rI in 0..rN:`、`+=/-= /^=`，每个循环独立退出目标；仍只路由/编译，不算答案。
+- TestTinyCodeTwoLoops：`r2+=r1` 与 `r3+=r4` 两个 n=5 循环 → H6-S 输出 r2=10、r3=10，H6-IR 参考一致；native_ops=26。
+- 仍不支持动态分支、嵌套循环、free-form；H6-S 仍执行 0..15 reg 数据；H6-R 仍为确定性小语言编译器，不是通用 Python/LLM。
