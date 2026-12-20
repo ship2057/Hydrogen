@@ -40,3 +40,11 @@ Stage 1：395,392 params；state 64KB fp32；6.0MB train/0.84MB val；2 epochs�
 - 固定状态长上下文（H6-LM，no KV；val 160KB）：L=32→512 bits/byte 2.7435→2.6800→2.6479→2.6321→**2.6241**；top1 50.67%→52.72%。没有随上下文增长出现 KV，bits 反而缓慢下降。
 - Transformer baseline max_len=128；长上下文未做 KV 对照。
 - 结论：H6-LM 在“同预算/同 token 数”下是一个能学的语言模型，且固定状态长上下文没有崩；但训练慢 220×，不能据此声称端侧推理更快/更强。下一步必须量化 CPU/端侧延迟与显存，并扩大数据/参数。
+
+## Stage 2B：Go 纯推理/端侧延迟
+- 导出：`H6/lm/export_go.py` → `H6/go/lm/model_h6lm.json`（8.7MB）；Go 运行时 `H6/go/lm`，CLI `H6/go/cmd/h6lm`；无 PyTorch/Python 依赖。
+- 数值 parity：4 cases（8/32/64/64 bytes），PyTorch vs Go logits 最大差 **2.136e-6**，argmax 全一致；`go test ./lm` 通过。
+- Go 并发：128 个 cell 更新用 goroutine 并行；同 parity 测试 24.27s → **5.67s**（8 核，约 4.3×）。
+- 端侧实测（本机 8 核，单进程；不是手机/NPU）：load 238ms；生成 64 bytes 3312ms；**51.75 ms/byte（约 19 byte/s）**；最大 RSS **39.6MB**；模型 JSON 8.7MB；state 64KB 固定；无 attention/KV。
+- 生成样例仍严重重复（“refiner refiner…”）：低参数/800KB/2 epochs 的 stage-1 模型，不能当可用 LM。
+- 结论：Go 运行时已可独立跑、内存很小、无 KV；但当前每字节 52ms，端侧交互仍慢，且生成质量差；尚未和 Transformer 做 Go/CPU 公平延迟对照。
