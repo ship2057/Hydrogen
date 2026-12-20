@@ -7,12 +7,15 @@ fixed coordinate keys (no fixed-neighbor diffusion, no attention, no KV growth).
 import math, torch, torch.nn as nn, torch.nn.functional as F
 
 def grid_coords(g=4):
-    return torch.tensor([[x,y,z] for x in range(g) for y in range(g) for z in range(g)], dtype=torch.float32)
+    if g==64: dims=(4,4,4)
+    elif g==256: dims=(8,8,4)
+    else: dims=(g,g,g)
+    return torch.tensor([[x,y,z] for x in range(dims[0]) for y in range(dims[1]) for z in range(dims[2])], dtype=torch.float32)
 
 class SpatialKV(nn.Module):
     def __init__(self, values=16, d=128, hid=256, slots=64, topk=1):
         super().__init__(); self.values=values; self.d=d; self.slots=slots; self.topk=topk
-        self.register_buffer("coords", grid_coords(4))  # 64 3D addresses
+        self.register_buffer("coords", grid_coords(slots))  # 3D addresses
         self.coord_enc=nn.Sequential(nn.Linear(3,hid),nn.GELU(),nn.Linear(hid,d))
         self.val_emb=nn.Embedding(values,d)
         self.write_gate=nn.Linear(d,1)
