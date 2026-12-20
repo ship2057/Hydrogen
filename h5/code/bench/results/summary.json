@@ -1,6 +1,42 @@
 {
   "runs": [
     {
+      "run_id": "humaneval164_student_merged_studentprompt_v1",
+      "bench": "humaneval",
+      "model": "../models/student-merged-v1",
+      "adapter": null,
+      "n": 164,
+      "passed": 88,
+      "pass@1": 0.5365853658536586,
+      "ci": [
+        0.46030180296486745,
+        0.6111941789609484
+      ],
+      "subset": false,
+      "limit": 0,
+      "abstain_primary_rate": 0.042682926829268296,
+      "report": "results/runs/humaneval164_student_merged_studentprompt_v1/report.json",
+      "dataset_sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd"
+    },
+    {
+      "run_id": "humaneval164_student_merged_v2",
+      "bench": "humaneval",
+      "model": "../models/student-merged-v2",
+      "adapter": null,
+      "n": 164,
+      "passed": 98,
+      "pass@1": 0.5975609756097561,
+      "ci": [
+        0.5211040282086635,
+        0.6695519235935118
+      ],
+      "subset": false,
+      "limit": 0,
+      "abstain_primary_rate": 0.0,
+      "report": "results/runs/humaneval164_student_merged_v2/report.json",
+      "dataset_sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd"
+    },
+    {
       "run_id": "humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1",
       "bench": "humaneval",
       "model": "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
@@ -53,6 +89,42 @@
       "abstain_primary_rate": 0.0,
       "report": "results/runs/humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1/report.json",
       "dataset_sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd"
+    },
+    {
+      "run_id": "mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1",
+      "bench": "mbpp",
+      "model": "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
+      "adapter": null,
+      "n": 500,
+      "passed": 282,
+      "pass@1": 0.564,
+      "ci": [
+        0.5202088800086124,
+        0.6068151688194319
+      ],
+      "subset": false,
+      "limit": 0,
+      "abstain_primary_rate": 0.0,
+      "report": "results/runs/mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1/report.json",
+      "dataset_sha256": "6bd512066cc0aacebcd127113c2344686ce1135962f39f5505b63e88d2d1d060"
+    },
+    {
+      "run_id": "mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1",
+      "bench": "mbpp",
+      "model": "teacher",
+      "adapter": null,
+      "n": 500,
+      "passed": 377,
+      "pass@1": 0.754,
+      "ci": [
+        0.7144070676180768,
+        0.7897196261682243
+      ],
+      "subset": false,
+      "limit": 0,
+      "abstain_primary_rate": 0.002,
+      "report": "results/runs/mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1/report.json",
+      "dataset_sha256": "6bd512066cc0aacebcd127113c2344686ce1135962f39f5505b63e88d2d1d060"
     }
   ],
   "supplement": [
@@ -109,5 +181,5 @@
       "results/unknown_eval/unknown_teacher_qwen4-35b-a3b_nothink/report.json"
     ]
   ],
-  "built_utc": "2026-12-20T05:28:15Z"
+  "built_utc": "2026-12-20T05:48:08Z"
 }

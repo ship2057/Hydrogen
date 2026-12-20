@@ -5,9 +5,13 @@ results/runs/*/report.json. See each run's REPORT.md for config, hashes, and lim
 
 | bench | model | adapter | n | passed | pass@1 | 95% CI | UNKNOWN/不知道 rate | run |
 |---|---|---|---|---|---|---|---|---|
+| humaneval | ../models/student-merged-v1 | - | 164 | 88 | 0.5366 | [0.460, 0.611] | 0.0427 | [humaneval164_student_merged_studentprompt_v1](results/runs/humaneval164_student_merged_studentprompt_v1/report.json) |
+| humaneval | ../models/student-merged-v2 | - | 164 | 98 | 0.5976 | [0.521, 0.670] | 0.0000 | [humaneval164_student_merged_v2](results/runs/humaneval164_student_merged_v2/report.json) |
 | humaneval | /ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct | - | 164 | 119 | 0.7256 | [0.653, 0.788] | 0.0000 | [humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1](results/runs/humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1/report.json) |
 | humaneval | /ship-ai/Hydrogen/h5/code/models/student-merged-v1 | - | 164 | 112 | 0.6829 | [0.608, 0.749] | 0.0000 | [humaneval164_student_merged_v1](results/runs/humaneval164_student_merged_v1/report.json) |
 | humaneval | teacher | - | 164 | 150 | 0.9146 | [0.862, 0.948] | 0.0000 | [humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1](results/runs/humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1/report.json) |
+| mbpp | /ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct | - | 500 | 282 | 0.5640 | [0.520, 0.607] | 0.0000 | [mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1](results/runs/mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1/report.json) |
+| mbpp | teacher | - | 500 | 377 | 0.7540 | [0.714, 0.790] | 0.0020 | [mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1](results/runs/mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1/report.json) |
 
 Notes: HumanEval n=164 and MBPP n=500 are narrow functional-correctness benchmarks,
 not measures of general ability. MBPP canonical-solution pass rate is in results/selfcheck.json.

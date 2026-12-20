@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T05:28:14Z",
+  "generated_utc": "2026-12-20T05:48:00Z",
   "complete": {
     "humaneval_164": [
       "base_qwen2.5-coder-1.5b-instruct",
@@ -18,25 +18,13 @@
     "selfcheck": {
       "humaneval_canonical": "164/164",
       "mbpp_canonical": "500/500"
-    }
+    },
+    "mbpp_500": [
+      "base_qwen2.5-coder-1.5b-instruct",
+      "teacher_qwen4-35b-a3b_nothink"
+    ]
   },
   "incomplete": {
-    "mbpp_500_base_qwen2.5-coder-1.5b-instruct": {
-      "generations_written": 305,
-      "of": 500,
-      "generation_errors": 0,
-      "executed": false,
-      "pass_at_1": null,
-      "note": "stopped by instruction; resumable with --resume"
-    },
-    "mbpp_500_teacher_qwen4-35b-a3b_nothink": {
-      "generations_written": 223,
-      "of": 500,
-      "generation_errors": 0,
-      "executed": false,
-      "pass_at_1": null,
-      "note": "stopped by instruction; resumable with --resume"
-    },
     "mbpp_500_student_merged_v1": {
       "status": "not_run",
       "pass_at_1": null
