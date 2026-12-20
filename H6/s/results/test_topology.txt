@@ -1,0 +1,21 @@
+=== H6-S topology verification ===
+[Q7 hypercube] {'n': 128, 'degrees': [7], 'symmetric': True, 'self_loops': 0, 'diameter': 7, 'avg_distance': 3.5, 'ring_edges_present': 64, 'complete': False}
+  check n_128 = True
+  check degree_all_7 = True
+  check symmetric = True
+  check no_self_loops = True
+  check diameter_7 = True
+  check avg_distance_3.5 = True
+  check neighbours_exact_xor_powers_of_two = True
+  check not_complete = True
+  check not_ring_degree2 = True
+  check ring_edges_not_all_present = True
+  check each_cell_has_only_one_of_two_ring_neighbours = True
+  active regions: count Q6 64 cells active-degree [6] | register Q3 8 cells active-degree [3] | IR P4 4 cells active-degree [1, 2, 2, 1]
+  snake33 counter subset: 33 cells, active-degree [1, 2] edges 32 induced path = True
+[H5 ring] {'n': 128, 'degrees': [2], 'diameter': 64, 'avg_distance': 32.0, 'ring_edges_present': 128} {'degree_all_2': True, 'symmetric': True, 'no_self_loops': True, 'diameter_64': True, 'ring_edges_all_present': True, 'not_hypercube': True}
+[random 7-regular] {'n': 128, 'degrees': [7], 'symmetric': True, 'self_loops': 0, 'diameter': 4, 'avg_distance': 2.6636962890625, 'ring_edges_present': 7, 'connected': True}
+  random active-region edges: {'count_counter': 106, 'count_snake33': 27, 'register': 1, 'ir_stack': 0} vs hypercube: count(Q6) 192, count(snake33) 32, register 12, ir 3
+  random checks: {'degree_all_7': True, 'symmetric': True, 'no_self_loops': True, 'connected': True, 'not_hypercube': True, 'not_ring': True, 'diameter_not_7': True}
+PASS
+WROTE results/test_topology.json

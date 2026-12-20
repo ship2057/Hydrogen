@@ -1,0 +1,55 @@
+{
+ "seed": 20261219,
+ "steps": 60,
+ "traj": {
+  "char": 12288,
+  "reg": 12288,
+  "ir": 6144
+ },
+ "params": 653441,
+ "rounds": [
+  {
+   "round": 0,
+   "steps": 60,
+   "char": [
+    4,
+    8
+   ],
+   "reg": [
+    1,
+    6
+   ],
+   "ir": [
+    4,
+    8
+   ],
+   "fail_stats": {},
+   "replay_sizes": {
+    "char": 0,
+    "reg": 0,
+    "ir": 0
+   },
+   "task_steps": {
+    "char": 24,
+    "reg": 24,
+    "ir": 12
+   },
+   "quick_eval": {
+    "char_in_dist": 0.109375,
+    "char_len_gen_21_32": 0.0625,
+    "reg_K4": 0.0,
+    "reg_K8": 0.0,
+    "reg_K16": 0.0,
+    "ir_K8": 0.1875,
+    "ir_K16": 0.1875
+   },
+   "traj": {
+    "char": 12288,
+    "reg": 12288,
+    "ir": 6144
+   },
+   "elapsed_s": 3.5731041431427
+  }
+ ],
+ "elapsed_s": 3.5775792598724365
+}
