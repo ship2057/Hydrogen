@@ -1,5 +1,7 @@
 # H5-Chat v2 Preview — APK 交付（端侧 H5-R → H5-S → H5-O）
 
+> **五问审计与已知失败**：见 [AUDIT_5Q.md](AUDIT_5Q.md)。当前 APK 只适合作为窄任务研究预览，不是通用聊天助手；截图中的重复字符/数字计数/通用中文失败未被 59/59 自测覆盖。
+
 | 项 | 值 |
 |---|---|
 | APK 文件 | `hydrogen-h5-chat-v2-preview.apk` |
@@ -21,7 +23,7 @@
         输出路由：count_char|text|target  或  register|init=8|program=[(op,reg,arg)…]
   └─► 端侧路由闸门（防止 H5-R 对域外输入乱路由）
         count：text+target 必须出现在问题中 + 计数意图词；register：含数字 + 寄存器/模16/加/减/异或等线索
-        不通过 → H5-O 状态 `{"task":"chat"}`（域外）或 `{"task":"abstain",…}`（route_off 消融）
+        不通过 → H5-O 状态 `{"task":"chat"}`（域外；**当前会走 H5-O 聊天库，可能答非所问**）或 `{"task":"abstain",…}`（route_off 消融）
   └─► H5-S v2（纯 Java，128 cells × d=128，645,249 params，无 attention/KV；state 64 KB fp32）
         count_char：65 个活动单元（32 tape + 33 counter）逐字符迭代 → count_head → 0..32
         register/arith：8 个寄存器单元逐条执行 mod 16 程序 → reg_head → 8 个寄存器
@@ -33,7 +35,7 @@
 ```
 
 - **H5-S 与 H5-R 是因果的**：见 §5 消融（H5-S state_zero → 答案 0；H5-R route_off → abstain 无答案；去掉 [STATE] → H5-O 输出空/乱答，不回答 3）。
-- **H5-O 只做 [STATE] 格式化**：没有 [STATE] 时是 OOD（v3.2 评测 absent-state 非 chat base-match 0.00%，非 chat dropout base-match 1.47%）。APK 始终发送 [STATE]。
+- **H5-O 在状态任务上只做 [STATE] 格式化**：没有 [STATE] 时是 OOD（v3.2 评测 absent-state 非 chat base-match 0.00%，非 chat dropout base-match 1.47%）。APK 始终发送 [STATE]。**但 `state=chat` 时 H5-O 走 636 对短句聊天库，已不是纯格式化；域外自由聊天会答非所问，见 `AUDIT_5Q.md`。这是当前 APK 的已知缺陷。**
 - **H5-M 仅在主机端**：APK **不内置**任何检索索引（无 `.h2mi`、无 H3 RAG/BM25 索引）；H3 RAG 未被当作 H5-M。H5-O 以 `-no-mem-context` 运行。
 - **H3-Lite/H4/H1 权重不在 APK**：assets 仅 4 个文件（见 §2）；Go 运行时仅执行 H5-O。
 - 无 LLM 回退、无联网 API、无工具调用、单轮（无多轮历史）、CPU 2 线程、greedy。
@@ -63,7 +65,7 @@
 | 寄存器程序（K=4）「R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.」 | `register|init=2,3,9,12,9,7,11,0|program=[1,0,9;1,2,15;2,3,5;3,1,7]` | registers=[11,12,8,9,9,7,11,0] ✓ | registers/answer=11 | **执行后最终结果 r0 = 11。** |
 
 - 端侧耗时（模拟器 x86_64，冷/热混合）：H5-R ≈ 0.4–2.2 s，H5-S ≈ 0.1–2.1 s（短字符串 <0.5 s），H5-O ≈ 0.7–1.4 s；单轮总计 ≈ 3–7 s。
-- 聊天（域外 → `{"task":"chat"}`，不经过 H5-S）：`你好` → 「你好！见到你很开心，今天有什么想分享的吗？」；`今天好累啊` → 「辛苦啦，先深呼吸一下，给自己一点休息时间。」；`我有点难过` → 「先允许自己难过一会儿，慢慢来，会好起来的。」；`介绍一下你自己` → 「我是你的聊天伙伴，很高兴认识你！」；`讲个笑话吧` → 番茄笑话；`How are you?` → 英文问候。**全部无循环、无身份模板、无拒答。**
+- 聊天（域外 → `{"task":"chat"}`，不经过 H5-S）：`你好` → 「你好！见到你很开心，今天有什么想分享的吗？」；`今天好累啊` → 「辛苦啦，先深呼吸一下，给自己一点休息时间。」；`我有点难过` → 「先允许自己难过一会儿，慢慢来，会好起来的。」；`介绍一下你自己` → 「我是你的聊天伙伴，很高兴认识你！」；`讲个笑话吧` → 番茄笑话；`How are you?` → 英文问候。**以上 6 句是 in-bank 短句库；全部无循环、无身份模板、无拒答。域外自由聊天不保证（截图中 `展示你的能力`/`编写GO语言微服务` 会输出无关文本或乱码），见 `AUDIT_5Q.md`。**
 - 直接 `[STATE]` 输出来自状态 JSON；v3.2 为答案导向（不逐字输出 8 寄存器/4 栈列表），因此 APK 在气泡下方显示完整 `[STATE]` 供核对（H5-O 文本仍只来自状态）。
 
 ## 4. 端口实现与逐位校验
@@ -82,7 +84,7 @@
 | **H5-S off**（count 用 state_zero） | 同一路由 `count_char|strawberry|r`；H5-S 输出 0（≠3）；H5-O 输出 **「strawberry 里有 0 个字母 r。」** | 答案由 H5-S 状态决定；H5-O 不会纠正/编造 3 |
 | **H5-R off**（route_off） | 无路由 → `{"task":"abstain","reason":"invalid_route","verified":false}`；H5-O 输出 **「抱歉，这个请求我不能协助，原因：invalid_route。」**，不含答案 3 | 路由是必要条件 |
 | **state_drop**（H5-O 不带 [STATE]） | 同问题直接问 H5-O → 空输出（guard=degenerate），无 3；v3.2 评测 absent-state 非 chat base-match 0.00% | H5-O 只格式化状态，不知道答案 |
-| H5-S 内部消融（主机 PyTorch，seed1 full n=1024/2048） | char：full 100% vs state_zero 17.38% / init_zero 8.20% / answer_zero 17.38% / input_zero 11.18% / no_neighbor 17.53%（tape_zero 100%，设计上字符直接写入 tape）；register K4/K16：full all-8 100% / 99.95%，state_zero/init_zero/answer_zero/input_zero/mask_off_route 均 ≈0%；IR top K8 93.95% / K16 86.33% | 状态与邻接/输入更新是因果的 |
+| H5-S 内部消融（主机 PyTorch，seed1 full n=1024/2048） | char：full 100% vs state_zero 17.38% / init_zero 8.20% / answer_zero 17.38% / input_zero 11.18% / no_neighbor 17.53%（`no_neighbor` 是置零邻居，不是 shuffle；17% 是常值预测 0 的多数类基线，不是泄漏；`tape_zero` 仍 100% 说明计数走 counter ring、tape 不参与计数）；register K4/K16：full all-8 100% / 99.95%，state_zero/init_zero/answer_zero/input_zero/mask_off_route 均 ≈0%；IR top K8 93.95% / K16 86.33% | 状态与邻接/输入更新是因果的 |
 
 ## 6. 模型质量与已知限制（如实）
 
@@ -96,7 +98,7 @@
 
 - 设备：AVD `tesseract_api34`（Android 14 / API 34，x86_64，headless）；离线：`airplane_mode_on=1`、无默认网络、`ping 8.8.8.8` → `Network is unreachable`。
 - 干净安装（先 uninstall）；assets 首次复制；零权限/无 INTERNET 由 aapt 与 dumpsys 双重确认；设备内 `libh2cli.so` sha 与 APK 内一致；logcat 无 FATAL。
-- autorun 17 项：selfcheck 7/7；草莓中文/英文=3；mississippi=4；算术中文 R0=3+4→7；中文 7+5（in-dist 提示）r0=12；算术英文 7+5→12；寄存器 K=4 r0=11；chat 6 项全部正常；H5-S off / H5-R off / state_drop 消融。
+- autorun 17 项：selfcheck 7/7；草莓中文/英文=3；mississippi=4；算术中文 R0=3+4→7；中文 7+5（in-dist 提示）r0=12；算术英文 7+5→12；寄存器 K=4 r0=11；**in-bank chat 6/6**（不是开放聊天）；H5-S off / H5-R off / state_drop 消融。
 - 真实 UI：`adb shell input text` 键入 `Hello H5` → 点「发送」；`am start --es prefill` 填框 → 点「发送」完成草莓计数、算术、聊天；点「自检」按钮 7/7。截图见 `screenshots/v2_ui_*.png`。
 - 主机 parity：模拟器 vs 主机（同 Java H5-R/H5-S + Linux h2cli）17/17 用例 route/state_json/src_ids/route_tokens/H5-O text 逐位一致；Java vs PyTorch 见 §4；`torch_parity.json` 17/17 OK（Python 侧用 seed1 full ckpt 与 primary H5-R ckpt）。
 - 机器可读汇总：`emulator_summary.json`；详细证据：`EMULATOR_EVIDENCE.md`；原始结果：`../android_v2/test_results/`（`pulled/`、`host/`、`emulator/`、`screenshots/`）；日志：`../android_v2/logs/` 与 `evidence_logs/`。

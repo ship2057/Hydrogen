@@ -143,3 +143,10 @@ Task dict contract: count_char `{task,text,target}`; register/arith/arithmetic/r
 - Task-addressed sparse state: 128 cells are allocated (64 KB) but only the addressed region is active per task (65/8/4 cells); scratch cells are quiescent. No long-context claim; count_char max length 32; register K<=16; IR 4-slot stack K<=16 (trained 4..16).
 - H5-S does not parse natural language or arithmetic expressions; H5-R must emit task dicts. Pure count_char checkpoint `char_early.pt` (1.26M char trajectories) is also available for char-only consumers.
 - No single end-to-end APK/H5-R/H5-O integration is claimed here; that is owned by h5r-v2/h5o-v3/h5-apk-v2. Seeds 2/3 and per-K baselines are reported with actual trajectories in H5S_V2_RESULTS.md.
+
+## 9. 审计澄清（2026-12-20）
+
+- **拓扑**：H5-S v2 是任务寻址的一维 ring（char 33 counter cells，reg 8，IR 4；tape 32 为并行写出），不是 128 节点超立方，也不是全连接；没有 hypercube/random 连接对照。`no_neighbor` 是把邻居消息置零（不是打乱）；char 的 17% 是常值预测 0 的多数类基线，不是答案泄漏；`tape_zero` 仍 100% 说明 count 不经过 tape。
+- **评测分界**：char/register/IR 评测全部由同一 `sample_*` 生成器的新 RNG 流生成（train seeds 20261219/20/21，eval_seed 20261220）；char 是长度 4–20 的合成字符（balanced/random/low-alphabet/block-repeat，不是英文自然语料），21–32 是留出长度；没有独立标注、没有按模板/来源划分、没有 train/eval 碰撞审计。curated 27 是人工挑选展示集。因此「100%」应表述为同生成器合成评测，不是独立自然文本基准。
+- **IR**：K16 报告的 86.33% 是 top-of-stack；all4 约 49.6%。另抽 4096 条的失败切片显示错误集中在浅栈最终态/深层执行（final depth 1 约 26%，maxdepth 4 约 21%）；最后一步 push 为 0 错误；不是随机错。3 seeds 未改善（86.33/80.37/79.98），当前证据偏向 4-cell 栈机制/容量瓶颈，但尚无 IR-only 数据 scaling 对照，不能断言「堆数据无用」。
+- **59/59**：由 h5-apk-v2（构建者）设计的自测/parity/消融，不是独立盲测；详见 `../apk_v2/AUDIT_5Q.md`。
