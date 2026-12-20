@@ -1,0 +1,87 @@
+H6-SpatialKV seed 20261220 params 38161
+  step 500 loss 1.7357
+  step 1000 loss 1.8861
+  step 1500 loss 2.2918
+  step 2000 loss 1.8635
+  H6-SpatialKV 20261220 {1: 1.0, 2: 0.716, 4: 0.515, 8: 0.394, 16: 0.307, 32: 0.208}
+H6-SpatialKV seed 20261221 params 38161
+  step 500 loss 2.4009
+  step 1000 loss 2.1738
+  step 1500 loss 1.5626
+  step 2000 loss 2.1748
+  H6-SpatialKV 20261221 {1: 1.0, 2: 0.603, 4: 0.378, 8: 0.315, 16: 0.251, 32: 0.183}
+H6-SpatialKV seed 20261222 params 38161
+  step 500 loss 1.7557
+  step 1000 loss 2.1481
+  step 1500 loss 2.0423
+  step 2000 loss 1.6340
+  H6-SpatialKV 20261222 {1: 1.0, 2: 0.747, 4: 0.515, 8: 0.368, 16: 0.287, 32: 0.203}
+GRU seed 20261220 params 152848
+  step 500 loss 1.8419
+  step 1000 loss 1.8644
+  step 1500 loss 1.8737
+  step 2000 loss 1.8403
+  GRU 20261220 {1: 1.0, 2: 0.645, 4: 0.41, 8: 0.261, 16: 0.211, 32: 0.119}
+GRU seed 20261221 params 152848
+  step 500 loss 2.1455
+  step 1000 loss 1.9397
+  step 1500 loss 1.8199
+  step 2000 loss 1.9300
+  GRU 20261221 {1: 1.0, 2: 0.622, 4: 0.356, 8: 0.257, 16: 0.198, 32: 0.122}
+GRU seed 20261222 params 152848
+  step 500 loss 1.9533
+  step 1000 loss 1.9244
+  step 1500 loss 1.9017
+  step 2000 loss 1.6996
+  GRU 20261222 {1: 1.0, 2: 0.566, 4: 0.339, 8: 0.248, 16: 0.2, 32: 0.122}
+Transformer seed 20261220 params 269840
+  step 500 loss 0.0016
+  step 1000 loss 0.0005
+  step 1500 loss 0.0031
+  step 2000 loss 0.0003
+  Transformer 20261220 {1: 1.0, 2: 0.999, 4: 0.999, 8: 0.998, 16: 0.994, 32: 0.996}
+Transformer seed 20261221 params 269840
+  step 500 loss 0.0578
+  step 1000 loss 0.0007
+  step 1500 loss 0.0030
+  step 2000 loss 0.0004
+  Transformer 20261221 {1: 1.0, 2: 1.0, 4: 1.0, 8: 1.0, 16: 0.999, 32: 0.996}
+Transformer seed 20261222 params 269840
+  step 500 loss 0.0026
+  step 1000 loss 0.0013
+  step 1500 loss 0.0003
+  step 2000 loss 0.0002
+  Transformer 20261222 {1: 1.0, 2: 1.0, 4: 1.0, 8: 1.0, 16: 0.999, 32: 0.997}
+MeanKV-no-slots seed 20261220 params 6672
+  step 500 loss 1.9184
+  step 1000 loss 2.0989
+  step 1500 loss 2.2484
+  step 2000 loss 2.0256
+  MeanKV-no-slots 20261220 {1: 1.0, 2: 0.515, 4: 0.34, 8: 0.258, 16: 0.214, 32: 0.15}
+MeanKV-no-slots seed 20261221 params 6672
+  step 500 loss 2.3777
+  step 1000 loss 2.2902
+  step 1500 loss 2.0147
+  step 2000 loss 2.2629
+  MeanKV-no-slots 20261221 {1: 1.0, 2: 0.517, 4: 0.32, 8: 0.255, 16: 0.208, 32: 0.144}
+MeanKV-no-slots seed 20261222 params 6672
+  step 500 loss 2.1085
+  step 1000 loss 2.2318
+  step 1500 loss 2.1269
+  step 2000 loss 1.8315
+  MeanKV-no-slots 20261222 {1: 1.0, 2: 0.528, 4: 0.337, 8: 0.265, 16: 0.218, 32: 0.152}
+  step 500 loss 2.1355
+  step 1000 loss 1.5187
+  step 1500 loss 1.8479
+  step 2000 loss 2.1482
+Traceback (most recent call last):
+  File "/ship-ai/Hydrogen/h6/spatial_mem/train_spatial_kv.py", line 41, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "/ship-ai/Hydrogen/h6/spatial_mem/train_spatial_kv.py", line 38, in main
+    m=SpatialKV(); train(m,args.epochs,8,seeds[0],device); accs={M:eval_acc(lambda k,v,q: m(k,v,q,zero_addr=True),M,device=device) for M in Ms}
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ship-ai/Hydrogen/h6/spatial_mem/train_spatial_kv.py", line 15, in eval_acc
+    m.eval(); rng=np.random.default_rng(seed); correct=0; total=0; bs=200
+    ^^^^^^
+AttributeError: 'function' object has no attribute 'eval'
