@@ -1,11 +1,12 @@
-通过：7/7 项检查
-H5-R: pure-java H5-R v2 (2+2 transformer + copy head)
-H5-S: pure-java H5-S v2 (645,249 params, state core)
-H5-O: Go libh2cli.so + H5-O v3 [STATE] formatter; H3 memory disabled (-no-mem-context); no H5-M index bundled
+通过：8/8 项检查
+H5-R: pure-java H5-R v2 primary final (2+2 transformer + copy head, 839,553 params)
+H5-S: pure-java H5-S v2 seed1 full 10.24M (645,249 params, state core)
+H5-O: Go libh2cli.so + H5-O v3.2 [STATE] formatter; called ONLY for accepted count_char/register/arith [STATE]; -no-mem-context; no H5-M index bundled
 ✓ h5s_count_strawberry_r — H5-S count(strawberry,r)=3 expected 3
 ✓ h5r_route_strawberry — route("How many r are in strawberry?")=count_char|strawberry|r expected count_char|strawberry|r
 ✓ h5s_register_7plus5_mod16 — H5-S regs=[12, 0, 0, 0, 0, 0, 0, 0] expected r0=12
 ✓ h5r_route_arith_mod16 — route("初始时 R0=3，其他寄存器都是 0。依次执行：加上 4。求 R0 的值（模 16）。")=register|init=0,0,0,0,0,0,0,0|program=[0,0,3;1,0,4]
 ✓ h2cli_selfcheck_h5o_only — exit=0 checks=17/17
 ✓ h5o_formats_state_strawberry_3 — H5-O text=strawberry 里有 3 个字母 r。
-✓ h5o_state_drop_no_answer — H5-O without state does not answer 3 (guard=non-answer, text=r = 102。)
+✓ gate_rejects_digit_count — reason=digit_count_unsupported (digit counting unsupported, must abstain)
+✓ gate_rejects_ood_capability_code — 展示你的能力->register|init=0,0,0,0,0,0,0,0|program=[0,0,0]; 编写GO语言微服务->register|init=0,0,0,0,0,0,0,0|program=[0,0,0]; 

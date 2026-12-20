@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""H5-Chat v2 Preview APK offline emulator test (AVD tesseract_api34, Android 14 / API 34, x86_64, headless).
-Covers: clean install, offline, zero-permission package dump, autorun pipeline cases (strawberry, arithmetic, chat,
-ablations h5s_off/route_off/state_drop, selfcheck), REAL UI typing/prefill + tap 发送, selfcheck button,
-screenshots, logcat, host reference parity (same Java H5-R/H5-S + host h2cli for H5-O)."""
+"""H5-Chat narrow-preview APK offline emulator test (AVD tesseract_api34, Android 14 / API 34, x86_64, headless).
+Covers: clean install, offline, zero-permission package dump, autorun cases (domain count/arith/register, 5 screenshot traps,
+6 old chat prompts now asserted abstain, ablations h5s_off/route_off, selfcheck), REAL UI typing/prefill + tap 发送,
+selfcheck button, screenshots, logcat, host reference parity (same Java H5-R/H5-S + host h2cli ONLY for [STATE] domain calls)."""
 import argparse, json, os, re, shlex, subprocess, sys, time, xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -136,9 +136,9 @@ def main():
     adb("logcat", "-c"); sh("am force-stop " + PKG); sh("am start -n %s/.MainActivity" % PKG)
     okr, dt = wait_ready(90); print("  app ready=%s (%.1fs)" % (okr, dt))
     if not okr: print(adb("logcat", "-d", "-s", "HydrogenH5:*").stdout[-2000:])
-    time.sleep(1.5); screencap(os.path.join(SHOTS, "v2_ui_home.png"))
+    time.sleep(1.5); screencap(os.path.join(SHOTS, "narrow_ui_home.png"))
 
-    print("[4/8] autorun pipeline cases")
+    print("[4/8] autorun narrow-preview cases")
     case_log = []
     for c in spec["cases"]:
         tag = c["tag"]; mode = c.get("mode", "pipeline"); timeout = c.get("timeout", 240); abl = c.get("ablation", "none")
@@ -160,8 +160,9 @@ def main():
                 print("  %-22s done=%s %.1fs ok=%s %s/%s" % (tag, done, waited, sc.get("ok"), sc.get("checks_passed"), sc.get("checks_total")))
             else:
                 p = j.get("pipeline", {}); h = p.get("h5o") or {}
-                rec.update({"ok": bool(h.get("ok")), "route": p.get("route"), "state_task": p.get("state_task"), "state_json": p.get("state_json"), "h5s_count_answer": p.get("h5s_count_answer"), "h5s_count_truth": p.get("h5s_count_truth"), "h5s_registers": p.get("h5s_registers"), "h5s_truth_registers": p.get("h5s_truth_registers"), "guard": p.get("guard"), "fallback": p.get("fallback"), "final_text": p.get("final_text"), "text": h.get("text"), "n_generated": h.get("n_generated"), "finish_reason": h.get("finish_reason"), "guard": p.get("guard"), "pipeline": p})
-                print("  %-22s done=%s %.1fs route=%s state=%s text=%r" % (tag, done, waited, p.get("route"), p.get("state_state", p.get("state_task")), (h.get("text") or "")[:58]))
+                abstain = (p.get("state_task") == "abstain")
+                rec.update({"ok": bool(abstain or h.get("ok")), "route": p.get("route"), "state_task": p.get("state_task"), "state_json": p.get("state_json"), "gate": p.get("gate"), "abstain_reason": p.get("abstain_reason"), "h5s_ran": p.get("h5s_ran"), "h5o_called": p.get("h5o_called"), "h5s_count_answer": p.get("h5s_count_answer"), "h5s_count_truth": p.get("h5s_count_truth"), "h5s_registers": p.get("h5s_registers"), "h5s_truth_registers": p.get("h5s_truth_registers"), "guard": p.get("guard"), "fallback": p.get("fallback"), "final_text": p.get("final_text"), "text": h.get("text"), "n_generated": h.get("n_generated"), "finish_reason": h.get("finish_reason"), "h5o": h, "pipeline": p})
+                print("  %-22s done=%s %.1fs state=%-10s h5s=%-5s h5o=%-5s route=%s out=%r" % (tag, done, waited, p.get("state_task"), p.get("h5s_ran"), p.get("h5o_called"), str(p.get("route"))[:40], (p.get("final_text") or "")[:46]))
         else:
             rec.update({"ok": False, "error": "no result file"}); print("  %-22s TIMEOUT/no result" % tag)
         case_log.append(rec)
@@ -183,14 +184,14 @@ def main():
             btn = node_center(root, text="发送"); print("  typed EditText=%r send_btn=%s" % (edit_text, btn))
             if typed and btn:
                 sh("rm -f %s/result_ui_last.done" % EXT); tap(btn); done, waited = wait_done("ui_last", ui.get("timeout", 240)); time.sleep(2.2)
-                screencap(os.path.join(SHOTS, "v2_ui_typed_en.png"))
+                screencap(os.path.join(SHOTS, "narrow_ui_typed_en.png"))
                 adb("pull", "%s/result_ui_last.json" % EXT, os.path.join(PULLED, "ui_typed_en.json"), timeout=60)
                 adb("pull", "%s/raw_ui_last.txt" % EXT, os.path.join(PULLED, "raw_ui_typed_en.txt"), timeout=60)
                 ui["typed"] = {"edit_text_before_send": edit_text, "input_method": "adb shell input text -> tap 发送", "done": done, "waited_s": round(waited, 1)}
                 print("  typed UI done=%s %.1fs" % (done, waited))
         ui_log["ui_typed"] = ui
-        # (b) prefills: strawberry, arith, chat
-        for key, shot in (("ui_prefill_strawberry", "v2_ui_strawberry.png"), ("ui_prefill_arith", "v2_ui_arith.png"), ("ui_prefill_chat", "v2_ui_chat_zh.png")):
+        # (b) prefills: strawberry, arith, ood (你好), trap (1+13有几个数字)
+        for key, shot in (("ui_prefill_strawberry", "narrow_ui_strawberry.png"), ("ui_prefill_arith", "narrow_ui_arith.png"), ("ui_prefill_ood", "narrow_ui_ood.png"), ("ui_prefill_trap", "narrow_ui_trap.png")):
             ui2 = dict(spec[key]); sh("am force-stop " + PKG); adb("logcat", "-c")
             sh("am start -n %s/.MainActivity --es prefill %s" % (PKG, q(ui2["prompt"])))
             okr, dt = wait_ready(90); time.sleep(2.0)
@@ -209,7 +210,7 @@ def main():
         sh("rm -f %s/result_ui_selfcheck.done" % EXT); root = ui_dump(); btn = node_center(root, text="自检")
         if btn:
             tap(btn); done, waited = wait_done("ui_selfcheck", 180); time.sleep(2.2)
-            screencap(os.path.join(SHOTS, "v2_ui_selfcheck.png"))
+            screencap(os.path.join(SHOTS, "narrow_ui_selfcheck.png"))
             adb("pull", "%s/result_ui_selfcheck.json" % EXT, PULLED, timeout=60)
             ui_log["ui_selfcheck"] = {"clicked": True, "done": done, "waited_s": round(waited, 1)}
             print("  selfcheck UI done=%s %.1fs" % (done, waited))

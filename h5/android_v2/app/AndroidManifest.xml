@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="org.hydrogen.h5"
-    android:versionCode="2"
-    android:versionName="0.4-preview-v2">
+    android:versionCode="3"
+    android:versionName="0.5-narrow-preview">
 
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
 
     <!-- ZERO permissions: no uses-permission elements at all, in particular NO android.permission.INTERNET.
-         H5-Chat v2 Preview: on-device loop H5-R v2 (pure-Java router) -> H5-S v2 (pure-Java state core)
-         -> H5-O v3 (Go libh2cli.so, [STATE] formatter; H3 memory disabled with -no-mem-context).
-         H5-M is host-side only; no retrieval index is bundled. No H3-Lite / H4 weights. CPU only, no network APIs. -->
+         H5-Chat narrow-preview: narrow on-device loop H5-R v2 (pure-Java router) -> route gate -> H5-S v2
+         (pure-Java state core) -> H5-O v3.2 (Go libh2cli.so, [STATE] formatter) ONLY for accepted count_char/
+         register/arith states. Gate rejects / out-of-domain: state=abstain, H5-S and H5-O are NOT run, local
+         safe "don't know" text. No free-chat path, no code model, no H5-M/RAG index, no H3-Lite/H4 weights.
+         CPU only, no network APIs. -->
 
     <application
         android:label="@string/app_name"

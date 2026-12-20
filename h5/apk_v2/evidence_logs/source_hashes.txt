@@ -1,4 +1,4 @@
-=== host 2026-12-20T11:22:55+08:00 ===
+=== host 2026-12-20T12:46:03+08:00 ===
 h5_o model:
 4c8bf331e28298139d5a93f3dab52b43c709bebdfb92e604e8063732322144e1  /home/ship-2057/dsh-space/tai/H5/android_v2/inputs/h5_o_v3.h2m
 19799761 bytes
@@ -15,13 +15,13 @@ runtime libs:
 a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /home/ship-2057/dsh-space/tai/H5/android_v2/app/jniLibs/x86_64/libh2cli.so
 f0a7a4e1d129c9c3733af8026f7afe22b7a7e056e55e43b444d274060f2a55bf  /home/ship-2057/dsh-space/tai/H5/android_v2/app/jniLibs/arm64-v8a/libh2cli.so
 app sources:
-7927eff91e06f603c153b738bdaaef5ab57b1da1499ee699dbae5c2f2b4f6c49  /home/ship-2057/dsh-space/tai/H5/android_v2/app/AndroidManifest.xml
-881cea753a906eaf0bc1284cf4d0bf069b3987e58855866c5c35b0227d490158  /home/ship-2057/dsh-space/tai/H5/android_v2/app/res/values/strings.xml
+ddfc54fdcd4e65a204c233f9832957ec433d336e101f0ecaf4949feb37bc8ba3  /home/ship-2057/dsh-space/tai/H5/android_v2/app/AndroidManifest.xml
+db4547eed5a4a102f0297f3327a89acf92cc466b8433ad500cf258fc9df75c6b  /home/ship-2057/dsh-space/tai/H5/android_v2/app/res/values/strings.xml
 e35069e9ce8b37097ce580ffbf0182ff5c9513a7dfbdf8d3fee08854e4e2513a  /home/ship-2057/dsh-space/tai/H5/android_v2/app/src/org/hydrogen/h5/H5Bundle.java
 495604d85e0d50d21483a8e37e59b188ce48a54b10e7c2a9c58cfd08078cb6c2  /home/ship-2057/dsh-space/tai/H5/android_v2/app/src/org/hydrogen/h5/H5R.java
 20e491f03a51b880ffdc9f4b3dfa25f77fc52d9cf057ae5160fbf323316af841  /home/ship-2057/dsh-space/tai/H5/android_v2/app/src/org/hydrogen/h5/H5S.java
-6f2137830023b835adc375a7ac19dea8b81fb9314420850ab582570c978593af  /home/ship-2057/dsh-space/tai/H5/android_v2/app/src/org/hydrogen/h5/MainActivity.java
-d91d1625998e29258fecb332b25613b07d2629c0ef957c42195e6e9b67d25873  H5/android_v2/scripts/build_h5_apk.sh
+cd79ec858f6f32263491b28c42ea708bde928e0239a10a8da2a7caf84f80dc7f  /home/ship-2057/dsh-space/tai/H5/android_v2/app/src/org/hydrogen/h5/MainActivity.java
+85743a80614ace78a3ae2167a6d42bdf5dc08fdc4128e33b42cf9be55bace28f  H5/android_v2/scripts/build_h5_apk.sh
 apk:
-e09b913b6eaeb25caa517c97ffc9556575a46d9c4670c40b7502682ee55f90f1  /home/ship-2057/dsh-space/tai/H5/apk_v2/hydrogen-h5-chat-v2-preview.apk
-32797975 bytes
+be88d0d9b61cbaee26834bd781bc241c91e7a62f2084b5ca4bfc70cca132406c  /home/ship-2057/dsh-space/tai/H5/apk_v2/hydrogen-h5-chat-narrow-preview.apk
+32802071 bytes

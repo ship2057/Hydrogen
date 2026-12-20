@@ -1,6 +1,6 @@
 {
   "ui_typed": {
-    "mode": "chat",
+    "mode": "pipeline",
     "prompt": "Hello H5",
     "timeout": 240
   },
@@ -14,9 +14,14 @@
     "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
     "timeout": 300
   },
-  "ui_prefill_chat": {
+  "ui_prefill_ood": {
     "mode": "pipeline",
     "prompt": "你好",
+    "timeout": 300
+  },
+  "ui_prefill_trap": {
+    "mode": "pipeline",
+    "prompt": "1+13有几个数字",
     "timeout": 300
   },
   "cases": [
@@ -62,13 +67,6 @@
       "timeout": 300
     },
     {
-      "tag": "register_en",
-      "mode": "pipeline",
-      "prompt": "R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.",
-      "ablation": "none",
-      "timeout": 300
-    },
-    {
       "tag": "arith_zh_k2",
       "mode": "pipeline",
       "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
@@ -76,42 +74,84 @@
       "timeout": 300
     },
     {
-      "tag": "chat_hello",
+      "tag": "register_en",
+      "mode": "pipeline",
+      "prompt": "R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "trap_stob",
+      "mode": "pipeline",
+      "prompt": "stobrrrrrrr有几个r",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "trap_str_m",
+      "mode": "pipeline",
+      "prompt": "strrrrrrrrrrrrr有几个m",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "trap_digit_count",
+      "mode": "pipeline",
+      "prompt": "1+13有几个数字",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "trap_capability",
+      "mode": "pipeline",
+      "prompt": "展示你的能力",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "trap_code",
+      "mode": "pipeline",
+      "prompt": "编写GO语言微服务",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "ood_hello",
       "mode": "pipeline",
       "prompt": "你好",
       "ablation": "none",
       "timeout": 300
     },
     {
-      "tag": "chat_tired",
+      "tag": "ood_tired",
       "mode": "pipeline",
       "prompt": "今天好累啊",
       "ablation": "none",
       "timeout": 300
     },
     {
-      "tag": "chat_sad",
+      "tag": "ood_sad",
       "mode": "pipeline",
       "prompt": "我有点难过",
       "ablation": "none",
       "timeout": 300
     },
     {
-      "tag": "chat_identity",
+      "tag": "ood_identity",
       "mode": "pipeline",
       "prompt": "介绍一下你自己",
       "ablation": "none",
       "timeout": 300
     },
     {
-      "tag": "chat_joke",
+      "tag": "ood_joke",
       "mode": "pipeline",
       "prompt": "讲个笑话吧",
       "ablation": "none",
       "timeout": 300
     },
     {
-      "tag": "chat_en",
+      "tag": "ood_en",
       "mode": "pipeline",
       "prompt": "How are you?",
       "ablation": "none",
@@ -129,13 +169,6 @@
       "mode": "pipeline",
       "prompt": "单词 strawberry 里面有几个字母 r?",
       "ablation": "route_off",
-      "timeout": 300
-    },
-    {
-      "tag": "ablate_state_drop",
-      "mode": "pipeline",
-      "prompt": "单词 strawberry 里面有几个字母 r?",
-      "ablation": "state_drop",
       "timeout": 300
     }
   ]

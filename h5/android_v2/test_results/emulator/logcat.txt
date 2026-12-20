@@ -1,18 +1,15 @@
 --------- beginning of main
-12-20 11:24:58.809 12037 12037 I HydrogenH5: onCreate nativeDir=/data/app/~~JvyFM3Hvcr3RBAic4ckyZQ==/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h5/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h5/files
-12-20 11:24:58.863 12037 12062 I HydrogenH5: 就绪 · H5-R v2 + H5-S v2 + H5-O v3（端侧，无检索索引）
-12-20 11:25:03.946 12037 12037 I HydrogenH5: 端侧管线运行中：H5-R → H5-S → H5-O…
-12-20 11:25:03.998 12037 12062 I HydrogenH5: models loaded: H5-S + H5-R
-12-20 11:25:04.773 12037 12062 I HydrogenH5: cmd exit=0 ms=518 args=[-llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -no-mem-context, -prompt, [STATE]{"task":"chat"}[/STATE]
-12-20 11:25:04.773 12037 12062 I HydrogenH5: 你好, -max-new, 128, -threads, 2, -json]
-12-20 11:25:04.776 12037 12062 I HydrogenH5: pipeline done abort=none route=register|init=0,0,0,0,0,0,0,0|program=[0,0,0] state={"task":"chat"} ms=777 guard=none
-12-20 11:25:04.791 12037 12037 I HydrogenH5: 完成 · route=register · state=chat · H5-R 256 ms · H5-S 0 ms · H5-O 518 ms
-12-20 11:25:08.631 12129 12129 I HydrogenH5: onCreate nativeDir=/data/app/~~JvyFM3Hvcr3RBAic4ckyZQ==/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h5/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h5/files
-12-20 11:25:08.710 12129 12152 I HydrogenH5: 就绪 · H5-R v2 + H5-S v2 + H5-O v3（端侧，无检索索引）
-12-20 11:25:12.173 12129 12129 I HydrogenH5: 自检中…
-12-20 11:25:12.263 12129 12152 I HydrogenH5: models loaded: H5-S + H5-R
-12-20 11:25:14.213 12129 12152 I HydrogenH5: cmd exit=0 ms=519 args=[-selfcheck, -llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -json]
-12-20 11:25:14.845 12129 12152 I HydrogenH5: cmd exit=0 ms=625 args=[-llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -no-mem-context, -prompt, [STATE]{"task":"count_char","text":"strawberry","target":"r","answer":3,"verified":true}[/STATE]
-12-20 11:25:14.845 12129 12152 I HydrogenH5: 草莓里有几个字母 r？, -max-new, 96, -threads, 2, -json]
-12-20 11:25:15.369 12129 12152 I HydrogenH5: cmd exit=0 ms=519 args=[-llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -no-mem-context, -prompt, 草莓里有几个字母 r？, -max-new, 96, -threads, 2, -json]
-12-20 11:25:15.397 12129 12129 I HydrogenH5: 自检 通过 7/7
+12-20 12:48:38.225 14036 14036 I HydrogenH5: onCreate nativeDir=/data/app/~~eiER8M56VqtpAxztb7y4TQ==/org.hydrogen.h5-QkKHkyh9hNbw1p-rasfT1Q==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h5/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h5/files
+12-20 12:48:38.298 14036 14060 I HydrogenH5: 就绪 · H5-Chat narrow-preview · H5-R + H5-S + H5-O（域外本地说『不知道』）
+12-20 12:48:43.211 14036 14036 I HydrogenH5: 端侧管线运行中：H5-R → H5-S → H5-O…
+12-20 12:48:43.263 14036 14060 I HydrogenH5: models loaded: H5-S + H5-R
+12-20 12:48:43.409 14036 14060 I HydrogenH5: pipeline done ablation=none route=count_char|1+|1 gate=count_char: rejected (digit_count_unsupported) state={"task":"abstain","reason":"digit_count_unsupported","verified":false} h5sRan=false h5oRan=false ms=146
+12-20 12:48:43.488 14036 14036 I HydrogenH5: 完成 · state=abstain · H5-R 146 ms · H5-S 未运行 · H5-O 未调用
+12-20 12:48:47.672 14122 14122 I HydrogenH5: onCreate nativeDir=/data/app/~~eiER8M56VqtpAxztb7y4TQ==/org.hydrogen.h5-QkKHkyh9hNbw1p-rasfT1Q==/lib/x86_64 filesDir=/data/user/0/org.hydrogen.h5/files extDir=/storage/emulated/0/Android/data/org.hydrogen.h5/files
+12-20 12:48:47.729 14122 14144 I HydrogenH5: 就绪 · H5-Chat narrow-preview · H5-R + H5-S + H5-O（域外本地说『不知道』）
+12-20 12:48:51.241 14122 14122 I HydrogenH5: 自检中…
+12-20 12:48:51.294 14122 14144 I HydrogenH5: models loaded: H5-S + H5-R
+12-20 12:48:53.133 14122 14144 I HydrogenH5: cmd exit=0 ms=521 args=[-selfcheck, -llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -json]
+12-20 12:48:53.870 14122 14144 I HydrogenH5: cmd exit=0 ms=728 args=[-llm-model, /data/user/0/org.hydrogen.h5/files/models/h5_o.h2m, -no-mem-context, -prompt, [STATE]{"task":"count_char","text":"strawberry","target":"r","answer":3,"verified":true}[/STATE]
+12-20 12:48:53.870 14122 14144 I HydrogenH5: 草莓里有几个字母 r？, -max-new, 96, -threads, 2, -json]
+12-20 12:48:54.274 14122 14122 I HydrogenH5: 自检 通过 8/8

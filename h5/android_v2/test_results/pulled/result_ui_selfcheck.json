@@ -1,14 +1,14 @@
 {
-  "app": "H5-Chat v2 Preview",
+  "app": "H5-Chat narrow-preview",
   "tag": "ui_selfcheck",
   "mode": "selfcheck",
-  "nativeDir": "\/data\/app\/~~JvyFM3Hvcr3RBAic4ckyZQ==\/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==\/lib\/x86_64",
+  "nativeDir": "\/data\/app\/~~eiER8M56VqtpAxztb7y4TQ==\/org.hydrogen.h5-QkKHkyh9hNbw1p-rasfT1Q==\/lib\/x86_64",
   "filesDir": "\/data\/user\/0\/org.hydrogen.h5\/files",
   "selfcheck": {
-    "app": "H5-Chat v2 Preview",
+    "app": "H5-Chat narrow-preview",
     "ok": true,
-    "checks_passed": 7,
-    "checks_total": 7,
+    "checks_passed": 8,
+    "checks_total": 8,
     "checks": [
       {
         "name": "h5s_count_strawberry_r",
@@ -41,14 +41,19 @@
         "detail": "H5-O text=strawberry 里有 3 个字母 r。"
       },
       {
-        "name": "h5o_state_drop_no_answer",
+        "name": "gate_rejects_digit_count",
         "ok": true,
-        "detail": "H5-O without state does not answer 3 (guard=non-answer, text=r = 102。)"
+        "detail": "reason=digit_count_unsupported (digit counting unsupported, must abstain)"
+      },
+      {
+        "name": "gate_rejects_ood_capability_code",
+        "ok": true,
+        "detail": "展示你的能力->register|init=0,0,0,0,0,0,0,0|program=[0,0,0]; 编写GO语言微服务->register|init=0,0,0,0,0,0,0,0|program=[0,0,0]; "
       }
     ],
-    "h5s": "pure-java H5-S v2 (645,249 params, state core)",
-    "h5r": "pure-java H5-R v2 (2+2 transformer + copy head)",
-    "h5o": "Go libh2cli.so + H5-O v3 [STATE] formatter; H3 memory disabled (-no-mem-context); no H5-M index bundled",
+    "h5s": "pure-java H5-S v2 seed1 full 10.24M (645,249 params, state core)",
+    "h5r": "pure-java H5-R v2 primary final (2+2 transformer + copy head, 839,553 params)",
+    "h5o": "Go libh2cli.so + H5-O v3.2 [STATE] formatter; called ONLY for accepted count_char\/register\/arith [STATE]; -no-mem-context; no H5-M index bundled",
     "native_selfcheck": {
       "app": "h2cli",
       "build": {
@@ -183,8 +188,8 @@
         "tokenizer": "byte_bpe",
         "unk_id": 3,
         "variant": "h5_o_state_formatter_from_scratch",
-        "vm_hwm_kb": 47120,
-        "vm_rss_kb": 47120,
+        "vm_hwm_kb": 46896,
+        "vm_rss_kb": 46896,
         "vocab_size": 4096
       },
       "model_info": {
@@ -220,8 +225,8 @@
         "tokenizer": "byte_bpe",
         "unk_id": 3,
         "variant": "h5_o_state_formatter_from_scratch",
-        "vm_hwm_kb": 47120,
-        "vm_rss_kb": 47120,
+        "vm_hwm_kb": 46896,
+        "vm_rss_kb": 46896,
         "vocab_size": 4096
       },
       "offline": {
@@ -233,12 +238,12 @@
       },
       "ok": true,
       "platform": "android\/amd64",
-      "process_ms": 462.911,
+      "process_ms": 436.377,
       "schema": "hydrogen_h2_go_runtime_v1",
       "threads": 2,
       "version": "1.0-h2",
-      "vm_hwm_kb": 47120,
-      "vm_rss_kb": 47120
+      "vm_hwm_kb": 46896,
+      "vm_rss_kb": 46896
     }
   }
 }

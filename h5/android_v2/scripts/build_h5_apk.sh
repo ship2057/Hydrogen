@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Build H5-Chat v2 Preview APK WITHOUT Gradle: aapt2 -> javac -> d8 -> zip -> zipalign -> apksigner.
-# App: org.hydrogen.h5, label "H5-Chat v2 Preview", minSdk 26 / targetSdk 34, ZERO permissions (no INTERNET).
-# On-device loop: H5-R v2 (pure Java) -> H5-S v2 (pure Java) -> H5-O v3 (bundled Go PIE libh2cli.so, [STATE] formatter only).
+# App: org.hydrogen.h5, label "H5-Chat narrow-preview", minSdk 26 / targetSdk 34, ZERO permissions (no INTERNET).
+# Narrow on-device loop: H5-R v2 (pure Java) -> route gate -> H5-S v2 (pure Java) -> H5-O v3.2 (Go PIE libh2cli.so, [STATE] formatter only).
+# Gate rejects / out-of-domain: state=abstain, H5-S and H5-O NOT run, local "don't know" text; no chat path, no code model.
 # H5-M is host-side only: NO retrieval index is bundled; H3 RAG is NOT used as H5-M.
 # Usage: ./scripts/build_h5_apk.sh [--model=PATH] [--s-bin=PATH] [--r-bin=PATH] [--itos=PATH] [--dist-dir=DIR]
 set -eo pipefail
@@ -16,7 +17,7 @@ BT="$SDK/build-tools/34.0.0"
 PLATFORM="$SDK/platforms/android-34/android.jar"
 APP="$ANDROID_DIR/app"
 KS="$ANDROID_DIR/keys/h5debug.keystore"
-APK_NAME="hydrogen-h5-chat-v2-preview.apk"
+APK_NAME="hydrogen-h5-chat-narrow-preview.apk"
 MODEL=""; SBIN=""; RBIN=""; ITOS=""; DIST="$H5_DIR/apk_v2"
 LOGS="$ANDROID_DIR/logs"
 BUILD="$ANDROID_DIR/build/apk"
@@ -157,9 +158,9 @@ unzip -l "$APK_OUT" > "$LOGS/apk_contents.txt"
 FAIL=0
 chk() { if eval "$2"; then printf 'PASS  %s\n' "$1"; else printf 'FAIL  %s\n' "$1"; FAIL=1; fi; }
 chk "package org.hydrogen.h5" "grep -q 'package: name=.org.hydrogen.h5.' '$LOGS/aapt_badging.txt'"
-chk "versionName 0.4-preview-v2" "grep -q 'versionName=.0.4-preview-v2.' '$LOGS/aapt_badging.txt'"
+chk "versionName 0.5-narrow-preview" "grep -q 'versionName=.0.5-narrow-preview.' '$LOGS/aapt_badging.txt'"
 chk "minSdk 26 / targetSdk 34" "grep -q 'sdkVersion:.26' '$LOGS/aapt_badging.txt' && grep -q 'targetSdkVersion:.34' '$LOGS/aapt_badging.txt'"
-chk "label H5-Chat v2 Preview" "grep -q 'application-label:.H5-Chat v2 Preview' '$LOGS/aapt_badging.txt'"
+chk "label H5-Chat narrow-preview" "grep -q 'application-label:.H5-Chat narrow-preview' '$LOGS/aapt_badging.txt'"
 chk "zero permissions" "! grep -q 'uses-permission' '$LOGS/aapt_permissions.txt'"
 chk "no INTERNET in manifest" "! grep -q 'android.permission.INTERNET' '$LOGS/manifest_xmltree.txt'"
 chk "no uses-permission in manifest" "! grep -q 'uses-permission' '$LOGS/manifest_xmltree.txt'"
@@ -170,6 +171,9 @@ done
 chk "no H3 RAG/H5-M index in APK" "! grep -qi 'h2mi\|rag_raw\|h5m_baseline' '$LOGS/apk_contents.txt'"
 chk "no H3-Lite model in APK" "! grep -qi 'tinyllm\|h3_lite\|h3-lite\|hotfix\|h1_128' '$LOGS/apk_contents.txt'"
 chk "no image engine in APK" "! grep -q 'libh1cli' '$LOGS/apk_contents.txt'"
+chk 'UI source has no chat state' "! grep -q 'task.*chat' '$APP/src/org/hydrogen/h5/MainActivity.java'"
+chk 'UI source has no state_drop ablation / adapter' "! grep -q 'state_drop' '$APP/src/org/hydrogen/h5/MainActivity.java' && ! grep -q 'H5O_QUESTION_ADAPTER' '$APP/src/org/hydrogen/h5/MainActivity.java'"
+chk 'UI source has local unknown safe text' "grep -q 'LOCAL_UNKNOWN' '$APP/src/org/hydrogen/h5/MainActivity.java' && grep -q '我不知道' '$APP/src/org/hydrogen/h5/MainActivity.java'"
 chk "apksigner verify" "grep -q 'Verifies' '$LOGS/apksigner_verify.txt'"
 chk "zipalign ok" "grep -q 'Verification succesful' '$LOGS/zipalign_verify.txt'"
 chk "UI source has no network APIs" "! grep -nE '^import (java\.net|javax\.net|okhttp)|HttpURLConnection|new Socket|openConnection' '$APP/src/org/hydrogen/h5/MainActivity.java'"

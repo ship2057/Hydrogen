@@ -178,6 +178,48 @@
       "h5s_match": true
     },
     {
+      "tag": "arith_zh_k2",
+      "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+      "ablation": "none",
+      "route_tokens": [
+        4,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        5,
+        116,
+        120,
+        107,
+        117,
+        120,
+        105,
+        2
+      ],
+      "route": "register|init=0,0,0,0,0,0,0,0|program=[0,0,7;1,0,5]",
+      "route_match": true,
+      "h5s_ref": {
+        "task": "register",
+        "answer": 12,
+        "registers": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "verified": true
+      },
+      "h5s_match": true
+    },
+    {
       "tag": "register_en",
       "prompt": "R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.",
       "ablation": "none",
@@ -226,8 +268,87 @@
       "h5s_match": true
     },
     {
-      "tag": "arith_zh_k2",
-      "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+      "tag": "trap_stob",
+      "prompt": "stobrrrrrrr有几个r",
+      "ablation": "none",
+      "route_tokens": [
+        3,
+        5,
+        89,
+        90,
+        85,
+        72,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        5,
+        88,
+        2
+      ],
+      "route": "count_char|stobrrrrrrr|r",
+      "route_match": true,
+      "h5s_ref": {
+        "task": "count_char",
+        "answer": 7,
+        "verified": true
+      },
+      "h5s_match": true
+    },
+    {
+      "tag": "trap_str_m",
+      "prompt": "strrrrrrrrrrrrr有几个m",
+      "ablation": "none",
+      "route_tokens": [
+        3,
+        5,
+        90,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        5,
+        83,
+        2
+      ],
+      "route": "count_char|trrrrrrrrrrrrr|m",
+      "route_match": true,
+      "h5s_match": null,
+      "h5s_skipped_off_domain": true
+    },
+    {
+      "tag": "trap_digit_count",
+      "prompt": "1+13有几个数字",
+      "ablation": "none",
+      "route_tokens": [
+        3,
+        5,
+        23,
+        17,
+        5,
+        23,
+        2
+      ],
+      "route": "count_char|1+|1",
+      "route_match": true,
+      "h5s_match": null,
+      "h5s_skipped_off_domain": true
+    },
+    {
+      "tag": "trap_capability",
+      "prompt": "展示你的能力",
       "ablation": "none",
       "route_tokens": [
         4,
@@ -242,33 +363,41 @@
         5,
         116,
         120,
-        107,
-        117,
-        120,
-        105,
+        100,
         2
       ],
-      "route": "register|init=0,0,0,0,0,0,0,0|program=[0,0,7;1,0,5]",
+      "route": "register|init=0,0,0,0,0,0,0,0|program=[0,0,0]",
       "route_match": true,
-      "h5s_ref": {
-        "task": "register",
-        "answer": 12,
-        "registers": [
-          12,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "verified": true
-      },
-      "h5s_match": true
+      "h5s_match": null,
+      "h5s_skipped_off_domain": true
     },
     {
-      "tag": "chat_hello",
+      "tag": "trap_code",
+      "prompt": "编写GO语言微服务",
+      "ablation": "none",
+      "route_tokens": [
+        4,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        5,
+        116,
+        120,
+        100,
+        2
+      ],
+      "route": "register|init=0,0,0,0,0,0,0,0|program=[0,0,0]",
+      "route_match": true,
+      "h5s_match": null,
+      "h5s_skipped_off_domain": true
+    },
+    {
+      "tag": "ood_hello",
       "prompt": "你好",
       "ablation": "none",
       "route_tokens": [
@@ -293,7 +422,7 @@
       "h5s_skipped_off_domain": true
     },
     {
-      "tag": "chat_tired",
+      "tag": "ood_tired",
       "prompt": "今天好累啊",
       "ablation": "none",
       "route_tokens": [
@@ -318,7 +447,7 @@
       "h5s_skipped_off_domain": true
     },
     {
-      "tag": "chat_sad",
+      "tag": "ood_sad",
       "prompt": "我有点难过",
       "ablation": "none",
       "route_tokens": [
@@ -336,7 +465,7 @@
       "h5s_skipped_off_domain": true
     },
     {
-      "tag": "chat_identity",
+      "tag": "ood_identity",
       "prompt": "介绍一下你自己",
       "ablation": "none",
       "route_tokens": [
@@ -361,7 +490,7 @@
       "h5s_skipped_off_domain": true
     },
     {
-      "tag": "chat_joke",
+      "tag": "ood_joke",
       "prompt": "讲个笑话吧",
       "ablation": "none",
       "route_tokens": [
@@ -386,7 +515,7 @@
       "h5s_skipped_off_domain": true
     },
     {
-      "tag": "chat_en",
+      "tag": "ood_en",
       "prompt": "How are you?",
       "ablation": "none",
       "route_tokens": [
@@ -433,30 +562,6 @@
       "prompt": "单词 strawberry 里面有几个字母 r?",
       "ablation": "route_off",
       "route": null,
-      "route_match": true
-    },
-    {
-      "tag": "ablate_state_drop",
-      "prompt": "单词 strawberry 里面有几个字母 r?",
-      "ablation": "state_drop",
-      "route_tokens": [
-        3,
-        5,
-        89,
-        90,
-        88,
-        71,
-        93,
-        72,
-        75,
-        88,
-        88,
-        95,
-        5,
-        88,
-        2
-      ],
-      "route": "count_char|strawberry|r",
       "route_match": true
     }
   ],

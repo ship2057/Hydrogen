@@ -1,10 +1,10 @@
-pkg_path=package:/data/app/~~JvyFM3Hvcr3RBAic4ckyZQ==/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==/base.apk
-versionCode=2 minSdk=26 targetSdk=34
-    versionName=0.4-preview-v2
+pkg_path=package:/data/app/~~eiER8M56VqtpAxztb7y4TQ==/org.hydrogen.h5-QkKHkyh9hNbw1p-rasfT1Q==/base.apk
+versionCode=3 minSdk=26 targetSdk=34
+    versionName=0.5-narrow-preview
     installerPackageName=null
-native_dir=/data/app/~~JvyFM3Hvcr3RBAic4ckyZQ==/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==/lib/x86_64
+native_dir=/data/app/~~eiER8M56VqtpAxztb7y4TQ==/org.hydrogen.h5-QkKHkyh9hNbw1p-rasfT1Q==/lib/x86_64
 total 8
-drwxr-xr-x 2 system system       0 2026-12-20 11:22 .
-drwxr-xr-x 2 system system       0 2026-12-20 11:22 ..
--r-xr-xr-x 1 system system 3495640 2026-12-20 11:22 libh2cli.so
-a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /data/app/~~JvyFM3Hvcr3RBAic4ckyZQ==/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==/lib/x86_64/libh2cli.so
+drwxr-xr-x 2 system system       0 2026-12-20 12:46 .
+drwxr-xr-x 2 system system       0 2026-12-20 12:46 ..
+-r-xr-xr-x 1 system system 3495640 2026-12-20 12:46 libh2cli.so
+a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /data/app/~~eiER8M56VqtpAxztb7y4TQ==/org.hydrogen.h5-QkKHkyh9hNbw1p-rasfT1Q==/lib/x86_64/libh2cli.so

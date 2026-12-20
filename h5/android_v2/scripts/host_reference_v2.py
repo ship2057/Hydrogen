@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Host reference for H5-Chat v2: runs the same pure-Java H5-R/H5-S classes + host Linux h2cli (H5-O)."""
+"""Host reference for H5-Chat narrow-preview: runs the same pure-Java H5-R/H5-S classes + host Linux h2cli (H5-O).
+H5-O is invoked ONLY when the host pipeline produced a [STATE] prompt (accepted count_char/register/arith).
+Gate rejects / out-of-domain: state=abstain, no H5-S, no H5-O, local safe text."""
 import argparse, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -25,10 +27,10 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     spec = json.load(open(a.cases, encoding="utf-8"))
+    ui_keys = [k for k in spec.keys() if k.startswith("ui_")]
     items = list(spec["cases"])
-    for k in ("ui_typed", "ui_prefill_strawberry", "ui_prefill_arith", "ui_prefill_chat"):
-        if k in spec:
-            c = dict(spec[k]); c.setdefault("tag", k); c.setdefault("ablation", "none"); items.append(c)
+    for k in ui_keys:
+        c = dict(spec[k]); c.setdefault("tag", k); c.setdefault("ablation", "none"); items.append(c)
     seen = set(); results = {}
     for c in items:
         tag = c.get("tag", c.get("mode", "case"))
@@ -36,15 +38,18 @@ def main():
         seen.add(tag)
         prompt = c.get("prompt", ""); abl = c.get("ablation", "none")
         if c.get("mode") == "selfcheck":
-            # host selfcheck: h5cli selfcheck + direct Java checks via HostPipeline on the two canonical prompts
             sc = run_json([a.h2cli, "-selfcheck", "-llm-model", a.model, "-json"])
             results[tag] = {"mode": "selfcheck", "h2cli_selfcheck": sc}
             print("HOST selfcheck ok=%s %s/%s" % (sc.get("ok"), sc.get("checks_passed"), sc.get("checks_total")))
             continue
         pipe = run_json([a.java, "-cp", a.classes, "HostPipeline", a.s_bin, a.r_bin, a.itos, prompt, abl])
-        h5o = run_json([a.h2cli, "-llm-model", a.model, "-no-mem-context", "-prompt", pipe["h5o_prompt"], "-max-new", str(a.max_new), "-threads", "2", "-json"])
+        h5o = None
+        if pipe.get("h5o_prompt"):
+            h5o = run_json([a.h2cli, "-llm-model", a.model, "-no-mem-context", "-prompt", pipe["h5o_prompt"], "-max-new", str(a.max_new), "-threads", "2", "-json"])
+            pipe["final_text"] = h5o.get("text") or ""
         results[tag] = {"mode": c.get("mode", "pipeline"), "prompt": prompt, "ablation": abl, "pipeline": pipe, "h5o": h5o}
-        print("HOST %-22s route=%s state=%s h5o=%r" % (tag, pipe.get("route"), pipe.get("state_json"), (h5o.get("text") or "")[:60]))
+        out = pipe.get("final_text") or ""
+        print("HOST %-22s state=%-10s h5s=%-5s h5o=%-5s route=%s | out=%r" % (tag, pipe.get("state_task"), pipe.get("h5s_ran"), pipe.get("h5o_called"), pipe.get("route"), out[:60]))
     json.dump(results, open(os.path.join(a.out, "host_reference.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 if __name__ == "__main__":

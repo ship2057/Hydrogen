@@ -40,10 +40,12 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 
 /**
- * H5-Chat v2 Preview Android shell.
- * On-device loop: H5-R v2 (pure-Java seq2seq router) -> H5-S v2 (pure-Java state core) -> H5-O v3 (Go libh2cli, [STATE] formatter).
- * Off-domain input uses H5-O's {task:chat} state (never a bare LLM prompt). H5-M is host-side only; no retrieval index is bundled.
- * Zero permissions, no INTERNET, no network APIs. Assets are copied to filesDir on first run; libh2cli.so runs from nativeLibraryDir.
+ * H5-Chat narrow-preview Android shell.
+ * Narrow on-device loop: H5-R v2 (pure-Java router) -> route gate -> H5-S v2 (pure-Java state core)
+ * -> [STATE] JSON -> H5-O v3.2 (Go libh2cli, [STATE] formatter) ONLY for accepted count_char/register/arith.
+ * Gate rejects / out-of-domain / unverified: state=abstain, H5-S and H5-O are NOT run, local safe "don't know" text.
+ * There is no free-chat path, no chat state, no code model, no LLM fallback, no network. H5-M is host-side only.
+ * Zero permissions, no INTERNET, no network APIs. Assets are copied to filesDir on first run.
  */
 public class MainActivity extends Activity {
   static final String TAG = "HydrogenH5";
@@ -55,22 +57,18 @@ public class MainActivity extends Activity {
   static final String S_ASSET = "models/" + S_BIN;
   static final String R_ASSET = "models/" + R_BIN;
   static final String ITOS_ASSET = "models/" + R_ITOS;
-  static final String MARKER = "h5_v2_assets.ok";
+  static final String MARKER = "h5_narrow_assets.ok";
   static final int DEFAULT_MAX_NEW = 128;
-  static final String APP_TITLE = "H5-Chat v2 Preview";
-  static final String BADGE = "Preview 预览版 · 端侧 H5-R + H5-S + H5-O · 离线 · 零权限 · 无 INTERNET · CPU";
-  static final String NOTE = "端侧管线：H5-R v2 路由 → H5-S v2 状态计算 → H5-O v3.2 仅按 [STATE] 格式化｜H5-M 仅在主机端（APK 不内置检索索引）｜支持计数、模 16 寄存器/算术，其余问题走 H5-O chat/abstain 状态｜不联网、零权限";
-  static final String CHAT_FALLBACK = "我暂时没有能处理这个问题的状态。H5-Chat v2 只对计数和模 16 寄存器/算术问题做状态计算后作答，其他问题不会凭空生成。";
+  static final String APP_TITLE = "H5-Chat narrow-preview";
+  static final String BADGE = "Narrow Preview 窄任务预览 · 端侧 H5-R + H5-S + H5-O · 离线 · 零权限 · 无 INTERNET · CPU";
+  static final String NOTE = "narrow-preview：只做字符计数与模 16 寄存器/算术计算（H5-R 路由 → H5-S 状态计算 → H5-O 仅格式化 [STATE]）。路由闸门拒绝 / 域外 / 校验未通过 → 本地回答『不知道』，不调用 H5-S、不调用 H5-O；没有自由聊天、没有代码模型、没有 LLM 回退、不联网。";
+  static final String LOCAL_UNKNOWN = "我不知道。这个问题不在 H5-Chat narrow-preview 的能力范围内：它只做字符计数和模 16 寄存器/算术计算，其他问题不作答、不猜测。";
   static final int C_USER_BG = Color.rgb(214, 230, 255);
   static final int C_ASST_BG = Color.rgb(241, 243, 245);
   static final int C_ERR_BG = Color.rgb(253, 232, 232);
   static final int C_USER_LABEL = Color.rgb(30, 80, 150);
   static final int C_ASST_LABEL = Color.rgb(70, 110, 90);
   static final String[] OP_NAMES = {"set", "add", "xor", "sub"};
-  // H5-O v3.2 covers H5-R v2 arithmetic prompt phrasings and K=1..3 register/arith states: pass the original
-  // user question through unchanged (no question adapter).
-  static final boolean H5O_QUESTION_ADAPTER = false;
-
   EditText input;
   TextView status;
   LinearLayout chatBox;
@@ -95,7 +93,7 @@ public class MainActivity extends Activity {
     Log.i(TAG, "onCreate nativeDir=" + nativeDir + " filesDir=" + baseDir + " extDir=" + extDir);
     setContentView(buildUi());
     addSystem(NOTE);
-    addBubble("H5-O", "你好，我是 H5-Chat v2 Preview。H5-R 在端侧解析你的问题，H5-S 做状态计算，H5-O 只把 [STATE] 结果格式化成回答。试试「单词 strawberry 里面有几个字母 r?」或「初始时 R0=3，其他寄存器都是 0。依次执行：加上 4。求 R0 的值（模 16）。」", "端侧 H5-R → H5-S → H5-O", false, false);
+    addBubble("本地", "你好，我是 H5-Chat narrow-preview（窄任务预览版）。我只做字符计数和模 16 寄存器/算术计算：H5-R 解析问题，H5-S 计算状态，H5-O 只把 [STATE] 格式化成回答；其他问题我会直接说『不知道』，不猜测、不调用 H5-O。可以试试「单词 strawberry 里面有几个字母 r?」或「初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。」", "narrow-preview · 本地说明", false, false);
     final Intent it = getIntent();
     final String autorunPrompt = it != null ? it.getStringExtra("prompt") : null;
     final boolean autorun = it != null && it.getBooleanExtra("autorun", false);
@@ -104,15 +102,15 @@ public class MainActivity extends Activity {
       @Override public void run() {
         try {
           prepareAssets();
-          setStatus("就绪 · H5-R v2 + H5-S v2 + H5-O v3（端侧，无检索索引）");
+          setStatus("就绪 · H5-Chat narrow-preview · H5-R + H5-S + H5-O（域外本地说『不知道』）");
           if (autorun) {
             String mode = it.getStringExtra("mode");
-            if (mode == null) mode = "chat";
+            if (mode == null) mode = "pipeline";
             String tag = it.getStringExtra("tag");
             if (tag == null) tag = mode;
             String ablation = it.getStringExtra("ablation");
             if (ablation == null) ablation = "none";
-            String prompt = autorunPrompt != null ? autorunPrompt : "你好";
+            String prompt = autorunPrompt != null ? autorunPrompt : "单词 strawberry 里面有几个字母 r?";
             int maxNew = it.getIntExtra("max_new", DEFAULT_MAX_NEW);
             runAutorun(mode, tag, prompt, ablation, maxNew);
           } else if (prefill != null) {
@@ -169,7 +167,7 @@ public class MainActivity extends Activity {
     inputRow.setOrientation(LinearLayout.HORIZONTAL);
     inputRow.setGravity(Gravity.CENTER_VERTICAL);
     input = new EditText(this);
-    input.setHint("输入问题（计数 / 模 16 寄存器·算术 / 聊天）…");
+    input.setHint("输入问题（仅字符计数 / 模 16 寄存器·算术）…");
     input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
     input.setMinLines(1);
     input.setMaxLines(4);
@@ -279,7 +277,7 @@ public class MainActivity extends Activity {
         try {
           prepareAssets();
           final PipelineResult pr = runPipeline(prompt, "none", DEFAULT_MAX_NEW);
-          writePipelineEvidence("ui_last", "chat", prompt, "none", pr);
+          writePipelineEvidence("ui_last", "pipeline", prompt, "none", pr);
           ui.post(new Runnable() { @Override public void run() { setBusy(false); showPipelineResult(pr, "none"); }});
         } catch (Exception e) {
           Log.e(TAG, "pipeline failed", e);
@@ -462,11 +460,12 @@ public class MainActivity extends Activity {
     String prompt; String ablation = "none";
     int[] srcIds; int[] routeTokens; H5R.Route route; boolean routeOff;
     String gate = ""; boolean onDomain;
+    boolean h5sRan = false, h5oRan = false;
+    String abstainReason = "";
     int countAnswer = -1; int countTruth = -1; int[] regs; int[] truthRegs;
     String stateTask = ""; String stateJson = "";
     int h5sMs; int h5rMs;
     CliResult h5o;
-    String mode = "chat";
     String guard = "none";
     boolean fallback = false;
     String finalText = "";
@@ -476,10 +475,12 @@ public class MainActivity extends Activity {
 
   static boolean hasDigit(String s) { for (int i = 0; i < s.length(); i++) { char c = s.charAt(i); if (c >= '0' && c <= '9') return true; } return false; }
 
+  /** Arithmetic/register prompts must carry digit(s) and register/mod-16/arithmetic cues (tightened; no generic chat words). */
   static boolean looksArithmetic(String prompt) {
     if (prompt == null || !hasDigit(prompt)) return false;
     String low = prompt.toLowerCase(Locale.ROOT);
-    String[] cues = {"r0", "r1", "register", "寄存器", "模 16", "模16", "mod 16", "mod16", "加上", "减去", "异或", "加 ", "减 ", "add ", "subtract", "xor", "初值", "初始", "开始", "start", "begin", "执行", "apply", "increase", "decrease", "compute", "calculate", "计算", "求 "};
+    String[] cues = {"r0", "r1", "r2", "register", "寄存器", "模 16", "模16", "mod 16", "mod16", "modulo 16",
+        "加上", "减去", "异或", "add ", "subtract", "xor", "初值", "初始", "执行", "apply"};
     for (String c : cues) if (low.contains(c)) return true;
     return false;
   }
@@ -528,41 +529,63 @@ public class MainActivity extends Activity {
     return false;
   }
 
-  static boolean validCountRoute(H5R.Route r, String prompt) {
-    if (r == null || !"count_char".equals(r.task) || r.text == null) return false;
+  static boolean hasDigitCue(String prompt) {
+    String low = prompt.toLowerCase(Locale.ROOT);
+    String[] cues = {"数字", "digit", "digits", "numeric", "number of digits", "numbers in"};
+    for (String c : cues) if (low.contains(c)) return true;
+    return false;
+  }
+
+  static boolean isAsciiAlnum(char c) {
+    return (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || (c >= '0' && c <= '9');
+  }
+
+  /** True iff text occurs in prompt as a whole token (not a substring of a longer latin/digit run). */
+  static boolean wordBounded(String prompt, String text) {
+    if (prompt == null || text == null || text.isEmpty()) return false;
+    int from = 0;
+    while (true) {
+      int idx = prompt.indexOf(text, from);
+      if (idx < 0) return false;
+      boolean leftOk = idx == 0 || !isAsciiAlnum(prompt.charAt(idx - 1));
+      int end = idx + text.length();
+      boolean rightOk = end >= prompt.length() || !isAsciiAlnum(prompt.charAt(end));
+      if (leftOk && rightOk) return true;
+      from = idx + 1;
+    }
+  }
+
+  /** Returns null if count route is acceptable; otherwise a short reject reason (never calls H5-S/H5-O on reject). */
+  static String countRouteRejectReason(H5R.Route r, String prompt) {
+    if (r == null || !"count_char".equals(r.task) || r.text == null) return "invalid_count_route";
     String t = r.text;
-    if (t.length() < 2 || t.length() > 32) return false;
+    if (t.length() < 2 || t.length() > 32) return "invalid_text_length";
     boolean alnum = false;
     for (int i = 0; i < t.length(); i++) {
       char c = t.charAt(i);
-      if (c < 32 || c > 126) return false;
+      if (c < 32 || c > 126) return "invalid_text_chars";
       if (Character.isLetterOrDigit(c)) alnum = true;
     }
-    if (!alnum) return false;
-    if (!Character.isLetterOrDigit(r.target)) return false;
-    if (!prompt.contains(t)) return false;
-    if (!prompt.contains(String.valueOf(r.target))) return false;
-    return hasCountCue(prompt);
+    if (!alnum) return "invalid_text";
+    if (Character.isDigit(r.target)) return "digit_count_unsupported";
+    if (!Character.isLetter(r.target)) return "invalid_target";
+    if (hasDigitCue(prompt)) return "digit_count_unsupported";
+    if (!wordBounded(prompt, t)) return "route_text_not_whole_word_in_prompt";
+    if (!prompt.contains(String.valueOf(r.target))) return "target_not_in_prompt";
+    if (!hasCountCue(prompt)) return "no_count_cue";
+    return null;
   }
 
-  static String h5oQuestion(String question, H5R.Route route) {
-    if (!H5O_QUESTION_ADAPTER || route == null || !"register".equals(route.task) || route.program == null) return question;
-    int k = route.program.length;
-    if (k >= 4) return "执行这段寄存器程序后，结果是什么？";
-    if (k >= 2 && route.program[0][0] == 0 && route.program[0][1] == 0 && route.program[1][1] == 0) {
-      int a = route.program[0][2], op = route.program[1][0], b = route.program[1][2];
-      if (op == 1) return "请计算：" + a + " + " + b + "。";
-      if (op == 3) return "请计算：" + a + " - " + b + "。";
-    }
-    return "执行这段寄存器程序后，结果是什么？";
-  }
+  static boolean validCountRoute(H5R.Route r, String prompt) { return countRouteRejectReason(r, prompt) == null; }
 
   PipelineResult runPipeline(String question, String ablation, int maxNew) throws Exception {
     ensureModels();
     PipelineResult pr = new PipelineResult();
-    pr.prompt = question; pr.ablation = ablation == null ? "none" : ablation;
+    pr.prompt = question;
+    pr.ablation = (ablation == null || ablation.isEmpty()) ? "none" : ablation;
+    if (!"h5s_off".equals(pr.ablation) && !"route_off".equals(pr.ablation)) pr.ablation = "none";
     long tAll = System.currentTimeMillis();
-    // ---- 1) H5-R router (on-device, pure Java)
+    // ---- 1) H5-R router (on-device, pure Java) + route gate
     if (!"route_off".equals(pr.ablation)) {
       long tr = System.currentTimeMillis();
       pr.srcIds = h5r.tokenize(question);
@@ -571,58 +594,78 @@ public class MainActivity extends Activity {
       pr.h5rMs = (int) (System.currentTimeMillis() - tr);
       if (pr.route != null) {
         if ("count_char".equals(pr.route.task)) {
-          pr.onDomain = validCountRoute(pr.route, question);
-          pr.gate = pr.onDomain ? "count_char: valid route (text+target in prompt + count cue)" : "count_char: rejected (invalid route/text/target/cue)";
+          String reason = countRouteRejectReason(pr.route, question);
+          pr.onDomain = reason == null;
+          pr.gate = pr.onDomain ? "count_char: valid route (whole-word text + letter target + count cue)" : "count_char: rejected (" + reason + ")";
+          if (!pr.onDomain) pr.abstainReason = reason;
         } else if ("register".equals(pr.route.task)) {
           pr.onDomain = looksArithmetic(question);
           pr.gate = pr.onDomain ? "register: arithmetic/mod-16 prompt" : "register: rejected (not an arithmetic/mod-16 prompt)";
+          if (!pr.onDomain) pr.abstainReason = "not_arithmetic_or_register_prompt";
+        } else {
+          pr.gate = "route: unsupported task";
+          pr.abstainReason = "unsupported_route_task";
         }
       } else {
         pr.gate = "route decode failed";
+        pr.abstainReason = "route_decode_failed";
       }
     } else {
-      pr.routeOff = true; pr.gate = "route_off ablation";
+      pr.routeOff = true; pr.gate = "route_off ablation"; pr.abstainReason = "route_off";
     }
-    // ---- 2) H5-S state computation
-    if (pr.onDomain && !pr.routeOff) {
+    // ---- 2) H5-S state computation (ONLY when gate accepts)
+    boolean domain = pr.onDomain && !pr.routeOff;
+    if (domain) {
       long ts = System.currentTimeMillis();
       int mode = "h5s_off".equals(pr.ablation) ? H5S.MODE_STATE_ZERO : H5S.MODE_FULL;
+      boolean verified;
       if ("count_char".equals(pr.route.task)) {
         pr.countAnswer = h5s.countChar(pr.route.text, pr.route.target, mode);
         pr.countTruth = countExact(pr.route.text, pr.route.target);
-        boolean verified = pr.countAnswer == pr.countTruth;
+        verified = pr.countAnswer == pr.countTruth;
         pr.stateTask = "count_char";
         pr.stateJson = countState(pr.route.text, pr.route.target, pr.countAnswer, verified);
       } else {
         pr.regs = h5s.register(pr.route.init, pr.route.program, mode);
         pr.truthRegs = simulateRegister(pr.route.init, pr.route.program);
-        boolean verified = Arrays.equals(pr.regs, pr.truthRegs);
+        verified = Arrays.equals(pr.regs, pr.truthRegs);
         pr.stateTask = looksArithmetic(question) ? "arith" : "register";
         pr.stateJson = registerState(pr.stateTask, pr.route.init, pr.route.program, pr.regs, verified);
       }
+      pr.h5sRan = true;
       pr.h5sMs = (int) (System.currentTimeMillis() - ts);
-    } else {
-      if (pr.routeOff) { pr.stateTask = "abstain"; pr.stateJson = "{\"task\":\"abstain\",\"reason\":\"invalid_route\",\"verified\":false}"; }
-      else { pr.stateTask = "chat"; pr.stateJson = "{\"task\":\"chat\"}"; }
+      if (!verified && !"h5s_off".equals(pr.ablation)) {
+        // Never let H5-O verbalize a state that failed the exact verifier: abstain locally.
+        domain = false; pr.abstainReason = "h5s_verification_failed"; pr.gate = pr.gate + " -> H5-S verification failed";
+      }
     }
-    // ---- 3) H5-O formatter ([STATE] prefix; state_drop ablation omits the prefix)
-    String fmtQ = ("state_drop".equals(pr.ablation)) ? question : h5oQuestion(question, pr.onDomain ? pr.route : null);
-    pr.h5oQuestion = fmtQ;
-    String h5oPrompt = ("state_drop".equals(pr.ablation)) ? question : "[STATE]" + pr.stateJson + "[/STATE]\n" + fmtQ;
-    pr.h5o = runH5O(h5oPrompt, maxNew);
-    JSONObject j = pr.h5o.json;
-    boolean ok = j != null && j.optBoolean("ok", false);
-    String text = ok && j != null ? j.optString("text", "") : ("生成失败（exit=" + pr.h5o.exit + "）：" + (j != null ? j.optString("error", pr.h5o.text) : pr.h5o.text));
-    pr.error = ok ? "" : text;
-    pr.guard = looksDegenerate(text) ? "degenerate_output_detected" : "none";
-    if ("none".equals(pr.ablation) && "chat".equals(pr.stateTask) && "degenerate_output_detected".equals(pr.guard)) {
-      pr.fallback = true; pr.finalText = CHAT_FALLBACK;
-    } else if ("state_drop".equals(pr.ablation)) {
-      pr.finalText = text;
+    // ---- 3) H5-O formatter: ONLY accepted count_char/register/arith [STATE]; never chat/abstain, never bare prompt
+    if (domain) {
+      pr.onDomain = true;
+      pr.h5oQuestion = question;
+      String h5oPrompt = "[STATE]" + pr.stateJson + "[/STATE]\n" + question;
+      pr.h5o = runH5O(h5oPrompt, maxNew);
+      pr.h5oRan = true;
+      JSONObject j = pr.h5o.json;
+      boolean ok = j != null && j.optBoolean("ok", false);
+      String text = ok ? j.optString("text", "") : "";
+      pr.error = ok ? "" : ("h5o failed exit=" + pr.h5o.exit + (j != null ? " " + j.optString("error", "") : ""));
+      if (!ok || looksDegenerate(text)) {
+        pr.guard = ok ? "degenerate_output_detected" : "h5o_failed";
+        pr.fallback = true; pr.finalText = LOCAL_UNKNOWN;
+      } else {
+        pr.guard = "none"; pr.finalText = text;
+      }
     } else {
-      pr.finalText = text;
+      pr.onDomain = false;
+      pr.stateTask = "abstain";
+      if (pr.abstainReason == null || pr.abstainReason.isEmpty()) pr.abstainReason = pr.routeOff ? "route_off" : "gate_rejected";
+      pr.stateJson = "{\"task\":\"abstain\",\"reason\":\"" + jsonEsc(pr.abstainReason) + "\",\"verified\":false}";
+      pr.finalText = LOCAL_UNKNOWN;
+      pr.guard = "none"; pr.fallback = false;
+      pr.h5o = null; pr.h5oRan = false; pr.h5oQuestion = "";
     }
-    Log.i(TAG, "pipeline done abort=" + pr.ablation + " route=" + (pr.route != null ? pr.route.toStr() : "null") + " state=" + pr.stateJson + " ms=" + (System.currentTimeMillis() - tAll) + " guard=" + pr.guard);
+    Log.i(TAG, "pipeline done ablation=" + pr.ablation + " route=" + (pr.route != null ? pr.route.toStr() : "null") + " gate=" + pr.gate + " state=" + pr.stateJson + " h5sRan=" + pr.h5sRan + " h5oRan=" + pr.h5oRan + " ms=" + (System.currentTimeMillis() - tAll));
     return pr;
   }
 
@@ -648,34 +691,44 @@ public class MainActivity extends Activity {
     // 4) H5-R route for arithmetic prompt
     String q2 = "初始时 R0=3，其他寄存器都是 0。依次执行：加上 4。求 R0 的值（模 16）。";
     H5R.Route r2 = H5R.decodeRoute(h5r.generate(h5r.tokenize(q2)));
-    boolean c4 = r2 != null && "register".equals(r2.task) && r2.init != null && r2.program != null;
+    boolean c4 = r2 != null && "register".equals(r2.task) && r2.init != null && r2.program != null && looksArithmetic(q2);
     String s2 = r2 != null ? r2.toStr() : "null";
     checks.put(check("h5r_route_arith_mod16", c4, "route(\"" + q2 + "\")=" + s2));
-    // 5) native runtime selfcheck (H5-O v3 only, no memory index)
+    // 5) native runtime selfcheck (H5-O v3.2 model load only, no memory index, no inference)
     CliResult nc = runNativeSelfcheck();
     boolean c5 = nc.json != null && nc.json.optBoolean("ok", false);
     checks.put(check("h2cli_selfcheck_h5o_only", c5, "exit=" + nc.exit + " checks=" + (nc.json != null ? nc.json.optInt("checks_passed") + "/" + nc.json.optInt("checks_total") : "?")));
-    // 6) H5-O formats [STATE] strawberry=3 correctly
+    // 6) H5-O formats [STATE] strawberry=3 correctly (the only kind of prompt H5-O receives)
     String st = countState("strawberry", 'r', 3, true);
     String q3 = "草莓里有几个字母 r？";
     CliResult oc = runH5O("[STATE]" + st + "[/STATE]\n" + q3, 96);
     String ot = oc.json != null ? oc.json.optString("text", "") : "";
     boolean c6 = oc.json != null && oc.json.optBoolean("ok", false) && ot.contains("3") && !looksDegenerate(ot);
     checks.put(check("h5o_formats_state_strawberry_3", c6, "H5-O text=" + ot));
-    // 7) state-drop: without [STATE] H5-O must not answer 3 from knowledge
-    CliResult dc = runH5O(q3, 96);
-    String dt = dc.json != null ? dc.json.optString("text", "") : "";
-    boolean c7 = dc.json != null && dc.json.optBoolean("ok", false) && (looksDegenerate(dt) || !dt.contains("3"));
-    checks.put(check("h5o_state_drop_no_answer", c7, "H5-O without state does not answer 3 (guard=" + (looksDegenerate(dt) ? "degenerate" : "non-answer") + ", text=" + dt + ")"));
+    // 7) digit counting must be rejected by the gate (H5-S/H5-O never run)
+    H5R.Route rr = new H5R.Route(); rr.task = "count_char"; rr.text = "1+"; rr.target = '1';
+    String dq = "1+13有几个数字";
+    String dreason = countRouteRejectReason(rr, dq);
+    boolean c7 = !validCountRoute(rr, dq) && "digit_count_unsupported".equals(dreason);
+    checks.put(check("gate_rejects_digit_count", c7, "reason=" + dreason + " (digit counting unsupported, must abstain)"));
+    // 8) out-of-domain (capability / code) must be rejected by the gate
+    String[] ood = {"展示你的能力", "编写GO语言微服务"};
+    boolean c8 = true; StringBuilder od = new StringBuilder();
+    for (String q : ood) {
+      H5R.Route ro = H5R.decodeRoute(h5r.generate(h5r.tokenize(q)));
+      boolean rejected = ro == null || !("register".equals(ro.task) && looksArithmetic(q));
+      c8 = c8 && rejected; od.append(q).append("->").append(ro != null ? ro.toStr() : "null").append("; ");
+    }
+    checks.put(check("gate_rejects_ood_capability_code", c8, od.toString()));
     for (int i = 0; i < checks.length(); i++) if (checks.getJSONObject(i).optBoolean("ok", false)) pass++;
     JSONObject out = new JSONObject();
-    out.put("app", "H5-Chat v2 Preview");
+    out.put("app", "H5-Chat narrow-preview");
     out.put("ok", pass == checks.length());
     out.put("checks_passed", pass); out.put("checks_total", checks.length());
     out.put("checks", checks);
-    out.put("h5s", "pure-java H5-S v2 (645,249 params, state core)");
-    out.put("h5r", "pure-java H5-R v2 (2+2 transformer + copy head)");
-    out.put("h5o", "Go libh2cli.so + H5-O v3 [STATE] formatter; H3 memory disabled (-no-mem-context); no H5-M index bundled");
+    out.put("h5s", "pure-java H5-S v2 seed1 full 10.24M (645,249 params, state core)");
+    out.put("h5r", "pure-java H5-R v2 primary final (2+2 transformer + copy head, 839,553 params)");
+    out.put("h5o", "Go libh2cli.so + H5-O v3.2 [STATE] formatter; called ONLY for accepted count_char/register/arith [STATE]; -no-mem-context; no H5-M index bundled");
     out.put("native_selfcheck", nc.json != null ? nc.json : JSONObject.NULL);
     return out;
   }
@@ -700,35 +753,34 @@ public class MainActivity extends Activity {
 
   // ------------------------------------------------------------------ results
   String pipelineMeta(PipelineResult pr) {
-    StringBuilder sb = new StringBuilder("端侧管线");
+    StringBuilder sb = new StringBuilder("narrow-preview");
     if (!"none".equals(pr.ablation)) sb.append(" · 消融=").append(pr.ablation);
     if (pr.route != null) sb.append(" · H5-R: ").append(pr.route.toStr());
     else if (pr.routeOff) sb.append(" · H5-R: off");
-    else sb.append(" · H5-R: invalid");
-    if (pr.onDomain && !pr.routeOff) {
-      if ("count_char".equals(pr.stateTask)) sb.append(" · H5-S: count=").append(pr.countAnswer).append(pr.countAnswer == pr.countTruth ? " ✓" : " ✗(truth=" + pr.countTruth + ")");
-      else sb.append(" · H5-S: r0=").append(pr.regs != null ? pr.regs[0] : "?").append(pr.regs != null && Arrays.equals(pr.regs, pr.truthRegs) ? " ✓" : " ✗");
-    } else {
-      sb.append(" · H5-S: not run · state=").append(pr.stateTask);
+    else sb.append(" · H5-R: 无有效路由");
+    if ("abstain".equals(pr.stateTask)) {
+      sb.append(" · 闸门: ").append(pr.gate).append(" · H5-S: 未运行 · H5-O: 未调用 · 本地安全回答");
+      return sb.toString();
     }
+    if ("count_char".equals(pr.stateTask)) sb.append(" · H5-S: count=").append(pr.countAnswer).append(pr.countAnswer == pr.countTruth ? " ✓" : " ✗(truth=" + pr.countTruth + ")");
+    else sb.append(" · H5-S: r0=").append(pr.regs != null ? pr.regs[0] : "?").append(pr.regs != null && Arrays.equals(pr.regs, pr.truthRegs) ? " ✓" : " ✗");
     if (pr.h5o != null) {
       JSONObject j = pr.h5o.json;
       sb.append(" · H5-O: ").append(j != null ? j.optInt("n_generated", 0) + " tok / " + j.optString("finish_reason", "?") : ("exit=" + pr.h5o.exit));
     }
-    if (pr.fallback) sb.append(" · 已拦截循环输出");
-    else if ("degenerate_output_detected".equals(pr.guard) && !"state_drop".equals(pr.ablation)) sb.append(" · 输出异常").append(pr.guard);
+    if (pr.fallback) sb.append(" · H5-O 输出异常，已回退本地『不知道』");
     return sb.toString();
   }
 
   void showPipelineResult(PipelineResult pr, String mode) {
+    boolean abstain = "abstain".equals(pr.stateTask);
     String text = pr.finalText;
     if (text == null || text.isEmpty()) text = "（空输出）";
-    if ("state_drop".equals(pr.ablation) && text.length() > 220) text = text.substring(0, 220) + " …";
     String meta = pipelineMeta(pr);
-    boolean err = pr.h5o == null || pr.h5o.json == null || !pr.h5o.json.optBoolean("ok", false);
-    addBubble("H5-O", text, meta, false, err);
-    addSystem("状态: " + pr.stateJson + (pr.fallback ? "\n(已拦截 H5-O 重复循环输出，显示本地安全提示)" : ""));
-    setStatus("完成 · route=" + (pr.route != null ? pr.route.task : "none") + " · state=" + pr.stateTask + " · H5-R " + pr.h5rMs + " ms · H5-S " + pr.h5sMs + " ms · H5-O " + (pr.h5o != null ? pr.h5o.ms : 0) + " ms");
+    boolean err = !abstain && (pr.h5o == null || pr.h5o.json == null || !pr.h5o.json.optBoolean("ok", false));
+    addBubble(abstain ? "本地" : "H5-O", text, meta, false, err);
+    addSystem("状态: " + pr.stateJson + (abstain ? "\n(路由闸门拒绝/域外：H5-S 与 H5-O 均未调用，本地回答『不知道』)" : ""));
+    setStatus("完成 · state=" + pr.stateTask + " · H5-R " + pr.h5rMs + " ms" + (pr.h5sRan ? " · H5-S " + pr.h5sMs + " ms" : " · H5-S 未运行") + (pr.h5oRan ? " · H5-O " + (pr.h5o != null ? pr.h5o.ms : 0) + " ms" : " · H5-O 未调用"));
   }
 
   // ------------------------------------------------------------------ autorun (automated evidence)
@@ -739,7 +791,7 @@ public class MainActivity extends Activity {
       final String text = formatSelfcheck(sc);
       final boolean ok = sc.optBoolean("ok", false);
       ui.post(new Runnable() { @Override public void run() {
-        addBubble("自检", text, "H5-R v2 + H5-S v2 + H5-O v3 + libh2cli.so", false, !ok);
+        addBubble("自检", text, "H5-R + H5-S + H5-O（narrow-preview）", false, !ok);
       }});
       Log.i(TAG, "autorun selfcheck done tag=" + tag + " ok=" + ok);
       return;
@@ -765,6 +817,11 @@ public class MainActivity extends Activity {
     o.put("route_task", pr.route != null ? pr.route.task : JSONObject.NULL);
     o.put("gate", pr.gate);
     o.put("h5o_question", pr.h5oQuestion);
+    o.put("h5s_ran", pr.h5sRan);
+    o.put("h5o_called", pr.h5oRan);
+    o.put("abstain_reason", pr.abstainReason);
+    o.put("local_safe_text", LOCAL_UNKNOWN);
+    o.put("error", pr.error);
     o.put("on_domain", pr.onDomain);
     o.put("state_task", pr.stateTask);
     o.put("state_json", pr.stateJson);
@@ -790,7 +847,7 @@ public class MainActivity extends Activity {
       if (extDir == null) extDir = new File(baseDir, "ext");
       if (!extDir.exists()) extDir.mkdirs();
       JSONObject rec = new JSONObject();
-      rec.put("app", "H5-Chat v2 Preview");
+      rec.put("app", "H5-Chat narrow-preview");
       rec.put("tag", tag); rec.put("mode", mode);
       rec.put("nativeDir", nativeDir); rec.put("filesDir", baseDir.getAbsolutePath());
       rec.put("pipeline", pipelineToJson(pr));
@@ -808,7 +865,7 @@ public class MainActivity extends Activity {
       if (extDir == null) extDir = new File(baseDir, "ext");
       if (!extDir.exists()) extDir.mkdirs();
       JSONObject rec = new JSONObject();
-      rec.put("app", "H5-Chat v2 Preview");
+      rec.put("app", "H5-Chat narrow-preview");
       rec.put("tag", tag); rec.put("mode", "selfcheck");
       rec.put("nativeDir", nativeDir); rec.put("filesDir", baseDir.getAbsolutePath());
       rec.put("selfcheck", sc);
