@@ -19,21 +19,39 @@
       "dataset_sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd"
     },
     {
-      "run_id": "pilot_base_qwen25coder1.5b_he5",
+      "run_id": "humaneval164_student_merged_v1",
       "bench": "humaneval",
-      "model": "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
+      "model": "/ship-ai/Hydrogen/h5/code/models/student-merged-v1",
       "adapter": null,
-      "n": 5,
-      "passed": 0,
-      "pass@1": 0.0,
+      "n": 164,
+      "passed": 112,
+      "pass@1": 0.6829268292682927,
       "ci": [
-        0.0,
-        0.43449149475208104
+        0.6082154909542252,
+        0.7492644186748538
       ],
-      "subset": true,
-      "limit": 5,
+      "subset": false,
+      "limit": 0,
       "abstain_primary_rate": 0.0,
-      "report": "results/runs/pilot_base_qwen25coder1.5b_he5/report.json",
+      "report": "results/runs/humaneval164_student_merged_v1/report.json",
+      "dataset_sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd"
+    },
+    {
+      "run_id": "humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1",
+      "bench": "humaneval",
+      "model": "teacher",
+      "adapter": null,
+      "n": 164,
+      "passed": 150,
+      "pass@1": 0.9146341463414634,
+      "ci": [
+        0.8618178617456066,
+        0.9484699334136389
+      ],
+      "subset": false,
+      "limit": 0,
+      "abstain_primary_rate": 0.0,
+      "report": "results/runs/humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1/report.json",
       "dataset_sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd"
     }
   ],
@@ -47,8 +65,49 @@
       0.85,
       0.15000000000000002,
       "results/supplement/supp30_base_qwen2.5-coder-1.5b-instruct/report.json"
+    ],
+    [
+      "supp30_student_merged_v1",
+      "/ship-ai/Hydrogen/h5/code/models/student-merged-v1",
+      0.7,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      "results/supplement/supp30_student_merged_v1/report.json"
     ]
   ],
-  "unknown_eval": [],
-  "built_utc": "2026-12-20T05:08:33Z"
+  "unknown_eval": [
+    [
+      "unknown_base_qwen2.5-coder-1.5b-instruct",
+      "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
+      46,
+      1.0,
+      0.0,
+      1.0,
+      0.21739130434782608,
+      "results/unknown_eval/unknown_base_qwen2.5-coder-1.5b-instruct/report.json"
+    ],
+    [
+      "unknown_student_merged_v1",
+      "/ship-ai/Hydrogen/h5/code/models/student-merged-v1",
+      46,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      "results/unknown_eval/unknown_student_merged_v1/report.json"
+    ],
+    [
+      "unknown_teacher_qwen4-35b-a3b_nothink",
+      "teacher",
+      46,
+      1.0,
+      0.0,
+      0.9782608695652174,
+      0.0,
+      "results/unknown_eval/unknown_teacher_qwen4-35b-a3b_nothink/report.json"
+    ]
+  ],
+  "built_utc": "2026-12-20T05:28:15Z"
 }

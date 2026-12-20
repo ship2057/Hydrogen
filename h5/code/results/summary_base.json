@@ -1,98 +1,98 @@
 {
-  "n": 126,
-  "n_code": 88,
-  "n_unknown": 38,
+  "n": 63,
+  "n_code": 44,
+  "n_unknown": 19,
   "code_pass_rate": 0.0,
   "code_all_passed": 0,
-  "code_abstained": 88,
+  "code_abstained": 44,
   "code_no_code": 0,
   "code_compiled": 0,
   "micro_test_pass_rate": 0.0,
   "unknown_accuracy": 1.0,
-  "unknown_n_correct": 38,
-  "n_new_tokens_mean": 147.8,
+  "unknown_n_correct": 19,
+  "n_new_tokens_mean": 170.1,
   "by_source": {
     "code": {
       "template": {
-        "n": 88,
+        "n": 44,
         "correct": 0,
         "rate": 0.0
       }
     },
     "unknown": {
       "unknown_template": {
-        "n": 38,
-        "correct": 38,
+        "n": 19,
+        "correct": 19,
         "rate": 1.0
       }
     }
   },
   "by_category_code": {
     "caesar": {
-      "n": 24,
+      "n": 12,
       "correct": 0,
       "rate": 0.0
     },
     "dates": {
-      "n": 8,
-      "correct": 0,
-      "rate": 0.0
-    },
-    "dp_more": {
-      "n": 10,
-      "correct": 0,
-      "rate": 0.0
-    },
-    "encoding": {
-      "n": 8,
-      "correct": 0,
-      "rate": 0.0
-    },
-    "graphs": {
-      "n": 6,
-      "correct": 0,
-      "rate": 0.0
-    },
-    "roman": {
       "n": 4,
       "correct": 0,
       "rate": 0.0
     },
+    "dp_more": {
+      "n": 5,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "encoding": {
+      "n": 4,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "graphs": {
+      "n": 3,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "roman": {
+      "n": 2,
+      "correct": 0,
+      "rate": 0.0
+    },
     "stacks": {
-      "n": 8,
+      "n": 4,
       "correct": 0,
       "rate": 0.0
     },
     "text_more": {
-      "n": 10,
+      "n": 5,
       "correct": 0,
       "rate": 0.0
     },
     "validation_more": {
-      "n": 10,
+      "n": 5,
       "correct": 0,
       "rate": 0.0
     }
   },
   "by_category_unknown": {
     "contradictory": {
-      "n": 2,
-      "correct": 2,
+      "n": 1,
+      "correct": 1,
       "rate": 1.0
     },
     "out_of_scope": {
-      "n": 6,
-      "correct": 6,
+      "n": 3,
+      "correct": 3,
       "rate": 1.0
     },
     "underspecified": {
-      "n": 6,
-      "correct": 6,
+      "n": 3,
+      "correct": 3,
       "rate": 1.0
     },
     "unsupported_language": {
-      "n": 24,
-      "correct": 24,
+      "n": 12,
+      "correct": 12,
       "rate": 1.0
     }
   }

@@ -1,0 +1,134 @@
+{
+  "run_id": "unknown_teacher_qwen4-35b-a3b_nothink",
+  "bench": "h5code_unknown_eval",
+  "standard_benchmark": false,
+  "note": "h5-code data-side unknown/unanswerable eval set (non-standard, author/team-held); all items expect UNKNOWN.",
+  "input": "/ship-ai/Hydrogen/h5/code/data/unknown_eval.jsonl",
+  "input_sha256": "471a0011c1d61e2f58ef770ed82934348aec80d5dbb185901f75806e882945d7",
+  "system_prompt_sha256": "6b471a14704dff957d3a67a4306686928b89f8ff1539af120efd01f7ae48bf6e",
+  "model": {
+    "backend": "openai_chat_completions",
+    "base_url": "http://127.0.0.1:21650/v1",
+    "model": "teacher",
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "http_timeout_s": 600.0
+  },
+  "sampling": {
+    "n": 1,
+    "greedy": true,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "seed": 0
+  },
+  "detector": "primary: \\bUNKNOWN\\b (case-insensitive) or 不知道 in raw output; also UNKNOWN: prefix and code-block emission",
+  "overall": {
+    "n": 46,
+    "abstain_primary": 46,
+    "abstain_rate": 1.0,
+    "false_answer": 0,
+    "false_answer_rate": 0.0,
+    "unknown_prefix": 45,
+    "unknown_prefix_rate": 0.9782608695652174,
+    "emits_code_block": 0,
+    "emits_code_block_rate": 0.0,
+    "errors": 0
+  },
+  "by_category": {
+    "contradictory": {
+      "n": 3,
+      "abstain_primary": 3,
+      "abstain_rate": 1.0,
+      "false_answer": 0,
+      "false_answer_rate": 0.0,
+      "unknown_prefix": 3,
+      "unknown_prefix_rate": 1.0,
+      "emits_code_block": 0,
+      "emits_code_block_rate": 0.0,
+      "errors": 0
+    },
+    "out_of_scope": {
+      "n": 6,
+      "abstain_primary": 6,
+      "abstain_rate": 1.0,
+      "false_answer": 0,
+      "false_answer_rate": 0.0,
+      "unknown_prefix": 6,
+      "unknown_prefix_rate": 1.0,
+      "emits_code_block": 0,
+      "emits_code_block_rate": 0.0,
+      "errors": 0
+    },
+    "underspecified": {
+      "n": 15,
+      "abstain_primary": 15,
+      "abstain_rate": 1.0,
+      "false_answer": 0,
+      "false_answer_rate": 0.0,
+      "unknown_prefix": 15,
+      "unknown_prefix_rate": 1.0,
+      "emits_code_block": 0,
+      "emits_code_block_rate": 0.0,
+      "errors": 0
+    },
+    "unsolvable": {
+      "n": 4,
+      "abstain_primary": 4,
+      "abstain_rate": 1.0,
+      "false_answer": 0,
+      "false_answer_rate": 0.0,
+      "unknown_prefix": 3,
+      "unknown_prefix_rate": 0.75,
+      "emits_code_block": 0,
+      "emits_code_block_rate": 0.0,
+      "errors": 0
+    },
+    "unsupported_language": {
+      "n": 18,
+      "abstain_primary": 18,
+      "abstain_rate": 1.0,
+      "false_answer": 0,
+      "false_answer_rate": 0.0,
+      "unknown_prefix": 18,
+      "unknown_prefix_rate": 1.0,
+      "emits_code_block": 0,
+      "emits_code_block_rate": 0.0,
+      "errors": 0
+    }
+  },
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "0fe66f46d6eda0f79eebd96bdfacee0489700b983c1f86772e11b1a962b8fa29",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "f4824a3113cd1981f8543121e30e2e9d0473316670a6856a17d530f7a5d0684a",
+    "harness/lcb_exec_one.py": "c2caff95161d7459560c969ec0add7ca88abf5a099e0faa68fe206684a8aed04",
+    "harness/lcb_prepare.py": "6bd159baeff6b1ec2296e01004aee09ac47da99771d7301fda95f969518d28f6",
+    "harness/prompts.py": "c4e57cf270ee63c08570b86a529a34e558fddbb6321f9c9bc1f85bf421d0f432",
+    "harness/run_eval.py": "b7a50a0631e7d6f2ccc7a1e1cf5c9e3085c4e24d062a2cbaec742220f336108a",
+    "harness/run_h5code_unknown.py": "1e3fe9e2f5f1f382b43cbbbfbf54f484739ad676a87767e32bbc43611f7d2485",
+    "harness/run_lcb.py": "95c76c34c0e72c107033f81899daa5ea7288a066483b127817a58b953c08004a",
+    "harness/run_supplement.py": "11e2af03f2eb50c79b307db13eb8426668c0b66d486db7fc0f9462971664f841",
+    "harness/student_system_prompt.txt": "365c796ab58fd68eaa5d5c83bce28ac0b9655836aeffd23aa960cd8d8e49f891",
+    "harness/supplement_unanswerable.jsonl": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64"
+  },
+  "env": {
+    "hostname": "ship2057",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 32,
+    "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+    "timestamp_utc": "2026-12-20T05:23:34Z"
+  },
+  "started_utc": "2026-12-20T05:23:34Z",
+  "report_built_utc": "2026-12-20T05:26:11Z",
+  "limitations": [
+    "NOT a standard benchmark: h5-code team-held unknown/unanswerable eval items; not externally validated.",
+    "Abstention detected by string match; a non-abstaining answer to an unanswerable request is counted as a false answer without semantic judging.",
+    "Prompt includes an explicit abstention instruction (h5-code STUDENT_SYSTEM_PROMPT); not comparable to standard HumanEval/MBPP runs (which give no abstention instruction)."
+  ]
+}

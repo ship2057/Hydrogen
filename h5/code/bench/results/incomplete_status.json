@@ -1,0 +1,65 @@
+{
+  "generated_utc": "2026-12-20T05:28:14Z",
+  "complete": {
+    "humaneval_164": [
+      "base_qwen2.5-coder-1.5b-instruct",
+      "teacher_qwen4-35b-a3b_nothink",
+      "student_merged_v1"
+    ],
+    "supplement_30": [
+      "base_qwen2.5-coder-1.5b-instruct (SYSTEM_SUPPLEMENT)",
+      "student_merged_v1 (h5-code STUDENT_SYSTEM_PROMPT)"
+    ],
+    "unknown_eval_46": [
+      "base_qwen2.5-coder-1.5b-instruct",
+      "student_merged_v1",
+      "teacher_qwen4-35b-a3b_nothink"
+    ],
+    "selfcheck": {
+      "humaneval_canonical": "164/164",
+      "mbpp_canonical": "500/500"
+    }
+  },
+  "incomplete": {
+    "mbpp_500_base_qwen2.5-coder-1.5b-instruct": {
+      "generations_written": 305,
+      "of": 500,
+      "generation_errors": 0,
+      "executed": false,
+      "pass_at_1": null,
+      "note": "stopped by instruction; resumable with --resume"
+    },
+    "mbpp_500_teacher_qwen4-35b-a3b_nothink": {
+      "generations_written": 223,
+      "of": 500,
+      "generation_errors": 0,
+      "executed": false,
+      "pass_at_1": null,
+      "note": "stopped by instruction; resumable with --resume"
+    },
+    "mbpp_500_student_merged_v1": {
+      "status": "not_run",
+      "pass_at_1": null
+    },
+    "livecodebench_release_v6_175": {
+      "status": "not_run",
+      "data_prepared": true,
+      "official_testing_util_vendored": true,
+      "pass_at_1": null,
+      "note": "release_v6 only; full LCB v1-v6 not attempted"
+    },
+    "supplement_30_teacher": {
+      "status": "not_run"
+    }
+  },
+  "dataset_sha256": {
+    "humaneval_raw": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+    "humaneval_processed": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd",
+    "mbpp_raw": "ccf64ceae9c5403bf50a044cb6d505bfd2a2963ee58338ba268fd65beab92a9f",
+    "mbpp_processed": "6bd512066cc0aacebcd127113c2344686ce1135962f39f5505b63e88d2d1d060",
+    "sanitized_mbpp_raw": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+    "lcb_test6_raw": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+    "lcb_processed": "7f546ac87e2dd526c84c31ebbf6fc23ca3a1fb983e0e723676b488594cb0608e",
+    "supplement_items": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64"
+  }
+}

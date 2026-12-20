@@ -6,7 +6,8 @@ results/runs/*/report.json. See each run's REPORT.md for config, hashes, and lim
 | bench | model | adapter | n | passed | pass@1 | 95% CI | UNKNOWN/不知道 rate | run |
 |---|---|---|---|---|---|---|---|---|
 | humaneval | /ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct | - | 164 | 119 | 0.7256 | [0.653, 0.788] | 0.0000 | [humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1](results/runs/humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1/report.json) |
-| humaneval | /ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct | - | 5 | 0 | 0.0000 | [0.000, 0.434] | 0.0000 | [pilot_base_qwen25coder1.5b_he5](results/runs/pilot_base_qwen25coder1.5b_he5/report.json) |
+| humaneval | /ship-ai/Hydrogen/h5/code/models/student-merged-v1 | - | 164 | 112 | 0.6829 | [0.608, 0.749] | 0.0000 | [humaneval164_student_merged_v1](results/runs/humaneval164_student_merged_v1/report.json) |
+| humaneval | teacher | - | 164 | 150 | 0.9146 | [0.862, 0.948] | 0.0000 | [humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1](results/runs/humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1/report.json) |
 
 Notes: HumanEval n=164 and MBPP n=500 are narrow functional-correctness benchmarks,
 not measures of general ability. MBPP canonical-solution pass rate is in results/selfcheck.json.
@@ -20,4 +21,13 @@ LiveCodeBench rows are release_v6 only (175 problems), not the full v1-v6 aggreg
 | run | model | controls pass | unanswerable abstain | underspecified abstain | non-answerable abstain | false-answer rate | report |
 |---|---|---|---|---|---|---|---|
 | supp30_base_qwen2.5-coder-1.5b-instruct | /ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct | 1.0000 | 0.9000 | 0.8000 | 0.8500 | 0.1500 | [supp30_base_qwen2.5-coder-1.5b-instruct](results/supplement/supp30_base_qwen2.5-coder-1.5b-instruct/report.json) |
+| supp30_student_merged_v1 | /ship-ai/Hydrogen/h5/code/models/student-merged-v1 | 0.7000 | 1.0000 | 1.0000 | 1.0000 | 0.0000 | [supp30_student_merged_v1](results/supplement/supp30_student_merged_v1/report.json) |
+
+## h5-code unknown eval (team-held, NOT a standard benchmark)
+
+| run | model | n | abstain rate (UNKNOWN/不知道) | false-answer rate | UNKNOWN: prefix rate | emits code block | report |
+|---|---|---|---|---|---|---|---|
+| unknown_base_qwen2.5-coder-1.5b-instruct | /ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct | 46 | 1.0000 | 0.0000 | 1.0000 | 0.2174 | [unknown_base_qwen2.5-coder-1.5b-instruct](results/unknown_eval/unknown_base_qwen2.5-coder-1.5b-instruct/report.json) |
+| unknown_student_merged_v1 | /ship-ai/Hydrogen/h5/code/models/student-merged-v1 | 46 | 1.0000 | 0.0000 | 1.0000 | 0.0000 | [unknown_student_merged_v1](results/unknown_eval/unknown_student_merged_v1/report.json) |
+| unknown_teacher_qwen4-35b-a3b_nothink | teacher | 46 | 1.0000 | 0.0000 | 0.9783 | 0.0000 | [unknown_teacher_qwen4-35b-a3b_nothink](results/unknown_eval/unknown_teacher_qwen4-35b-a3b_nothink/report.json) |
 
