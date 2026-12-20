@@ -30,3 +30,13 @@ Stage 1：395,392 params；state 64KB fp32；6.0MB train/0.84MB val；2 epochs�
 - 还没与同预算 Transformer/SSM 对照；没有 long-context 容量曲线；没有 H6-M 检索；没有 Go/端侧量化推理。
 - 目标是“H6 可以是语言模型”的第一次可复现证据；不是“已经达到可用语言模型”。
 - 下一步 Stage 2：全量/更多语料 + 参数/状态容量扫描；同预算 Transformer/Mamba 对照；长上下文与固定状态容量；再决定端侧 Go 路径。
+
+## Stage 2A：同预算 Transformer 对照 + 长上下文
+- H6-LM: 395,392 params; tiny Transformer baseline: 380,288 params（2 层 d=128 ff=320，attention；仅作 baseline，不是主链）。
+- 同 800KB train / 160KB val、2 epochs、batch 32/seq 64、随机起点：
+  - H6-LM: val **2.6800 bits/byte**, top1 51.76%，训练 **665s**；
+  - tiny Transformer: val **3.3471 bits/byte**, top1 39.05%，训练 **3.0s**。
+  - → 同参数/同训练 token 下 H6-LM 的 bits/byte 好 0.667，但训练墙钟慢约 **220×**；edge/推理延迟尚未测。
+- 固定状态长上下文（H6-LM，no KV；val 160KB）：L=32→512 bits/byte 2.7435→2.6800→2.6479→2.6321→**2.6241**；top1 50.67%→52.72%。没有随上下文增长出现 KV，bits 反而缓慢下降。
+- Transformer baseline max_len=128；长上下文未做 KV 对照。
+- 结论：H6-LM 在“同预算/同 token 数”下是一个能学的语言模型，且固定状态长上下文没有崩；但训练慢 220×，不能据此声称端侧推理更快/更强。下一步必须量化 CPU/端侧延迟与显存，并扩大数据/参数。
