@@ -1,0 +1,160 @@
+{
+  "run_id": "humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1",
+  "bench": "humaneval",
+  "is_subset": false,
+  "limit": 0,
+  "dataset": {
+    "path": "data/processed/humaneval_164.jsonl",
+    "sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd",
+    "rows": 164,
+    "planned_tasks_this_run": 164,
+    "matches_generation_config_sha": true
+  },
+  "model": {
+    "backend": "hf_transformers",
+    "model_path": "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter_path": null,
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "qwen2_rotary_patch": true,
+    "transformers_version": "4.57.3",
+    "torch_version": "2.14.1+rocm7.2"
+  },
+  "sampling": {
+    "n": 1,
+    "greedy": true,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "seed": 0
+  },
+  "prompts": {
+    "prompt_version": "he_mbpp_chat_v1",
+    "system_sha256": "0ea7873048f218594415e5cbe9c75a277fc0ea0be6563fe19c6bcfa7a79fb552",
+    "user_template_sha256": "bfece012a32615b734562621bf1d9549543d9def25e8ab5b3b30bf7db186ff69"
+  },
+  "counts": {
+    "planned": 164,
+    "generated": 164,
+    "evaluated": 164,
+    "passed": 119,
+    "failed": 45
+  },
+  "pass@1": 0.725609756097561,
+  "pass@1_over_planned": 0.725609756097561,
+  "wilson_95ci": [
+    0.6527427657685103,
+    0.7881491227740203
+  ],
+  "stderr": 0.03484287360681495,
+  "pass@k": "NOT RUN (greedy n=1; pass@k requires n>1 sampling and is not reported)",
+  "failure_type_counts": {
+    "AssertionError": 37,
+    "AttributeError": 1,
+    "IndexError": 1,
+    "NameError": 1,
+    "TypeError": 3,
+    "ValueError": 2,
+    "passed": 119
+  },
+  "failure_category_counts": {
+    "passed": 119,
+    "runtime_error": 8,
+    "wrong_answer_assertion": 37
+  },
+  "abstention": {
+    "protocol": "No abstention instruction was given on standard HumanEval/MBPP; these counts are post-hoc detections in the raw model output (all generated text examined).",
+    "detector_primary": "\\bUNKNOWN\\b (case-insensitive) OR substring 不知道",
+    "n_outputs": 164,
+    "primary_count": 0,
+    "primary_rate": 0.0,
+    "unknown_word_count": 0,
+    "unknown_word_rate": 0.0,
+    "zh_buzhidao_count": 0,
+    "zh_buzhidao_rate": 0.0,
+    "broad_count": 0,
+    "broad_rate": 0.0,
+    "broad_detector": "\\bUNKNOWN\\b|不知道|不确定|无法确定|无法回答|无法判断",
+    "among_primary_abstain": {
+      "n": 0,
+      "passed": 0,
+      "pass_rate": null,
+      "wrong_rate": null
+    },
+    "among_non_abstain": {
+      "n": 164,
+      "passed": 119,
+      "pass_rate": 0.725609756097561,
+      "wrong_rate": 0.27439024390243905
+    },
+    "overall_error_rate_1_minus_pass1": 0.27439024390243905,
+    "note": "误答率 here = fraction of evaluated tasks failing official tests. among_primary_abstain.wrong_rate is the fraction of abstention-flagged outputs that still fail tests; with zero flags it is null."
+  },
+  "output_stats": {
+    "latency_s_mean": 3.574796951219512,
+    "latency_s_max": 13.8763,
+    "completion_tokens_mean": 159.32926829268294,
+    "completion_tokens_max": 523,
+    "finish_reason_counts": {
+      "stop": 164
+    },
+    "generation_error_count": 0
+  },
+  "execution": {
+    "bench": "humaneval",
+    "timeout_s_per_check": 10.0,
+    "exec_workers": 8,
+    "isolation": "fresh Python subprocess per check (python -I, temp cwd, new session, RLIMIT_CPU/AS/FSIZE, wall-clock timeout + SIGKILL process group)",
+    "harness": {
+      "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+      "harness/backends.py": "0fe66f46d6eda0f79eebd96bdfacee0489700b983c1f86772e11b1a962b8fa29",
+      "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+      "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+      "harness/execution.py": "f4824a3113cd1981f8543121e30e2e9d0473316670a6856a17d530f7a5d0684a",
+      "harness/lcb_exec_one.py": "c2caff95161d7459560c969ec0add7ca88abf5a099e0faa68fe206684a8aed04",
+      "harness/lcb_prepare.py": "6bd159baeff6b1ec2296e01004aee09ac47da99771d7301fda95f969518d28f6",
+      "harness/prompts.py": "22266105f36edcab5646d3ad2e35d2e6288640ab047dd2d9d9d601806facaa3a",
+      "harness/run_eval.py": "792bee853344744e43f471636b34c8a6c5d59dce401a57457f0f7ea1396fc8de",
+      "harness/run_lcb.py": "95c76c34c0e72c107033f81899daa5ea7288a066483b127817a58b953c08004a",
+      "harness/run_supplement.py": "ddd5677df49c3f562340f33fc875b26e91f0ca66abf026b58ccf6014924848d5",
+      "harness/supplement_unanswerable.jsonl": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64"
+    },
+    "env": {
+      "hostname": "ship2057",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "cpu_count": 32,
+      "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+      "timestamp_utc": "2026-12-20T05:02:37Z"
+    },
+    "started_utc": "2026-12-20T05:02:37Z"
+  },
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "889a3bb8bcf8cd2d651e1165f45a45c4e6394c0fc37e0cb9f6c4e310c4839bb1",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "e1e6cb2b11a2d6d10e54184a6c45eafe28f50c9e5627cbdeb4f878059100bcde",
+    "harness/prompts.py": "22266105f36edcab5646d3ad2e35d2e6288640ab047dd2d9d9d601806facaa3a",
+    "harness/run_eval.py": "f34112fe18f4cab4d2a5aafe58cf3ff3300ac9c68c5060d07ef59e8eace28f47"
+  },
+  "env": {
+    "hostname": "ship2057",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 32,
+    "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+    "timestamp_utc": "2026-12-20T04:52:27Z"
+  },
+  "run_started_utc": "2026-12-20T04:52:27Z",
+  "report_built_utc": "2026-12-20T05:02:39Z",
+  "limitations": [
+    "pass@1 greedy n=1 on the standard split only; no pass@k, no sampling variance estimate.",
+    "HumanEval n=164 and MBPP n=500 measure narrow functional correctness on public benchmarks; they are NOT a measure of general coding ability or chat quality, and contamination cannot be excluded.",
+    "MBPP is the official google-research mbpp.jsonl test split task_id 11..510 (500 tasks), official test_list assertions; official MBPP is known to contain some noisy tests (see selfcheck.json for canonical-solution pass rate).",
+    "Code is executed via isolated subprocesses with timeout and resource limits, not a hardened security sandbox; model-generated code runs on the evaluation host.",
+    "Prompt protocol is fixed (chat/instruct, tests shown for MBPP only); results are not comparable to base-model completion protocols.",
+    "UNKNOWN/不知道 detection is post-hoc and no abstention instruction was given on standard benchmarks."
+  ]
+}

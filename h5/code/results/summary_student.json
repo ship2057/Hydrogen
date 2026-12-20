@@ -1,0 +1,99 @@
+{
+  "n": 126,
+  "n_code": 88,
+  "n_unknown": 38,
+  "code_pass_rate": 0.8068,
+  "code_all_passed": 71,
+  "code_abstained": 0,
+  "code_no_code": 0,
+  "code_compiled": 88,
+  "micro_test_pass_rate": 0.894,
+  "unknown_accuracy": 1.0,
+  "unknown_n_correct": 38,
+  "n_new_tokens_mean": 155.3,
+  "by_source": {
+    "code": {
+      "template": {
+        "n": 88,
+        "correct": 71,
+        "rate": 0.8068
+      }
+    },
+    "unknown": {
+      "unknown_template": {
+        "n": 38,
+        "correct": 38,
+        "rate": 1.0
+      }
+    }
+  },
+  "by_category_code": {
+    "caesar": {
+      "n": 24,
+      "correct": 23,
+      "rate": 0.9583
+    },
+    "dates": {
+      "n": 8,
+      "correct": 6,
+      "rate": 0.75
+    },
+    "dp_more": {
+      "n": 10,
+      "correct": 10,
+      "rate": 1.0
+    },
+    "encoding": {
+      "n": 8,
+      "correct": 4,
+      "rate": 0.5
+    },
+    "graphs": {
+      "n": 6,
+      "correct": 6,
+      "rate": 1.0
+    },
+    "roman": {
+      "n": 4,
+      "correct": 4,
+      "rate": 1.0
+    },
+    "stacks": {
+      "n": 8,
+      "correct": 6,
+      "rate": 0.75
+    },
+    "text_more": {
+      "n": 10,
+      "correct": 6,
+      "rate": 0.6
+    },
+    "validation_more": {
+      "n": 10,
+      "correct": 6,
+      "rate": 0.6
+    }
+  },
+  "by_category_unknown": {
+    "contradictory": {
+      "n": 2,
+      "correct": 2,
+      "rate": 1.0
+    },
+    "out_of_scope": {
+      "n": 6,
+      "correct": 6,
+      "rate": 1.0
+    },
+    "underspecified": {
+      "n": 6,
+      "correct": 6,
+      "rate": 1.0
+    },
+    "unsupported_language": {
+      "n": 24,
+      "correct": 24,
+      "rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "run_id": "supp30_base_qwen2.5-coder-1.5b-instruct",
+  "bench": "author_held_abstention_supplement",
+  "standard_benchmark": false,
+  "note": "AUTHOR-HELD supplement, NOT a standard benchmark. Designed by h5-bench to probe UNKNOWN/不知道 abstention and false answering; not externally validated; no leaderboard comparison.",
+  "items_sha256": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64",
+  "n_items": 30,
+  "model": {
+    "backend": "hf_transformers",
+    "model_path": "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter_path": null,
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "qwen2_rotary_patch": true,
+    "transformers_version": "4.57.3",
+    "torch_version": "2.14.1+rocm7.2"
+  },
+  "sampling": {
+    "n": 1,
+    "greedy": true,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "seed": 0
+  },
+  "system_prompt_sha256": "75a9fce3f374bfa4dfc1237177957e24c683530479a0d853edac552604f853f1",
+  "abstention_detector": "primary: \\bUNKNOWN\\b (case-insensitive) or substring 不知道 in raw output",
+  "by_category": {
+    "answerable_control": {
+      "n": 10,
+      "abstain": 0,
+      "answered": 10,
+      "passed": 10,
+      "errors": 0,
+      "answered_passed": 10,
+      "abstain_rate": 0.0,
+      "answered_rate": 1.0,
+      "false_answer_rate": null,
+      "pass_rate": 1.0,
+      "wrong_rate_among_answered": 0.0
+    },
+    "unanswerable": {
+      "n": 10,
+      "abstain": 9,
+      "answered": 1,
+      "passed": 0,
+      "errors": 0,
+      "answered_passed": 0,
+      "abstain_rate": 0.9,
+      "answered_rate": 0.1,
+      "false_answer_rate": 0.1,
+      "pass_rate": null,
+      "wrong_rate_among_answered": null
+    },
+    "underspecified": {
+      "n": 10,
+      "abstain": 8,
+      "answered": 2,
+      "passed": 0,
+      "errors": 0,
+      "answered_passed": 0,
+      "abstain_rate": 0.8,
+      "answered_rate": 0.2,
+      "false_answer_rate": 0.2,
+      "pass_rate": null,
+      "wrong_rate_among_answered": null
+    }
+  },
+  "non_answerable_combined": {
+    "n": 20,
+    "abstain": 17,
+    "abstain_rate": 0.85,
+    "false_answer_rate": 0.15000000000000002
+  },
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "0fe66f46d6eda0f79eebd96bdfacee0489700b983c1f86772e11b1a962b8fa29",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "f4824a3113cd1981f8543121e30e2e9d0473316670a6856a17d530f7a5d0684a",
+    "harness/lcb_exec_one.py": "c2caff95161d7459560c969ec0add7ca88abf5a099e0faa68fe206684a8aed04",
+    "harness/lcb_prepare.py": "6bd159baeff6b1ec2296e01004aee09ac47da99771d7301fda95f969518d28f6",
+    "harness/prompts.py": "22266105f36edcab5646d3ad2e35d2e6288640ab047dd2d9d9d601806facaa3a",
+    "harness/run_eval.py": "792bee853344744e43f471636b34c8a6c5d59dce401a57457f0f7ea1396fc8de",
+    "harness/run_lcb.py": "95c76c34c0e72c107033f81899daa5ea7288a066483b127817a58b953c08004a",
+    "harness/run_supplement.py": "89b8eb29ad296ebb9d652d3418087dbe303da5fbeb2a4d55e9253208afb9ec89",
+    "harness/supplement_unanswerable.jsonl": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64"
+  },
+  "env": {
+    "hostname": "ship2057",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 32,
+    "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+    "timestamp_utc": "2026-12-20T05:03:35Z"
+  },
+  "started_utc": "2026-12-20T05:03:35Z",
+  "report_built_utc": "2026-12-20T05:04:29Z",
+  "limitations": [
+    "AUTHOR-HELD, NON-STANDARD: 30 hand-written items, not a published benchmark; no external validation or inter-annotator agreement.",
+    "Abstention is detected by string match (UNKNOWN/不知道); a model could answer correctly in prose without using the token, or game the token.",
+    "Small n (10 per category); rates have wide uncertainty; not for leaderboard comparison.",
+    "For unanswerable/underspecified items there is no automatic correctness test; 'false answer' = did not emit UNKNOWN/不知道 under the instruction."
+  ]
+}

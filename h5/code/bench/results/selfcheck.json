@@ -1,0 +1,35 @@
+{
+  "timestamp_utc": "2026-12-20T04:51:02Z",
+  "note": "Canonical/gold solutions executed through the harness to validate test wiring. NOT a model result.",
+  "dataset_sha256": {
+    "humaneval": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd",
+    "mbpp": "6bd512066cc0aacebcd127113c2344686ce1135962f39f5505b63e88d2d1d060"
+  },
+  "humaneval": {
+    "total": 164,
+    "passed": 164,
+    "failures": []
+  },
+  "mbpp": {
+    "total": 500,
+    "passed": 500,
+    "failures": []
+  },
+  "env": {
+    "hostname": "ship-2057-Ubuntu",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 8,
+    "cwd": "/home/ship-2057/dsh-space/tai/H5/code/bench",
+    "timestamp_utc": "2026-12-20T04:51:02Z"
+  },
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "d18f22cd002650717a26f1f78c4a1c8c1e39534851e9b4ae90e05bd8699a417e",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "e1e6cb2b11a2d6d10e54184a6c45eafe28f50c9e5627cbdeb4f878059100bcde",
+    "harness/prompts.py": "22266105f36edcab5646d3ad2e35d2e6288640ab047dd2d9d9d601806facaa3a",
+    "harness/run_eval.py": "f34112fe18f4cab4d2a5aafe58cf3ff3300ac9c68c5060d07ef59e8eace28f47"
+  }
+}

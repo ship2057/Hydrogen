@@ -1,0 +1,57 @@
+{
+  "run_id": "humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1",
+  "bench": "humaneval",
+  "dataset": {
+    "path": "data/processed/humaneval_164.jsonl",
+    "sha256": "d9b865c669b021ab571a3f3948a148537a9e13db2927ad28e644bcc4ded4d1bd",
+    "rows": 164
+  },
+  "n_tasks_total_dataset": 164,
+  "n_tasks_planned": 164,
+  "limit": 0,
+  "is_subset": false,
+  "model": {
+    "backend": "hf_transformers",
+    "model_path": "/ship-ai/Hydrogen/h5/code/models/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter_path": null,
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "qwen2_rotary_patch": true,
+    "transformers_version": "4.57.3",
+    "torch_version": "2.14.1+rocm7.2"
+  },
+  "sampling": {
+    "n": 1,
+    "greedy": true,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "seed": 0
+  },
+  "prompts": {
+    "prompt_version": "he_mbpp_chat_v1",
+    "system_sha256": "0ea7873048f218594415e5cbe9c75a277fc0ea0be6563fe19c6bcfa7a79fb552",
+    "user_template_sha256": "bfece012a32615b734562621bf1d9549543d9def25e8ab5b3b30bf7db186ff69",
+    "system": "You are a helpful and expert Python programmer. Complete the given Python function so that it is correct and passes all tests. Output only a single Python code block.",
+    "user_template": "Complete the following Python function so that it is correct and passes all tests.\n\n```python\n{prompt}\n```\n\nReturn the complete function definition (including its signature) inside a single ```python code block."
+  },
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "889a3bb8bcf8cd2d651e1165f45a45c4e6394c0fc37e0cb9f6c4e310c4839bb1",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "e1e6cb2b11a2d6d10e54184a6c45eafe28f50c9e5627cbdeb4f878059100bcde",
+    "harness/prompts.py": "22266105f36edcab5646d3ad2e35d2e6288640ab047dd2d9d9d601806facaa3a",
+    "harness/run_eval.py": "f34112fe18f4cab4d2a5aafe58cf3ff3300ac9c68c5060d07ef59e8eace28f47"
+  },
+  "env": {
+    "hostname": "ship2057",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 32,
+    "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+    "timestamp_utc": "2026-12-20T04:52:27Z"
+  },
+  "started_utc": "2026-12-20T04:52:27Z"
+}
