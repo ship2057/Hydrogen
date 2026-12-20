@@ -1,0 +1,23 @@
+{
+  "arch": "h6_spatial_cache",
+  "params": 434656,
+  "window": 32,
+  "d": 64,
+  "hid": 168,
+  "state_bytes": 8192,
+  "train_bytes": 800000,
+  "val_bytes": 160000,
+  "epochs": 2,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261222,
+  "val": {
+    "loss": 2.143856863180796,
+    "bits_per_byte": 3.0929316648867036,
+    "top1": 0.45149699837199836,
+    "tokens": 157248
+  },
+  "elapsed_s": 2.1799349784851074,
+  "no_attention": true,
+  "no_kv": true
+}
