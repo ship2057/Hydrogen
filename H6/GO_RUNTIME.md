@@ -92,3 +92,11 @@
 - `H6/s/export_h6s_stack.py` → `H6/go/h6s/stack_model.json`（8.7MB，来自 h6s_snake_none_seed20261219.pt）。
 - 4 个 PyTorch parity cases：logits 最大绝对差 6.247e-6，state 最大差 3.895e-6，argmax 全一致；覆盖全部 7 种 IR op；`go test ./h6s -run TestStack -v` PASS。
 - 限制：这只是 H6-S Go 的 stack 任务执行；尚未和 H6-IR v0.1 的寄存器语义/状态总线/H6-O 端到端整合；H6-IR 仍以 reg 子集桥接执行。
+
+## H6-S stack profile 端到端（H6-R 编译器 → H6-S stack → H6-O）
+- 新版本化 profile：`H6/go/stackir` (`h6-stack-ir/0.1`)，与 H6-IR v0.1 寄存器语义分开；4-cell stack；H6-S 原生 ops push/pop/add/sub/xor/dup/swap。
+- H6-R：`H6/go/router/stack_router.go` 把后缀表达式编译到 stack profile；只编译不答案。
+- H6-O：`H6/go/output/stack_decoder.go`；顶部答案不一致则 abstain；**同时报告 all4_match**。
+- e2e：`2 3 + 1 ^ dup swap halt` → H6-S 顶部答案 4（参考 4）；**all4_match=false**（H6-S 输出 [4,12,0,0]，参考 [4,4,0,0]）——H6-S stack 的 top 正确，但完整 4-cell 栈还不能宣称正确。
+- stack 4×128 状态可经 StateFrame/StateBus 传输（checksum 落盘）；无 attention/KV/LLM。
+- 限制：stack profile 与 H6-IR v0.1 寄存器语义尚未统一；H6-S stack all4 精度仍弱；动态分支/嵌套循环仍未训练。
