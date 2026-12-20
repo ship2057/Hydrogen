@@ -1,0 +1,1867 @@
+{
+ "mode": "h5r_v2_pg",
+ "seed": 20261220,
+ "params": 839553,
+ "config": {
+  "d": 128,
+  "src_vocab": 544,
+  "enc_layers": 2,
+  "dec_layers": 2,
+  "nhead": 4,
+  "ffn": 256,
+  "out_vocab": 128,
+  "max_src": 256,
+  "max_tgt": 64,
+  "copy": true,
+  "copy_d": 128
+ },
+ "steps": 4096,
+ "batch": 512,
+ "lr": 0.0015,
+ "n_train_routes": 2097152,
+ "elapsed_s": 1940.5878367424011,
+ "final_eval": {
+  "seen": {
+   "n": 192,
+   "exact": 1.0,
+   "tok_acc": 1.0,
+   "by_family": {
+    "arith": {
+     "n": 19,
+     "exact": 1.0
+    },
+    "register": {
+     "n": 79,
+     "exact": 1.0
+    },
+    "count_char": {
+     "n": 94,
+     "exact": 1.0
+    }
+   },
+   "by_task": {
+    "register": {
+     "n": 98,
+     "exact": 1.0
+    },
+    "count_char": {
+     "n": 94,
+     "exact": 1.0
+    }
+   }
+  },
+  "test_templates": {
+   "n": 192,
+   "exact": 0.9635416666666666,
+   "tok_acc": 0.9923736892278361,
+   "by_family": {
+    "register": {
+     "n": 74,
+     "exact": 0.9054054054054054
+    },
+    "count_char": {
+     "n": 88,
+     "exact": 1.0
+    },
+    "arith": {
+     "n": 30,
+     "exact": 1.0
+    }
+   },
+   "by_task": {
+    "register": {
+     "n": 104,
+     "exact": 0.9326923076923077
+    },
+    "count_char": {
+     "n": 88,
+     "exact": 1.0
+    }
+   }
+  },
+  "test_paraphrase": {
+   "n": 192,
+   "exact": 0.7083333333333334,
+   "tok_acc": 0.8665439484583525,
+   "by_family": {
+    "register": {
+     "n": 92,
+     "exact": 0.4782608695652174
+    },
+    "count_char": {
+     "n": 82,
+     "exact": 1.0
+    },
+    "arith": {
+     "n": 18,
+     "exact": 0.5555555555555556
+    }
+   },
+   "by_task": {
+    "register": {
+     "n": 110,
+     "exact": 0.4909090909090909
+    },
+    "count_char": {
+     "n": 82,
+     "exact": 1.0
+    }
+   }
+  },
+  "test_novel_phrasing": {
+   "n": 192,
+   "exact": 0.6875,
+   "tok_acc": 0.9130717537394321,
+   "by_family": {
+    "count_char": {
+     "n": 76,
+     "exact": 0.9736842105263158
+    },
+    "register": {
+     "n": 89,
+     "exact": 0.47191011235955055
+    },
+    "arith": {
+     "n": 27,
+     "exact": 0.5925925925925926
+    }
+   },
+   "by_task": {
+    "count_char": {
+     "n": 76,
+     "exact": 0.9736842105263158
+    },
+    "register": {
+     "n": 116,
+     "exact": 0.5
+    }
+   }
+  },
+  "test_distractor": {
+   "n": 192,
+   "exact": 0.53125,
+   "tok_acc": 0.828312570781427,
+   "by_family": {
+    "count_char": {
+     "n": 80,
+     "exact": 0.6
+    },
+    "arith": {
+     "n": 33,
+     "exact": 0.0
+    },
+    "register": {
+     "n": 79,
+     "exact": 0.6835443037974683
+    }
+   },
+   "by_task": {
+    "count_char": {
+     "n": 80,
+     "exact": 0.6
+    },
+    "register": {
+     "n": 112,
+     "exact": 0.48214285714285715
+    }
+   }
+  },
+  "test_unseen_words": {
+   "n": 192,
+   "exact": 0.984375,
+   "tok_acc": 0.99447983014862,
+   "by_family": {
+    "count_char": {
+     "n": 192,
+     "exact": 0.984375
+    }
+   },
+   "by_task": {
+    "count_char": {
+     "n": 192,
+     "exact": 0.984375
+    }
+   }
+  },
+  "test_long_text": {
+   "n": 192,
+   "exact": 0.9114583333333334,
+   "tok_acc": 0.9749237546594375,
+   "by_family": {
+    "count_char": {
+     "n": 192,
+     "exact": 0.9114583333333334
+    }
+   },
+   "by_task": {
+    "count_char": {
+     "n": 192,
+     "exact": 0.9114583333333334
+    }
+   }
+  },
+  "test_arith_expr": {
+   "n": 192,
+   "exact": 0.5885416666666666,
+   "tok_acc": 0.9279642058165548,
+   "by_family": {
+    "arith": {
+     "n": 192,
+     "exact": 0.5885416666666666
+    }
+   },
+   "by_task": {
+    "register": {
+     "n": 192,
+     "exact": 0.5885416666666666
+    }
+   }
+  }
+ },
+ "history": [
+  {
+   "step": 512,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 0.609375,
+     "tok_acc": 0.7948840545063351,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.20253164556962025
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 0.8723404255319149
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 0.35714285714285715
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 0.8723404255319149
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.5729166666666666,
+     "tok_acc": 0.784271798526966,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.12162162162162163
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 0.8068181818181818
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.375
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 0.8068181818181818
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.3333333333333333,
+     "tok_acc": 0.715927373017697,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.08695652173913043
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.6219512195121951
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.2777777777777778
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.11818181818181818
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.6219512195121951
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.3333333333333333,
+     "tok_acc": 0.6644979397093906,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.6052631578947368
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.07865168539325842
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.4074074074074074
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.6052631578947368
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.15517241379310345
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.16145833333333334,
+     "tok_acc": 0.5348202093764224,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.225
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.16455696202531644
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.225
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.11607142857142858
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.265625,
+     "tok_acc": 0.6564569536423841,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.265625
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.265625
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.0,
+     "tok_acc": 0.36825502241407937,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.0
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.0
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.3072916666666667,
+     "tok_acc": 0.8725687458081824,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.3072916666666667
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.3072916666666667
+      }
+     }
+    }
+   },
+   "elapsed_s": 239.50889825820923
+  },
+  {
+   "step": 1024,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 0.7708333333333334,
+     "tok_acc": 0.9051042415528396,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.4936708860759494
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 0.9574468085106383
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 0.5918367346938775
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 0.9574468085106383
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.7760416666666666,
+     "tok_acc": 0.9046146527117032,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.4594594594594595
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 0.9659090909090909
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.6153846153846154
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 0.9659090909090909
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.5364583333333334,
+     "tok_acc": 0.7982073086646748,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.2391304347826087
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.9146341463414634
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.3333333333333333
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.2545454545454545
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.9146341463414634
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.515625,
+     "tok_acc": 0.7810378804466828,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.8157894736842105
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.2808988764044944
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.4444444444444444
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.8157894736842105
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.31896551724137934
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.3697916666666667,
+     "tok_acc": 0.6555555555555556,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.5625
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.3291139240506329
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.5625
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.23214285714285715
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.859375,
+     "tok_acc": 0.9418457648546145,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.859375
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.859375
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.24479166666666666,
+     "tok_acc": 0.7317317317317318,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.24479166666666666
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.24479166666666666
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.3229166666666667,
+     "tok_acc": 0.8907395069953364,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.3229166666666667
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.3229166666666667
+      }
+     }
+    }
+   },
+   "elapsed_s": 427.44917845726013
+  },
+  {
+   "step": 1536,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 0.9322916666666666,
+     "tok_acc": 0.9879634087626384,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.8481012658227848
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 0.9893617021276596
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 0.8775510204081632
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 0.9893617021276596
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.9010416666666666,
+     "tok_acc": 0.9733142720991185,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.7837837837837838
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 0.9659090909090909
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.8461538461538461
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 0.9659090909090909
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.640625,
+     "tok_acc": 0.8614818223653935,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.3804347826086957
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.9390243902439024
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.6111111111111112
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.41818181818181815
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.9390243902439024
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.6197916666666666,
+     "tok_acc": 0.8823784722222222,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9342105263157895
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.3595505617977528
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.5925925925925926
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9342105263157895
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.41379310344827586
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.4427083333333333,
+     "tok_acc": 0.7440715883668904,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.5
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.030303030303030304
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.5569620253164557
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.5
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.4017857142857143
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.890625,
+     "tok_acc": 0.9528421052631579,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.890625
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.890625
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.4895833333333333,
+     "tok_acc": 0.8532889258950874,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.4895833333333333
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.4895833333333333
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.4791666666666667,
+     "tok_acc": 0.9144325290437891,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.4791666666666667
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.4791666666666667
+      }
+     }
+    }
+   },
+   "elapsed_s": 657.7245783805847
+  },
+  {
+   "step": 2048,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 0.9635416666666666,
+     "tok_acc": 0.9954227896892315,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.9113924050632911
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 0.9285714285714286
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.9427083333333334,
+     "tok_acc": 0.9838518166706246,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.8513513513513513
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.8942307692307693
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.6614583333333334,
+     "tok_acc": 0.8586206896551725,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.42391304347826086
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.975609756097561
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.4444444444444444
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.42727272727272725
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.975609756097561
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.6145833333333334,
+     "tok_acc": 0.8874918707999133,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9078947368421053
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.38202247191011235
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.5555555555555556
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9078947368421053
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.4224137931034483
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.4791666666666667,
+     "tok_acc": 0.7713195691202872,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.575
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.5822784810126582
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.575
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.4107142857142857
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.953125,
+     "tok_acc": 0.9843353090601186,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.953125
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.953125
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.6822916666666666,
+     "tok_acc": 0.9048981652920384,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.6822916666666666
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.6822916666666666
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.4635416666666667,
+     "tok_acc": 0.9115281501340483,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.4635416666666667
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.4635416666666667
+      }
+     }
+    }
+   },
+   "elapsed_s": 898.3013095855713
+  },
+  {
+   "step": 2560,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 0.9739583333333334,
+     "tok_acc": 0.9978318477475308,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.9367088607594937
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 0.9489795918367347
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.9479166666666666,
+     "tok_acc": 0.9868829000715478,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.8648648648648649
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.9038461538461539
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.703125,
+     "tok_acc": 0.8599678086916532,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.44565217391304346
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.9878048780487805
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.7222222222222222
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.4909090909090909
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 0.9878048780487805
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.6770833333333334,
+     "tok_acc": 0.9041720990873533,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9473684210526315
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.47191011235955055
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.5925925925925926
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9473684210526315
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.5
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.5,
+     "tok_acc": 0.8048285198555957,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.55
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.6582278481012658
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.55
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.4642857142857143
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.9791666666666666,
+     "tok_acc": 0.9927843803056027,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.9791666666666666
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.9791666666666666
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.8020833333333334,
+     "tok_acc": 0.9504716981132075,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.8020833333333334
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.8020833333333334
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.6302083333333334,
+     "tok_acc": 0.9340954942837929,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.6302083333333334
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.6302083333333334
+      }
+     }
+    }
+   },
+   "elapsed_s": 1371.6306228637695
+  },
+  {
+   "step": 3072,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 0.9947916666666666,
+     "tok_acc": 0.9997590941941701,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.9873417721518988
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 0.9897959183673469
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.9635416666666666,
+     "tok_acc": 0.991652754590985,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.9054054054054054
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.9326923076923077
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.7135416666666666,
+     "tok_acc": 0.8695352047860101,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.4673913043478261
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.6666666666666666
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.5
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.6666666666666666,
+     "tok_acc": 0.9181184668989547,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9736842105263158
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.449438202247191
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.5185185185185185
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9736842105263158
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.46551724137931033
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.5625,
+     "tok_acc": 0.8399636280972949,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.65
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.7088607594936709
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.65
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.5
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.984375,
+     "tok_acc": 0.99447983014862,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.984375
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.984375
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.875,
+     "tok_acc": 0.964134664185417,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.875
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.875
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.5572916666666666,
+     "tok_acc": 0.9258021390374331,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.5572916666666666
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.5572916666666666
+      }
+     }
+    }
+   },
+   "elapsed_s": 1577.6690185070038
+  },
+  {
+   "step": 3584,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 1.0,
+     "tok_acc": 1.0,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 1.0
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 1.0
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.9583333333333334,
+     "tok_acc": 0.9881093935790726,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.8918918918918919
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.9230769230769231
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.7083333333333334,
+     "tok_acc": 0.8651633686148182,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.4782608695652174
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.5555555555555556
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.4909090909090909
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.6875,
+     "tok_acc": 0.9144280762564991,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9868421052631579
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.4606741573033708
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.5925925925925926
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9868421052631579
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.49137931034482757
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.5677083333333334,
+     "tok_acc": 0.8410535876475931,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.6625
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.030303030303030304
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.6962025316455697
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.6625
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.5
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.9739583333333334,
+     "tok_acc": 0.9906700593723494,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.9739583333333334
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.9739583333333334
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.8958333333333334,
+     "tok_acc": 0.9683587140439932,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.8958333333333334
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.8958333333333334
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.6041666666666666,
+     "tok_acc": 0.9270693512304251,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.6041666666666666
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.6041666666666666
+      }
+     }
+    }
+   },
+   "elapsed_s": 1755.6680462360382
+  },
+  {
+   "step": 4096,
+   "eval": {
+    "seen": {
+     "n": 192,
+     "exact": 1.0,
+     "tok_acc": 1.0,
+     "by_family": {
+      "arith": {
+       "n": 19,
+       "exact": 1.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 1.0
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 98,
+       "exact": 1.0
+      },
+      "count_char": {
+       "n": 94,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_templates": {
+     "n": 192,
+     "exact": 0.9635416666666666,
+     "tok_acc": 0.9923736892278361,
+     "by_family": {
+      "register": {
+       "n": 74,
+       "exact": 0.9054054054054054
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 30,
+       "exact": 1.0
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 104,
+       "exact": 0.9326923076923077
+      },
+      "count_char": {
+       "n": 88,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_paraphrase": {
+     "n": 192,
+     "exact": 0.7083333333333334,
+     "tok_acc": 0.8665439484583525,
+     "by_family": {
+      "register": {
+       "n": 92,
+       "exact": 0.4782608695652174
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 1.0
+      },
+      "arith": {
+       "n": 18,
+       "exact": 0.5555555555555556
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 110,
+       "exact": 0.4909090909090909
+      },
+      "count_char": {
+       "n": 82,
+       "exact": 1.0
+      }
+     }
+    },
+    "test_novel_phrasing": {
+     "n": 192,
+     "exact": 0.6875,
+     "tok_acc": 0.9130717537394321,
+     "by_family": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9736842105263158
+      },
+      "register": {
+       "n": 89,
+       "exact": 0.47191011235955055
+      },
+      "arith": {
+       "n": 27,
+       "exact": 0.5925925925925926
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 76,
+       "exact": 0.9736842105263158
+      },
+      "register": {
+       "n": 116,
+       "exact": 0.5
+      }
+     }
+    },
+    "test_distractor": {
+     "n": 192,
+     "exact": 0.53125,
+     "tok_acc": 0.828312570781427,
+     "by_family": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.6
+      },
+      "arith": {
+       "n": 33,
+       "exact": 0.0
+      },
+      "register": {
+       "n": 79,
+       "exact": 0.6835443037974683
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 80,
+       "exact": 0.6
+      },
+      "register": {
+       "n": 112,
+       "exact": 0.48214285714285715
+      }
+     }
+    },
+    "test_unseen_words": {
+     "n": 192,
+     "exact": 0.984375,
+     "tok_acc": 0.99447983014862,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.984375
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.984375
+      }
+     }
+    },
+    "test_long_text": {
+     "n": 192,
+     "exact": 0.9114583333333334,
+     "tok_acc": 0.9749237546594375,
+     "by_family": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.9114583333333334
+      }
+     },
+     "by_task": {
+      "count_char": {
+       "n": 192,
+       "exact": 0.9114583333333334
+      }
+     }
+    },
+    "test_arith_expr": {
+     "n": 192,
+     "exact": 0.5885416666666666,
+     "tok_acc": 0.9279642058165548,
+     "by_family": {
+      "arith": {
+       "n": 192,
+       "exact": 0.5885416666666666
+      }
+     },
+     "by_task": {
+      "register": {
+       "n": 192,
+       "exact": 0.5885416666666666
+      }
+     }
+    }
+   },
+   "elapsed_s": 1931.8201396465302
+  }
+ ],
+ "out": "results/h5r_v2_d128_aug_seed20261220.pt",
+ "args": {
+  "data_dir": "data_aug",
+  "eval_dir": "data",
+  "seed": 20261220,
+  "steps": 4096,
+  "batch": 512,
+  "lr": 0.0015,
+  "warmup": 200,
+  "min_lr_frac": 0.03,
+  "weight_decay": 0.01,
+  "d": 128,
+  "enc_layers": 2,
+  "dec_layers": 2,
+  "nhead": 4,
+  "ffn": 256,
+  "dropout": 0.05,
+  "amp": false,
+  "count_frac": 0.3,
+  "k_curriculum_steps": 1200,
+  "k_short_max": 8,
+  "eval_every": 512,
+  "eval_n": 192,
+  "save_every": 512,
+  "log_every": 128,
+  "out": "results/h5r_v2_d128_aug_seed20261220.pt",
+  "device": "cuda"
+ }
+}

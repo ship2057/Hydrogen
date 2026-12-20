@@ -1,0 +1,1407 @@
+{
+ "args": {
+  "ckpt_glob": "results/h5r_v2_d128_seed*.pt",
+  "ckpt": [
+   "results/h5r_v2_d128_seed20261219.pt",
+   "results/h5r_v2_d128_aug_seed20261220_step2048.pt"
+  ],
+  "eval_dir": "data",
+  "out": "results/h5r_v2_route_eval.json",
+  "device": "cuda",
+  "batch": 512,
+  "h5s_dir": "/ship-ai/Hydrogen/h5/s2",
+  "h5s_ckpt": "",
+  "h5s_device": "cuda",
+  "e2e_n": 0,
+  "route_n": 0,
+  "splits": "",
+  "skip_e2e": true,
+  "skip_ablation": false,
+  "crosscheck": 16,
+  "pred_cache_dir": "results/pred_cache"
+ },
+ "h5s_ckpt": null,
+ "ckpts": {
+  "h5r_v2_d128_seed20261219": {
+   "path": "results/h5r_v2_d128_seed20261219.pt",
+   "params": 839553,
+   "config": {
+    "d": 128,
+    "src_vocab": 544,
+    "enc_layers": 2,
+    "dec_layers": 2,
+    "nhead": 4,
+    "ffn": 256,
+    "out_vocab": 128,
+    "max_src": 256,
+    "max_tgt": 64,
+    "copy": true,
+    "copy_d": 128
+   },
+   "steps": 4096,
+   "seed": 20261219,
+   "n_train_routes": 2097152,
+   "splits": {
+    "seen": {
+     "route": {
+      "n": 4096,
+      "exact": 0.96533203125,
+      "tok_exact": 0.96533203125,
+      "sim_answer_exact": 0.991943359375,
+      "by_family": {
+       "arith": {
+        "n": 384,
+        "exact": 1.0
+       },
+       "register": {
+        "n": 2083,
+        "exact": 0.9486317810849736
+       },
+       "count_char": {
+        "n": 1629,
+        "exact": 0.9785144260282382
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2467,
+        "exact": 0.9566274827725983
+       },
+       "count_char": {
+        "n": 1629,
+        "exact": 0.9785144260282382
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 838,
+        "exact": 1.0
+       },
+       "16": {
+        "n": 103,
+        "exact": 0.5533980582524272
+       },
+       "5-8": {
+        "n": 914,
+        "exact": 0.9978118161925602
+       },
+       "9-15": {
+        "n": 612,
+        "exact": 0.9035947712418301
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9785144260282382,
+       "count_target": 1.0,
+       "reg_init": 1.0,
+       "reg_program": 0.9566274827725983,
+       "reg_k": 0.9963518443453587
+      },
+      "token_sequence_exact": 0.96533203125,
+      "cached_routes": false
+     }
+    },
+    "test_templates": {
+     "route": {
+      "n": 4096,
+      "exact": 0.896240234375,
+      "tok_exact": 0.896240234375,
+      "sim_answer_exact": 0.972900390625,
+      "by_family": {
+       "register": {
+        "n": 1816,
+        "exact": 0.7846916299559471
+       },
+       "count_char": {
+        "n": 1941,
+        "exact": 0.9824832560535807
+       },
+       "arith": {
+        "n": 339,
+        "exact": 1.0
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2155,
+        "exact": 0.8185614849187935
+       },
+       "count_char": {
+        "n": 1941,
+        "exact": 0.9824832560535807
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 714,
+        "exact": 0.907563025210084
+       },
+       "16": {
+        "n": 66,
+        "exact": 0.42424242424242425
+       },
+       "5-8": {
+        "n": 818,
+        "exact": 0.8618581907090465
+       },
+       "9-15": {
+        "n": 557,
+        "exact": 0.6876122082585279
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9840288511076765,
+       "count_target": 0.9984544049459042,
+       "reg_init": 1.0,
+       "reg_program": 0.8185614849187935,
+       "reg_k": 0.9118329466357309
+      },
+      "token_sequence_exact": 0.896240234375,
+      "cached_routes": false
+     }
+    },
+    "test_paraphrase": {
+     "route": {
+      "n": 4096,
+      "exact": 0.58251953125,
+      "tok_exact": 0.58251953125,
+      "sim_answer_exact": 0.8212890625,
+      "by_family": {
+       "register": {
+        "n": 1694,
+        "exact": 0.3417945690672963
+       },
+       "count_char": {
+        "n": 1856,
+        "exact": 0.9509698275862069
+       },
+       "arith": {
+        "n": 546,
+        "exact": 0.07692307692307693
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2240,
+        "exact": 0.27723214285714287
+       },
+       "count_char": {
+        "n": 1856,
+        "exact": 0.9509698275862069
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 878,
+        "exact": 0.4646924829157175
+       },
+       "16": {
+        "n": 83,
+        "exact": 0.07228915662650602
+       },
+       "5-8": {
+        "n": 775,
+        "exact": 0.1664516129032258
+       },
+       "9-15": {
+        "n": 504,
+        "exact": 0.15476190476190477
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9520474137931034,
+       "count_target": 0.9978448275862069,
+       "reg_init": 0.8589285714285714,
+       "reg_program": 0.28660714285714284,
+       "reg_k": 0.5098214285714285
+      },
+      "token_sequence_exact": 0.58251953125,
+      "cached_routes": false
+     }
+    },
+    "test_novel_phrasing": {
+     "route": {
+      "n": 4096,
+      "exact": 0.52783203125,
+      "tok_exact": 0.52783203125,
+      "sim_answer_exact": 0.73779296875,
+      "by_family": {
+       "count_char": {
+        "n": 1803,
+        "exact": 0.8330560177481975
+       },
+       "register": {
+        "n": 1738,
+        "exact": 0.3578826237054085
+       },
+       "arith": {
+        "n": 555,
+        "exact": 0.06846846846846846
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 1803,
+        "exact": 0.8330560177481975
+       },
+       "register": {
+        "n": 2293,
+        "exact": 0.28783253379851725
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 932,
+        "exact": 0.4688841201716738
+       },
+       "16": {
+        "n": 72,
+        "exact": 0.013888888888888888
+       },
+       "5-8": {
+        "n": 787,
+        "exact": 0.21728081321473952
+       },
+       "9-15": {
+        "n": 502,
+        "exact": 0.10159362549800798
+       }
+      },
+      "field_acc": {
+       "count_text": 0.8574597892401553,
+       "count_target": 0.906267332224071,
+       "reg_init": 0.8355865678150894,
+       "reg_program": 0.29829917139119055,
+       "reg_k": 0.620584387265591
+      },
+      "token_sequence_exact": 0.52783203125,
+      "cached_routes": false
+     }
+    },
+    "test_distractor": {
+     "route": {
+      "n": 4096,
+      "exact": 0.60888671875,
+      "tok_exact": 0.60888671875,
+      "sim_answer_exact": 0.802490234375,
+      "by_family": {
+       "count_char": {
+        "n": 1854,
+        "exact": 0.785329018338727
+       },
+       "arith": {
+        "n": 538,
+        "exact": 0.0037174721189591076
+       },
+       "register": {
+        "n": 1704,
+        "exact": 0.607981220657277
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 1854,
+        "exact": 0.785329018338727
+       },
+       "register": {
+        "n": 2242,
+        "exact": 0.46297948260481714
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 960,
+        "exact": 0.4395833333333333
+       },
+       "16": {
+        "n": 76,
+        "exact": 0.2236842105263158
+       },
+       "5-8": {
+        "n": 698,
+        "exact": 0.5415472779369628
+       },
+       "9-15": {
+        "n": 508,
+        "exact": 0.43503937007874016
+       }
+      },
+      "field_acc": {
+       "count_text": 0.7891046386192018,
+       "count_target": 0.9875943905070119,
+       "reg_init": 0.788135593220339,
+       "reg_program": 0.46297948260481714,
+       "reg_k": 0.6360392506690455
+      },
+      "token_sequence_exact": 0.60888671875,
+      "cached_routes": false
+     }
+    },
+    "test_unseen_words": {
+     "route": {
+      "n": 4096,
+      "exact": 0.1142578125,
+      "tok_exact": 0.1142578125,
+      "sim_answer_exact": 0.791015625,
+      "by_family": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.1142578125
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.1142578125
+       }
+      },
+      "by_k": {},
+      "field_acc": {
+       "count_text": 0.114501953125,
+       "count_target": 0.998046875,
+       "reg_init": null,
+       "reg_program": null,
+       "reg_k": null
+      },
+      "token_sequence_exact": 0.1142578125,
+      "cached_routes": false
+     }
+    },
+    "test_long_text": {
+     "route": {
+      "n": 4096,
+      "exact": 0.0,
+      "tok_exact": 0.0,
+      "sim_answer_exact": 0.45947265625,
+      "by_family": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.0
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.0
+       }
+      },
+      "by_k": {},
+      "field_acc": {
+       "count_text": 0.0,
+       "count_target": 0.650634765625,
+       "reg_init": null,
+       "reg_program": null,
+       "reg_k": null
+      },
+      "token_sequence_exact": 0.0,
+      "cached_routes": false
+     }
+    },
+    "test_arith_expr": {
+     "route": {
+      "n": 4096,
+      "exact": 0.0576171875,
+      "tok_exact": 0.0576171875,
+      "sim_answer_exact": 0.18359375,
+      "by_family": {
+       "arith": {
+        "n": 4096,
+        "exact": 0.0576171875
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 4096,
+        "exact": 0.0576171875
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 2440,
+        "exact": 0.0942622950819672
+       },
+       "5-8": {
+        "n": 1656,
+        "exact": 0.0036231884057971015
+       }
+      },
+      "field_acc": {
+       "count_text": null,
+       "count_target": null,
+       "reg_init": 0.425537109375,
+       "reg_program": 0.10595703125,
+       "reg_k": 0.472900390625
+      },
+      "token_sequence_exact": 0.0576171875,
+      "cached_routes": false
+     }
+    },
+    "test_register_k16": {
+     "route": {
+      "n": 2048,
+      "exact": 0.56591796875,
+      "tok_exact": 0.56591796875,
+      "sim_answer_exact": 0.88037109375,
+      "by_family": {
+       "register": {
+        "n": 2048,
+        "exact": 0.56591796875
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2048,
+        "exact": 0.56591796875
+       }
+      },
+      "by_k": {
+       "16": {
+        "n": 2048,
+        "exact": 0.56591796875
+       }
+      },
+      "field_acc": {
+       "count_text": null,
+       "count_target": null,
+       "reg_init": 1.0,
+       "reg_program": 0.56591796875,
+       "reg_k": 0.96630859375
+      },
+      "token_sequence_exact": 0.56591796875,
+      "cached_routes": false
+     }
+    }
+   },
+   "special": [
+    {
+     "name": "lead_cn",
+     "prompt": "\u5355\u8bcd strawberry \u91cc\u9762\u6709\u51e0\u4e2a\u5b57\u6bcd r?",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_en",
+     "prompt": "How many times does the letter r appear in the word strawberry?",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_cn2",
+     "prompt": "\u5355\u8bcd strawberry \u4e2d\u6709\u591a\u5c11\u4e2a\u5b57\u6bcd r\uff1f",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_quote",
+     "prompt": "Count the occurrences of \"r\" in \"strawberry\".",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_absent",
+     "prompt": "\u5355\u8bcd banana \u91cc\u9762\u6709\u51e0\u4e2a\u5b57\u6bcd z?",
+     "route": {
+      "task": "count_char",
+      "text": "zap",
+      "target": "z"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "banana",
+      "target": "z"
+     },
+     "route_exact": false
+    }
+   ]
+  },
+  "h5r_v2_d128_aug_seed20261220_step2048": {
+   "path": "results/h5r_v2_d128_aug_seed20261220_step2048.pt",
+   "params": 839553,
+   "config": {
+    "d": 128,
+    "src_vocab": 544,
+    "enc_layers": 2,
+    "dec_layers": 2,
+    "nhead": 4,
+    "ffn": 256,
+    "out_vocab": 128,
+    "max_src": 256,
+    "max_tgt": 64,
+    "copy": true,
+    "copy_d": 128
+   },
+   "steps": 2048,
+   "seed": 20261220,
+   "n_train_routes": null,
+   "splits": {
+    "seen": {
+     "route": {
+      "n": 4096,
+      "exact": 0.955322265625,
+      "tok_exact": 0.955322265625,
+      "sim_answer_exact": 0.989013671875,
+      "by_family": {
+       "arith": {
+        "n": 384,
+        "exact": 1.0
+       },
+       "register": {
+        "n": 2083,
+        "exact": 0.9198271723475756
+       },
+       "count_char": {
+        "n": 1629,
+        "exact": 0.9901780233271946
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2467,
+        "exact": 0.9323064450749898
+       },
+       "count_char": {
+        "n": 1629,
+        "exact": 0.9901780233271946
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 838,
+        "exact": 1.0
+       },
+       "16": {
+        "n": 103,
+        "exact": 0.4174757281553398
+       },
+       "5-8": {
+        "n": 914,
+        "exact": 0.9923413566739606
+       },
+       "9-15": {
+        "n": 612,
+        "exact": 0.8366013071895425
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9920196439533456,
+       "count_target": 0.9975445058317987,
+       "reg_init": 1.0,
+       "reg_program": 0.9323064450749898,
+       "reg_k": 0.984596676124848
+      },
+      "token_sequence_exact": 0.955322265625,
+      "cached_routes": false
+     }
+    },
+    "test_templates": {
+     "route": {
+      "n": 4096,
+      "exact": 0.904541015625,
+      "tok_exact": 0.904541015625,
+      "sim_answer_exact": 0.970703125,
+      "by_family": {
+       "register": {
+        "n": 1816,
+        "exact": 0.795704845814978
+       },
+       "count_char": {
+        "n": 1941,
+        "exact": 0.9896960329726945
+       },
+       "arith": {
+        "n": 339,
+        "exact": 1.0
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2155,
+        "exact": 0.8278422273781902
+       },
+       "count_char": {
+        "n": 1941,
+        "exact": 0.9896960329726945
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 714,
+        "exact": 0.9313725490196079
+       },
+       "16": {
+        "n": 66,
+        "exact": 0.3939393939393939
+       },
+       "5-8": {
+        "n": 818,
+        "exact": 0.8973105134474327
+       },
+       "9-15": {
+        "n": 557,
+        "exact": 0.644524236983842
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9927872230808862,
+       "count_target": 0.9948480164863472,
+       "reg_init": 1.0,
+       "reg_program": 0.8278422273781902,
+       "reg_k": 0.9201856148491879
+      },
+      "token_sequence_exact": 0.904541015625,
+      "cached_routes": false
+     }
+    },
+    "test_paraphrase": {
+     "route": {
+      "n": 4096,
+      "exact": 0.616943359375,
+      "tok_exact": 0.616943359375,
+      "sim_answer_exact": 0.826416015625,
+      "by_family": {
+       "register": {
+        "n": 1694,
+        "exact": 0.4551357733175915
+       },
+       "count_char": {
+        "n": 1856,
+        "exact": 0.9342672413793104
+       },
+       "arith": {
+        "n": 546,
+        "exact": 0.040293040293040296
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2240,
+        "exact": 0.35401785714285716
+       },
+       "count_char": {
+        "n": 1856,
+        "exact": 0.9342672413793104
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 878,
+        "exact": 0.4874715261958998
+       },
+       "16": {
+        "n": 83,
+        "exact": 0.0963855421686747
+       },
+       "5-8": {
+        "n": 775,
+        "exact": 0.30709677419354836
+       },
+       "9-15": {
+        "n": 504,
+        "exact": 0.2361111111111111
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9342672413793104,
+       "count_target": 0.9983836206896551,
+       "reg_init": 0.8486607142857143,
+       "reg_program": 0.3776785714285714,
+       "reg_k": 0.5808035714285714
+      },
+      "token_sequence_exact": 0.616943359375,
+      "cached_routes": false
+     }
+    },
+    "test_novel_phrasing": {
+     "route": {
+      "n": 4096,
+      "exact": 0.58935546875,
+      "tok_exact": 0.58935546875,
+      "sim_answer_exact": 0.775390625,
+      "by_family": {
+       "count_char": {
+        "n": 1803,
+        "exact": 0.92789794786467
+       },
+       "register": {
+        "n": 1738,
+        "exact": 0.4154200230149597
+       },
+       "arith": {
+        "n": 555,
+        "exact": 0.03423423423423423
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 1803,
+        "exact": 0.92789794786467
+       },
+       "register": {
+        "n": 2293,
+        "exact": 0.3231574356737898
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 932,
+        "exact": 0.4946351931330472
+       },
+       "16": {
+        "n": 72,
+        "exact": 0.013888888888888888
+       },
+       "5-8": {
+        "n": 787,
+        "exact": 0.2884371029224905
+       },
+       "9-15": {
+        "n": 502,
+        "exact": 0.10358565737051793
+       }
+      },
+      "field_acc": {
+       "count_text": 0.9434276206322796,
+       "count_target": 0.9805879090404881,
+       "reg_init": 0.853467073702573,
+       "reg_program": 0.3358046227649368,
+       "reg_k": 0.6694286960313999
+      },
+      "token_sequence_exact": 0.58935546875,
+      "cached_routes": false
+     }
+    },
+    "test_distractor": {
+     "route": {
+      "n": 4096,
+      "exact": 0.560791015625,
+      "tok_exact": 0.560791015625,
+      "sim_answer_exact": 0.77734375,
+      "by_family": {
+       "count_char": {
+        "n": 1854,
+        "exact": 0.6407766990291263
+       },
+       "arith": {
+        "n": 538,
+        "exact": 0.0018587360594795538
+       },
+       "register": {
+        "n": 1704,
+        "exact": 0.6502347417840375
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 1854,
+        "exact": 0.6407766990291263
+       },
+       "register": {
+        "n": 2242,
+        "exact": 0.49464763603925066
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 960,
+        "exact": 0.484375
+       },
+       "16": {
+        "n": 76,
+        "exact": 0.17105263157894737
+       },
+       "5-8": {
+        "n": 698,
+        "exact": 0.5859598853868195
+       },
+       "9-15": {
+        "n": 508,
+        "exact": 0.43700787401574803
+       }
+      },
+      "field_acc": {
+       "count_text": 0.6510248112189859,
+       "count_target": 0.9498381877022654,
+       "reg_init": 0.8108831400535237,
+       "reg_program": 0.4977698483496878,
+       "reg_k": 0.6739518287243532
+      },
+      "token_sequence_exact": 0.560791015625,
+      "cached_routes": false
+     }
+    },
+    "test_unseen_words": {
+     "route": {
+      "n": 4096,
+      "exact": 0.94677734375,
+      "tok_exact": 0.94677734375,
+      "sim_answer_exact": 0.983642578125,
+      "by_family": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.94677734375
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.94677734375
+       }
+      },
+      "by_k": {},
+      "field_acc": {
+       "count_text": 0.947998046875,
+       "count_target": 0.998046875,
+       "reg_init": null,
+       "reg_program": null,
+       "reg_k": null
+      },
+      "token_sequence_exact": 0.94677734375,
+      "cached_routes": false
+     }
+    },
+    "test_long_text": {
+     "route": {
+      "n": 4096,
+      "exact": 0.686279296875,
+      "tok_exact": 0.686279296875,
+      "sim_answer_exact": 0.93115234375,
+      "by_family": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.686279296875
+       }
+      },
+      "by_task": {
+       "count_char": {
+        "n": 4096,
+        "exact": 0.686279296875
+       }
+      },
+      "by_k": {},
+      "field_acc": {
+       "count_text": 0.69482421875,
+       "count_target": 0.98486328125,
+       "reg_init": null,
+       "reg_program": null,
+       "reg_k": null
+      },
+      "token_sequence_exact": 0.686279296875,
+      "cached_routes": false
+     }
+    },
+    "test_arith_expr": {
+     "route": {
+      "n": 4096,
+      "exact": 0.03076171875,
+      "tok_exact": 0.03076171875,
+      "sim_answer_exact": 0.18701171875,
+      "by_family": {
+       "arith": {
+        "n": 4096,
+        "exact": 0.03076171875
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 4096,
+        "exact": 0.03076171875
+       }
+      },
+      "by_k": {
+       "1-4": {
+        "n": 2440,
+        "exact": 0.04057377049180328
+       },
+       "5-8": {
+        "n": 1656,
+        "exact": 0.016304347826086956
+       }
+      },
+      "field_acc": {
+       "count_text": null,
+       "count_target": null,
+       "reg_init": 0.400634765625,
+       "reg_program": 0.1044921875,
+       "reg_k": 0.583740234375
+      },
+      "token_sequence_exact": 0.03076171875,
+      "cached_routes": false
+     }
+    },
+    "test_register_k16": {
+     "route": {
+      "n": 2048,
+      "exact": 0.44580078125,
+      "tok_exact": 0.44580078125,
+      "sim_answer_exact": 0.80712890625,
+      "by_family": {
+       "register": {
+        "n": 2048,
+        "exact": 0.44580078125
+       }
+      },
+      "by_task": {
+       "register": {
+        "n": 2048,
+        "exact": 0.44580078125
+       }
+      },
+      "by_k": {
+       "16": {
+        "n": 2048,
+        "exact": 0.44580078125
+       }
+      },
+      "field_acc": {
+       "count_text": null,
+       "count_target": null,
+       "reg_init": 0.9990234375,
+       "reg_program": 0.4462890625,
+       "reg_k": 0.9033203125
+      },
+      "token_sequence_exact": 0.44580078125,
+      "cached_routes": false
+     }
+    }
+   },
+   "special": [
+    {
+     "name": "lead_cn",
+     "prompt": "\u5355\u8bcd strawberry \u91cc\u9762\u6709\u51e0\u4e2a\u5b57\u6bcd r?",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_en",
+     "prompt": "How many times does the letter r appear in the word strawberry?",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_cn2",
+     "prompt": "\u5355\u8bcd strawberry \u4e2d\u6709\u591a\u5c11\u4e2a\u5b57\u6bcd r\uff1f",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_quote",
+     "prompt": "Count the occurrences of \"r\" in \"strawberry\".",
+     "route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "strawberry",
+      "target": "r"
+     },
+     "route_exact": true
+    },
+    {
+     "name": "lead_absent",
+     "prompt": "\u5355\u8bcd banana \u91cc\u9762\u6709\u51e0\u4e2a\u5b57\u6bcd z?",
+     "route": {
+      "task": "count_char",
+      "text": "z?",
+      "target": "z"
+     },
+     "gt_route": {
+      "task": "count_char",
+      "text": "banana",
+      "target": "z"
+     },
+     "route_exact": false
+    }
+   ]
+  }
+ },
+ "aggregate": {
+  "seen": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.9603271484375,
+    "std": 0.0050048828125,
+    "values": [
+     0.96533203125,
+     0.955322265625
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.990478515625,
+    "std": 0.00146484375,
+    "values": [
+     0.991943359375,
+     0.989013671875
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.9843462246777164,
+    "std": 0.005831798649478193,
+    "values": [
+     0.9785144260282382,
+     0.9901780233271946
+    ]
+   },
+   "route_register_exact": {
+    "mean": 0.9342294767162747,
+    "std": 0.014402304368698993,
+    "values": [
+     0.9486317810849736,
+     0.9198271723475756
+    ]
+   },
+   "route_arith_exact": {
+    "mean": 1.0,
+    "std": 0.0,
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "test_templates": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.900390625,
+    "std": 0.004150390625,
+    "values": [
+     0.896240234375,
+     0.904541015625
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.9718017578125,
+    "std": 0.0010986328125,
+    "values": [
+     0.972900390625,
+     0.970703125
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.9860896445131375,
+    "std": 0.0036063884595569085,
+    "values": [
+     0.9824832560535807,
+     0.9896960329726945
+    ]
+   },
+   "route_register_exact": {
+    "mean": 0.7901982378854626,
+    "std": 0.005506607929515461,
+    "values": [
+     0.7846916299559471,
+     0.795704845814978
+    ]
+   },
+   "route_arith_exact": {
+    "mean": 1.0,
+    "std": 0.0,
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "test_paraphrase": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.5997314453125,
+    "std": 0.0172119140625,
+    "values": [
+     0.58251953125,
+     0.616943359375
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.8238525390625,
+    "std": 0.0025634765625,
+    "values": [
+     0.8212890625,
+     0.826416015625
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.9426185344827587,
+    "std": 0.008351293103448232,
+    "values": [
+     0.9509698275862069,
+     0.9342672413793104
+    ]
+   },
+   "route_register_exact": {
+    "mean": 0.3984651711924439,
+    "std": 0.05667060212514757,
+    "values": [
+     0.3417945690672963,
+     0.4551357733175915
+    ]
+   },
+   "route_arith_exact": {
+    "mean": 0.05860805860805861,
+    "std": 0.018315018315018316,
+    "values": [
+     0.07692307692307693,
+     0.040293040293040296
+    ]
+   }
+  },
+  "test_novel_phrasing": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.55859375,
+    "std": 0.03076171875,
+    "values": [
+     0.52783203125,
+     0.58935546875
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.756591796875,
+    "std": 0.018798828125,
+    "values": [
+     0.73779296875,
+     0.775390625
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.8804769828064337,
+    "std": 0.04742096505823623,
+    "values": [
+     0.8330560177481975,
+     0.92789794786467
+    ]
+   },
+   "route_register_exact": {
+    "mean": 0.38665132336018415,
+    "std": 0.028768699654775604,
+    "values": [
+     0.3578826237054085,
+     0.4154200230149597
+    ]
+   },
+   "route_arith_exact": {
+    "mean": 0.05135135135135135,
+    "std": 0.017117117117117116,
+    "values": [
+     0.06846846846846846,
+     0.03423423423423423
+    ]
+   }
+  },
+  "test_distractor": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.5848388671875,
+    "std": 0.0240478515625,
+    "values": [
+     0.60888671875,
+     0.560791015625
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.7899169921875,
+    "std": 0.0125732421875,
+    "values": [
+     0.802490234375,
+     0.77734375
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.7130528586839266,
+    "std": 0.07227615965480039,
+    "values": [
+     0.785329018338727,
+     0.6407766990291263
+    ]
+   },
+   "route_register_exact": {
+    "mean": 0.6291079812206573,
+    "std": 0.021126760563380254,
+    "values": [
+     0.607981220657277,
+     0.6502347417840375
+    ]
+   },
+   "route_arith_exact": {
+    "mean": 0.0027881040892193307,
+    "std": 0.0009293680297397769,
+    "values": [
+     0.0037174721189591076,
+     0.0018587360594795538
+    ]
+   }
+  },
+  "test_unseen_words": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.530517578125,
+    "std": 0.416259765625,
+    "values": [
+     0.1142578125,
+     0.94677734375
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.8873291015625,
+    "std": 0.0963134765625,
+    "values": [
+     0.791015625,
+     0.983642578125
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.530517578125,
+    "std": 0.416259765625,
+    "values": [
+     0.1142578125,
+     0.94677734375
+    ]
+   }
+  },
+  "test_long_text": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.3431396484375,
+    "std": 0.3431396484375,
+    "values": [
+     0.0,
+     0.686279296875
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.6953125,
+    "std": 0.23583984375,
+    "values": [
+     0.45947265625,
+     0.93115234375
+    ]
+   },
+   "route_count_char_exact": {
+    "mean": 0.3431396484375,
+    "std": 0.3431396484375,
+    "values": [
+     0.0,
+     0.686279296875
+    ]
+   }
+  },
+  "test_arith_expr": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.044189453125,
+    "std": 0.013427734375,
+    "values": [
+     0.0576171875,
+     0.03076171875
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.185302734375,
+    "std": 0.001708984375,
+    "values": [
+     0.18359375,
+     0.18701171875
+    ]
+   },
+   "route_arith_exact": {
+    "mean": 0.044189453125,
+    "std": 0.013427734375,
+    "values": [
+     0.0576171875,
+     0.03076171875
+    ]
+   }
+  },
+  "test_register_k16": {
+   "n_ckpts": 2,
+   "route_exact": {
+    "mean": 0.505859375,
+    "std": 0.06005859375,
+    "values": [
+     0.56591796875,
+     0.44580078125
+    ]
+   },
+   "route_sim_answer_exact": {
+    "mean": 0.84375,
+    "std": 0.03662109375,
+    "values": [
+     0.88037109375,
+     0.80712890625
+    ]
+   },
+   "route_register_exact": {
+    "mean": 0.505859375,
+    "std": 0.06005859375,
+    "values": [
+     0.56591796875,
+     0.44580078125
+    ]
+   }
+  }
+ }
+}

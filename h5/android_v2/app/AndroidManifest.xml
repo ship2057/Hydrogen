@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.hydrogen.h5"
+    android:versionCode="2"
+    android:versionName="0.4-preview-v2">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+
+    <!-- ZERO permissions: no uses-permission elements at all, in particular NO android.permission.INTERNET.
+         H5-Chat v2 Preview: on-device loop H5-R v2 (pure-Java router) -> H5-S v2 (pure-Java state core)
+         -> H5-O v3 (Go libh2cli.so, [STATE] formatter; H3 memory disabled with -no-mem-context).
+         H5-M is host-side only; no retrieval index is bundled. No H3-Lite / H4 weights. CPU only, no network APIs. -->
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:allowBackup="false"
+        android:supportsRtl="true"
+        android:extractNativeLibs="true"
+        android:debuggable="true"
+        android:hardwareAccelerated="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,51 @@
+{
+  "ui_typed": {
+    "mode": "chat",
+    "prompt": "Hello H5",
+    "timeout": 240,
+    "typed": {
+      "edit_text_before_send": "Hello H5",
+      "input_method": "adb shell input text -> tap 发送",
+      "done": true,
+      "waited_s": 1.6
+    }
+  },
+  "ui_prefill_strawberry": {
+    "mode": "pipeline",
+    "prompt": "单词 strawberry 里面有几个字母 r?",
+    "timeout": 300,
+    "prefill": {
+      "edit_text_before_send": "单词 strawberry 里面有几个字母 r?",
+      "input_method": "am start --es prefill -> tap 发送",
+      "done": true,
+      "waited_s": 1.6
+    }
+  },
+  "ui_prefill_arith": {
+    "mode": "pipeline",
+    "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+    "timeout": 300,
+    "prefill": {
+      "edit_text_before_send": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+      "input_method": "am start --es prefill -> tap 发送",
+      "done": true,
+      "waited_s": 1.6
+    }
+  },
+  "ui_prefill_chat": {
+    "mode": "pipeline",
+    "prompt": "你好",
+    "timeout": 300,
+    "prefill": {
+      "edit_text_before_send": "你好",
+      "input_method": "am start --es prefill -> tap 发送",
+      "done": true,
+      "waited_s": 1.6
+    }
+  },
+  "ui_selfcheck": {
+    "clicked": true,
+    "done": true,
+    "waited_s": 4.6
+  }
+}

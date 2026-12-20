@@ -1,0 +1,388 @@
+{
+ "format": "H5S2-v1",
+ "config": {
+  "d": 128,
+  "hid": 256,
+  "n_cells": 128
+ },
+ "tensors": [
+  {
+   "name": "cell_type_emb",
+   "shape": [
+    5,
+    128
+   ]
+  },
+  {
+   "name": "stack_pos",
+   "shape": [
+    4,
+    128
+   ]
+  },
+  {
+   "name": "start_vec",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "prev_mask",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "next_mask",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "c_pm",
+   "shape": [
+    65
+   ]
+  },
+  {
+   "name": "c_nm",
+   "shape": [
+    65
+   ]
+  },
+  {
+   "name": "r_pm",
+   "shape": [
+    8
+   ]
+  },
+  {
+   "name": "r_nm",
+   "shape": [
+    8
+   ]
+  },
+  {
+   "name": "i_pm",
+   "shape": [
+    4
+   ]
+  },
+  {
+   "name": "i_nm",
+   "shape": [
+    4
+   ]
+  },
+  {
+   "name": "char_emb.weight",
+   "shape": [
+    96,
+    128
+   ]
+  },
+  {
+   "name": "target_emb.weight",
+   "shape": [
+    96,
+    128
+   ]
+  },
+  {
+   "name": "task_emb.weight",
+   "shape": [
+    4,
+    128
+   ]
+  },
+  {
+   "name": "rop_emb.weight",
+   "shape": [
+    4,
+    128
+   ]
+  },
+  {
+   "name": "reg_emb.weight",
+   "shape": [
+    8,
+    128
+   ]
+  },
+  {
+   "name": "arg_emb.weight",
+   "shape": [
+    16,
+    128
+   ]
+  },
+  {
+   "name": "ir_op_emb.weight",
+   "shape": [
+    7,
+    128
+   ]
+  },
+  {
+   "name": "ir_arg_emb.weight",
+   "shape": [
+    16,
+    128
+   ]
+  },
+  {
+   "name": "reg_val_emb.weight",
+   "shape": [
+    16,
+    128
+   ]
+  },
+  {
+   "name": "char_in.weight",
+   "shape": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "char_in.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "target_in.weight",
+   "shape": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "target_in.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "inst_in.0.weight",
+   "shape": [
+    256,
+    384
+   ]
+  },
+  {
+   "name": "inst_in.0.bias",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "inst_in.2.weight",
+   "shape": [
+    128,
+    256
+   ]
+  },
+  {
+   "name": "inst_in.2.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "ir_in.0.weight",
+   "shape": [
+    256,
+    256
+   ]
+  },
+  {
+   "name": "ir_in.0.bias",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "ir_in.2.weight",
+   "shape": [
+    128,
+    256
+   ]
+  },
+  {
+   "name": "ir_in.2.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "tape_in.weight",
+   "shape": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "tape_in.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "fc1.weight",
+   "shape": [
+    256,
+    516
+   ]
+  },
+  {
+   "name": "fc1.bias",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "fc2.weight",
+   "shape": [
+    256,
+    256
+   ]
+  },
+  {
+   "name": "fc2.bias",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "ln.weight",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "ln.bias",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "cand.weight",
+   "shape": [
+    128,
+    256
+   ]
+  },
+  {
+   "name": "cand.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "gate.weight",
+   "shape": [
+    128,
+    256
+   ]
+  },
+  {
+   "name": "gate.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "skip_h.weight",
+   "shape": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "skip_h.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "skip_m.weight",
+   "shape": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "skip_m.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "skip_u.weight",
+   "shape": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "skip_u.bias",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "count_head.weight",
+   "shape": [
+    1,
+    128
+   ]
+  },
+  {
+   "name": "count_head.bias",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "reg_head.weight",
+   "shape": [
+    16,
+    128
+   ]
+  },
+  {
+   "name": "reg_head.bias",
+   "shape": [
+    16
+   ]
+  },
+  {
+   "name": "stack_head.weight",
+   "shape": [
+    16,
+    128
+   ]
+  },
+  {
+   "name": "stack_head.bias",
+   "shape": [
+    16
+   ]
+  },
+  {
+   "name": "tape_head.weight",
+   "shape": [
+    96,
+    128
+   ]
+  },
+  {
+   "name": "tape_head.bias",
+   "shape": [
+    96
+   ]
+  }
+ ],
+ "source_ckpt": "char_early.pt"
+}

@@ -1,0 +1,11 @@
+单词 strawberry 里面有几个字母 r?
+How many times does the letter r appear in the word strawberry?
+Count the occurrences of "r" in "strawberry".
+单词 banana 里面有几个字母 z?
+从 7 开始，加上 5，所有操作按模 16 计算。
+Compute the result modulo 16: start with 7, then add 5.
+初始时 R0=9，其他寄存器都是 0。依次执行：加上 4；异或 6。求 R0 的值（模 16）。
+Begin with R0=9 and all other registers at 0. Apply in order: add 4; xor 6. All operations are modulo 16.
+R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.
+初始寄存器：R0=7，R1=4，R2=0，R3=1，R4=8，R5=15，R6=2，R7=6。 先 令 R2 等于 8，然后 令 R5 等于 8，接着 把 4 加到 R5，最后 从 R0 减去 14。
+What is the value of register 0 modulo 16 if it starts at 3 and you add 9 in order?

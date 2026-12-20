@@ -1,0 +1,7 @@
+avd=tesseract_api34
+ro.product.model=Android SDK built for x86_64
+ro.build.version.release=14
+ro.build.version.sdk=34
+ro.product.cpu.abi=x86_64
+ro.kernel.qemu=1
+ro.build.fingerprint=Android/sdk_phone64_x86_64/emu64x:14/UE1A.230829.036.A1/11228894:userdebug/test-keys

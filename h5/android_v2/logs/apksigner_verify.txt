@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Hydrogen H5 Debug, OU=Hydrogen, O=Hydrogen, C=CN
+Signer #1 certificate SHA-256 digest: 2e68202fa2723363f73925bdc0fe882767faa1431b1e55ed963788ec32d21a39
+Signer #1 certificate SHA-1 digest: 0eb8603a4cf57dbda1f0cca58d7657897abcbe13
+Signer #1 certificate MD5 digest: 70045fd0b06f1ab859ed4c93858f324f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 51fda8c2fa25e017602a3d260d33b32d5ba8f4ca283d923ca62569b96e414094
+Signer #1 public key SHA-1 digest: a15622a330c7d333ebc028b70e69e0621fd24d9d
+Signer #1 public key MD5 digest: 413339f8301fd13eef2ecc92d65c2267

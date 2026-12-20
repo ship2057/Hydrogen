@@ -1,0 +1,142 @@
+{
+  "ui_typed": {
+    "mode": "chat",
+    "prompt": "Hello H5",
+    "timeout": 240
+  },
+  "ui_prefill_strawberry": {
+    "mode": "pipeline",
+    "prompt": "单词 strawberry 里面有几个字母 r?",
+    "timeout": 300
+  },
+  "ui_prefill_arith": {
+    "mode": "pipeline",
+    "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+    "timeout": 300
+  },
+  "ui_prefill_chat": {
+    "mode": "pipeline",
+    "prompt": "你好",
+    "timeout": 300
+  },
+  "cases": [
+    {
+      "tag": "selfcheck",
+      "mode": "selfcheck",
+      "prompt": "",
+      "timeout": 240
+    },
+    {
+      "tag": "strawberry",
+      "mode": "pipeline",
+      "prompt": "单词 strawberry 里面有几个字母 r?",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "strawberry_en",
+      "mode": "pipeline",
+      "prompt": "How many times does the letter r appear in the word strawberry?",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "count_mississippi",
+      "mode": "pipeline",
+      "prompt": "在单词 mississippi 中，字母 s 出现了几次？",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "arith_r0_zh",
+      "mode": "pipeline",
+      "prompt": "初始时 R0=3，其他寄存器都是 0。依次执行：加上 4。求 R0 的值（模 16）。",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "arith_en",
+      "mode": "pipeline",
+      "prompt": "Compute the result modulo 16: start with 7, then add 5.",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "register_en",
+      "mode": "pipeline",
+      "prompt": "R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "arith_zh_k2",
+      "mode": "pipeline",
+      "prompt": "初始时 R0=7，其他寄存器都是 0。依次执行：加上 5。求 R0 的值（模 16）。",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "chat_hello",
+      "mode": "pipeline",
+      "prompt": "你好",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "chat_tired",
+      "mode": "pipeline",
+      "prompt": "今天好累啊",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "chat_sad",
+      "mode": "pipeline",
+      "prompt": "我有点难过",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "chat_identity",
+      "mode": "pipeline",
+      "prompt": "介绍一下你自己",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "chat_joke",
+      "mode": "pipeline",
+      "prompt": "讲个笑话吧",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "chat_en",
+      "mode": "pipeline",
+      "prompt": "How are you?",
+      "ablation": "none",
+      "timeout": 300
+    },
+    {
+      "tag": "ablate_h5s_off",
+      "mode": "pipeline",
+      "prompt": "单词 strawberry 里面有几个字母 r?",
+      "ablation": "h5s_off",
+      "timeout": 300
+    },
+    {
+      "tag": "ablate_route_off",
+      "mode": "pipeline",
+      "prompt": "单词 strawberry 里面有几个字母 r?",
+      "ablation": "route_off",
+      "timeout": 300
+    },
+    {
+      "tag": "ablate_state_drop",
+      "mode": "pipeline",
+      "prompt": "单词 strawberry 里面有几个字母 r?",
+      "ablation": "state_drop",
+      "timeout": 300
+    }
+  ]
+}

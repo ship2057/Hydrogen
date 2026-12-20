@@ -1,0 +1,50 @@
+CKPTS ['h5r_v2_d128_seed20261219', 'h5r_v2_d128_aug_seed20261220_step2048', 'h5r_v2_d128_aug_seed20261220']
+=== h5r_v2_d128_seed20261219
+seen                   route=0.9653 [arith=1.0000 register=0.9486 count_char=0.9785] e2e=0.9919 oracle=1.0000 off=0.0000 rand=0.2085 allregs=0.9570328334008917 oracle_allregs=0.9995946493717065 [arith=1.0000 register=0.9861 count_char=0.9975]
+test_templates         route=0.8962 [register=0.7847 count_char=0.9825 arith=1.0000] e2e=0.9724 oracle=0.9995 off=0.0000 rand=0.2290 allregs=0.8269141531322506 oracle_allregs=0.9990719257540603 [register=0.9433 count_char=0.9959 arith=0.9941]
+test_paraphrase        route=0.5825 [register=0.3418 count_char=0.9510 arith=0.0769] e2e=0.8213 oracle=0.9995 off=0.0000 rand=0.2319 allregs=0.3209821428571429 oracle_allregs=0.9991071428571429 [register=0.8383 count_char=0.9887 arith=0.1996]
+test_novel_phrasing    route=0.5278 [count_char=0.8331 register=0.3579 arith=0.0685] e2e=0.7378 oracle=0.9995 off=0.0000 rand=0.2239 allregs=0.31617967727867424 oracle_allregs=0.9991277802006105 [count_char=0.8963 register=0.7474 arith=0.1928]
+test_distractor        route=0.6089 [count_char=0.7853 arith=0.0037 register=0.6080] e2e=0.8025 oracle=1.0000 off=0.0000 rand=0.2424 allregs=0.49241748438893845 oracle_allregs=0.9995539696699376 [count_char=0.9207 arith=0.1245 register=0.8879]
+test_unseen_words      route=0.1143 [count_char=0.1143] e2e=0.7910 oracle=1.0000 off=0.0000 rand=0.4614 allregs=None oracle_allregs=None [count_char=0.7910]
+test_long_text         route=0.0000 [count_char=0.0000] e2e=0.4595 oracle=1.0000 off=0.0000 rand=0.3423 allregs=None oracle_allregs=None [count_char=0.4595]
+test_arith_expr        route=0.0576 [arith=0.0576] e2e=0.1833 oracle=0.9980 off=0.0000 rand=0.0601 allregs=0.12744140625 oracle_allregs=0.998046875 [arith=0.1833]
+test_register_k16      route=0.5659 [register=0.5659] e2e=0.8804 oracle=1.0000 off=0.0000 rand=0.0669 allregs=0.57763671875 oracle_allregs=0.9990234375 [register=0.8804]
+special [('lead_cn', True, True), ('lead_en', True, True), ('lead_cn2', True, True), ('lead_quote', True, True), ('lead_absent', False, False)]
+by_k_route_seen {'1-4': (1.0, 838), '16': (0.5534, 103), '5-8': (0.9978, 914), '9-15': (0.9036, 612)}
+by_k_e2e_seen {'1-4': (1.0, 1.0, 838), '16': (0.8641, 0.5534, 103), '5-8': (0.9989, 0.9978, 914), '9-15': (0.9771, 0.9052, 612)}
+by_k_route_k16 {'16': (0.5659, 2048)}
+by_k_e2e_k16 {'16': (0.8804, 0.5776, 2048)}
+fields_seen {'count_text': 0.9785, 'count_target': 1.0, 'reg_init': 1.0, 'reg_program': 0.9566, 'reg_k': 0.9964}
+=== h5r_v2_d128_aug_seed20261220_step2048
+seen                   route=0.9553 [arith=1.0000 register=0.9198 count_char=0.9902] e2e=0.9890 oracle=1.0000 off=0.0000 rand=0.2085 allregs=0.9351438994730442 oracle_allregs=0.9995946493717065 [arith=1.0000 register=0.9789 count_char=0.9994]
+test_templates         route=0.9045 [register=0.7957 count_char=0.9897 arith=1.0000] e2e=0.9702 oracle=0.9995 off=0.0000 rand=0.2290 allregs=0.8394431554524362 oracle_allregs=0.9990719257540603 [register=0.9394 count_char=0.9948 arith=0.9941]
+test_paraphrase        route=0.6169 [register=0.4551 count_char=0.9343 arith=0.0403] e2e=0.8269 oracle=0.9995 off=0.0000 rand=0.2319 allregs=0.4075892857142857 oracle_allregs=0.9991071428571429 [register=0.8890 count_char=0.9542 arith=0.2015]
+test_novel_phrasing    route=0.5894 [count_char=0.9279 register=0.4154 arith=0.0342] e2e=0.7771 oracle=0.9995 off=0.0000 rand=0.2239 allregs=0.35761011774967294 oracle_allregs=0.9991277802006105 [count_char=0.9484 register=0.7923 arith=0.1730]
+test_distractor        route=0.5608 [count_char=0.6408 arith=0.0019 register=0.6502] e2e=0.7798 oracle=1.0000 off=0.0000 rand=0.2424 allregs=0.5223015165031222 oracle_allregs=0.9995539696699376 [count_char=0.8560 arith=0.1636 register=0.8914]
+test_unseen_words      route=0.9468 [count_char=0.9468] e2e=0.9836 oracle=1.0000 off=0.0000 rand=0.4614 allregs=None oracle_allregs=None [count_char=0.9836]
+test_long_text         route=0.6863 [count_char=0.6863] e2e=0.9312 oracle=1.0000 off=0.0000 rand=0.3423 allregs=None oracle_allregs=None [count_char=0.9312]
+test_arith_expr        route=0.0308 [arith=0.0308] e2e=0.1951 oracle=0.9980 off=0.0000 rand=0.0601 allregs=0.106201171875 oracle_allregs=0.998046875 [arith=0.1951]
+test_register_k16      route=0.4458 [register=0.4458] e2e=0.8071 oracle=1.0000 off=0.0000 rand=0.0669 allregs=0.45947265625 oracle_allregs=0.9990234375 [register=0.8071]
+special [('lead_cn', True, True), ('lead_en', True, True), ('lead_cn2', True, True), ('lead_quote', True, True), ('lead_absent', False, False)]
+by_k_route_seen {'1-4': (1.0, 838), '16': (0.4175, 103), '5-8': (0.9923, 914), '9-15': (0.8366, 612)}
+by_k_e2e_seen {'1-4': (1.0, 1.0, 838), '16': (0.8252, 0.4369, 103), '5-8': (0.9989, 0.9934, 914), '9-15': (0.9592, 0.8431, 612)}
+by_k_route_k16 {'16': (0.4458, 2048)}
+by_k_e2e_k16 {'16': (0.8071, 0.4595, 2048)}
+fields_seen {'count_text': 0.992, 'count_target': 0.9975, 'reg_init': 1.0, 'reg_program': 0.9323, 'reg_k': 0.9846}
+=== h5r_v2_d128_aug_seed20261220
+seen                   route=0.9917 [arith=1.0000 register=0.9856 count_char=0.9975] e2e=0.9990 oracle=1.0000 off=0.0000 rand=0.2085 allregs=0.9886501824077827 oracle_allregs=0.9995946493717065 [arith=1.0000 register=0.9981 count_char=1.0000]
+test_templates         route=0.9387 [register=0.8656 count_char=0.9964 arith=1.0000] e2e=0.9846 oracle=0.9995 off=0.0000 rand=0.2290 allregs=0.896983758700696 oracle_allregs=0.9990719257540603 [register=0.9675 count_char=0.9990 arith=0.9941]
+test_paraphrase        route=0.6973 [register=0.5472 count_char=0.9817 arith=0.1960] e2e=0.8796 oracle=0.9995 off=0.0000 rand=0.2319 allregs=0.5089285714285714 oracle_allregs=0.9991071428571429 [register=0.9197 count_char=0.9914 arith=0.3755]
+test_novel_phrasing    route=0.6624 [count_char=0.9706 register=0.4931 arith=0.1910] e2e=0.8379 oracle=0.9995 off=0.0000 rand=0.2239 allregs=0.45486262538159616 oracle_allregs=0.9991277802006105 [count_char=0.9856 register=0.8366 arith=0.3622]
+test_distractor        route=0.6191 [count_char=0.6575 arith=0.0019 register=0.7723] e2e=0.8132 oracle=1.0000 off=0.0000 rand=0.2424 allregs=0.6280107047279215 oracle_allregs=0.9995539696699376 [count_char=0.8743 arith=0.1599 register=0.9531]
+test_unseen_words      route=0.9880 [count_char=0.9880] e2e=0.9973 oracle=1.0000 off=0.0000 rand=0.4614 allregs=None oracle_allregs=None [count_char=0.9973]
+test_long_text         route=0.9114 [count_char=0.9114] e2e=0.9878 oracle=1.0000 off=0.0000 rand=0.3423 allregs=None oracle_allregs=None [count_char=0.9878]
+test_arith_expr        route=0.1782 [arith=0.1782] e2e=0.3491 oracle=0.9980 off=0.0000 rand=0.0601 allregs=0.2392578125 oracle_allregs=0.998046875 [arith=0.3491]
+test_register_k16      route=0.8501 [register=0.8501] e2e=0.9629 oracle=1.0000 off=0.0000 rand=0.0669 allregs=0.85107421875 oracle_allregs=0.9990234375 [register=0.9629]
+special [('lead_cn', True, True), ('lead_en', True, True), ('lead_cn2', True, True), ('lead_quote', True, True), ('lead_absent', False, False)]
+by_k_route_seen {'1-4': (1.0, 838), '16': (0.8544, 103), '5-8': (1.0, 914), '9-15': (0.9755, 612)}
+by_k_e2e_seen {'1-4': (1.0, 1.0, 838), '16': (0.9709, 0.8641, 103), '5-8': (1.0, 1.0, 914), '9-15': (0.9984, 0.9771, 612)}
+by_k_route_k16 {'16': (0.8501, 2048)}
+by_k_e2e_k16 {'16': (0.9629, 0.8511, 2048)}
+fields_seen {'count_text': 0.9975, 'count_target': 1.0, 'reg_init': 1.0, 'reg_program': 0.9878, 'reg_k': 0.9964}
+--- r1 aggregate? ['seen', 'test_templates', 'test_paraphrase']

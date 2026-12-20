@@ -1,0 +1,104 @@
+{
+  "created_at": "2026-12-20 02:44:39 +0000",
+  "root": "/ship-ai/Hydrogen/h5/m2",
+  "chunks_scanned": 1325483,
+  "chars_scanned": 1586013210,
+  "chunks_by_source": {
+    "code_hydrogen": 55102,
+    "code_llamafactory": 2708,
+    "docs_hydrogen": 4677,
+    "docs_llamafactory": 1403,
+    "code_comfyui": 24997,
+    "docs_comfyui": 3612,
+    "code_comfyui_venv": 469492,
+    "docs_comfyui_venv": 63234,
+    "code_vllm_venv": 675234,
+    "docs_vllm_venv": 4866,
+    "textbook_ocr": 16941,
+    "h3_qa": 3217
+  },
+  "forbidden_patterns": {
+    "identity_refusal": [
+      "我是氢",
+      "我是\\s*Hydrogen",
+      "Hydrogen\\s+identity",
+      "无法联网",
+      "不能联网",
+      "无法改变环境",
+      "不能改变环境",
+      "以\\s*Hydrogen\\s*的身份",
+      "你是\\s*Hydrogen",
+      "自称\\s*Hydrogen",
+      "你是谁",
+      "你的身份",
+      "介绍一下你自己",
+      "自报家门",
+      "你的名字和定位",
+      "离线小模型",
+      "端侧离线",
+      "本地小模型",
+      "端侧智能体",
+      "你是\\s*(?:小)?氢",
+      "氢智能体",
+      "自称\\s*(?:Hydrogen|氢)",
+      "你是\\s*(?:Qwen|OpenAI)",
+      "不能上网",
+      "无法上网",
+      "不能访问网络",
+      "无法访问网络",
+      "不能运行代码",
+      "无法运行代码",
+      "不能执行代码",
+      "无法执行代码",
+      "不能访问文件",
+      "无法访问文件",
+      "不能画图",
+      "无法画图",
+      "不能浏览网页",
+      "无法浏览网页"
+    ],
+    "ir_json": [
+      "将意图转换为",
+      "意图解析器",
+      "Hypercube\\s+IR\\s+JSON",
+      "h2\\.ir\\.v0",
+      "intent\\s+JSON",
+      "\"ir\"\\s*:\\s*\"h2\\.",
+      "\"expected_intent\"\\s*:"
+    ]
+  },
+  "corpus_forbidden_chunk_hits": 0,
+  "corpus_forbidden_chunks_by_source": {},
+  "corpus_forbidden_detail": [],
+  "broad_leak_regex_chunk_hits": 0,
+  "broad_leak_examples": [],
+  "benign_intent_field_code_chunks_informational": 32,
+  "meta_forbidden_hits": 0,
+  "meta_examples": [],
+  "h3_indexed_tasks": {
+    "code": 1604,
+    "memory": 957,
+    "long_context": 314,
+    "dialogue": 342
+  },
+  "h3_indexed_identity_or_ir_chunks": 0,
+  "h3_source_file": {
+    "rows_total": 7708,
+    "rows_kept": 3173,
+    "tasks_kept": {
+      "code": 1604,
+      "memory": 957,
+      "long_context": 270,
+      "dialogue": 342
+    },
+    "excluded_by_task": {
+      "identity": 2661,
+      "ir": 1773
+    },
+    "excluded_by_content_pattern": {
+      "dialogue": 101
+    }
+  },
+  "status": "pass",
+  "elapsed_s": 62.1
+}

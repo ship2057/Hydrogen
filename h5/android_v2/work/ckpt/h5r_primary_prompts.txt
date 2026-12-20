@@ -1,0 +1,8 @@
+单词 strawberry 里面有几个字母 r?
+How many times does the letter r appear in the word strawberry?
+Count the occurrences of "r" in "strawberry".
+单词 mango 里面有几个字母 z?
+R0=2, R1=3, R2=9, R3=12, R4=9, R5=7, R6=11, R7=0. R0 = R0 + 9. Then R2 = R2 + 15. Then xor register 3 with 5. Then R1 -= 7.
+初始寄存器：R0=7，R1=4，R2=0，R3=1，R4=8，R5=15，R6=2，R7=6。 先 令 R2 等于 8，然后 令 R5 等于 8，接着 把 4 加到 R5，最后 从 R0 减去 14。
+Compute the result modulo 16: start with 3, then subtract 9
+从 3 开始，异或 5，然后将 R0 与 14 异或，所有操作按模 16 计算。

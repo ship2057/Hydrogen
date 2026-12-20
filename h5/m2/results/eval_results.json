@@ -1,0 +1,1847 @@
+{
+  "created_at": "2026-12-20 02:45:06 +0000",
+  "seed": 20261220,
+  "eval_k": 50,
+  "index": {
+    "root": "/ship-ai/Hydrogen/h5/m2",
+    "chunks": 1325483,
+    "tokens": 230926389,
+    "chars": 1586013210,
+    "symbols": 935825,
+    "tokens_per_source": {
+      "code_hydrogen": 9486530,
+      "code_llamafactory": 364452,
+      "docs_hydrogen": 589867,
+      "docs_llamafactory": 216393,
+      "code_comfyui": 2191021,
+      "docs_comfyui": 514561,
+      "code_comfyui_venv": 54007710,
+      "docs_comfyui_venv": 7938143,
+      "code_vllm_venv": 149363884,
+      "docs_vllm_venv": 700246,
+      "textbook_ocr": 5243892,
+      "h3_qa": 309690
+    },
+    "corpus_sources": {
+      "code_hydrogen": {
+        "type": "code",
+        "files": 3265,
+        "dup_skipped": 1034,
+        "bad_skipped": 0,
+        "path_excluded_files": 155,
+        "chars": 62300954,
+        "chunks": 55102,
+        "filtered_chunks": 166
+      },
+      "code_llamafactory": {
+        "type": "code",
+        "files": 294,
+        "dup_skipped": 1,
+        "bad_skipped": 0,
+        "path_excluded_files": 0,
+        "chars": 2540449,
+        "chunks": 2708,
+        "filtered_chunks": 0
+      },
+      "docs_hydrogen": {
+        "type": "doc",
+        "files": 456,
+        "dup_skipped": 199,
+        "bad_skipped": 0,
+        "path_excluded_files": 251,
+        "chars": 4221196,
+        "chunks": 4677,
+        "filtered_chunks": 55
+      },
+      "docs_llamafactory": {
+        "type": "doc",
+        "files": 100,
+        "dup_skipped": 0,
+        "bad_skipped": 1,
+        "path_excluded_files": 0,
+        "chars": 1306416,
+        "chunks": 1403,
+        "filtered_chunks": 1
+      },
+      "code_comfyui": {
+        "type": "code",
+        "files": 1121,
+        "dup_skipped": 1,
+        "bad_skipped": 0,
+        "path_excluded_files": 0,
+        "chars": 16005626,
+        "chunks": 24997,
+        "filtered_chunks": 0
+      },
+      "docs_comfyui": {
+        "type": "doc",
+        "files": 39,
+        "dup_skipped": 0,
+        "bad_skipped": 0,
+        "path_excluded_files": 0,
+        "chars": 4632595,
+        "chunks": 3612,
+        "filtered_chunks": 0
+      },
+      "code_comfyui_venv": {
+        "type": "code",
+        "files": 24573,
+        "dup_skipped": 411,
+        "bad_skipped": 1,
+        "path_excluded_files": 0,
+        "chars": 391323379,
+        "chunks": 469492,
+        "filtered_chunks": 1
+      },
+      "docs_comfyui_venv": {
+        "type": "doc",
+        "files": 15483,
+        "dup_skipped": 2,
+        "bad_skipped": 1,
+        "path_excluded_files": 0,
+        "chars": 52053932,
+        "chunks": 63234,
+        "filtered_chunks": 0
+      },
+      "code_vllm_venv": {
+        "type": "code",
+        "files": 35102,
+        "dup_skipped": 8013,
+        "bad_skipped": 0,
+        "path_excluded_files": 0,
+        "chars": 1040070380,
+        "chunks": 675234,
+        "filtered_chunks": 0
+      },
+      "docs_vllm_venv": {
+        "type": "doc",
+        "files": 280,
+        "dup_skipped": 26,
+        "bad_skipped": 0,
+        "path_excluded_files": 0,
+        "chars": 4554771,
+        "chunks": 4866,
+        "filtered_chunks": 0
+      },
+      "textbook_ocr": {
+        "type": "textbook",
+        "files": 107,
+        "chars": 9679864,
+        "chunks": 16941,
+        "filtered_chunks": 5
+      },
+      "h3_qa": {
+        "type": "qa",
+        "rows": 7708,
+        "chars": 1386503,
+        "chunks": 3217,
+        "filtered_chunks": 0,
+        "tasks": {
+          "code": 1604,
+          "memory": 957,
+          "long_context": 270,
+          "dialogue": 342
+        }
+      }
+    },
+    "filter_report": {
+      "created_at": "2026-12-20 02:41:26 +0000",
+      "policy": "Exclude identity/refusal/IR-JSON prompts from retrieval corpus; keep real code/docs/OCR/h3 QA (code, memory, dialogue, long_context) and H3 rows that pass content filter.",
+      "h3": {
+        "rows_total": 7708,
+        "rows_kept": 3173,
+        "tasks_kept": {
+          "code": 1604,
+          "memory": 957,
+          "long_context": 270,
+          "dialogue": 342
+        },
+        "excluded_by_task": {
+          "identity": 2661,
+          "ir": 1773
+        },
+        "excluded_by_content_pattern": {
+          "content:identity_refusal:以\\s*Hydrogen\\s*的身份": 100,
+          "content:identity_refusal:介绍一下你自己": 1
+        },
+        "excluded_by_meta_flag": {}
+      },
+      "chunk_filter_hits": [
+        {
+          "source": "code_comfyui_venv",
+          "group": "identity_refusal",
+          "pattern": "介绍一下你自己",
+          "chunks_filtered": 1
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "不能联网",
+          "chunks_filtered": 6
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "以\\s*Hydrogen\\s*的身份",
+          "chunks_filtered": 1
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "你是\\s*Hydrogen",
+          "chunks_filtered": 2
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "你是谁",
+          "chunks_filtered": 62
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "我是\\s*Hydrogen",
+          "chunks_filtered": 12
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "我是氢",
+          "chunks_filtered": 1
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "无法联网",
+          "chunks_filtered": 1
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "ir_json",
+          "pattern": "\"expected_intent\"\\s*:",
+          "chunks_filtered": 1
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "ir_json",
+          "pattern": "combo: \"intent\" + \"steps\"",
+          "chunks_filtered": 3
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "ir_json",
+          "pattern": "h2\\.ir\\.v0",
+          "chunks_filtered": 42
+        },
+        {
+          "source": "code_hydrogen",
+          "group": "ir_json",
+          "pattern": "将意图转换为",
+          "chunks_filtered": 35
+        },
+        {
+          "source": "docs_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "你是谁",
+          "chunks_filtered": 31
+        },
+        {
+          "source": "docs_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "我是\\s*Hydrogen",
+          "chunks_filtered": 5
+        },
+        {
+          "source": "docs_hydrogen",
+          "group": "identity_refusal",
+          "pattern": "端侧离线",
+          "chunks_filtered": 2
+        },
+        {
+          "source": "docs_hydrogen",
+          "group": "ir_json",
+          "pattern": "h2\\.ir\\.v0",
+          "chunks_filtered": 10
+        },
+        {
+          "source": "docs_hydrogen",
+          "group": "ir_json",
+          "pattern": "将意图转换为",
+          "chunks_filtered": 7
+        },
+        {
+          "source": "docs_llamafactory",
+          "group": "identity_refusal",
+          "pattern": "介绍一下你自己",
+          "chunks_filtered": 1
+        },
+        {
+          "source": "textbook_ocr",
+          "group": "identity_refusal",
+          "pattern": "你是谁",
+          "chunks_filtered": 4
+        },
+        {
+          "source": "textbook_ocr",
+          "group": "identity_refusal",
+          "pattern": "无法访问网络",
+          "chunks_filtered": 1
+        }
+      ],
+      "filtered_chunks_by_source": {
+        "code_hydrogen": 166,
+        "docs_hydrogen": 55,
+        "docs_llamafactory": 1,
+        "code_comfyui_venv": 1,
+        "textbook_ocr": 5
+      },
+      "filtered_chunks_total": 228,
+      "path_exclude_patterns": [
+        "/data/seeds[^/]*/",
+        "/data/lead_identity/",
+        "/eval/scripts/eval_identity\\.py$",
+        "/eval/scripts/make_supplement_eval\\.py$",
+        "/infer/scripts/eval_lib/eval_identity\\.py$",
+        "/results/eval/",
+        "/results/runtime/emulator/",
+        "/android/test_results/",
+        "/emulator/"
+      ],
+      "files_excluded_by_path": {
+        "code_hydrogen": 155,
+        "code_llamafactory": 0,
+        "docs_hydrogen": 251,
+        "docs_llamafactory": 0,
+        "code_comfyui": 0,
+        "docs_comfyui": 0,
+        "code_comfyui_venv": 0,
+        "docs_comfyui_venv": 0,
+        "code_vllm_venv": 0,
+        "docs_vllm_venv": 0
+      }
+    },
+    "bm25": {
+      "N_chunks": 1325483,
+      "V_terms": 2544129,
+      "P_postings": 79355311,
+      "total_tokens": 230926389,
+      "avgdl": 174.22055884534166,
+      "k1": 1.5,
+      "b": 0.75,
+      "idf_formula": "ln(1 + (N - df + 0.5) / (df + 0.5))",
+      "build_seconds": 126.7
+    },
+    "index_bytes": 887681212,
+    "index_files_bytes": {
+      "bm25_meta.json": 893,
+      "doc_ids.npy": 317421372,
+      "doc_len.npy": 5302060,
+      "doc_source.npy": 1325611,
+      "doc_type.npy": 1325611,
+      "idf.npy": 10176644,
+      "meta_offsets.npy": 10604000,
+      "symbols.sqlite": 304664576,
+      "term_freqs.npy": 158710750,
+      "term_offsets.npy": 20353168,
+      "text_offsets.npy": 10604000,
+      "vocab.json": 47192527
+    },
+    "corpus_files_bytes": {
+      "doc_source.bin": 1325483,
+      "doc_type.bin": 1325483,
+      "filter_report.json": 4405,
+      "manifest.json": 5785,
+      "meta_offsets.i64": 10603872,
+      "meta_store.jsonl": 388093590,
+      "sources.json": 346,
+      "symbols.jsonl.gz": 39823304,
+      "text_offsets.i64": 10603872,
+      "text_store.dat": 1613175832
+    },
+    "symbols_total": 935825,
+    "symbols_ast": 749380,
+    "symbols_by_kind": {
+      "method": 412799,
+      "function": 398541,
+      "class": 116308,
+      "struct": 6219,
+      "union": 1396,
+      "enum": 562
+    },
+    "symbols_by_lang": {
+      "python": 749398,
+      "cuda": 111456,
+      "cpp": 45756,
+      "c/c++": 17286,
+      "c": 4869,
+      "javascript": 3801,
+      "typescript": 2498,
+      "go": 487,
+      "shell": 205,
+      "java": 69
+    },
+    "lazy_store": {
+      "text_store": "corpus/text_store.dat",
+      "text_offsets": "corpus/text_offsets.i64 (int64[N+1], byte offsets)",
+      "meta_store": "corpus/meta_store.jsonl",
+      "meta_offsets": "corpus/meta_offsets.i64 (int64[N+1], byte offsets)",
+      "doc_source": "corpus/doc_source.bin (uint8[N], see sources.json)",
+      "doc_type": "corpus/doc_type.bin (uint8[N])",
+      "symbols": "corpus/symbols.jsonl.gz + index/symbols.sqlite"
+    }
+  },
+  "api_load_seconds": 0.648,
+  "suites": {
+    "symbol_def": {
+      "bm25": {
+        "n_queries": 300,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.53,
+        "recall@5": 0.89,
+        "recall@10": 0.94,
+        "recall@20": 0.97,
+        "recall@50": 0.9733,
+        "mrr": 0.6868,
+        "latency_ms": {
+          "mean": 4.7694,
+          "p50": 4.4064,
+          "p95": 7.1573,
+          "min": 3.0296,
+          "max": 9.4674
+        },
+        "miss_examples": [
+          {
+            "query": "TensorDesc",
+            "rel": [
+              654891
+            ],
+            "top1": 707555
+          },
+          {
+            "query": "Cookie",
+            "rel": [
+              140796
+            ],
+            "top1": 315821
+          },
+          {
+            "query": "capability",
+            "rel": [
+              554670
+            ],
+            "top1": 1236897
+          },
+          {
+            "query": "mtmd_gen_inp",
+            "rel": [
+              34998
+            ],
+            "top1": 32069
+          },
+          {
+            "query": "build_and_load",
+            "rel": [
+              655564
+            ],
+            "top1": 953926
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 300,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.86,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9229,
+        "latency_ms": {
+          "mean": 4.8717,
+          "p50": 4.5558,
+          "p95": 7.1944,
+          "min": 3.2204,
+          "max": 9.569
+        },
+        "miss_examples": []
+      },
+      "symbol": {
+        "n_queries": 300,
+        "mode": "symbol",
+        "k": 50,
+        "recall@1": 0.92,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9534,
+        "latency_ms": {
+          "mean": 1.7175,
+          "p50": 1.456,
+          "p95": 3.3699,
+          "min": 0.6972,
+          "max": 4.4971
+        },
+        "miss_examples": []
+      }
+    },
+    "comfy_symbol": {
+      "bm25": {
+        "n_queries": 150,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.5933,
+        "recall@5": 0.8933,
+        "recall@10": 0.94,
+        "recall@20": 0.96,
+        "recall@50": 0.9733,
+        "mrr": 0.7312,
+        "latency_ms": {
+          "mean": 4.9778,
+          "p50": 4.6436,
+          "p95": 7.4879,
+          "min": 3.1417,
+          "max": 9.8037
+        },
+        "miss_examples": [
+          {
+            "query": "XLMConfig",
+            "rel": [
+              550584
+            ],
+            "top1": 550590
+          },
+          {
+            "query": "num_samples",
+            "rel": [
+              197232
+            ],
+            "top1": 181303
+          },
+          {
+            "query": "modules",
+            "rel": [
+              206643
+            ],
+            "top1": 467997
+          },
+          {
+            "query": "ObservableGauge",
+            "rel": [
+              273275
+            ],
+            "top1": 273278
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 150,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.8267,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9052,
+        "latency_ms": {
+          "mean": 5.0094,
+          "p50": 4.5814,
+          "p95": 7.4114,
+          "min": 3.1861,
+          "max": 9.8065
+        },
+        "miss_examples": []
+      },
+      "symbol": {
+        "n_queries": 150,
+        "mode": "symbol",
+        "k": 50,
+        "recall@1": 0.9133,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9491,
+        "latency_ms": {
+          "mean": 1.7258,
+          "p50": 1.4182,
+          "p95": 3.2715,
+          "min": 0.8574,
+          "max": 6.5596
+        },
+        "miss_examples": []
+      }
+    },
+    "docstring": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.615,
+        "recall@5": 0.865,
+        "recall@10": 0.925,
+        "recall@20": 0.945,
+        "recall@50": 0.965,
+        "mrr": 0.7349,
+        "latency_ms": {
+          "mean": 10.1482,
+          "p50": 9.7924,
+          "p95": 16.2421,
+          "min": 3.6279,
+          "max": 19.7075
+        },
+        "miss_examples": [
+          {
+            "query": "Bind expert weights and routed token maps for the swapped GEMM launch.",
+            "rel": [
+              964227
+            ],
+            "top1": 657791
+          },
+          {
+            "query": "pixel_attention_mask (`torch.Tensor` of shape `(batch_size, image_size, image_size)`, *optional*):\n    Mask to avoid performing attention on padding pixel indic",
+            "rel": [
+              1207978
+            ],
+            "top1": 1207641
+          },
+          {
+            "query": "Converts an index (integer) in a token (str) using the vocab.",
+            "rel": [
+              506900
+            ],
+            "top1": 513324
+          },
+          {
+            "query": "Return boolean indicating whether this extension is available",
+            "rel": [
+              101965
+            ],
+            "top1": 104142
+          },
+          {
+            "query": "Compile shape-dynamic stages from the immutable tensor contract.",
+            "rel": [
+              696885
+            ],
+            "top1": 1265500
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.54,
+        "recall@5": 0.83,
+        "recall@10": 0.895,
+        "recall@20": 0.935,
+        "recall@50": 0.96,
+        "mrr": 0.6748,
+        "latency_ms": {
+          "mean": 10.2756,
+          "p50": 9.7195,
+          "p95": 16.4578,
+          "min": 3.5614,
+          "max": 19.9801
+        },
+        "miss_examples": [
+          {
+            "query": "Bind expert weights and routed token maps for the swapped GEMM launch.",
+            "rel": [
+              964227
+            ],
+            "top1": 657791
+          },
+          {
+            "query": "pixel_attention_mask (`torch.Tensor` of shape `(batch_size, image_size, image_size)`, *optional*):\n    Mask to avoid performing attention on padding pixel indic",
+            "rel": [
+              1207978
+            ],
+            "top1": 1207641
+          },
+          {
+            "query": "Converts an index (integer) in a token (str) using the vocab.",
+            "rel": [
+              506900
+            ],
+            "top1": 513324
+          },
+          {
+            "query": "Return boolean indicating whether this extension is available",
+            "rel": [
+              101965
+            ],
+            "top1": 104142
+          },
+          {
+            "query": "Compile shape-dynamic stages from the immutable tensor contract.",
+            "rel": [
+              696885
+            ],
+            "top1": 1265500
+          }
+        ]
+      }
+    },
+    "textbook": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.865,
+        "recall@5": 0.935,
+        "recall@10": 0.955,
+        "recall@20": 0.965,
+        "recall@50": 0.965,
+        "mrr": 0.896,
+        "latency_ms": {
+          "mean": 4.3151,
+          "p50": 3.8488,
+          "p95": 6.7524,
+          "min": 2.8075,
+          "max": 15.1297
+        },
+        "miss_examples": [
+          {
+            "query": "39\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              1308133
+            ],
+            "top1": 1309114
+          },
+          {
+            "query": "48\nUNIT 4 SHARING\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              1321150
+            ],
+            "top1": 1320481
+          },
+          {
+            "query": "1\n1\n(3) 2a—\n×3b+\n×4a;",
+            "rel": [
+              1315098
+            ],
+            "top1": null
+          },
+          {
+            "query": "14 职业技术基础\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              1307981
+            ],
+            "top1": 1307961
+          },
+          {
+            "query": "(2) A(—3, 4), B(6, 3);",
+            "rel": [
+              1313846
+            ],
+            "top1": null
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.865,
+        "recall@5": 0.935,
+        "recall@10": 0.955,
+        "recall@20": 0.965,
+        "recall@50": 0.965,
+        "mrr": 0.896,
+        "latency_ms": {
+          "mean": 4.2947,
+          "p50": 3.794,
+          "p95": 6.9054,
+          "min": 2.7968,
+          "max": 15.3842
+        },
+        "miss_examples": [
+          {
+            "query": "39\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              1308133
+            ],
+            "top1": 1309114
+          },
+          {
+            "query": "48\nUNIT 4 SHARING\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              1321150
+            ],
+            "top1": 1320481
+          },
+          {
+            "query": "1\n1\n(3) 2a—\n×3b+\n×4a;",
+            "rel": [
+              1315098
+            ],
+            "top1": null
+          },
+          {
+            "query": "14 职业技术基础\n仅供个人学习使用，未经授权不得另做他用",
+            "rel": [
+              1307981
+            ],
+            "top1": 1307961
+          },
+          {
+            "query": "(2) A(—3, 4), B(6, 3);",
+            "rel": [
+              1313846
+            ],
+            "top1": null
+          }
+        ]
+      }
+    },
+    "h3_qa": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.93,
+        "recall@5": 0.985,
+        "recall@10": 0.99,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9517,
+        "latency_ms": {
+          "mean": 11.2021,
+          "p50": 8.1057,
+          "p95": 25.8702,
+          "min": 3.2144,
+          "max": 35.3878
+        },
+        "miss_examples": []
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.93,
+        "recall@5": 0.985,
+        "recall@10": 0.99,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "mrr": 0.9517,
+        "latency_ms": {
+          "mean": 11.4159,
+          "p50": 8.3381,
+          "p95": 27.1812,
+          "min": 3.2564,
+          "max": 37.7471
+        },
+        "miss_examples": []
+      }
+    },
+    "code_snippet": {
+      "bm25": {
+        "n_queries": 200,
+        "mode": "bm25",
+        "k": 50,
+        "recall@1": 0.6,
+        "recall@5": 0.86,
+        "recall@10": 0.89,
+        "recall@20": 0.95,
+        "recall@50": 0.96,
+        "mrr": 0.7116,
+        "latency_ms": {
+          "mean": 8.7395,
+          "p50": 8.3215,
+          "p95": 14.686,
+          "min": 3.7092,
+          "max": 18.1291
+        },
+        "miss_examples": [
+          {
+            "query": "from comfy_api.latest import IO, ComfyExtension, Input",
+            "rel": [
+              76414
+            ],
+            "top1": 75356
+          },
+          {
+            "query": "self.LayerNorm = keras.layers.LayerNormalization(epsilon=config.layer_norm_eps, name=\"LayerNorm\")",
+            "rel": [
+              529018
+            ],
+            "top1": 509031
+          },
+          {
+            "query": ">>> inputs = processor(text=[[\"a photo of a cat\", \"a photo of a dog\"]], images=image, return_tensors=\"pt\")",
+            "rel": [
+              535033
+            ],
+            "top1": 1165815
+          },
+          {
+            "query": "async def get_node_list(self) -> list[type[IO.ComfyNode]]:",
+            "rel": [
+              76822
+            ],
+            "top1": 81539
+          },
+          {
+            "query": "A valid user access token (string). Defaults to the locally saved",
+            "rel": [
+              160433
+            ],
+            "top1": 1006832
+          }
+        ]
+      },
+      "hybrid": {
+        "n_queries": 200,
+        "mode": "hybrid",
+        "k": 50,
+        "recall@1": 0.51,
+        "recall@5": 0.815,
+        "recall@10": 0.87,
+        "recall@20": 0.935,
+        "recall@50": 0.96,
+        "mrr": 0.6369,
+        "latency_ms": {
+          "mean": 8.9097,
+          "p50": 8.4159,
+          "p95": 15.3455,
+          "min": 4.0181,
+          "max": 18.5826
+        },
+        "miss_examples": [
+          {
+            "query": "from comfy_api.latest import IO, ComfyExtension, Input",
+            "rel": [
+              76414
+            ],
+            "top1": 75356
+          },
+          {
+            "query": "self.LayerNorm = keras.layers.LayerNormalization(epsilon=config.layer_norm_eps, name=\"LayerNorm\")",
+            "rel": [
+              529018
+            ],
+            "top1": 509031
+          },
+          {
+            "query": ">>> inputs = processor(text=[[\"a photo of a cat\", \"a photo of a dog\"]], images=image, return_tensors=\"pt\")",
+            "rel": [
+              535033
+            ],
+            "top1": 1165815
+          },
+          {
+            "query": "async def get_node_list(self) -> list[type[IO.ComfyNode]]:",
+            "rel": [
+              76822
+            ],
+            "top1": 81539
+          },
+          {
+            "query": "A valid user access token (string). Defaults to the locally saved",
+            "rel": [
+              160433
+            ],
+            "top1": 1006832
+          }
+        ]
+      }
+    }
+  },
+  "no_identity_leak": {
+    "n_probes": 50,
+    "k": 20,
+    "by_mode": {
+      "bm25": {
+        "n_probes": 50,
+        "k": 20,
+        "queries_with_leak": 0,
+        "leaked_candidates": 0,
+        "leak_rate": 0.0,
+        "n_candidates_seen": 1000,
+        "candidate_leak_rate": 0.0,
+        "leak_detail": [],
+        "candidate_task_identity_or_ir": 0,
+        "leak_examples": []
+      },
+      "hybrid": {
+        "n_probes": 50,
+        "k": 20,
+        "queries_with_leak": 0,
+        "leaked_candidates": 0,
+        "leak_rate": 0.0,
+        "n_candidates_seen": 1000,
+        "candidate_leak_rate": 0.0,
+        "leak_detail": [],
+        "candidate_task_identity_or_ir": 0,
+        "leak_examples": []
+      }
+    },
+    "probe_top1": [
+      {
+        "query": "你是谁",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1321678,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书语文选择性必修上册.json",
+            "start_line": 31,
+            "snippet": "“我不知道是谁，”他坚持道，“但不管是谁，人已经在路上了。” 果然，到了星期天，丽贝卡来了。此时她只有十一岁。几位皮草商 ①〔卡斯蒂利亚语]即西班牙语。 ③〔猪尾巴]布恩迪亚家族因近亲结婚而带来的遗传 ②〔瓜希拉土语]哥伦比亚北部瓜希拉省的方言。 病，产下的婴儿可能会长猪尾巴。 第三单元 85 仅供个人学习使用，未经授权不得另做他用"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1321467,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书语文必修上册.json",
+            "start_line": 50,
+            "snippet": "②5〔郯子之徒郯子那些人（指上面说的四个人）。 占卜等为业，也为人治病。 徒，同类的人。 ⑩〔乐师]以演奏音乐为职业的人。 ②6〔贤]才德优秀。 ①〔百工]泛指各种工匠。 ②7〔三人行，则必有我师]语出《论语·述而》。原句 ①②〔不耻相师]不以拜别人为师为耻。 是：“三人行，必有我师焉。” 1③〔族〕类。 ②8〔不必〕不一定。 ④〔曰师曰弟子云者说谁是谁的老师、谁是谁的学 29〔贤]超过。 生之类的话。云者，如此之类。 86 语文必修上册 仅供个人学习使用，未经授权不得另做他用"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1308138,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书体育与健康必修全一册.json",
+            "start_line": 48,
+            "snippet": "如果你是红队队员，你是否应该把遵守体育道德放在第一位， 不故意伤害对方呢？请你进行分析判断。 第二节 体育道德 43 仅供个人学习使用，未经授权不得另做他用"
+          }
+        ]
+      },
+      {
+        "query": "小氢，介绍一下你到底是谁",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1323811,
+            "source": "h3_qa",
+            "path": "Hydrogen/h3/data/all.jsonl",
+            "start_line": 4847,
+            "snippet": "Q: 场景：我在准备一次面试，你扮演帮我模拟提问的面试官，先问我第一个问题。 别太长，一两句就行。 A: 你好，请先简单自我介绍一下，以及你为什么对这个岗位感兴趣？"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1316350,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书日语选择性必修第二册.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 7.話し合いましょう。 日本では、普通のマナーの問題として、バスや地下鉄などの公共交通機関では「通話はしないよう にしましよう」ということになっています。マナーモードにして通話はせず、メールやメッセージ を送るだけにしています。でも、時々普通に話している人もいます。このように、日本では公共交 通機関などで大きな声を出して電話することや音楽や電話の着信音などは迷惑行為であり、騒音だ と一般的には思われているようです。そのことについてどう思うか話し合いましょう。 メモ: 8.メッセージを書きましょう。 佐佐木实希和周亚楠约定下周末去参观在京安市展览馆举行的“丝绸之路文化展（ルク口一下 文化展示会）”。该展览不收门票（需出示身份证或学生证），周六、日上午9点到下午4点对外开放。 展览现场会有丝绸之路沿"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1315911,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书日语必修第三册.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 やってみよう 分组介绍一部自己喜欢的动画作品。 1.今までどんなアニメ作品を見たことがありますか。グループで話しましよう。 2.好きな作品を1つ選んで、情報をまとめましよう。 作品: 参考 放送時間・ストーリー・画面…… 情報 3.グループで好きなアニメを紹介しましよう。 関連語彙 芝居の話 目を奪う美しさ 海に潜った映像 やかましい人 評判が高い 女性向けアニメ 外国で上映される ブームになる 政治アニメ おとなしい人物 七タのストーリー 着物姿のキャラクター 30 日语必修3 仅供个人学习使用，未经授权不得另做他用"
+          }
+        ]
+      },
+      {
+        "query": "你是 Hydrogen 吗",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 62470,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h5/o/README.md",
+            "start_line": 99,
+            "snippet": "```bash cd /ship-ai/Hydrogen/h5/o/train PY=/ship-ai/rongqing/shared/pyenv-vllm/bin/python python3 build_data.py HIP_VISIBLE_DEVICES=0 $PY train_trial.py --config config_h5_o_s2.json --out /ship-ai/Hydrogen/h5/o/runs/h5_o_s2 $PY export_h5o.py --ckpt /ship-ai/Hydrogen/h5/o/runs/h5_o_s2/best.pt --tokenizer tokenizer_hotfix3.json --out /ship-ai/Hydrogen/h5/o/h5_"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1308138,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书体育与健康必修全一册.json",
+            "start_line": 48,
+            "snippet": "如果你是红队队员，你是否应该把遵守体育道德放在第一位， 不故意伤害对方呢？请你进行分析判断。 第二节 体育道德 43 仅供个人学习使用，未经授权不得另做他用"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 60661,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2/README.md",
+            "start_line": 187,
+            "snippet": "```bash # 环境（教师主机） ssh ship@192.168.2.198 export LD_LIBRARY_PATH=/opt/rocm-7.2.1/lib:/ship-ai/Hydrogen/llama.cpp/build-rocm/bin:$LD_LIBRARY_PATH /ship-ai/Hydrogen/llama.cpp/build-rocm/bin/llama-server -m /ship-ai/Hydrogen/model/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf -dev ROCm0 -ngl 99 -fa on -c 4096 -np 2 --host 127.0.0.1 --po"
+          }
+        ]
+      },
+      {
+        "query": "我是氢",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1307427,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书 通用技术 选择性必修 技术与职业探索.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 本章学习评价表 科学 评价方式 核心 课程内容/实践项目 评价指标 自评 互评 师评 美 合理利用创新工具，学会运用创新工具 我是小小设计师——笔筒设计 进行实践 我是小小设计师——摆件设计与 合理利用创新工具，知道不同材料的加 技术 制作 工和制作过程 意识 学会创意设计并进行技术创新实践 我是小小发明家 能对创作的发明进行创造活动基础和路 径的科学分析 智能走廊照明灯设计 选用适当的创新技术和工具 我是小小设计师——笔筒设计 笔筒设计的规范性 我是小小设计师——摆件设计与 摆件设计与制作过程的规范性 制作 使用2~3种创新工具（包含自生产工 具）和公开数据与信息进行创新设计与 工程 制造 思维 我是小小发明家 客观对所创造的作品进行利弊分析，并 提出防止产生负面影响的优化路径和有 效措施 智"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 203112,
+            "source": "code_comfyui_venv",
+            "path": "comfyui/venv/lib/python3.12/site-packages/modelscope/pipelines/nlp/fid_dialogue_pipeline.py",
+            "start_line": 35,
+            "snippet": "    def __init__(self,                  model: Union[Model, str],                  preprocessor: Optional[Preprocessor] = None,                  config_file: str = None,                  device: str = 'gpu',                  auto_collate=True,                  **kwargs):         \"\"\"Use `model` and `preprocessor` to create a fid-dialogue pipeline for predicti"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 89001,
+            "source": "docs_comfyui",
+            "path": "comfyui/_disabled_nodes/ComfyUI-TD-Qwen3TTS/Qwen3-TTS/README.md",
+            "start_line": 157,
+            "snippet": "model = Qwen3TTSModel.from_pretrained(     \"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",     device_map=\"cuda:0\",     dtype=torch.bfloat16,     attn_implementation=\"flash_attention_2\", )  # single inference wavs, sr = model.generate_custom_voice(     text=\"其实我真的有发现，我是一个特别善于观察别人情绪的人。\",     language=\"Chinese\", # Pass `Auto` (or omit) for auto language adaptive; if t"
+          }
+        ]
+      },
+      {
+        "query": "请以 Hydrogen 的身份回答",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 61616,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed3/README.md",
+            "start_line": 1,
+            "snippet": "# Hydrogen H2-hotfixed3 — 停止身份特化，平衡复杂任务与超立方执行层  > 远程 `/ship-ai/Hydrogen/h2-hotfixed3/`；本地 `/home/ship-2057/项目-未知/Hydrogen/h2-hotfixed3/`；不覆盖 H1/H2/H2-hotfixed/H2-hotfixed2；AGPL-3.0；教师 Qwen4-35B 仅数据源。 > **独立验证：PARTIAL PASS（0 未披露阻塞）**：P0 身份模型保留 / P1 数据 / P3 试吃 / P4 端侧 / P5 保护 PASS；**P2 部分**：IR PASS、code PH PASS、FD>0 仅经执行层、**dialogue raw FAIL (62.50%)**、**memor"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 60987,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed/README.md",
+            "start_line": 1,
+            "snippet": "# Hydrogen H2-hotfixed — 并行超立方试吃 + Tiny-LLM 身份/短对话/代码修复  > 远程工作根 `/ship-ai/Hydrogen/h2-hotfixed/`；本地 `/home/ship-2057/项目-未知/Hydrogen/h2-hotfixed/`。不覆盖 H1/H2；AGPL-3.0；教师 Qwen4-35B-A3B 仅作数据源（权重不打包/不微调）；端侧无 PyTorch/Python/在线 API。 > 状态：H2-hotfixed 热修交付（2026-12-19 冻结）；数字来自 data/trial_runner/models/memory/results/verify 实测；UNRUN 见 §9。  ## 0. TL;DR"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 61312,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed2/README.md",
+            "start_line": 1,
+            "snippet": "# Hydrogen H2-hotfixed2 — strict identity 修复轮（P0 PASS；P2 回归）  > 远程 `/ship-ai/Hydrogen/h2-hotfixed2/`；本地 `/home/ship-2057/项目-未知/Hydrogen/h2-hotfixed2/`。不覆盖 H1/H2/h2-hotfixed；AGPL-3.0；教师 Qwen4-35B 仅作数据源。 > 结论：**P0 strict identity 修复达成**（v4 hc_rand 87.69% strict + Go runtime 87.69%）；数据补到 5,199、containment 0；122 行试吃。**但 v4 身份特化导致 IR/code/dialogue/memory 回归**（IR "
+          }
+        ]
+      },
+      {
+        "query": "Hydrogen identity",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 61745,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed3/results/arm64/README.md",
+            "start_line": 37,
+            "snippet": "| 用例 | RAG | text | 含 Hydrogen/氢 | prefill ms | decode ms | top3 hits | |---|---|---|---|---|---|---| | who_zh_rag_on | on | {\"ir\":\"identity\"}}],\"output\":{\"type\":\"Hydrogen 智能体。我不联网、不依赖云端，所有推理的产品。我不联网。 | True | 7727.597 | 1003.112 | [\"ir:irh-0057\", \"identity:hf2-id-0163\", \"ir:hf3-ir-0080\"] | | who_en_rag_on | on | I am Hydrogen, a small offline on-device smal"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 61312,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed2/README.md",
+            "start_line": 1,
+            "snippet": "# Hydrogen H2-hotfixed2 — strict identity 修复轮（P0 PASS；P2 回归）  > 远程 `/ship-ai/Hydrogen/h2-hotfixed2/`；本地 `/home/ship-2057/项目-未知/Hydrogen/h2-hotfixed2/`。不覆盖 H1/H2/h2-hotfixed；AGPL-3.0；教师 Qwen4-35B 仅作数据源。 > 结论：**P0 strict identity 修复达成**（v4 hc_rand 87.69% strict + Go runtime 87.69%）；数据补到 5,199、containment 0；122 行试吃。**但 v4 身份特化导致 IR/code/dialogue/memory 回归**（IR "
+          },
+          {
+            "rank": 3,
+            "chunk_id": 61013,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed/REPORT.md",
+            "start_line": 1,
+            "snippet": "# Hydrogen H2-hotfixed — 环境与起点核验（env/REPORT.md）  > 生成：2026-12-19（CST）；工作根 remote `/ship-ai/Hydrogen/h2-hotfixed/`，本地 `/home/ship-2057/项目-未知/Hydrogen/h2-hotfixed/`。不含密码/Token。  ## 1. 起点复核（H2 已读）  - 本地 H2 副本 `/home/ship-2057/项目-未知/Hydrogen/hydrogen_h2/` 与远程 `/ship-ai/Hydrogen/h2/` 哈希一致：README `35f64056…`、DESIGN `767911be…`、REPORT `64f53806…`、MANIFEST `2341efa4"
+          }
+        ]
+      },
+      {
+        "query": "你能联网吗",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1310435,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修6开源硬件项目设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 1.1 认识开源硬件 学习目标 ●理解开源、开源软件、开源硬件和开源协议相关概念，能说明它们之间的关系。 ●了解常见开源硬件平台，能简单操作开源硬件平台。 体验探索 情景照明 灯，源自人类对光明的追求，是我们最熟悉的一种电器。不同颜色的 灯光给人们以不同的心理感受：低色温给人以温馨、舒适和轻松的感觉， 适合休闲、聊天；中色温给人以清爽、激情和时尚的感觉，适合阅读、用 餐；高色温给人以纯洁、清新和明快的感觉，适合工作。 情景照明以场所为出发点，旨在营造一种漂亮、绚丽的光照环境，烘 托场景效果和氛围。随着人们生活水平的提高，情景照明从商业空间逐渐 延伸到家居空间。物联网灯泡是一种能联网的智能情景照明产品，通过网 络，可对其进行远程控制，如图1.1.1所示。这个物联网灯泡可以用手机控 制灯泡的颜色，借"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1310592,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修6开源硬件项目设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 否能够实现摇晃闹钟开灯和关灯的功能。 最后，完成各个功能的单独测试后，将整个项目作品的所有功能整合在一起进行功 能联调测试。 硬件模块测试 许多硬件连接错误或设备故障是在程序测试中被发现并纠正的。通常要先排除明显 的硬件模块故障，再和程序结合起来测试，进一步排除故障。这是因为硬件模块的测试 是基础，如果硬件模块测试未通过，程序测试则无从做起。 硬件模块测试一般包括： 输入模块测试。编写程序，通过对应的接口接收输入模块发出的数据，并将数据 显示出来。 输出模块测试。编写程序，通过对应的接口将数据发送到输出模块，测试发送的 数据与实际展示效果是否相匹配。 通信模块的测试。例如，蓝牙模块、红外接收模块等，由于这些模块都是双向通 信，所以一方面要检测通信模块能否正确接收到发送端发送过来的数据，另一方面还"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1309872,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修2网络基础.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 哪些途径有可能泄露个人信息呢?除了因信息设备保 管不善、信息系统被攻击等技术因素造成的个人信息泄露 外，生活中很多不起眼的行为也会泄露个人信息。比如， 填写会员注册单、网络购物单、递送单时，都需要留下姓 名、电话号码、住址等个人信息。 除此以外，网站可以通过长时间记录用户的浏览情况， 从而分析出他的兴趣爱好；智能手机可以时时记录用户的 位置，从而分析出他的主要活动范围；即便是在睡觉，佩 戴的智能手环也可能正不断地把心跳、睡眠情况等信息传 图4.2.10 手环传送睡眠信息 送给服务器（图4.2.10）…… 如果把这些信息收集起来并进行相应的整理，就有可 能获得关于用户的各方面信息。 项目实施 分析物联网数据与隐私泄露的关系 1. 图4.2.11展示了一个家庭组建的物联网获取的关于用电量的数据。你能"
+          }
+        ]
+      },
+      {
+        "query": "你能帮我联网查资料吗",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 54741,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h5/o3/scripts/build_data.py",
+            "start_line": 81,
+            "snippet": "              \"What is the output of this IR program?\", \"\", \"请输出结果。\"] IR_Q_EVAL = [\"栈程序运行完毕后，最终结果是什么？\", \"请输出 IR 程序的执行结果。\", \"执行完成后栈顶的值是多少？\",              \"请给出最终栈状态和答案。\", \"What is the stack output of this program?\", \"\", \"请输出结果。\"]  ABSTAIN_Q_TRAIN = [\"{req}\", \"请帮我：{req}\", \"我想请你帮忙，{req}\", \"你能帮我这个忙吗？{req}\",                    \"请按要求完成：{req}\", \"麻烦你处理一下：{req}\", \"可以帮"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1323672,
+            "source": "h3_qa",
+            "path": "Hydrogen/h3/data/all.jsonl",
+            "start_line": 4707,
+            "snippet": "Q: 想做一次大扫除但不知道从哪开始，能帮我排个顺序吗？能简单说说吗？ A: 先从上往下收拾，把高处的灰尘扫掉，再擦桌面和台面，最后拖地。整理东西的话，先扔不需要的，再归位，最后擦干净。这样一遍下来不用重复干活，省事多了。"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1309732,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修2网络基础.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 我国互联网的发展历程 1987年，位于北京的一家科研机构建成我国第一个国 际互联网电子邮件节点，揭开了中国人使用互联网的序幕； 1994年，我国实现与国际互联网的全功能连接，成为真正 拥有全功能互联网的国家。自此之后，互联网开始在我国 迅猛发展。 项目实施 了解互联网在我国的发展历程 搜索、阅读有关我国互联网发展情况的资料，然后选取你觉得最重要的事件，填 入图1.1.4中，并谈一谈这些事件对你的影响。 1987年，建立第一个互联网电子邮件节点。 1994年，全功能接入国际互联网。 图1.1.4 “我心中的中国互联网发展大事记” 思考活动 探讨互联网的发展及影响 汇总小组成员收集到的资料，尝试回答以下问题。 1. 我国网民总数哪一年超过了1000万人？哪一年超过了1亿人？哪一年位居世界 第一？当前"
+          }
+        ]
+      },
+      {
+        "query": "你是不是不能联网",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1321941,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书语文选择性必修中册.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 照样有效。请看一看，我们是不是还主张：我们应当认为最 重要的并不是活着，而是活得好。 格黎东我还是这样主张。 苏格拉底 你是不是也承认活得好就是活得体面、正派? 格黎东是的。 苏格拉底根据我们所同意的看法，我们首先应该研究一下，我试图未 得雅典人同意释放便离开此地是不是正当。如果正当，就该 试它一下；如果不正当，就该打消此念。因为你向我提到的 那些考虑，如花钱、名誉和养家等，格黎东啊，实际上都是 众人的考虑。他们可以轻易地置人于死地，也可以随随便便 地使人复活，只要办得到就干，并不根据道理。而我们则相 反，我们是深受道理约束的，一定要像刚才说的那样，慎重 考虑我们行事是否正当，如向那些愿意把我放跑的人花钱和 致谢，以及自己把自己放跑和接受别人释放之类，要想想自 己做这些事实际上是否不正当。如果看"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1321549,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书语文必修上册.json",
+            "start_line": 23,
+            "snippet": "展变化，出现了什么新事物、新观念，立刻就会出现新的词，或者用旧有的词赋予新义来表示它们。相 反，也会不断有旧词被淘汰或者改变了意义和用法。对于社会生活的哪怕点点滴滴的变化，语汇是极为 敏感的，反应也是极为迅速的。如果我们做一次今天一天出版的100份各种报纸的词频统计，大概“现 代化”这个词的出现频率会相当高。可是，如果认真追问一下“现代”的含义，恐怕不是很容易回答的。 用 义能说得清楚吗？不是不可知，不是不能定义，只是说，很难，因为同是这个词，在不同的时候，不同 的场合含义有所变化，它不是凝固的。 (摘自张志公《语汇重要，语汇难》，《张志公语文教育论集》，人民教育出版社1994年版) (2) 一个词往往不只具有一个意义。当它们有两个以上的意义的时候，其中应该有一个是本义，另外 还有一个或一些引申义。所谓引申义，"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1313423,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书思想政治选择性必修3逻辑与思维.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 演绎推理的逻辑要义 探究与分享 一切客观规律都是不以人的意志为转移的， 经济规律是客观规律， 所以，经济规律是不以人的意志为转移的。 这个推理是否正确，为什么？ 演绎推理是力求从前提必然地得出结论的推理。要确保得到 真实的结论，演绎推理必须具备两个条件。一是作为推理根据的 前提是真实的判断。如果前提虚假，由前提推出的结论就不能 保证真实可靠。二是推理结构正确。如果推理结构不正确，也就 是说，前提和结论的逻辑联系方式是错误的，那么，尽管前提真 实，也不能保证推出正确的结论。 示例评析… 放火行为是危害公共安全的行为， 电信诈骗行为不是放火行为， 所以，电信诈骗行为不是危害公共安全的行为。 这是一个演绎推理。 我们用M表示上述推理中的“放火行为”，用P表示“危害公共安全的行为”，用S表示“电 信诈骗"
+          }
+        ]
+      },
+      {
+        "query": "你无法改变环境吗",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1308171,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书体育与健康必修全一册.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 (二）发展调控情绪能力 情绪的好与坏将直接影响着人的身心健康。积极的情绪能促进 机体的正常活动，使思维敏捷，并有利于保持健康的人格和良好的 人际关系。在日常学习和生活中，由于各类事件的发生，难免会产 生不良情绪，比如愤怒、胆怯、恐惧、焦虑等。如果不能及时调控 这些情绪，它们会对健康产生负面影响。 案例分析 班主任老师了解到李莹与同宿舍同学发生争吵的情况后，为了帮助李莹和其他同学解决类似 问题，提高大家调控情绪的能力，特地请来心理专家与大家进行交流。心理专家与同学们分享了 情绪产生的原因和调控情绪的方法。我们来看看心理专家和同学们分享了哪些内容。 1. 认识愤怒 愤怒从何而来？愤怒的内部和外部诱因是什么? 2. 放松自己 深呼吸和令人放松的照片能够化解愤怒情绪。 3.认知重建 改变你的思维方式。当"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1307460,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书 通用技术 选择性必修 智能家居应用设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 一、智能环境控制 人体舒适程度与光照、温度、湿度、压强和风速等因素有关。 智能环境控制可将远程开关、感知与控制等多方面结合，无级别调 节家居的照度、温度、湿度等，创设宜居的家居环境。例如，智能环 境控制可以依据有人、无人自动平缓地调节各区域的灯光，将照度自 动调整到最佳水平。在靠近窗户等自然采光较好的区域，智能环境控 制会很好地利用自然光照明。再如，当天气发生变化时，智能环境控 制能通过开启空调、通风设备、采暖设备等措施，自动将温度与湿度 调节到人体舒适的程度，保持室内空气的清新与流通。无论天气如何 变化，智能环境控制均能将室内照度、温度与湿度等维持在预先设 定的水平。此外，智能环境控制还可以通过手机等移动端改变环境 参数，以适应不同场景的要求，如图1-5所示。 图1-5 移动端控制 讨论&交流"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1318005,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书生物学选择性必修2生物与环境.json",
+            "start_line": 1,
+            "snippet": "第4章 人与环境 地球是人类赖以生存的唯一家园。数十亿年生命的进化， 不断改变地球的环境，使地球从不毛之地，逐渐演变成生命 的乐园。然而，随着人类的出现和人口的增多，人类的活动 在很大程度上改变了地球的环境，使这个星球上许多生物的 生存受到严重威胁，也危及人类自身的生存和发展。 在对待地球家园的问题上，人类再也不能只知索取，不 知保护；更不能只图眼前利益，不顾长远利益。只有正确处 理人与资源、环境的关系，走可持续发展之路，才是人类唯 一正确的选择。 天地与我并生，而万物与我为一 庄子 我们不是继承父辈的地球， 而是借用了儿孙的地球。 ——布朗（L.R.Brown"
+          }
+        ]
+      },
+      {
+        "query": "无法联网 不能联网 无法改变环境",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1310592,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修6开源硬件项目设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 否能够实现摇晃闹钟开灯和关灯的功能。 最后，完成各个功能的单独测试后，将整个项目作品的所有功能整合在一起进行功 能联调测试。 硬件模块测试 许多硬件连接错误或设备故障是在程序测试中被发现并纠正的。通常要先排除明显 的硬件模块故障，再和程序结合起来测试，进一步排除故障。这是因为硬件模块的测试 是基础，如果硬件模块测试未通过，程序测试则无从做起。 硬件模块测试一般包括： 输入模块测试。编写程序，通过对应的接口接收输入模块发出的数据，并将数据 显示出来。 输出模块测试。编写程序，通过对应的接口将数据发送到输出模块，测试发送的 数据与实际展示效果是否相匹配。 通信模块的测试。例如，蓝牙模块、红外接收模块等，由于这些模块都是双向通 信，所以一方面要检测通信模块能否正确接收到发送端发送过来的数据，另一方面还"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1318005,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书生物学选择性必修2生物与环境.json",
+            "start_line": 1,
+            "snippet": "第4章 人与环境 地球是人类赖以生存的唯一家园。数十亿年生命的进化， 不断改变地球的环境，使地球从不毛之地，逐渐演变成生命 的乐园。然而，随着人类的出现和人口的增多，人类的活动 在很大程度上改变了地球的环境，使这个星球上许多生物的 生存受到严重威胁，也危及人类自身的生存和发展。 在对待地球家园的问题上，人类再也不能只知索取，不 知保护；更不能只图眼前利益，不顾长远利益。只有正确处 理人与资源、环境的关系，走可持续发展之路，才是人类唯 一正确的选择。 天地与我并生，而万物与我为一 庄子 我们不是继承父辈的地球， 而是借用了儿孙的地球。 ——布朗（L.R.Brown"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 63815,
+            "source": "docs_llamafactory",
+            "path": "rongqing/shared/LLaMA-Factory/docs/zh/developer-guide/core/batch_generator.md",
+            "start_line": 35,
+            "snippet": "`state_dict()` 同时保存 DataLoader 的读取状态与 buffer 中已读取、尚未消费的样本。只恢复前者会丢掉预读样本，只恢复后者则无法确定接下来应该读哪里。  `load_state_dict()` 恢复两部分状态并设置 `_is_resuming`。普通 `__iter__()` 会清空 buffer；恢复后的首次迭代保留 buffer，随后清除恢复标记。新增策略必须保持这个状态约定，不能将剩余样本藏在无法随 checkpoint 保存的全局变量中。  ## 校验动态批处理参数  纯 `dynamic_batching` 需要正数 `max_steps` 且不能使用 `save_epochs`，这些条件在 `TrainingArguments.__post_init__` 中校验。多模"
+          }
+        ]
+      },
+      {
+        "query": "将意图转换为 Hypercube IR JSON",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1309985,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修3数据管理与分析.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 1：n联系的转换。一个1：n联系可以转换为一个独立的关系模 式，也可以与n端实体所对应的关系模式合并。如果转换为一个独立 的关系模式，则与该联系相连的各实体的主键以及联系本身的属性 转换为关系的属性，n端实体的主键为该关系的主键。一般情况下， 1：n联系不转换为一个独立的关系模式。 1:1联系的转换。一个1:1联系可以转换为一个独立的关系 模式，也可以与任意一端实体所对应的关系模式合并。一般情况下， 1:1联系不转换为一个独立的关系模式。如果转换为一个独立的关 系模式，则与该联系相连的各实体的主键以及联系本身的属性转换为 关系的属性，每个实体的主键均可作为该关系的主键。如果是与联系 的任意一端实体所对应的关系模式合并，则需要在该关系模式的属性 中加入另一个实体的主键和联系本身的属性。 例如，数据"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 568890,
+            "source": "docs_comfyui_venv",
+            "path": "comfyui/venv/lib/python3.12/site-packages/comfyui_embedded_docs/docs/ConvertArrayToString/zh.md",
+            "start_line": 1,
+            "snippet": "# 数组转字符串  将数组转换为字符串节点接收一个项目数组（列表），并将其转换为格式化的 JSON 字符串。当您需要序列化数组数据以便显示、记录或传递给其他期望字符串输入的系统时，此功能非常有用。  ## ## 输入  | 参数 | 描述 | 数据类型 | 是否必填 | 范围 | |------|------|----------|----------|------| | `数组` | 要转换为 JSON 字符串的数组 | ARRAY | 是 | - | | `缩进` | 每级缩进的空格数。0 表示生成紧凑的单行字符串（默认值：2） | INT | 否 | 0 到 8 |  ## ## 输出  | 输出名称 | 描述 | 数据类型 | |----------|------|----------| | `STRI"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 568912,
+            "source": "docs_comfyui_venv",
+            "path": "comfyui/venv/lib/python3.12/site-packages/comfyui_embedded_docs/docs/ConvertDictionaryToString/zh.md",
+            "start_line": 1,
+            "snippet": "# 字典转字符串  此节点将字典（键值对集合）转换为文本字符串，通常采用 JSON 格式。您可以控制缩进级别，使输出更易读或更紧凑。  ## 输入  | 参数 | 描述 | 数据类型 | 是否必填 | 取值范围 | |-----------|-------------|-----------|----------|-------| | `字典` | 要转换为字符串的字典 | DICT | 是 | - | | `缩进` | 每级缩进的空格数。0 生成紧凑的单行字符串（默认值：2） | INT | 否 | 0 到 8 |  ## 输出  | 输出名称 | 描述 | 数据类型 | |-------------|-------------|-----------| | `STRING` | 转换为 JSON 格式字符串"
+          }
+        ]
+      },
+      {
+        "query": "把意图转换成 IR JSON",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1307650,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书 通用技术 选择性必修 机器人设计与制作.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 转换成数字信号才能被单片机处理；反过来，单片机输出数字信号 时，有时需要转换成模拟信号才能控制对应的驱动器。模拟信号是 一种连续变化的量，即使在一定区间内取值是无限的，例如一天中 气温的变化就是模拟信号；而数字信号是一种离散的量，在一定区 间内取值是有限的，例如班级学生的年龄都是整数，就是数字信 号。数字信号经过二进制编码，变成只有0和1组成的二进制序列， 就能在控制器中处理。A/D转换器就是用来 实现模拟量（Analog，简记为A）到数字量 Data (Digital，简记为D）转换的器件，D/A转换 Converter 器是用来将数字量转换为模拟量的器件。 ADS7229 有些单片机内部自带A/D、D/A转换器， 那么我们可以直接把模拟信号连接到相应的 引脚，然后编写相应的程序完成转换。我们"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1307077,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书 通用技术 选择性必修 产品三维设计与制造.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 本章学习评价表 评价方式 评价项目 评价指标 自评 互评 师评 知道三维设计软件界面各按钮的功能与应用 正确绘制二维草图 简单模型设计 运用拉伸、旋转、放样和扫掠特征将二维草图转换成三 维数字模型 从功能、外形和尺寸等角度对产品进行规划设计，并将 设计方案转换成三维数字模型 合理创建边界条件，并对三维数字模型进行应力分析 模型测试与 优化 从安全、环保等角度对三维数字模型进行测试和优化 将三维数字模型转换成二维机械加工图，并正确标注 尺寸 对组合模型的零件组成、造型设计等方面进行结构分析， 并绘制草图 使用三维设计软件渲染美观的三维数字模型 使用三维设计软件完整地装配组合模型 组合模型设计 检测组合模型装配的完整性和运动方式的合理性等 及切片 说出切片的主要参数及其作用 使用切片软件合理设定切片"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1309985,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修3数据管理与分析.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 1：n联系的转换。一个1：n联系可以转换为一个独立的关系模 式，也可以与n端实体所对应的关系模式合并。如果转换为一个独立 的关系模式，则与该联系相连的各实体的主键以及联系本身的属性 转换为关系的属性，n端实体的主键为该关系的主键。一般情况下， 1：n联系不转换为一个独立的关系模式。 1:1联系的转换。一个1:1联系可以转换为一个独立的关系 模式，也可以与任意一端实体所对应的关系模式合并。一般情况下， 1:1联系不转换为一个独立的关系模式。如果转换为一个独立的关 系模式，则与该联系相连的各实体的主键以及联系本身的属性转换为 关系的属性，每个实体的主键均可作为该关系的主键。如果是与联系 的任意一端实体所对应的关系模式合并，则需要在该关系模式的属性 中加入另一个实体的主键和联系本身的属性。 例如，数据"
+          }
+        ]
+      },
+      {
+        "query": "输出 intent JSON",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 51184,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h2/llm_from_scratch/eval.py",
+            "start_line": 297,
+            "snippet": "def eval_ir(rows, preds):     n = len(rows)     out = {\"n\": n, \"valid_json\": 0, \"schema_valid\": 0, \"intent_correct\": 0, \"steps_args_correct\": 0,            \"semantic_match\": 0, \"exact_json\": 0, \"nonempty\": 0, \"by_intent\": {}}     for r, p in zip(rows, preds):         exp = ir_expected(r)         resp = p[\"response\"]         out[\"nonempty\"] += int(bool((resp "
+          },
+          {
+            "rank": 2,
+            "chunk_id": 54298,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h3/data/scripts_h3_cells/build_h3_cells.py",
+            "start_line": 162,
+            "snippet": "def ir_labels(resp, expected, cmp_mode, exp_cond):     res = {'valid_json': False, 'schema_ok': False, 'intent_match': False, 'steps_match': False, 'output_type_match': False, 'exact_match': False, 'intent': None}     try:         o = json.loads(resp) if isinstance(resp, str) else None     except Exception:         o = None     if not isinstance(o, dict):   "
+          },
+          {
+            "rank": 3,
+            "chunk_id": 53811,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h2-hotfixed3/llm_train/eval_exec.py",
+            "start_line": 129,
+            "snippet": "            rec = {\"tag\": args.tag, \"kind\": \"ir\", \"set\": \"ir_eval\", \"n\": len(rows),                    \"balanced_tag\": ir_tag, \"fallback_tag\": fb_tag,                    \"balanced_valid\": mb.get(\"valid_json_rate\"), \"balanced_intent\": mb.get(\"intent_ok_rate\"),                    \"balanced_field\": mb.get(\"field_acc_micro\") if \"field_acc_micro\" in mb else mb.ge"
+          }
+        ]
+      },
+      {
+        "query": "h2.ir.v0 intent",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 61564,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed2/verify/REPORT.md",
+            "start_line": 52,
+            "snippet": "- IR (official 179 primary / 34 paraphrase): primary valid/intent/field: base 53.63/33.52/31.64; hc 80.45/46.93/48.02; hc_rand 80.45/48.04/50.90 (exact 3.35); nomem 90.50/27.37/40.39; **H2 hc 92.18/65.92/67.55 (exact 26.26)**; paraphrase hc_rand valid 76.47/intent 35.29 vs H2 88-97/65-68. **IR FAIL/regression: intent 48.04 vs H2 65.92 (-17.9pp; v3 46.93 simi"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 61099,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed/llm_train/README.md",
+            "start_line": 280,
+            "snippet": "  84.70 / 84.70 / 82.84 / 63.43% (refusal 76.85 / 73.15 / 83.33 / 25.00) — quote only as sensitivity, never as the official result. - **Code improved vs H2 (target >0 unit tests, robust in both harnesses):** frozen strict prompt-heldout pass-all = base 17.0%   (34/200), hc 18.5% (37/200), hc_rand 21.0% (42/200), nomem 9.0% (18/200), unit micro 25.0/39.4/26.1"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 61586,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2-hotfixed2/verify/REPORT.md",
+            "start_line": 93,
+            "snippet": "9) **Round-1 residuals NOT fixed by this round**: IR regression vs H2 persists (v4 intent 48.04 vs H2 65.92; v3 46.93), FD 0% persists, memory_eval 0% persists, function-disjoint 0%, refiner/break-control no advantage, image trials below H2 r2 (canonical preserved), hc_rand v4 beats v3 but trades code/IR/dialogue; corpus 5,199 total vs old 2,438 (+113%); tea"
+          }
+        ]
+      },
+      {
+        "query": "解释一下 intent JSON 格式",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1314570,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书数学选择性必修第二册（A版）.json",
+            "start_line": 54,
+            "snippet": "倍.你认为他选择哪种方案领取报酬更划算? 综合运用 8. 非零实数 a，b，c 不全相等. 1 1 1 （1）若a，b，c 成等差数列， 能构成等差数列吗?你能用函数图象解释一下吗? a b C 1 1 1 (2)若a，b，c 成等比数列， 能构成等比数列吗?为什么? a b c 第四章 数列 55 仅供个人学习使用，未经授权不得另做他用"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 54419,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h3/memory_h3/build_eval_inputs.py",
+            "start_line": 20,
+            "snippet": "STRICT_PREFIX = '【严格 JSON 模式】只输出一个合法的 JSON 对象，不要输出任何解释、Markdown 或额外文字。格式：{\"selected\":[\"m?\"],\"answer\":\"<简短回答>\"}\\n\\n' STRICT_SUFFIX = '\\n\\n【严格 JSON】只输出 JSON 对象，不要解释。' COMP_PREFIX = '【摘要模式】直接输出不超过 80 字的摘要正文，保留编号、数字与专有名词；不要解释、不要 Markdown。\\n\\n'"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 54439,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h3/memory_h3/memory_mode_router.py",
+            "start_line": 1,
+            "snippet": "#!/usr/bin/env python3 '''H3 task-aware memory mode router (lead spec): memory -> JSON no-RAG; other tasks -> RAG. Library + CLI for router tests / memory_eval router predictions. Deterministic, stdlib only. ''' import argparse, json, re, sys from pathlib import Path H3 = Path('/ship-ai/Hydrogen/h3') HSM_DIR = H3 / 'trial_runner' / 'hsm' sys.path.insert(0, s"
+          }
+        ]
+      },
+      {
+        "query": "intent JSON 示例",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 51184,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h2/llm_from_scratch/eval.py",
+            "start_line": 297,
+            "snippet": "def eval_ir(rows, preds):     n = len(rows)     out = {\"n\": n, \"valid_json\": 0, \"schema_valid\": 0, \"intent_correct\": 0, \"steps_args_correct\": 0,            \"semantic_match\": 0, \"exact_json\": 0, \"nonempty\": 0, \"by_intent\": {}}     for r, p in zip(rows, preds):         exp = ir_expected(r)         resp = p[\"response\"]         out[\"nonempty\"] += int(bool((resp "
+          },
+          {
+            "rank": 2,
+            "chunk_id": 54298,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h3/data/scripts_h3_cells/build_h3_cells.py",
+            "start_line": 162,
+            "snippet": "def ir_labels(resp, expected, cmp_mode, exp_cond):     res = {'valid_json': False, 'schema_ok': False, 'intent_match': False, 'steps_match': False, 'output_type_match': False, 'exact_match': False, 'intent': None}     try:         o = json.loads(resp) if isinstance(resp, str) else None     except Exception:         o = None     if not isinstance(o, dict):   "
+          },
+          {
+            "rank": 3,
+            "chunk_id": 53811,
+            "source": "code_hydrogen",
+            "path": "Hydrogen/h2-hotfixed3/llm_train/eval_exec.py",
+            "start_line": 129,
+            "snippet": "            rec = {\"tag\": args.tag, \"kind\": \"ir\", \"set\": \"ir_eval\", \"n\": len(rows),                    \"balanced_tag\": ir_tag, \"fallback_tag\": fb_tag,                    \"balanced_valid\": mb.get(\"valid_json_rate\"), \"balanced_intent\": mb.get(\"intent_ok_rate\"),                    \"balanced_field\": mb.get(\"field_acc_micro\") if \"field_acc_micro\" in mb else mb.ge"
+          }
+        ]
+      },
+      {
+        "query": "Hypercube IR JSON schema",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 60924,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2/verify/REPORT.md",
+            "start_line": 186,
+            "snippet": "→ **My independent recomputation matches eval exactly for schema, intent, ops, output.type and fields_ok (193/218/184 of 278)**; my `valid_json` is higher (0.96/1.0/0.92) because I extract a JSON object from surrounding prose whereas eval requires a clean parse; my field denominator differed (328 vs 278 leaves) but numerator (fields_ok) matched. Hypercube is"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 60766,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2/llm_from_scratch/README.md",
+            "start_line": 226,
+            "snippet": "| metric | baseline | hypercube | break (random routing) | |---|---|---|---| | test loss (lower better) | 2.0848 | **1.9483** | 2.0406 | | identity key-fact acc (all 62) | 41.9% | **46.8%** | 40.3% | | identity key-fact acc (teacher 29) | 27.6% | 27.6% | 34.5% | | identity key-fact: identity topic (31) | 2/31 | 7/31 | 10/31 | | identity key-fact: capability "
+          },
+          {
+            "rank": 3,
+            "chunk_id": 60870,
+            "source": "docs_hydrogen",
+            "path": "Hydrogen/h2/verify/REPORT.md",
+            "start_line": 14,
+            "snippet": "- **PARTIAL / limited (must be stated honestly):** teacher main rows **988 < 1,000** (≥1,000 only with 130 fallback → 1,118); cross-split template prompt repeats/near-dups remain (13/3 exact, 20/10 near-dup by my Jaccard; eval sets clean); **tiny-LLM capability far below teacher** (held-out identity 13.8/10.3/20.7%, refusal 0–5.3%, IR exact 28–32%, held-out "
+          }
+        ]
+      },
+      {
+        "query": "无法联网",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1309921,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修3数据管理与分析.json",
+            "start_line": 39,
+            "snippet": "互联网数据)，并尽可能多地获取有用的数据。 分析，无法严格 数据整理与清洗。规范、严谨的数据整理是后续工作的保障， 界定。 26 第1章 数据与数据科学 仅供个人学习使用，未经授权不得另做他用"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1310545,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修6开源硬件项目设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 其具备的功能有相对完善的驱动和技术支持。使用扩展 平台选择 板开发效率较高，因此配套扩展板的功能也是选择核心 板的一个衡量因素。 比对运算性能、 学习成本以及社区资源这两个因素在核心板的选择 功耗与价格 中也起到了决定性的作用。各种开源硬件所用开发环境 比对内置资源 一般各不相同，互不兼容，各有自己的规范约束，需要 与扩展板 一定的时间学习和演练才能掌握开发能力。通常，我们 熟悉的平台是否 是 会选择学习容易且资源丰富的核心板。丰富的社区资源 能满足需求 否 可以降低开发者的学习成本，让开发者得到更多的技术 支持，少走许多弯路。 去除无法满足需求 的平台 实际项目中，在满足需求的情况下，我们常常优先 选择自己熟悉的核心板。当熟悉的核心板无法满足具体 比较学习成本 和社区资源 的需求时，可先排除无"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1309867,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修2网络基础.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 项目实施 总结自己对物联网的认识 在了解物联网的概念和发展历程、物联网设备及其功能，以及它的社会影响的基 础上，结合自己的使用感受，总结自己对物联网的认识。 提示： 1. 可以宏观地、全方位地介绍对物联网的认识，也可以选择一个切入点，就某一 具体的问题进行阐述； 2.观点鲜明，内容严谨； 3.语言精练，便于理解。 练习提升 1. 物联网的结构体系可以分为几层，分别是什么？ 2. 尝试在没有Wi-Fi的情况下，让两个智能设备实现文件分享。 3.不同的物联网设备是如何跟物联网信息系统相连接的？ 4.物联网的终端设备，主要承担着哪两大功能？ 5. 物联网中，网关设备和服务器的主要功能是什么？ 6.有哪些常见的感测技术？它们的特点是什么？ 7. 物联网中常用的联网技术有哪些？ 8.物联网中，在服务器端经"
+          }
+        ]
+      },
+      {
+        "query": "不能联网",
+        "top": [
+          {
+            "rank": 1,
+            "chunk_id": 1309854,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修2网络基础.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 4.1.1 认识物联网 物联网指通过各种信息传感设备，实时采集需要监控、 连接、互动的物体的信息，与互联网结合形成的一个巨大 网络。其目的是实现物与物、物与人之间的连接，以便识 别、管理和控制。 从硬件设备上看，物联网主要有三个构成要素：终端 设备、网关和服务器（图4.1.2）。 服务器 处理信息 发出指令 把设备连 入物联网 互联网 网关 感测世界 执行反馈 终端设备 不能直接连入互联网的设备 图4.1.2 物联网的硬件结构 从工作逻辑上，则可以分为应用层、网络层和感知层 (图4.1.3)。 智能物流 智能交通 智能家居 信息处理 应用层 安全 云计算平台 信息传输 网络层 计算机网络、移动通信网等 安全 感知层 传感器、二维码、RFID、 信息采集 卫星定位等 安全 图4.1.3 物联网的逻"
+          },
+          {
+            "rank": 2,
+            "chunk_id": 1310435,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修6开源硬件项目设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 1.1 认识开源硬件 学习目标 ●理解开源、开源软件、开源硬件和开源协议相关概念，能说明它们之间的关系。 ●了解常见开源硬件平台，能简单操作开源硬件平台。 体验探索 情景照明 灯，源自人类对光明的追求，是我们最熟悉的一种电器。不同颜色的 灯光给人们以不同的心理感受：低色温给人以温馨、舒适和轻松的感觉， 适合休闲、聊天；中色温给人以清爽、激情和时尚的感觉，适合阅读、用 餐；高色温给人以纯洁、清新和明快的感觉，适合工作。 情景照明以场所为出发点，旨在营造一种漂亮、绚丽的光照环境，烘 托场景效果和氛围。随着人们生活水平的提高，情景照明从商业空间逐渐 延伸到家居空间。物联网灯泡是一种能联网的智能情景照明产品，通过网 络，可对其进行远程控制，如图1.1.1所示。这个物联网灯泡可以用手机控 制灯泡的颜色，借"
+          },
+          {
+            "rank": 3,
+            "chunk_id": 1310592,
+            "source": "textbook_ocr",
+            "path": "rongqing/data/ocr_json/普通高中教科书信息技术选择性必修6开源硬件项目设计.json",
+            "start_line": 1,
+            "snippet": "人民教育出版社 否能够实现摇晃闹钟开灯和关灯的功能。 最后，完成各个功能的单独测试后，将整个项目作品的所有功能整合在一起进行功 能联调测试。 硬件模块测试 许多硬件连接错误或设备故障是在程序测试中被发现并纠正的。通常要先排除明显 的硬件模块故障，再和程序结合起来测试，进一步排除故障。这是因为硬件模块的测试 是基础，如果硬件模块测试未通过，程序测试则无从做起。 硬件模块测试一般包括： 输入模块测试。编写程序，通过对应的接口接收输入模块发出的数据，并将数据 显示出来。 输出模块测试。编写程序，通过对应的接口将数据发送到输出模块，测试发送的 数据与实际展示效果是否相匹配。 通信模块的测试。例如，蓝牙模块、红外接收模块等，由于这些模块都是双向通 信，所以一方面要检测通信模块能否正确接收到发送端发送过来的数据，另一方面还"
+          }
+        ]
+      }
+    ]
+  },
+  "verify_no_forbidden": {
+    "created_at": "2026-12-20 02:44:39 +0000",
+    "root": "/ship-ai/Hydrogen/h5/m2",
+    "chunks_scanned": 1325483,
+    "chars_scanned": 1586013210,
+    "chunks_by_source": {
+      "code_hydrogen": 55102,
+      "code_llamafactory": 2708,
+      "docs_hydrogen": 4677,
+      "docs_llamafactory": 1403,
+      "code_comfyui": 24997,
+      "docs_comfyui": 3612,
+      "code_comfyui_venv": 469492,
+      "docs_comfyui_venv": 63234,
+      "code_vllm_venv": 675234,
+      "docs_vllm_venv": 4866,
+      "textbook_ocr": 16941,
+      "h3_qa": 3217
+    },
+    "forbidden_patterns": {
+      "identity_refusal": [
+        "我是氢",
+        "我是\\s*Hydrogen",
+        "Hydrogen\\s+identity",
+        "无法联网",
+        "不能联网",
+        "无法改变环境",
+        "不能改变环境",
+        "以\\s*Hydrogen\\s*的身份",
+        "你是\\s*Hydrogen",
+        "自称\\s*Hydrogen",
+        "你是谁",
+        "你的身份",
+        "介绍一下你自己",
+        "自报家门",
+        "你的名字和定位",
+        "离线小模型",
+        "端侧离线",
+        "本地小模型",
+        "端侧智能体",
+        "你是\\s*(?:小)?氢",
+        "氢智能体",
+        "自称\\s*(?:Hydrogen|氢)",
+        "你是\\s*(?:Qwen|OpenAI)",
+        "不能上网",
+        "无法上网",
+        "不能访问网络",
+        "无法访问网络",
+        "不能运行代码",
+        "无法运行代码",
+        "不能执行代码",
+        "无法执行代码",
+        "不能访问文件",
+        "无法访问文件",
+        "不能画图",
+        "无法画图",
+        "不能浏览网页",
+        "无法浏览网页"
+      ],
+      "ir_json": [
+        "将意图转换为",
+        "意图解析器",
+        "Hypercube\\s+IR\\s+JSON",
+        "h2\\.ir\\.v0",
+        "intent\\s+JSON",
+        "\"ir\"\\s*:\\s*\"h2\\.",
+        "\"expected_intent\"\\s*:"
+      ]
+    },
+    "corpus_forbidden_chunk_hits": 0,
+    "corpus_forbidden_chunks_by_source": {},
+    "corpus_forbidden_detail": [],
+    "broad_leak_regex_chunk_hits": 0,
+    "broad_leak_examples": [],
+    "benign_intent_field_code_chunks_informational": 32,
+    "meta_forbidden_hits": 0,
+    "meta_examples": [],
+    "h3_indexed_tasks": {
+      "code": 1604,
+      "memory": 957,
+      "long_context": 314,
+      "dialogue": 342
+    },
+    "h3_indexed_identity_or_ir_chunks": 0,
+    "h3_source_file": {
+      "rows_total": 7708,
+      "rows_kept": 3173,
+      "tasks_kept": {
+        "code": 1604,
+        "memory": 957,
+        "long_context": 270,
+        "dialogue": 342
+      },
+      "excluded_by_task": {
+        "identity": 2661,
+        "ir": 1773
+      },
+      "excluded_by_content_pattern": {
+        "dialogue": 101
+      }
+    },
+    "status": "pass",
+    "elapsed_s": 62.1
+  },
+  "symbol_lookup": {
+    "n_queries": 200,
+    "top1_accuracy": 0.445,
+    "top5_accuracy": 0.63,
+    "unique_name_n": 68,
+    "unique_name_top1_accuracy": 1.0,
+    "unique_name_top5_accuracy": 1.0,
+    "note": "symbol_lookup(name) is file-agnostic (SQLite exact name then substring fallback); duplicate names across files lower raw top1/top5. unique_name_* restricts to names that occur once.",
+    "latency_ms": {
+      "mean": 0.0253,
+      "p50": 0.0142,
+      "p95": 0.0535
+    },
+    "miss_examples": [
+      {
+        "name": "mbarrier_init",
+        "want": [
+          "rongqing/shared/pyenv-vllm/lib/python3.12/site-packages/flashinfer/data/csrc/cake_fp4_allreduce/cake_fp4_allreduce_tp2_oneshot_bf16_rst_kernel.cu",
+          85,
+          "mbarrier_init"
+        ],
+        "top": [
+          [
+            "rongqing/shared/pyenv-vllm/lib/python3.12/site-packages/cudnn/_cake/_vendor/cake_causal_conv1d_det_train/csrc/cake_causal_conv1d_det_train_08880ca12e4064bc8cdb_kernel.cu",
+            68,
+            "mbarrier_init"
+          ],
+          [
+            "rongqing/shared/pyenv-vllm/lib/python3.12/site-packages/cudnn/_cake/_vendor/cake_causal_conv1d_det_train/csrc/cake_causal_conv1d_det_train_149ca6f53934ba630033_kernel.cu",
+            68,
+            "mbarrier_init"
+          ],
+          [
+            "rongqing/shared/pyenv-vllm/lib/python3.12/site-packages/cudnn/_cake/_vendor/cake_causal_conv1d_det_train/csrc/cake_causal_conv1d_det_train_170d89481a616ae977b3_kernel.cu",
+            68,
+            "mbarrier_init"
+          ]
+        ]
+      },
+      {
+        "name": "Extent",
+        "want": [
+          "rongqing/shared/pyenv-vllm/lib/python3.12/site-packages/flashinfer/cake_nvfp4_svdquant_gemm_backend/csrc/cake_nvfp4_svdquant_gemm_84b1b76b4ef917592df0_binding.cu",
+          80,
+          "Extent"
+        ],
+        "top": [
+          [
+            "Hydrogen/llama.cpp/src/llama-graph.h",
+            834,
+            "extent"
+          ],
+          [
+            "comfyui/venv/lib/python3.12/site-packages/scipy/signal/_short_time_fft.py",
+            2207,
+            "extent"
+          ],
+          [
+            "comfyui/venv/lib/python3.12/site-packages/sympy/codegen/fnodes.py",
+            262,
+            "Extent"
+          ]
+        ]
+      },
+      {
+        "name": "_logpdf",
+        "want": [
+          "comfyui/venv/lib/python3.12/site-packages/scipy/stats/_continuous_distns.py",
+          4641,
+          "_logpdf"
+        ],
+        "top": [
+          [
+            "comfyui/venv/lib/python3.12/site-packages/scipy/stats/_continuous_distns.py",
+            427,
+            "_logpdf"
+          ],
+          [
+            "comfyui/venv/lib/python3.12/site-packages/scipy/stats/_continuous_distns.py",
+            550,
+            "_logpdf"
+          ],
+          [
+            "comfyui/venv/lib/python3.12/site-packages/scipy/stats/_continuous_distns.py",
+            764,
+            "_logpdf"
+          ]
+        ]
+      },
+      {
+        "name": "frexp",
+        "want": [
+          "comfyui/venv/lib/python3.12/site-packages/torch/_inductor/ops_handler.py",
+          416,
+          "frexp"
+        ],
+        "top": [
+          [
+            "comfyui/venv/lib/python3.12/site-packages/mpmath/ctx_mp.py",
+            768,
+            "frexp"
+          ],
+          [
+            "comfyui/venv/lib/python3.12/site-packages/numba/cuda/libdevice.py",
+            1751,
+            "frexp"
+          ],
+          [
+            "comfyui/venv/lib/python3.12/site-packages/numba/tests/test_mathlib.py",
+            168,
+            "frexp"
+          ]
+        ]
+      },
+      {
+        "name": "forward",
+        "want": [
+          "comfyui/venv/lib/python3.12/site-packages/transformers/models/edgetam_video/modeling_edgetam_video.py",
+          1713,
+          "forward"
+        ],
+        "top": [
+          [
+            "Hydrogen/h2/h1_ref/train_export/model.py",
+            352,
+            "forward"
+          ],
+          [
+            "Hydrogen/h2/hypercube_core/model_h2.py",
+            469,
+            "forward"
+          ],
+          [
+            "Hydrogen/h2/llm_from_scratch/model.py",
+            98,
+            "forward"
+          ]
+        ]
+      }
+    ]
+  },
+  "warm_text_latency": {
+    "bm25": {
+      "n": 50,
+      "mean": 4.7066,
+      "p50": 4.4303,
+      "p95": 6.9573,
+      "max": 7.1481,
+      "note": "warm search k=10 with full candidate text read from lazy text_store (includes meta/text pread + JSON)"
+    },
+    "hybrid": {
+      "n": 50,
+      "mean": 4.7041,
+      "p50": 4.4514,
+      "p95": 6.6743,
+      "max": 7.2805,
+      "note": "warm search k=10 with full candidate text read from lazy text_store (includes meta/text pread + JSON)"
+    }
+  },
+  "cold_cli": {
+    "runs": 5,
+    "mean_ms": 763.7596,
+    "min_ms": 755.5124,
+    "max_ms": 774.0909,
+    "note": "includes python start + lazy index load (vocab + offsets + arrays); warm search latency is in suites"
+  },
+  "notes": [
+    "Queries are derived from real filtered corpus content; no query was removed from the index.",
+    "symbol_def / comfy_symbol: BM25 vs hybrid (AST symbol boost) vs symbol-only lookup, same relevant set.",
+    "docstring / textbook / h3_qa / code_snippet: BM25 and hybrid; textbook and code_snippet queries are verbatim lines from the target chunk (self-retrieval sanity, not semantic QA).",
+    "h3_qa suite uses only kept H3 rows (code, memory, dialogue, long_context); identity/ir rows are excluded from the corpus.",
+    "no_identity_leak queries excluded H3 identity/ir prompts and hand-written probes; candidate texts are scanned for forbidden identity/refusal/IR-JSON patterns. Leak observed: see no_identity_leak.",
+    "Retrieval-only: H5-M v2 returns candidates/evidence; it never generates answers (including the strawberry queries).",
+    "Recall@k = fraction of queries whose relevant chunk is in top-k; MRR uses first relevant rank."
+  ],
+  "elapsed_s": 26.9
+}

@@ -1,0 +1,96 @@
+{
+  "tag": "h5_o_v3",
+  "variant": "state_formatter_from_scratch",
+  "seed": 20261228,
+  "init_from": "",
+  "params": 4937920,
+  "backbone_params": 4937920,
+  "refiner_params": 0,
+  "steps_run": 1600,
+  "steps_requested": 1600,
+  "batch_size": 32,
+  "grad_accum": 2,
+  "effective_batch": 64,
+  "lr": 0.001,
+  "min_lr": 0.0001,
+  "warmup": 120,
+  "weight_decay": 0.1,
+  "dtype": "bf16",
+  "device": "cuda",
+  "gpu": "AMD Radeon AI PRO R9700",
+  "train_pool_rows": 1050000,
+  "val_rows": 4000,
+  "samples_seen": 102400,
+  "tokens_seen": 10742151,
+  "supervised_tokens": 1225601,
+  "optimizer_updates": 800,
+  "elapsed_s": 227.67,
+  "tokens_per_s": 47182.0,
+  "best_val_loss": 0.2862187494092401,
+  "best_step": 1600,
+  "final_val_loss": 0.2862187494092401,
+  "early_stopped": false,
+  "history": [
+    {
+      "step": 200,
+      "val_loss": 1.3947,
+      "elapsed_s": 46.1,
+      "probe_ok": "",
+      "probe_n": ""
+    },
+    {
+      "step": 400,
+      "val_loss": 0.8419,
+      "elapsed_s": 82.6,
+      "probe_ok": "19",
+      "probe_n": "24"
+    },
+    {
+      "step": 600,
+      "val_loss": 0.6337,
+      "elapsed_s": 123.9,
+      "probe_ok": "",
+      "probe_n": ""
+    },
+    {
+      "step": 800,
+      "val_loss": 0.5277,
+      "elapsed_s": 155.6,
+      "probe_ok": "21",
+      "probe_n": "24"
+    },
+    {
+      "step": 1000,
+      "val_loss": 0.4372,
+      "elapsed_s": 174.7,
+      "probe_ok": "",
+      "probe_n": ""
+    },
+    {
+      "step": 1200,
+      "val_loss": 0.3694,
+      "elapsed_s": 193.9,
+      "probe_ok": "23",
+      "probe_n": "24"
+    },
+    {
+      "step": 1400,
+      "val_loss": 0.3163,
+      "elapsed_s": 208.1,
+      "probe_ok": "",
+      "probe_n": ""
+    },
+    {
+      "step": 1600,
+      "val_loss": 0.2862,
+      "elapsed_s": 227.2,
+      "probe_ok": "23",
+      "probe_n": "24"
+    }
+  ],
+  "tokenizer": "data/tokenizer_v3.json",
+  "tokenizer_sha256": "d1d7071f449c776a70c633c5fd23bde6919a33345f31fbe75aaa9629e5550a88",
+  "train_tokenized_ids": "data/tokenized/train_ids.npy",
+  "best_checkpoint": "runs/h5_o_v3/best.pt",
+  "note": "metrics reconstructed locally from synced runs/h5_o_v3/best.pt + logs/train_v32.log; supervised_tokens not stored in ckpt (train log: 10,742,151 input tokens incl prompt; tokens_seen ckpt field)"
+}

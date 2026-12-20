@@ -1,0 +1,2 @@
+host_apk_lib_sha256=a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef
+device_native_lib=a000523f7fac7b2cbb16e287b113d4562124c1142f7eb718a75195979343b7ef  /data/app/~~JvyFM3Hvcr3RBAic4ckyZQ==/org.hydrogen.h5-U1KR1ysM4jOatJ-_7Z1q1A==/lib/x86_64/libh2cli.so

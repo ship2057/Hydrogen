@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-19 16:31:56 +0000",
+  "tokenizer": "h5m_tok_v1",
+  "N_chunks": 89783,
+  "V_terms": 665620,
+  "P_postings": 8154043,
+  "total_tokens": 16709108,
+  "avgdl": 186.10547653787467,
+  "min_dl": 0,
+  "max_dl": 2161,
+  "k1": 1.5,
+  "b": 0.75,
+  "idf_formula": "ln(1 + (N - df + 0.5) / (df + 0.5))",
+  "score_formula": "idf * tf*(k1+1) / (tf + k1*(1 - b + b*dl/avgdl))",
+  "model": "BM25 okapi (Lucene-style non-negative idf)",
+  "build_seconds": 8.5,
+  "files_bytes": {
+    "bm25_meta.json": 750,
+    "doc_ids.npy": 32616300,
+    "doc_len.npy": 359260,
+    "doc_meta.jsonl": 25377223,
+    "idf.npy": 2662608,
+    "term_freqs.npy": 16308214,
+    "term_offsets.npy": 5325096,
+    "vocab.json": 8558076
+  },
+  "index_bytes": 91207527
+}

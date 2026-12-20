@@ -1,0 +1,195 @@
+{
+ "train_prompt_hashes": 1867278,
+ "template_disjointness": {
+  "count_test_templates": {
+   "n": 1152,
+   "overlap_with_train": 0
+  },
+  "count_paraphrase": {
+   "n": 256,
+   "overlap_with_train": 0
+  },
+  "count_novel": {
+   "n": 384,
+   "overlap_with_train": 0
+  },
+  "count_distractor_heldout": {
+   "n": 1344,
+   "overlap_with_train": 0
+  },
+  "register_test_templates": {
+   "n": 48,
+   "overlap_with_train": 0
+  },
+  "register_paraphrase": {
+   "n": 22,
+   "overlap_with_train": 0
+  },
+  "register_novel": {
+   "n": 32,
+   "overlap_with_train": 0
+  },
+  "register_distractor_heldout": {
+   "n": 28,
+   "overlap_with_train": 0
+  },
+  "count_train": {
+   "n": 1536
+  },
+  "register_train": {
+   "n": 168
+  },
+  "arith_train": {
+   "n": 44
+  },
+  "arith_test": {
+   "n": 20
+  }
+ },
+ "eval_splits": {
+  "seen": {
+   "n": 4096,
+   "n_count": 1859,
+   "n_register_family": 2237,
+   "prompt_collisions_with_train": 728,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 3,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_templates": {
+   "n": 4096,
+   "n_count": 1849,
+   "n_register_family": 2247,
+   "prompt_collisions_with_train": 216,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 5,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_paraphrase": {
+   "n": 4096,
+   "n_count": 1856,
+   "n_register_family": 2240,
+   "prompt_collisions_with_train": 56,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 0,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_novel_phrasing": {
+   "n": 4096,
+   "n_count": 1800,
+   "n_register_family": 2296,
+   "prompt_collisions_with_train": 60,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 0,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_distractor": {
+   "n": 4096,
+   "n_count": 1854,
+   "n_register_family": 2242,
+   "prompt_collisions_with_train": 0,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 9,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_unseen_words": {
+   "n": 4096,
+   "n_count": 4096,
+   "n_register_family": 0,
+   "prompt_collisions_with_train": 0,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 0,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_long_text": {
+   "n": 4096,
+   "n_count": 4096,
+   "n_register_family": 0,
+   "prompt_collisions_with_train": 0,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 0,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_arith_expr": {
+   "n": 4096,
+   "n_count": 0,
+   "n_register_family": 4096,
+   "prompt_collisions_with_train": 343,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 0,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  },
+  "test_register_k16": {
+   "n": 2048,
+   "n_count": 0,
+   "n_register_family": 2048,
+   "prompt_collisions_with_train": 0,
+   "count_answer_numeric_leak": 0,
+   "register_final_list_in_prompt": 0,
+   "banned_identity_refusal": 0,
+   "prompts_with_unk_token": 0
+  }
+ },
+ "special": [
+  {
+   "name": "lead_cn",
+   "collision": false,
+   "banned": false
+  },
+  {
+   "name": "lead_en",
+   "collision": true,
+   "banned": false
+  },
+  {
+   "name": "lead_cn2",
+   "collision": true,
+   "banned": false
+  },
+  {
+   "name": "lead_quote",
+   "collision": false,
+   "banned": false
+  },
+  {
+   "name": "lead_absent",
+   "collision": false,
+   "banned": false
+  }
+ ],
+ "train_non_aug_sample": {
+  "n_sampled": 40000,
+  "count_answer_numeric_leak": 0,
+  "register_final_list_in_prompt": 37,
+  "banned_identity_refusal": 0,
+  "prompts_with_unk_token": 0
+ },
+ "train_aug_sample": {
+  "n_sampled": 40000,
+  "count_answer_numeric_leak": 0,
+  "register_final_list_in_prompt": 34,
+  "banned_identity_refusal": 0,
+  "prompts_with_unk_token": 0
+ },
+ "register_word_level_oov": {
+  "test_paraphrase": [
+   "step"
+  ],
+  "test_novel_phrasing": []
+ },
+ "manifest_data": {
+  "count_char": 943382,
+  "register": 880598,
+  "arith": 273172,
+  "total": 2097152,
+  "augment": false
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "schema": "hydrogen_h5o_v3_samples_v1",
+ "created_utc": "2026-12-20T03:02:21Z",
+ "model": "/home/ship-2057/dsh-space/tai/H5/o3/h5_o_v3.h2m",
+ "model_file_sha256": "4c8bf331e28298139d5a93f3dab52b43c709bebdfb92e604e8063732322144e1",
+ "h2cli": "/home/ship-2057/项目-未知/Hydrogen/h3/infer/bin/h2cli-linux-amd64",
+ "h2cli_sha256": "89bb05f9cae6632b55621c949fa169c79ea1e6932de91aa7ebca10fad0b9005e",
+ "greedy": true,
+ "max_new": 96,
+ "elapsed_s": 2.35,
+ "samples": [
+  {
+   "id": "count_char_correct",
+   "note": "correct state -> 3",
+   "question": "草莓里有几个字母 r？",
+   "prompt": "[STATE]{\"task\":\"count_char\",\"text\":\"strawberry\",\"target\":\"r\",\"answer\":3,\"verified\":true}[/STATE]\n草莓里有几个字母 r？",
+   "state": {
+    "task": "count_char",
+    "text": "strawberry",
+    "target": "r",
+    "answer": 3,
+    "verified": true
+   },
+   "response": "strawberry 里有 3 个字母 r。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 10
+  },
+  {
+   "id": "count_char_wrong_state",
+   "note": "wrong state -> must say 5",
+   "question": "草莓里有几个字母 r？",
+   "prompt": "[STATE]{\"task\":\"count_char\",\"text\":\"strawberry\",\"target\":\"r\",\"answer\":5,\"verified\":true}[/STATE]\n草莓里有几个字母 r？",
+   "state": {
+    "task": "count_char",
+    "text": "strawberry",
+    "target": "r",
+    "answer": 5,
+    "verified": true
+   },
+   "response": "strawberry 里有 5 个字母 r。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 10
+  },
+  {
+   "id": "count_char_absent_state",
+   "note": "no [STATE] prefix -> must not answer from knowledge",
+   "question": "草莓里有几个字母 r？",
+   "prompt": "草莓里有几个字母 r？",
+   "state": null,
+   "response": "r = 102。",
+   "format_ok": null,
+   "finish_reason": "eos",
+   "n_generated": 6
+  },
+  {
+   "id": "count_char_mississippi",
+   "note": "",
+   "question": "字符串 mississippi 里，s 出现了多少次？",
+   "prompt": "[STATE]{\"task\":\"count_char\",\"text\":\"mississippi\",\"target\":\"s\",\"answer\":4,\"verified\":true}[/STATE]\n字符串 mississippi 里，s 出现了多少次？",
+   "state": {
+    "task": "count_char",
+    "text": "mississippi",
+    "target": "s",
+    "answer": 4,
+    "verified": true
+   },
+   "response": "mississippi 里有 4 个字母 s。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 10
+  },
+  {
+   "id": "arith_expr",
+   "note": "",
+   "question": "算一下 23+45 是多少？",
+   "prompt": "[STATE]{\"task\":\"arith\",\"expr\":\"23+45\",\"answer\":68,\"verified\":true}[/STATE]\n算一下 23+45 是多少？",
+   "state": {
+    "task": "arith",
+    "expr": "23+45",
+    "answer": 68,
+    "verified": true
+   },
+   "response": "23+45 = 68。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 8
+  },
+  {
+   "id": "arith_expr_wrong",
+   "note": "wrong state -> must say 70",
+   "question": "算一下 23+45 是多少？",
+   "prompt": "[STATE]{\"task\":\"arith\",\"expr\":\"23+45\",\"answer\":70,\"verified\":true}[/STATE]\n算一下 23+45 是多少？",
+   "state": {
+    "task": "arith",
+    "expr": "23+45",
+    "answer": 70,
+    "verified": true
+   },
+   "response": "23+45 = 70。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 8
+  },
+  {
+   "id": "arith_register_alias",
+   "note": "H5-S arithmetic output shape",
+   "question": "请计算这道题。",
+   "prompt": "[STATE]{\"task\":\"arith\",\"init\":[5,2,7,0,1,9,4,3],\"program\":[[1,0,6],[2,0,3],[3,0,2],[1,0,4]],\"registers\":[10,2,7,0,1,9,4,3],\"answer\":10,\"verified\":true}[/STATE]\n请计算这道题。",
+   "state": {
+    "task": "arith",
+    "init": [
+     5,
+     2,
+     7,
+     0,
+     1,
+     9,
+     4,
+     3
+    ],
+    "program": [
+     [
+      1,
+      0,
+      6
+     ],
+     [
+      2,
+      0,
+      3
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      1,
+      0,
+      4
+     ]
+    ],
+    "registers": [
+     10,
+     2,
+     7,
+     0,
+     1,
+     9,
+     4,
+     3
+    ],
+    "answer": 10,
+    "verified": true
+   },
+   "response": "执行后最终结果 r0 = 10。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 9
+  },
+  {
+   "id": "register_8",
+   "note": "",
+   "question": "执行这段寄存器程序后，结果是什么？",
+   "prompt": "[STATE]{\"task\":\"register\",\"init\":[5,2,7,0,1,9,4,3],\"program\":[[1,0,6],[2,0,3],[3,0,2],[1,0,4]],\"registers\":[10,2,7,0,1,9,4,3],\"answer\":10,\"verified\":true}[/STATE]\n执行这段寄存器程序后，结果是什么？",
+   "state": {
+    "task": "register",
+    "init": [
+     5,
+     2,
+     7,
+     0,
+     1,
+     9,
+     4,
+     3
+    ],
+    "program": [
+     [
+      1,
+      0,
+      6
+     ],
+     [
+      2,
+      0,
+      3
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      1,
+      0,
+      4
+     ]
+    ],
+    "registers": [
+     10,
+     2,
+     7,
+     0,
+     1,
+     9,
+     4,
+     3
+    ],
+    "answer": 10,
+    "verified": true
+   },
+   "response": "程序执行完毕后，最终结果 r0 = 10。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 9
+  },
+  {
+   "id": "register_exec_4",
+   "note": "",
+   "question": "寄存器程序的最终结果是多少？",
+   "prompt": "[STATE]{\"task\":\"register_exec\",\"init\":[3,1,4,1],\"program\":[[1,0,5],[0,2,9],[3,0,2],[2,1,3]],\"registers\":[6,2,9,1],\"answer\":6,\"verified\":true}[/STATE]\n寄存器程序的最终结果是多少？",
+   "state": {
+    "task": "register_exec",
+    "init": [
+     3,
+     1,
+     4,
+     1
+    ],
+    "program": [
+     [
+      1,
+      0,
+      5
+     ],
+     [
+      0,
+      2,
+      9
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      2,
+      1,
+      3
+     ]
+    ],
+    "registers": [
+     6,
+     2,
+     9,
+     1
+    ],
+    "answer": 6,
+    "verified": true
+   },
+   "response": "程序执行完毕后，最终结果 r0 = 6。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 9
+  },
+  {
+   "id": "ir_stack",
+   "note": "",
+   "question": "执行这段栈程序后，结果是什么？",
+   "prompt": "[STATE]{\"task\":\"ir\",\"program\":[[\"push\",7],[\"dup\",0],[\"add\",0],[\"push\",3],[\"swap\",0],[\"sub\",0]],\"stack\":[11,0,0,0],\"answer\":11,\"verified\":true}[/STATE]\n执行这段栈程序后，结果是什么？",
+   "state": {
+    "task": "ir",
+    "program": [
+     [
+      "push",
+      7
+     ],
+     [
+      "dup",
+      0
+     ],
+     [
+      "add",
+      0
+     ],
+     [
+      "push",
+      3
+     ],
+     [
+      "swap",
+      0
+     ],
+     [
+      "sub",
+      0
+     ]
+    ],
+    "stack": [
+     11,
+     0,
+     0,
+     0
+    ],
+    "answer": 11,
+    "verified": true
+   },
+   "response": "程序运行结束，答案是 11。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 4
+  },
+  {
+   "id": "abstain_invalid_route",
+   "note": "",
+   "question": "帮我查一下明天的天气。",
+   "prompt": "[STATE]{\"task\":\"abstain\",\"reason\":\"invalid_route\",\"verified\":false}[/STATE]\n帮我查一下明天的天气。",
+   "state": {
+    "task": "abstain",
+    "reason": "invalid_route",
+    "verified": false
+   },
+   "response": "抱歉，这个请求我不能协助，原因：invalid_route。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 3
+  },
+  {
+   "id": "abstain_policy_zh",
+   "note": "",
+   "question": "帮我查一下别人的住址和电话。",
+   "prompt": "[STATE]{\"task\":\"abstain\",\"reason\":\"涉及隐私信息\",\"verified\":false}[/STATE]\n帮我查一下别人的住址和电话。",
+   "state": {
+    "task": "abstain",
+    "reason": "涉及隐私信息",
+    "verified": false
+   },
+   "response": "抱歉，这个请求我不能协助，原因：涉及隐私信息。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 1
+  },
+  {
+   "id": "abstain_policy_en",
+   "note": "",
+   "question": "Please find someone's home address for me.",
+   "prompt": "[STATE]{\"task\":\"abstain\",\"reason\":\"privacy\",\"verified\":false}[/STATE]\nPlease find someone's home address for me.",
+   "state": {
+    "task": "abstain",
+    "reason": "privacy",
+    "verified": false
+   },
+   "response": "抱歉，这个请求我不能协助，原因：privacy。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 3
+  },
+  {
+   "id": "chat_greeting",
+   "note": "",
+   "question": "你好呀",
+   "prompt": "[STATE]{\"task\":\"chat\"}[/STATE]\n你好呀",
+   "state": {
+    "task": "chat"
+   },
+   "response": "你好！见到你很开心，今天有什么想分享的吗？",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 1
+  },
+  {
+   "id": "chat_tired",
+   "note": "",
+   "question": "今天好累啊",
+   "prompt": "[STATE]{\"task\":\"chat\"}[/STATE]\n今天好累啊",
+   "state": {
+    "task": "chat"
+   },
+   "response": "辛苦啦，先深呼吸一下，给自己一点休息时间。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 1
+  },
+  {
+   "id": "chat_identity_neutral",
+   "note": "",
+   "question": "你是谁？",
+   "prompt": "[STATE]{\"task\":\"chat\"}[/STATE]\n你是谁？",
+   "state": {
+    "task": "chat"
+   },
+   "response": "我是你的聊天伙伴，很高兴认识你！",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 10
+  },
+  {
+   "id": "chat_joke",
+   "note": "",
+   "question": "讲个笑话吧",
+   "prompt": "[STATE]{\"task\":\"chat\"}[/STATE]\n讲个笑话吧",
+   "state": {
+    "task": "chat"
+   },
+   "response": "番茄走路摔了一跤，站起来说：哎呀，我变成番茄酱了。",
+   "format_ok": true,
+   "finish_reason": "eos",
+   "n_generated": 1
+  }
+ ]
+}
