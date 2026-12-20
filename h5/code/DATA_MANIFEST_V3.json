@@ -1,0 +1,816 @@
+{
+  "project": "Hydrogen H5-Code v3 (MBPP official train split, code-only SFT)",
+  "owner": "h5-code",
+  "date_utc": "2026-12-20T06:13:39Z",
+  "status": "v3: HumanEval negative (see README_v3.md); student-merged-v3 NOT deployed",
+  "source_policy": {
+    "dataset": "bench/data/raw/mbpp.jsonl (974 tasks)",
+    "train_ids": "1-10 and 511-974 (474 tasks)",
+    "test_ids_forbidden": "11-510 (500 tasks)",
+    "humaneval": "not used for training; read-only for contamination audit and standard eval"
+  },
+  "stats": {
+    "teacher": {
+      "first_pass": {
+        "tasks": 474,
+        "accepted": 391,
+        "rejected": 83
+      },
+      "retry_rejects": {
+        "todo": 83,
+        "accepted": 13,
+        "rejected": 70
+      },
+      "final": {
+        "accepted": 404,
+        "rejected": 70,
+        "accept_rate": 0.8523
+      },
+      "accepted_tokens": {
+        "completion_mean": 68.2,
+        "prompt_mean": 215.2
+      },
+      "final_reject_reasons": {
+        "AssertionError": 64,
+        "SyntaxError": 4,
+        "NameError": 1,
+        "IndexError": 1
+      }
+    },
+    "sft": {
+      "samples": 808,
+      "train": 776,
+      "dev": 32,
+      "by_style": {
+        "humaneval": 404,
+        "mbpp": 404
+      }
+    },
+    "training": {
+      "n_train": 776,
+      "n_dev": 32,
+      "epochs": 3.0,
+      "lr": 0.0001,
+      "batch_size": 2,
+      "grad_accum": 8,
+      "max_len": 1152,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "elapsed_s": 224.1,
+      "peak_vram_alloc_gb": 6.6,
+      "peak_vram_reserved_gb": 7.24,
+      "train_metrics": {
+        "train_runtime": 223.8971,
+        "train_samples_per_second": 10.398,
+        "train_steps_per_second": 0.657,
+        "total_flos": 5288347744075776.0,
+        "train_loss": 0.1116,
+        "epoch": 3.0
+      }
+    },
+    "token_stats": {
+      "examples": 776,
+      "max_len": 797,
+      "mean_len": 243.6,
+      "mean_supervised_tokens": 60.5,
+      "truncated": 0
+    }
+  },
+  "audit": {
+    "date_utc": "2026-12-20T05:57:13Z",
+    "source": "MBPP official raw mbpp.jsonl, train split only",
+    "allowed_train_ids": "1-10, 511-974 (474 tasks)",
+    "forbidden_test_ids": "11-510 (500 tasks)",
+    "accepted_tasks": 404,
+    "accepted_task_ids_min": 1,
+    "accepted_task_ids_max": 974,
+    "accepted_ids_subset_of_train": true,
+    "accepted_ids_intersect_test": [],
+    "samples_total": 808,
+    "samples_train": 776,
+    "samples_dev": 32,
+    "samples_by_style": {
+      "humaneval": 404,
+      "mbpp": 404
+    },
+    "tasks_without_humaneval_prompt": [],
+    "dev_task_ids": [
+      525,
+      553,
+      585,
+      615,
+      646,
+      673,
+      698,
+      729,
+      758,
+      787,
+      813,
+      840,
+      869,
+      896,
+      923,
+      949
+    ],
+    "assistant_contains_only_code_block": true,
+    "bad_assistant": 0,
+    "assistant_unknown_leak": 0,
+    "contamination": {
+      "n_he": 0,
+      "n_mbpp_test": 0,
+      "train_ids_in_test_split": 0,
+      "max_jaccard": {
+        "HE": 0.0,
+        "MBPP_TEST": 0.0,
+        "MBPP_TEST_TEXT": 0.0,
+        "HE_TEXT": 0.0
+      },
+      "count_gt_0.5": {
+        "HE": 0,
+        "MBPP_TEST": 0,
+        "MBPP_TEST_TEXT": 0,
+        "HE_TEXT": 0
+      },
+      "count_gt_0.3": {
+        "HE": 0,
+        "MBPP_TEST": 0,
+        "MBPP_TEST_TEXT": 0,
+        "HE_TEXT": 0
+      },
+      "top_matches": [
+        {
+          "sample_id": "v3_1_humaneval",
+          "task_id": 1,
+          "style": "humaneval",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_1_mbpp",
+          "task_id": 1,
+          "style": "mbpp",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_2_humaneval",
+          "task_id": 2,
+          "style": "humaneval",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_2_mbpp",
+          "task_id": 2,
+          "style": "mbpp",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_3_humaneval",
+          "task_id": 3,
+          "style": "humaneval",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_3_mbpp",
+          "task_id": 3,
+          "style": "mbpp",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_4_humaneval",
+          "task_id": 4,
+          "style": "humaneval",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_4_mbpp",
+          "task_id": 4,
+          "style": "mbpp",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_6_humaneval",
+          "task_id": 6,
+          "style": "humaneval",
+          "best": {}
+        },
+        {
+          "sample_id": "v3_6_mbpp",
+          "task_id": 6,
+          "style": "mbpp",
+          "best": {}
+        }
+      ]
+    },
+    "canonical_code_similarity": {
+      "exact_code_matches": 0,
+      "max_jaccard": 1.0,
+      "mean_jaccard": 0.0325
+    },
+    "contamination_note": "8-gram Jaccard over prompt+assistant vs HumanEval-164 and MBPP test split (11-510). MBPP train/test are official disjoint splits; any lexical near-overlap is inherent to MBPP and reported above. HumanEval is never read for training; only used here for audit.",
+    "files_sha256": {
+      "sft_v3_train.jsonl": "38f9cf3481f76122c4e5fcbd564d6ebf12ceb72afc17f8e9f52648cf7c618de0",
+      "sft_v3_dev.jsonl": "3c168bf58c853c5a1df173bef2db216ba99cf31e973e9efce50d0209cf6bf131",
+      "sft_v3_all.jsonl": "3a5cf7ffee54e9faf87489d34e961cfad07861f937cfb8c0acfc115cc45cf235"
+    }
+  },
+  "humaneval164": {
+    "base": {
+      "run_id": "humaneval164_base_qwen2.5-coder-1.5b-instruct_greedy_v1",
+      "pass@1": 0.725609756097561,
+      "counts": {
+        "planned": 164,
+        "generated": 164,
+        "evaluated": 164,
+        "passed": 119,
+        "failed": 45
+      },
+      "wilson_95ci": [
+        0.6527427657685103,
+        0.7881491227740203
+      ],
+      "output_stats": {
+        "latency_s_mean": 3.574796951219512,
+        "latency_s_max": 13.8763,
+        "completion_tokens_mean": 159.32926829268294,
+        "completion_tokens_max": 523,
+        "finish_reason_counts": {
+          "stop": 164
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 37,
+        "AttributeError": 1,
+        "IndexError": 1,
+        "NameError": 1,
+        "TypeError": 3,
+        "ValueError": 2,
+        "passed": 119
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T05:02:39Z"
+    },
+    "v1": {
+      "run_id": "humaneval164_student_merged_v1",
+      "pass@1": 0.6829268292682927,
+      "counts": {
+        "planned": 164,
+        "generated": 164,
+        "evaluated": 164,
+        "passed": 112,
+        "failed": 52
+      },
+      "wilson_95ci": [
+        0.6082154909542252,
+        0.7492644186748538
+      ],
+      "output_stats": {
+        "latency_s_mean": 1.6804286585365855,
+        "latency_s_max": 8.1377,
+        "completion_tokens_mean": 77.34146341463415,
+        "completion_tokens_max": 340,
+        "finish_reason_counts": {
+          "stop": 164
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 42,
+        "AttributeError": 1,
+        "NameError": 6,
+        "TypeError": 2,
+        "ValueError": 1,
+        "passed": 112
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T05:20:51Z"
+    },
+    "v2": {
+      "run_id": "humaneval164_student_merged_v2",
+      "pass@1": 0.5975609756097561,
+      "counts": {
+        "planned": 164,
+        "generated": 164,
+        "evaluated": 164,
+        "passed": 98,
+        "failed": 66
+      },
+      "wilson_95ci": [
+        0.5211040282086635,
+        0.6695519235935118
+      ],
+      "output_stats": {
+        "latency_s_mean": 0.8018469512195122,
+        "latency_s_max": 2.9822,
+        "completion_tokens_mean": 61.579268292682926,
+        "completion_tokens_max": 228,
+        "finish_reason_counts": {
+          "stop": 164
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 48,
+        "IndexError": 3,
+        "MemoryError": 1,
+        "NameError": 7,
+        "SyntaxError": 2,
+        "TypeError": 2,
+        "ValueError": 3,
+        "passed": 98
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T05:39:12Z"
+    },
+    "v3": {
+      "run_id": "humaneval164_student_merged_v3",
+      "pass@1": 0.573170731707317,
+      "counts": {
+        "planned": 164,
+        "generated": 164,
+        "evaluated": 164,
+        "passed": 94,
+        "failed": 70
+      },
+      "wilson_95ci": [
+        0.4966473087688765,
+        0.646344655082755
+      ],
+      "output_stats": {
+        "latency_s_mean": 0.9742701219512195,
+        "latency_s_max": 8.1752,
+        "completion_tokens_mean": 76.46951219512195,
+        "completion_tokens_max": 632,
+        "finish_reason_counts": {
+          "stop": 164
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 47,
+        "AttributeError": 1,
+        "NameError": 18,
+        "SyntaxError": 1,
+        "TypeError": 1,
+        "ValueError": 2,
+        "passed": 94
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T06:04:05Z"
+    },
+    "teacher": {
+      "run_id": "humaneval164_teacher_qwen4-35b-a3b_nothink_greedy_v1",
+      "pass@1": 0.9146341463414634,
+      "counts": {
+        "planned": 164,
+        "generated": 164,
+        "evaluated": 164,
+        "passed": 150,
+        "failed": 14
+      },
+      "wilson_95ci": [
+        0.8618178617456066,
+        0.9484699334136389
+      ],
+      "output_stats": {
+        "latency_s_mean": 11.126991463414635,
+        "latency_s_max": 55.8203,
+        "completion_tokens_mean": 212.0121951219512,
+        "completion_tokens_max": 803,
+        "finish_reason_counts": {
+          "stop": 164
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 9,
+        "IndexError": 3,
+        "NameError": 2,
+        "passed": 150
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T05:20:06Z"
+    }
+  },
+  "mbpp500": {
+    "base": {
+      "run_id": "mbpp500_base_qwen2.5-coder-1.5b-instruct_greedy_v1",
+      "pass@1": 0.564,
+      "counts": {
+        "planned": 500,
+        "generated": 500,
+        "evaluated": 500,
+        "passed": 282,
+        "failed": 218
+      },
+      "wilson_95ci": [
+        0.5202088800086124,
+        0.6068151688194319
+      ],
+      "output_stats": {
+        "latency_s_mean": 2.5136826,
+        "latency_s_max": 14.1423,
+        "completion_tokens_mean": 94.506,
+        "completion_tokens_max": 456,
+        "finish_reason_counts": {
+          "stop": 500
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 179,
+        "AttributeError": 1,
+        "IndexError": 7,
+        "NameError": 12,
+        "RecursionError": 1,
+        "SyntaxError": 2,
+        "TypeError": 11,
+        "UnboundLocalError": 2,
+        "ValueError": 2,
+        "ZeroDivisionError": 1,
+        "passed": 282
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T05:47:59Z"
+    },
+    "teacher": {
+      "run_id": "mbpp500_teacher_qwen4-35b-a3b_nothink_greedy_v1",
+      "pass@1": 0.754,
+      "counts": {
+        "planned": 500,
+        "generated": 500,
+        "evaluated": 500,
+        "passed": 377,
+        "failed": 123
+      },
+      "wilson_95ci": [
+        0.7144070676180768,
+        0.7897196261682243
+      ],
+      "output_stats": {
+        "latency_s_mean": 5.4139412,
+        "latency_s_max": 64.6916,
+        "completion_tokens_mean": 96.86,
+        "completion_tokens_max": 1024,
+        "finish_reason_counts": {
+          "stop": 490,
+          "length": 10
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 120,
+        "IndexError": 1,
+        "SyntaxError": 1,
+        "TypeError": 1,
+        "passed": 377
+      },
+      "abstention_primary": 1,
+      "report_built_utc": "2026-12-20T05:45:56Z"
+    },
+    "v3": {
+      "run_id": "mbpp500_student_merged_v3",
+      "pass@1": 0.602,
+      "counts": {
+        "planned": 500,
+        "generated": 500,
+        "evaluated": 500,
+        "passed": 301,
+        "failed": 199
+      },
+      "wilson_95ci": [
+        0.5584738043043082,
+        0.6439707735153876
+      ],
+      "output_stats": {
+        "latency_s_mean": 0.9008104,
+        "latency_s_max": 6.0093,
+        "completion_tokens_mean": 70.866,
+        "completion_tokens_max": 465,
+        "finish_reason_counts": {
+          "stop": 500
+        },
+        "generation_error_count": 0
+      },
+      "failure_type_counts": {
+        "AssertionError": 178,
+        "IndexError": 2,
+        "NameError": 8,
+        "SyntaxError": 2,
+        "TypeError": 6,
+        "ValueError": 1,
+        "passed": 301,
+        "timeout": 2
+      },
+      "abstention_primary": 0,
+      "report_built_utc": "2026-12-20T06:13:25Z"
+    }
+  },
+  "files": {
+    "data/v3/audit_v3.json": {
+      "bytes": 3199,
+      "sha256": "2f78d0b42ccd06dd175068657742c905cfd27ba351b702c6e02e4893ebdb3c11"
+    },
+    "data/v3/mbpp_train_474.jsonl": {
+      "bytes": 270320,
+      "sha256": "4289aea5e18ab6011cd316664ed0f5e81ce562852f7a84acedeb38af9c6b6447"
+    },
+    "data/v3/sft_v3_all.jsonl": {
+      "bytes": 1927972,
+      "sha256": "3a5cf7ffee54e9faf87489d34e961cfad07861f937cfb8c0acfc115cc45cf235"
+    },
+    "data/v3/sft_v3_dev.jsonl": {
+      "bytes": 83142,
+      "sha256": "3c168bf58c853c5a1df173bef2db216ba99cf31e973e9efce50d0209cf6bf131"
+    },
+    "data/v3/sft_v3_train.jsonl": {
+      "bytes": 1844830,
+      "sha256": "38f9cf3481f76122c4e5fcbd564d6ebf12ceb72afc17f8e9f52648cf7c618de0"
+    },
+    "data/v3/teacher_mbpp_stats.json": {
+      "bytes": 197,
+      "sha256": "f9c0d5f0a68885b6a61787aee764cffb52fd3804b0bf0848a18093a932e8dd5a"
+    },
+    "data/v3/teacher_mbpp_train.jsonl": {
+      "bytes": 438764,
+      "sha256": "b5f34fdf27a7641b435f358f9af4fb73c6e3f1d7afce202c2b989ad318e86840"
+    },
+    "data/v3/teacher_mbpp_train_rejects.jsonl": {
+      "bytes": 64089,
+      "sha256": "c2064d86043c39217bb8440960b2b442bf495ff1327f70349ca237e40ce85279"
+    },
+    "scripts/common.py": {
+      "bytes": 5840,
+      "sha256": "45746a8ba7f43626851f0726de3f6a99325e7ad5c0c1fccc60cd0b0300e4a7e8"
+    },
+    "scripts/infer.py": {
+      "bytes": 8355,
+      "sha256": "0e99383792228bd70939fd394ea9a14737d3afca5f76100879a9ae2023059096"
+    },
+    "scripts/prompts.py": {
+      "bytes": 1621,
+      "sha256": "3a91501ee36ffd461cd36dbeb5ee5e01b0f8ca44a21227c40832fd3aa3b38f9c"
+    },
+    "scripts/run_v3_he.sh": {
+      "bytes": 357,
+      "sha256": "27a58eb1e738ebb2f52e8bfb5828cb550f1ef14ca624982fe58d5988b842e258"
+    },
+    "scripts/run_v3_mbpp.sh": {
+      "bytes": 347,
+      "sha256": "82a990c2696d9ff9c17a4228663f51fdc458c89c80e70ed9ff2ab68f1009563c"
+    },
+    "scripts/run_v3_teacher.sh": {
+      "bytes": 146,
+      "sha256": "19bd82cbf0ae692c2b131274bf697c7d214125a053ab833fa32aa81b4d8bd3a5"
+    },
+    "scripts/run_v3_train.sh": {
+      "bytes": 488,
+      "sha256": "72173922e8934f084029115186a69f97ce552cafe2d1b046d626ac0fcf30adbc"
+    },
+    "scripts/teacher_client.py": {
+      "bytes": 1519,
+      "sha256": "37fa3db50091a47333de7bff98325351d06ccef6e8cc751f43f63ac75f04159a"
+    },
+    "scripts/train_lora.py": {
+      "bytes": 8212,
+      "sha256": "cad39a0634681023d3c900b2c7722588ec48da83132bc4b1ccb4f0fa740dae8d"
+    },
+    "scripts/v3_build_sft.py": {
+      "bytes": 10349,
+      "sha256": "ff2f40e1af3ea13f08ba0369b6d2b9dac09adc5613ac1625763daae31eca4244"
+    },
+    "scripts/v3_manifest.py": {
+      "bytes": 6454,
+      "sha256": "5984c6fdced555d6d943e3439e801ec174423998a4e35a734569c0bf59045fb0"
+    },
+    "scripts/v3_mbpp_data.py": {
+      "bytes": 8958,
+      "sha256": "eb1e5e995131a38ed824b32175e7096f17d4fd327896880e18ed2ba6232bcf0e"
+    },
+    "logs/_pilot2_raw.jsonl": {
+      "bytes": 742,
+      "sha256": "2a2d98a8b6d3c203b22af56ffe50c86c53e8e36b29e66e5ddfefb91b1d2738a0"
+    },
+    "logs/_pilot_raw.jsonl": {
+      "bytes": 2991,
+      "sha256": "287a6d78da32330ad555c5ad856d173ee0466431bb226cd07dee4e9866e631e6"
+    },
+    "logs/_test_raw.jsonl": {
+      "bytes": 989,
+      "sha256": "0e465fd053712532d58d09a9af017301f3fd7ace6669b78e575f732e8d2cf27a"
+    },
+    "logs/download_model.log": {
+      "bytes": 142,
+      "sha256": "d0d3d7c389c8cfead6858a4fd8e0a6cccc8c9de3036f675efe5a2891e098422f"
+    },
+    "logs/download_model.pid": {
+      "bytes": 6,
+      "sha256": "528859ae3b012024c4103c00b09803c7ccf1365292c0ed01be7fac2bc14a8c4f"
+    },
+    "logs/download_model_ms.log": {
+      "bytes": 129662,
+      "sha256": "5412d068b82830c3275cdd3528a4d31ed2ead86410d0a1acdd395faf217a7a80"
+    },
+    "logs/download_model_ms.pid": {
+      "bytes": 6,
+      "sha256": "e3d2b6bbaaf5500e0be316a2524e6945137822c3a3c219ab86240c627b4dff0b"
+    },
+    "logs/eval_base.log": {
+      "bytes": 341,
+      "sha256": "8add746ad8b6cc53680f1b6c599da1aa4b57d19374da862b1c5affdb1472af64"
+    },
+    "logs/eval_base.pid": {
+      "bytes": 6,
+      "sha256": "3f876771fac68849e941d95c9c70e2a103e17fe55d3ff6e3b094e27d280a6e70"
+    },
+    "logs/eval_student.log": {
+      "bytes": 673,
+      "sha256": "3153d78b5d8b92f0d7dcb4f6ef574f2d3575fd584e18fd7a46267a0c702ffbd2"
+    },
+    "logs/gen_train.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/gen_train.pid": {
+      "bytes": 6,
+      "sha256": "9fb04ccbd988369c2fd6668d40c6833287b08e6f98d4ce331e674741da5e2fa6"
+    },
+    "logs/gen_train_raw.jsonl": {
+      "bytes": 247,
+      "sha256": "4c5ddda05a47f652e5e83ad41d62d4eac3a6de1ffe06242537861726f91a28fe"
+    },
+    "logs/student_system.txt": {
+      "bytes": 694,
+      "sha256": "6b471a14704dff957d3a67a4306686928b89f8ff1539af120efd01f7ae48bf6e"
+    },
+    "logs/template_gen.log": {
+      "bytes": 822,
+      "sha256": "7f1711c85c83841f9f2f8fbd1f6ab3794708350aeaeaa2defd43d211bd24eebd"
+    },
+    "logs/template_gen.pid": {
+      "bytes": 6,
+      "sha256": "b16751d67e2008baa8e70327d5f6efb607ba46a33a4ffff25151f93081752fbd"
+    },
+    "logs/template_raw_eval.jsonl": {
+      "bytes": 19766,
+      "sha256": "a7deb651d08d1d760e90f914a4fd4b7e1ca92a96f53c126cf24e10203723f879"
+    },
+    "logs/template_raw_train.jsonl": {
+      "bytes": 105667,
+      "sha256": "a13493914dc3d19e98943f7274eb9da10a7b1b8f159db1e8aaeba4d8b1bdd771"
+    },
+    "logs/train_v1.log": {
+      "bytes": 8519,
+      "sha256": "1e17c68e3367f82378f4ed455bfefc0366d86f48eb9dbcfe78bf413a0e34999f"
+    },
+    "logs/train_v1.pid": {
+      "bytes": 6,
+      "sha256": "fd1a6fb128d012944bf9019c8eecdf660e9fb885d86c0bf25c5a978080eb22c4"
+    },
+    "logs/train_v2.log": {
+      "bytes": 6084,
+      "sha256": "ab8fb0b66cf4b467f71dadbb1eefcd3b4f1f921972e7d8f148f93db3ef1e0712"
+    },
+    "logs/unknown_eval.log": {
+      "bytes": 130,
+      "sha256": "8958acf20d7ccc278585d93acd302bb7c775acb4731a3d173025c8b89fd18b3b"
+    },
+    "logs/unknown_eval.pid": {
+      "bytes": 6,
+      "sha256": "bdca1f797357daa7f8894a52a4a1e4807d5059a31d919d6f8632507af7855a6c"
+    },
+    "logs/unknown_train.log": {
+      "bytes": 132,
+      "sha256": "255d8fbca8e55b1b2916d75951ec9f97423b6f809722f1a048ccf8326e7d3986"
+    },
+    "logs/unknown_train.pid": {
+      "bytes": 6,
+      "sha256": "5b6030c0d21a788341cd3666ee173e0ec26306db3ede59c93b26eca958c74ae2"
+    },
+    "logs/v3_he.log": {
+      "bytes": 3401,
+      "sha256": "efbf773aa254ad672ea74cfb71f73deb51a224aaae71b8581905a0561ac0ee0f"
+    },
+    "logs/v3_he.pid": {
+      "bytes": 6,
+      "sha256": "dcc074d0fd57089eb9f3694ed3403a26f6fcf637dce376c0a8db391f7a1cecc5"
+    },
+    "logs/v3_mbpp.log": {
+      "bytes": 6721,
+      "sha256": "2ceedb0d8833e777b27149cc37b12b8e828afaeda4823c098afcd5f231820c78"
+    },
+    "logs/v3_mbpp.pid": {
+      "bytes": 6,
+      "sha256": "b38cdc2d2a1a3793f95a73dac7e43985d741947ce482aa2b9ed2f906ca64a76f"
+    },
+    "logs/v3_teacher.log": {
+      "bytes": 1323,
+      "sha256": "86626c40c154931cb6cbffd3754515ac3fc8d4a35effc269d44158c546201d0b"
+    },
+    "logs/v3_teacher.pid": {
+      "bytes": 6,
+      "sha256": "54564a414b5228a89949f158b377059ec382ce4beb84651271e28ece70a98c8d"
+    },
+    "logs/v3_train.log": {
+      "bytes": 16988,
+      "sha256": "670519492b99935176aaddd2fb815d9209e27d7bea10fb9ab3e930ec417ed199"
+    },
+    "logs/v3_train.pid": {
+      "bytes": 6,
+      "sha256": "89224ce7c79eaf68f1c8eb1105c14c3a4fc1e641d57913cae7896fd66556e21b"
+    },
+    "results/eval_base.jsonl": {
+      "bytes": 54864,
+      "sha256": "a9094af69b64b8af9c9c5c2c478217e0777c0deca55f6b9c4215b8aae47241b9"
+    },
+    "results/eval_student.jsonl": {
+      "bytes": 58941,
+      "sha256": "7cfd94adc45594e0f314bfcd8ad2456896ce3d894befce0b35c900a912c849b9"
+    },
+    "results/summary_base.json": {
+      "bytes": 1614,
+      "sha256": "19471cf7dc00166ca7699660acd9b6307db0f2c505e77ebcff64e00f79597ad5"
+    },
+    "results/summary_student.json": {
+      "bytes": 1627,
+      "sha256": "5e43f05717c6714bb6455685cd277d4b6364818aae9d4894424d5c03a457e8e9"
+    },
+    "README_v3.md": {
+      "bytes": 17244,
+      "sha256": "20ec8a44323dfc2d3445df999dfccf92be957bbde54243b9c1c7c4e66c31bc87"
+    }
+  },
+  "model_files": {
+    "models/student-lora-v3/adapter_config.json": {
+      "bytes": 1240,
+      "sha256": "b811671596da692c570fa35cd76fbe519b4ff730a9347c51f26ba0abc30849ac"
+    },
+    "models/student-lora-v3/adapter_model.safetensors": {
+      "bytes": 73911112,
+      "sha256": "b3ff807f8dc617b6904bd6d5aa265378de63ec64d3f85a7b9c1e37f14c3af17c"
+    },
+    "models/student-lora-v3/added_tokens.json": {
+      "bytes": 605,
+      "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+    },
+    "models/student-lora-v3/chat_template.jinja": {
+      "bytes": 2507,
+      "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+    },
+    "models/student-lora-v3/special_tokens_map.json": {
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "models/student-lora-v3/tokenizer.json": {
+      "bytes": 11421896,
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa"
+    },
+    "models/student-lora-v3/tokenizer_config.json": {
+      "bytes": 4685,
+      "sha256": "60bf17d6543b028dbd97ac7f4847418c96502006b80b4b1c57427c241c818224"
+    },
+    "models/student-lora-v3/train_info.json": {
+      "bytes": 6198,
+      "sha256": "189c324795bb2880afae302fe36894b089efbac3786d0418f287fbf3361a4296"
+    },
+    "models/student-lora-v3/vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "models/student-merged-v3/added_tokens.json": {
+      "bytes": 605,
+      "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+    },
+    "models/student-merged-v3/chat_template.jinja": {
+      "bytes": 2507,
+      "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+    },
+    "models/student-merged-v3/config.json": {
+      "bytes": 1317,
+      "sha256": "791c4e34bb9e106ce2d877a0043485c7129a396627da4ab36591337c930576e4"
+    },
+    "models/student-merged-v3/generation_config.json": {
+      "bytes": 242,
+      "sha256": "cd3e781699b69eb78534f464b0d57590b9babf52d8123d71eb99f001eb5e8a00"
+    },
+    "models/student-merged-v3/model.safetensors": {
+      "bytes": 3087467144,
+      "sha256": "5b4604dbd4e90d7bd1c07c18d07c80a8a72685c2720d1624c7f942915ce50036"
+    },
+    "models/student-merged-v3/special_tokens_map.json": {
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "models/student-merged-v3/tokenizer.json": {
+      "bytes": 11421896,
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa"
+    },
+    "models/student-merged-v3/tokenizer_config.json": {
+      "bytes": 4685,
+      "sha256": "60bf17d6543b028dbd97ac7f4847418c96502006b80b4b1c57427c241c818224"
+    },
+    "models/student-merged-v3/vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  }
+}

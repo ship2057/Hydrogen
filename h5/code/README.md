@@ -165,8 +165,9 @@ venv/bin/python scripts/summarize_eval.py results/eval_student.jsonl --out resul
 
 ## 9. 追加：v3 MBPP-train 蒸馏（MBPP +3.8pp，但 HumanEval -15.2pp）
 
-- 数据：只用 MBPP 官方 train split（task_id 1–10、511–974，共 474；test 11–510 严禁进入）。teacher 解 474 题，执行过滤 accepted **404**（77 reject 原因主要是 AssertionError；20 题无有效测试/不满足格式未生成）；两种 prompt 风格（HumanEval 签名/docstring、MBPP text+tests），共 **808** 条，train 776 / dev 32；污染审计：train/test id 交集 0，8-gram 对 HE/MBPP test 最大 0.0。
+- 数据：只用 MBPP 官方 train split（task_id 1–10、511–974，共 474；test 11–510 严禁进入）。teacher 全部尝试：首轮 391 接受/83 拒绝，重试 83 条再收 13 条 → **最终 404/474 接受（85.2%）**，**70 条拒绝**（AssertionError 64、SyntaxError 4、NameError 1、IndexError 1）；两种 prompt 风格（HumanEval 签名/docstring、MBPP text+tests），共 **808** 条，train 776 / dev 32；污染审计：train/test id 交集 0，8-gram 对 HE/MBPP test 最大 0.0。
 - 训练：LoRA r16，776 条 × 3 epochs，224.1s，train_loss 0.1116，峰值 6.6GB；`student-merged-v3`。
 - 官方 HumanEval-164：**94/164 = 57.32%**（[49.7,64.6]）；比 base 72.56% 低 15.24pp，比 v1 68.29% 低 10.97pp。
+- HumanEval 失败分析：v3 失败 70 题（AssertionError 47、**NameError 18**、ValueError 2、AttributeError 1、TypeError 1、SyntaxError 1）；base 的 NameError 仅 1。v3 13 个样本使用 `List/Dict/Tuple` 注解但**没有 import typing**（base 缺 0、v1 缺 0），输出显著变短（HE 76.5 vs base 159.3 tokens）；根因是 MBPP teacher 解很短（均值 68.2 tokens）、MBPP 协议带 tests 且不需 typing import，3 epochs 学到“短、直接”风格，压掉 base 补 import/完整实现先验。
 - 官方 MBPP-500：**301/500 = 60.20%**（[55.8,64.4]）；比 base 56.40% **高 3.80pp**，比 teacher 75.40% 低 15.2pp。
 - 解读：v3 在 MBPP 训练分布上确实提升（MBPP 专精），但牺牲了 HumanEval/通用函数级代码；**不是通用代码能力提升，不作为通用 H5-Coder 交付**。base 仍是通用首选；v3 仅作为 MBPP 专精/负迁移证据。
