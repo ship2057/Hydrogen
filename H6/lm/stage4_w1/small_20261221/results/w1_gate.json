@@ -1,0 +1,21 @@
+{
+  "arch": "h6_w1_copy_gate",
+  "params": 395522,
+  "state_bytes": 196608,
+  "train_bytes": 800000,
+  "val_bytes": 160000,
+  "epochs": 2,
+  "batch": 32,
+  "seq": 64,
+  "seed": 20261221,
+  "val": {
+    "loss": 2.1046819365941563,
+    "bits_per_byte": 3.036414192572969,
+    "top1": 0.4545940170940171,
+    "tokens": 157248
+  },
+  "elapsed_s": 714.473269701004,
+  "no_attention": true,
+  "no_kv": true,
+  "fixed_slot_map": "token_id"
+}
