@@ -162,3 +162,11 @@ venv/bin/python scripts/summarize_eval.py results/eval_student.jsonl --out resul
 - v2 数据：仅 216 条代码（10 dev），去 UNKNOWN 与 reasoning，system 用官方 HumanEval 相同的 `SYSTEM_HUMANEVAL`，user 为函数签名+docstring，assistant 只给代码块；LoRA 3 epochs、60.1s、train_loss 0.0941（明显过拟合模板）、峰值 5.31GB。
 - v2 官方 HumanEval：**98/164 = 59.76%**（95% CI [0.521, 0.670]），UNKNOWN 0；**比 base 低 12.80pp，比 v1 低 8.53pp**。
 - 结论：只改 prompt/格式、用 216 条模板不够；两次 SFT 都伤害 base 的 HumanEval。下一步必须扩到真实/多样代码数据（2k-5k+）、避免模板过拟合，并考虑 3B/7B 或 full FT；不要再拿同一小批模板反复调。
+
+## 9. 追加：v3 MBPP-train 蒸馏（MBPP +3.8pp，但 HumanEval -15.2pp）
+
+- 数据：只用 MBPP 官方 train split（task_id 1–10、511–974，共 474；test 11–510 严禁进入）。teacher 解 474 题，执行过滤 accepted **404**（77 reject 原因主要是 AssertionError；20 题无有效测试/不满足格式未生成）；两种 prompt 风格（HumanEval 签名/docstring、MBPP text+tests），共 **808** 条，train 776 / dev 32；污染审计：train/test id 交集 0，8-gram 对 HE/MBPP test 最大 0.0。
+- 训练：LoRA r16，776 条 × 3 epochs，224.1s，train_loss 0.1116，峰值 6.6GB；`student-merged-v3`。
+- 官方 HumanEval-164：**94/164 = 57.32%**（[49.7,64.6]）；比 base 72.56% 低 15.24pp，比 v1 68.29% 低 10.97pp。
+- 官方 MBPP-500：**301/500 = 60.20%**（[55.8,64.4]）；比 base 56.40% **高 3.80pp**，比 teacher 75.40% 低 15.2pp。
+- 解读：v3 在 MBPP 训练分布上确实提升（MBPP 专精），但牺牲了 HumanEval/通用函数级代码；**不是通用代码能力提升，不作为通用 H5-Coder 交付**。base 仍是通用首选；v3 仅作为 MBPP 专精/负迁移证据。

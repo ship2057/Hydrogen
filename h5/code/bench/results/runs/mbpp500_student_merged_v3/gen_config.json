@@ -1,0 +1,65 @@
+{
+  "run_id": "mbpp500_student_merged_v3",
+  "bench": "mbpp",
+  "dataset": {
+    "path": "data/processed/mbpp_500.jsonl",
+    "sha256": "6bd512066cc0aacebcd127113c2344686ce1135962f39f5505b63e88d2d1d060",
+    "rows": 500
+  },
+  "n_tasks_total_dataset": 500,
+  "n_tasks_planned": 500,
+  "limit": 0,
+  "is_subset": false,
+  "model": {
+    "backend": "hf_transformers",
+    "model_path": "/ship-ai/Hydrogen/h5/code/models/student-merged-v3",
+    "adapter_path": null,
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "qwen2_rotary_patch": true,
+    "transformers_version": "4.57.3",
+    "torch_version": "2.14.1+rocm7.2"
+  },
+  "sampling": {
+    "n": 1,
+    "greedy": true,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "seed": 0,
+    "gen_workers": 1
+  },
+  "prompts": {
+    "prompt_version": "he_mbpp_chat_v1",
+    "system_sha256": "c17705bb0f5f97b96f25c36a9ecc332d5a7ab15f9f69a8ea13f352444a0f3d37",
+    "user_template_sha256": "68c43a26d716458db2a9f59b35a2f95d243005336456f4f979626a2ec3da469d",
+    "system": "You are a helpful and expert Python programmer. Write a complete Python function that solves the task and passes all provided tests. Output only a single Python code block.",
+    "user_template": "Write a Python function to solve the following task:\n\n{text}\n\nYour code should pass these tests:\n```python\n{test_block}\n```\n\nReturn the complete function definition (and any helper classes/functions it needs) inside a single ```python code block."
+  },
+  "harness": {
+    "harness/__init__.py": "d986025e83d742c9d1995e1ec4788e77c5d53fbde1bbc7bd191b605d14b15514",
+    "harness/backends.py": "0fe66f46d6eda0f79eebd96bdfacee0489700b983c1f86772e11b1a962b8fa29",
+    "harness/common.py": "f752d6ff0689e5b5b8b1a3fb8c54dcd531aa3b74fe3191daf48857ed890146ef",
+    "harness/datasets.py": "280fa35c0187a2a1866ae945c382ab114be6e2c19403f5d6f87b83b7df1528e4",
+    "harness/execution.py": "f4824a3113cd1981f8543121e30e2e9d0473316670a6856a17d530f7a5d0684a",
+    "harness/lcb_exec_one.py": "c2caff95161d7459560c969ec0add7ca88abf5a099e0faa68fe206684a8aed04",
+    "harness/lcb_prepare.py": "6bd159baeff6b1ec2296e01004aee09ac47da99771d7301fda95f969518d28f6",
+    "harness/prompts.py": "c4e57cf270ee63c08570b86a529a34e558fddbb6321f9c9bc1f85bf421d0f432",
+    "harness/run_eval.py": "b7a50a0631e7d6f2ccc7a1e1cf5c9e3085c4e24d062a2cbaec742220f336108a",
+    "harness/run_h5code_unknown.py": "1e3fe9e2f5f1f382b43cbbbfbf54f484739ad676a87767e32bbc43611f7d2485",
+    "harness/run_lcb.py": "95c76c34c0e72c107033f81899daa5ea7288a066483b127817a58b953c08004a",
+    "harness/run_supplement.py": "11e2af03f2eb50c79b307db13eb8426668c0b66d486db7fc0f9462971664f841",
+    "harness/student_system_prompt.txt": "365c796ab58fd68eaa5d5c83bce28ac0b9655836aeffd23aa960cd8d8e49f891",
+    "harness/supplement_unanswerable.jsonl": "115a901a4c9805a018b3c79df956019261469e51e5d2faa5db307cb853f67f64"
+  },
+  "env": {
+    "hostname": "ship2057",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 32,
+    "cwd": "/ship-ai/Hydrogen/h5/code/bench",
+    "timestamp_utc": "2026-12-20T06:04:17Z"
+  },
+  "started_utc": "2026-12-20T06:04:17Z"
+}
